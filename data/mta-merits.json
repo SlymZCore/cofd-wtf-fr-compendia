@@ -1,0 +1,1378 @@
+[
+  {
+    "name": "Main adamantine",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Statut (Flèche adamantine) • ; Sports, Bagarre ou Armes blanches ••• (Spécial).</p><p><strong>Effet :</strong> Votre personnage a étudié en profondeur les arts martiaux de la Flèche adamantine, ce qui lui permet d’utiliser des techniques de combat comme Yantras pour des sorts instantanés. Lorsque vous achetez cet Atout, choisissez Sports, Armes blanches ou Bagarre, Compétence dans laquelle votre personnage doit posséder au moins trois points. Lorsqu’elle utilise cette Compétence en combat, elle peut en faire un Yantra réflexe d’outil d’Ordre, ajoutant des dés à un sort lancé lors d’un tour ultérieur ou à un sort lancé réflexivement pendant le même tour que l’action de combat. Vous pouvez acheter cet Atout plusieurs fois pour représenter les autres styles.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 100 — Adamant Hand</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-adamant-hand",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 100,
+        "originalName": "Adamant Hand",
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Artefact",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effet :</strong> Votre personnage possède un Artefact, un objet issu du Monde Supernel qui est à la fois un symbole physique de la magie et un objet unique doté de pouvoirs propres. Un Artefact possède sa propre réserve de Mana ainsi que des valeurs effectives de Gnose et d’Arcanes lui permettant de produire ses effets. Un propriétaire Éveillé peut déclencher ces effets après avoir étudié le fonctionnement de l’objet — ou l’avoir déterminé avec Prime. En général, cela exige une action étendue de recherche dont le nombre de succès requis est égal à deux fois les points de l’Atout.</p><p>Pour calculer le coût d’un Artefact, prenez son effet le plus puissant et assimilez-le à un effet de sort. Le coût de base est égal au niveau du plus haut Arcane utilisé, ou à trois, selon la valeur la plus élevée. Chaque effet supplémentaire ajoute la moitié du niveau du plus haut Arcane qu’il utilise, arrondie au supérieur. Inclure un Accomplissement utilitaire dans un effet — par exemple lancer à Portée sympathique — augmente le coût d’un point par Accomplissement. Cet Atout n’est pas limité à cinq points.</p><p>L’objet peut stocker un nombre de points de Mana égal à deux fois ses points d’Atout. Sa Gnose effective est égale à la moitié de ses points, arrondie au supérieur. Son propriétaire peut accéder à cette réserve et la remplir comme s’il s’agissait de la sienne, ou l’utiliser pour alimenter les pouvoirs de l’Artefact. L’Artefact peut aussi employer son Mana lors de sa propre activation. Ses Arcanes effectifs correspondent aux plus hauts Arcanes utilisés par ses différents effets. Seul, un Artefact ne peut pas employer davantage d’Allonge que l’Allonge « gratuite » accordée par ses niveaux d’Arcanes.</p><p>Si un Artefact risque un Paradoxe, l’utilisateur peut dépenser du Mana pour le réduire, en combinant librement son Mana et celui de l’objet dans les limites imposées par sa Gnose, et peut choisir de contenir elle-même le Paradoxe. Sinon, l’Artefact le relâche automatiquement.</p><p>Les circonstances d’activation sont propres à chaque Artefact et sont définies lors de sa création : certains déclenchent leur effet lorsqu’ils sont vus pour la première fois par des yeux humains, d’autres lorsqu’on les laisse tomber, etc. Lorsqu’un propriétaire utilise ses effets, il peut employer sa propre Gnose et ses propres Arcanes, ceux de l’Artefact, ou une combinaison des deux. Enfin, chaque Artefact compte comme un Yantra d’outil de Voie à +1 dé pour les mages dont la Voie correspond au plus haut Arcane de l’Artefact.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 100 — Artifact</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-artifact",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 100,
+        "originalName": "Artifact",
+        "contentVersion": "0.7.0",
+        "ratingMin": 3,
+        "ratingMax": 10,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Adepte astral",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Éveillé ou Somnambule.</p><p><strong>Effet :</strong> Votre personnage est profondément accordé à sa propre âme et peut pénétrer dans les Royaumes Astraux sans lieu de pouvoir. En plus des méthodes d’accès normales, il peut accomplir une cérémonie destinée à s’accorder à l’Astral, puis dépenser un point de Volonté afin de méditer et d’y entrer. Déterminez la forme de cette cérémonie lorsque vous achetez l’Atout ; de nombreux mages emploient une Oblation d’Héritage, tandis qu’un Somnambule peut avoir besoin de drogues particulières, d’exercices ou de chants.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 101 — Astral Adept</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-astral-adept",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 101,
+        "originalName": "Astral Adept",
+        "contentVersion": "0.7.0",
+        "ratingMin": 3,
+        "ratingMax": 3,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Entre les battements",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Astuce •••, Temps •.</p><p><strong>Effet :</strong> Votre personnage a perçu les profondeurs du Temps et sait agir avec une précision extrême. Une fois par scène, vous pouvez réduire son Initiative de 1 pour le tour afin d’ajouter un dé à l’une de ses actions de ce tour, ou retirer un dé à son action pour augmenter son Initiative de 1.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 101 — Between the Ticks</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-between-the-ticks",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 101,
+        "originalName": "Between the Ticks",
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Thème de cabale",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> appartenir à une cabale ; tous les membres doivent posséder cet Atout.</p><p><strong>Effet :</strong> Votre personnage appartient à une cabale dont le thème et les symboles sont particulièrement cohérents. Pour déterminer la valeur des Yantras de persona, tous les membres sont considérés comme possédant un point supplémentaire dans Nom d’Ombre, même s’ils ne possèdent pas cet Atout ou si cela porterait Nom d’Ombre au-delà de trois points.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 101 — Cabal Theme</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-cabal-theme",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 101,
+        "originalName": "Cabal Theme",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Statut de Consilium/Ordre",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effet :</strong> Cet Atout confère tous les avantages de Statut, mais s’applique au Consilium de la ville ou au Caucus local de l’Ordre du personnage. Il procure les protections et avantages correspondants sous la Lex Magica.</p><p>La position du personnage lui donne également accès aux réserves de son Caucus ou de son Consilium : Artefacts, Objets imprégnés, mentors, bibliothèques, Grimoires et autres ressources magiques. Le Conteur attribue une Disponibilité à la ressource recherchée selon sa puissance ou sa valeur normale d’Atout. Traitez les points de ce Statut comme des Ressources pour obtenir ces services magiques. La Disponibilité suppose normalement un prêt temporaire pour une histoire ; ajoutez •• pour une réquisition permanente. Le groupe attend que l’objet soit rendu ou que le personnage fasse amende honorable s’il est détruit ou perdu. Les Atouts appropriés à une réquisition comprennent notamment Identité alternative, Serviteur, Objet imprégné, Artefact, Grimoire, Mentor, Hallow, Sanctum, Bibliothèque, Bibliothèque avancée, Lieu sûr, Familier et Ressources, avec une Disponibilité égale à leur valeur. Le Conteur décide naturellement si le groupe possède réellement la ressource demandée.</p><p>Le Statut d’Ordre débloque également des Atouts et avantages particuliers et peut déterminer l’accès à certains sorts. Il s’accompagne généralement de responsabilités définies localement. Le Statut des Prophètes du Trône ajoute en outre sa valeur aux Ressources pour obtenir des biens et services ordinaires.</p><p>Les Somnambules ne peuvent acheter que le premier point d’une seule version de cet Atout. Un personnage ne possède normalement du Statut que dans un seul Ordre. S’il travaille étroitement avec un second Ordre, il peut acheter le premier point de ce second Statut, sans pouvoir le monter davantage ni l’utiliser pour des réquisitions.</p><p>Lorsqu’un personnage utilise son Statut d’Ordre dans un autre Caucus que le sien, réduisez sa valeur effective de 1 si ce Caucus appartient au même Consilium ou à la même Assemblée, de 2 s’il appartient à la même Convocation, et de 3 s’il n’existe aucun lien entre eux.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 101 — Consilium/Order Status</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-consilium-order-status",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 101,
+        "originalName": "Consilium/Order Status",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Destinée",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effet :</strong> Le fil du personnage se détache nettement dans la trame du Destin. Comme le héros d’une épopée, il est promis à de grands triomphes, mais un Sort funeste menace de transformer son histoire en tragédie.</p><p>À chaque chapitre, vous disposez d’une réserve de points de Destinée égale aux points de cet Atout. Lorsque vous en dépensez un, vous pouvez soit accorder la qualité Action routinière à un unique jet ordinaire avant de le lancer, soit relancer une unique action ordinaire après en avoir vu le résultat — vous devez alors conserver le second résultat. Vous pouvez dépenser un point de Volonté lorsque vous invoquez votre Destinée afin d’affecter un jet d’incantation.</p><p><strong>Inconvénient :</strong> Votre personnage possède un Sort funeste, la manière dont le destin mettra tragiquement fin à la vie qu’il connaît : addiction, trahison, mutilation, dévoration, esclavage, emprisonnement, folie, meurtre, ostracisme, possession, ruine, transformation, etc. Cela le tue ou le laisse vivant mais brisé. Lorsqu’il dépense de la Volonté pour éviter son Sort funeste, il ne gagne que deux dés au lieu de trois — ou +1 à une valeur statique. En revanche, lorsqu’il dépense de la Volonté pour une action qui rapproche ce Sort funeste et que le jet échoue, il récupère immédiatement le point dépensé. Le Conteur décide quelles actions retardent ou précipitent ce Sort.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 101 — Destiny</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-destiny",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 101,
+        "originalName": "Destiny",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Rêve",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Calme •••, Astuce •••.</p><p><strong>Effet :</strong> Une fois par chapitre, votre personnage peut fouiller ses rêves pour obtenir des réponses prophétiques à des vérités primordiales. Lorsqu’il dort, il peut entrer dans ses propres rêves sans jet de méditation. S’il possède une compréhension élémentaire du sujet qu’il souhaite sonder, il peut utiliser cet Atout après avoir dormi ou médité pendant au moins quatre heures. Posez alors au Conteur une question à laquelle on peut répondre par oui ou non. Il doit répondre honnêtement, mais peut répondre « peut-être » si la vérité n’est réellement ni oui ni non. Selon la réponse, vous pouvez continuer à poser des questions jusqu’à atteindre un nombre total de questions égal aux points de Rêve.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 102 — Dream</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-dream",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 102,
+        "originalName": "Dream",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Égrégore",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Statut (Mysterium) •.</p><p><strong>Effet :</strong> Cet Atout représente une initiation aux secrets du Mysterium plus profonde que le simple Statut. Cette initiation ouvre le mage à l’expérience collective de magie vivante appelée l’égrégore et lui donne accès à des techniques particulières dans les rituels du Mysterium. Chaque niveau accorde un pouvoir supplémentaire.</p><ul class=\"cofd-fr-bullets\"><li><strong>Mysteriorum Arche (•) :</strong> lors d’une incantation en travail d’équipe à laquelle le personnage participe, il ne subit pas le malus de −3 lorsqu’il contribue sans posséder le niveau d’Arcane requis et ajoute un succès automatique s’il est participant à part entière. Tous les membres de l’équipe rituelle doivent posséder cet Atout.</li><li><strong>Mysteriorum Anima (••) :</strong> le Statut complet du personnage au Mysterium s’applique dans tous les Caucus du Mysterium, pas seulement le sien.</li><li><strong>Mysteriorum Barathrum (•••) :</strong> le personnage fait partie intégrante du fonds de connaissances de l’Ordre. Il n’a pas besoin d’un accès physique aux Bibliothèques détenues par sa cabale ou son Caucus du Mysterium et, une fois par chapitre, peut obtenir l’État Informé à propos des membres du Mysterium local, de leurs spécialités, Atouts, Obsessions et Arcanes.</li><li><strong>Mysteriorum Calamitas (••••) :</strong> le personnage connaît des techniques permettant de dissocier les objets physiques de la magie. Le premier outil magique qu’il emploie dans un sort compte comme un Outil magique consacré.</li><li><strong>Mysteriorum Focus (•••••) :</strong> le personnage est lié à l’éthos fondamental de l’Ordre à un niveau exceptionnel. Dans un Sanctum de l’Ordre, il est considéré comme possédant une connexion sympathique Moyenne avec tous les membres du Mysterium.</li></ul><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 102 — Egregore</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-egregore",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 102,
+        "originalName": "Egregore",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Objet amélioré",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effet :</strong> Votre personnage possède un objet modifié par des sorts de Durée indéfinie qui altèrent durablement ses propriétés. Chaque point acheté représente un point de sorts contenu dans l’objet. Cet Atout n’est pas limité à cinq points ; cependant, chaque point au-delà du cinquième ne compte que pour un demi-point de sorts. Ainsi, un Objet amélioré à neuf points peut contenir jusqu’à sept points de sorts. Si un sort emploie plusieurs Arcanes, utilisez le plus élevé pour déterminer son coût.</p><p>Les points peuvent également améliorer directement l’objet : un point peut fournir +1 à son bonus comme outil, +1 Structure ou +1 Solidité.</p><p>Cet Atout peut être combiné avec Objet imprégné, mais pas avec Artefact.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 102 — Enhanced Item</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-enhanced-item",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 102,
+        "originalName": "Enhanced Item",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 10,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Familier",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effet :</strong> Votre personnage est lié à un Familier, une entité éphémère — fantôme, esprit ou Goétie — qui a accepté de devenir son partenaire en échange d’une protection contre la perte d’Essence. Créez le Familier avec les règles des entités éphémères ; il peut rester entièrement dans le Crépuscule ou être Entravé à un objet ou à un animal. Deux points représentent une entité de Rang 1 ; quatre points, une entité de Rang 2.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 102 — Familiar</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-familiar",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 102,
+        "originalName": "Familiar",
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 4,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Sorts rapides",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Armes à feu ••, Temps •.</p><p><strong>Effet :</strong> Les sorts Visés de votre personnage jaillissent à la vitesse des balles. Les cibles ne peuvent pas appliquer leur Défense aux jets de Sort Visé, sauf si elles disposent d’un pouvoir surnaturel leur permettant d’utiliser leur Défense contre les armes à feu.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 102 — Fast Spells</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-fast-spells",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 102,
+        "originalName": "Fast Spells",
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Grimoire",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effet :</strong> Votre personnage a découvert un Grimoire. S’il est capable de lancer les sorts qui y sont décrits, il peut utiliser le Grimoire pour apprendre ces Rotes avec des Expériences ou suivre ses instructions pour les lancer avec la qualité Action routinière. Chaque point de cet Atout permet au Grimoire de contenir deux Rotes, quel que soit leur niveau d’Arcane.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 102 — Grimoire</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-grimoire",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 102,
+        "originalName": "Grimoire",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Hallow",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effet :</strong> Votre personnage contrôle un Hallow, un nœud d’énergie magique qui laisse du Mana s’écouler dans le monde. Un Hallow produit chaque jour un point de Mana par point de l’Atout. Lorsque vous achetez cet Atout, déterminez de quelle manière le Mana s’y manifeste.</p><p>Le Mana non récolté se condense rapidement en tass. Sans intervention, le Hallow peut stocker sous forme de tass jusqu’à trois fois ses points d’Atout ; au-delà, il devient « dormant » et cesse de produire du Mana jusqu’à ce que tout le tass soit récolté. Comme Sanctum et Lieu sûr, un Hallow peut être partagé par une cabale.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 102 — Hallow</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-hallow",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 102,
+        "originalName": "Hallow",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Haute Langue",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effet :</strong> Le personnage peut employer la Haute Langue comme Yantra lors de l’incantation de sorts.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 103 — High Speech</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-high-speech",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 103,
+        "originalName": "High Speech",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Objet imprégné",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effet :</strong> Un Objet imprégné contient un sort qui n’a pas de Durée indéfinie ainsi qu’une réserve de Mana permettant de le lancer. Lors de sa création, choisissez un sort. Toute personne connaissant la méthode de déclenchement — même un Dormeur — peut activer ce sort. Le déclencheur est souvent un mot ou un geste simple, mais son créateur peut le rendre aussi complexe qu’il le souhaite.</p><p>Le sort exige toujours au moins un point de Mana. S’il en coûte normalement davantage, utilisez son coût normal ; s’il n’en coûte aucun, il en coûte 1 lorsqu’il est déclenché depuis l’objet. Lorsqu’un utilisateur active l’objet, le jet d’incantation utilise le niveau de l’Arcane du sort + la Gnose de l’utilisateur s’il est Éveillé.</p><p>Chaque point acheté représente un point du sort contenu. Si le sort emploie plusieurs Arcanes, utilisez le plus élevé pour calculer le coût. Chaque Accomplissement utilitaire intégré au sort — comme Portée sympathique — ajoute un point au coût, et seuls les Accomplissements qui modifient effectivement le sort peuvent être intégrés.</p><p>Par défaut, l’Objet imprégné contient 1 Mana. Les points d’Atout achetés au-delà de ceux nécessaires au sort peuvent servir de « batterie » : chaque point ajoute 2 Mana. Ce Mana ne peut servir qu’au sort de l’objet. Recharger la réserve exige le Mana correspondant et une heure par point. En raison de cette batterie, l’Atout n’est pas limité à cinq points, même si l’objet ne peut contenir qu’un seul sort déclenché.</p><p>Un Objet imprégné peut lancer des sorts risquant un Paradoxe. La réserve de base de Paradoxe par Allonge dépend de la Gnose de l’utilisateur — 1 dé pour un utilisateur non Éveillé. Un utilisateur Éveillé peut dépenser le Mana de l’objet plutôt que le sien pour réduire le Paradoxe, dans la limite imposée par sa Gnose. Les Paradoxes produits par un Objet imprégné ne peuvent pas être contenus et sont automatiquement relâchés.</p><p>Cet Atout peut être combiné avec Objet amélioré, mais pas avec Artefact.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 103 — Imbued Item</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-imbued-item",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 103,
+        "originalName": "Imbued Item",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 10,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Mentor tristement célèbre",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Mentor d’un niveau égal ou supérieur.</p><p><strong>Effet :</strong> Le Mentor du personnage jouit d’une réputation particulièrement forte, positive ou négative. Déterminez son Statut d’Ordre et de Consilium ; ils devraient être proches du niveau de Mentor. Choisissez également un nombre de points d’Atouts Sociaux égal à deux fois les points de Mentor tristement célèbre. Le personnage peut avoir accès à ces Atouts et Statuts tant qu’il accepte de citer le nom de son Mentor et d’en subir les conséquences. La plupart des personnages se plieront à contrecœur à l’autorité que représente ce Statut, mais mépriseront ensuite l’élève qui s’appuie sur la réputation de son maître.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 103 — Infamous Mentor</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-infamous-mentor",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 103,
+        "originalName": "Infamous Mentor",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Lex Magica",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Statut (Échelle d’Argent) •.</p><p><strong>Effet :</strong> Les lois du Pentacle sont des concepts symboliques conçus par des gens capables de rendre les symboles réels. Un théarque agissant officiellement dans une charge titrée — Héraut, Sentinelle, Factotum, Diacre, Hiérarque, Magister, etc. — bénéficie des avantages suivants :</p><ul class=\"cofd-fr-bullets\"><li>Ajoutez son Statut d’Échelle d’Argent ou son Statut de Consilium, selon celui au nom duquel il agit, à ses Portes lorsqu’un personnage tente de le manœuvrer socialement.</li><li>Les personnages ne peuvent pas dépenser de Volonté pour augmenter les réserves de dés d’actions Sociales ou de magie destinées à influencer son comportement.</li><li>Le personnage peut utiliser le plus élevé de son Statut d’Échelle d’Argent ou de Consilium comme Yantra pour les sorts faisant directement respecter la Lex Magica : enquêter sur un crime, poursuivre un contrevenant, défendre un innocent par la loi, etc. Le bonus du Yantra est égal à la moitié des points de Statut employés, arrondie au supérieur.</li></ul><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 103 — Lex Magica</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-lex-magica",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 103,
+        "originalName": "Lex Magica",
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Sensibilité au Mana",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Prime •, Astuce •••.</p><p><strong>Effet :</strong> Les sens éveillés du personnage ont perçu le Mana assez souvent pour que ses sens ordinaires commencent à en reconnaître les indices. Les Hallows et le Mana stocké déclenchent désormais sa Vision périphérique du Mage, même lorsqu’aucun effet magique actif n’est présent.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 103 — Mana Sensitivity</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-mana-sensitivity",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 103,
+        "originalName": "Mana Sensitivity",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Masque",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Statut (Gardiens du Voile) •.</p><p><strong>Effet :</strong> Les Gardiens adoptent des Masques, des personas conçues pour les séparer des nécessités sinistres de leur travail et préserver leur couverture. Leurs anciennes pratiques permettent à ces identités de devenir presque des personnes différentes, avec leurs propres talents et leurs propres codes éthiques. Chaque niveau de Masque accorde des capacités disponibles uniquement lorsque le personnage porte cette identité.</p><p>Adopter un Masque coûte un point de Volonté, qui ne peut pas être récupéré tant que le personnage conserve cette identité. Quitter le Masque exige une minute entière pour « sortir du rôle ». Pour obtenir des Masques supplémentaires, achetez chacun comme un Atout séparé à deux points ; ces Masques supplémentaires possèdent le même niveau que le Masque principal.</p><ul class=\"cofd-fr-bullets\"><li><strong>Identité (•) :</strong> choisissez une Vertu et un Vice différents de ceux du personnage. Sous le Masque, il utilise ces traits à la place des siens.</li><li><strong>Compétence (••) :</strong> choisissez un nombre de Spécialités de Compétence égal aux points de Masque. Sous le Masque, le personnage utilise ces Spécialités à la place des siennes.</li><li><strong>Diffusion (•••) :</strong> choisissez un nouveau Nimbus signature. Sous le Masque, le personnage utilise ce Nimbus au lieu du sien.</li><li><strong>Le Code (••••) :</strong> choisissez deux Actes d’Hubris que le personnage subirait normalement. Tant qu’il porte le Masque, ces actes ne mettent pas sa Sagesse en danger.</li><li><strong>Immersion (•••••) :</strong> choisissez jusqu’à cinq points d’Atouts. Lorsque le personnage revêt son Masque, il obtient accès à ces Atouts. Ils doivent être des éléments logiques de l’identité, à la discrétion du Conteur, et ne peuvent pas inclure d’autres Masques.</li></ul><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 103 — Masque</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-masque",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 103,
+        "originalName": "Masque",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Influence sur un culte à Mystères",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effet :</strong> Votre personnage exerce une influence sur un Culte à Mystères sans être lui-même un membre subordonné. Il peut être le « pouvoir derrière le trône », voire être vénéré comme une divinité. Il bénéficie du même niveau d’Initiation au culte à Mystères que celui indiqué par cet Atout, sans être véritablement lié au culte : moins de responsabilités, une possibilité de nier son implication s’il est découvert et la liberté de s’en éloigner quand il le souhaite.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 104 — Mystery Cult Influence</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-mystery-cult-influence",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 104,
+        "originalName": "Mystery Cult Influence",
+        "contentVersion": "0.7.0",
+        "ratingMin": 3,
+        "ratingMax": 5,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Occultation",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effet :</strong> Votre personnage est mystiquement difficile à remarquer et paraît inoffensif. Chaque fois qu’un personnage tente de lire son aura ou d’utiliser la magie pour discerner des vérités à son sujet, retranchez les points de cet Atout à sa réserve.</p><p>Les sorts d’un mage portent normalement une trace de son Nimbus. Cet Atout permet d’en dissimuler les traces : le Nimbus signature du personnage est faible, vague et exprimé à travers des symboles plus obscurs que celui des autres mages. Lorsqu’une personne scrute ce Nimbus pour l’identifier ou le suivre, retranchez les points d’Occultation à ses jets.</p><p>Le niveau de Résistance de la sympathie employée par les sorts ciblant le personnage ne peut jamais être inférieur à ses points d’Occultation.</p><p><strong>Inconvénient :</strong> Si le personnage acquiert un jour Célébrité ou attire l’attention du grand public, il peut perdre cet Atout.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 104 — Occultation</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-occultation",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 104,
+        "originalName": "Occultation",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 3,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Nimbus puissant",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effet :</strong> Le Nimbus du personnage produit des effets particulièrement marqués sur les témoins. À un point, ajoutez 2 à sa Gnose effective pour déterminer la Complication de Nimbus. À deux points, ajoutez 4 à sa Gnose effective pour ce calcul. Ajoutez également les points de cet Atout à tous les jets destinés à déployer volontairement le Nimbus du personnage.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 104 — Potent Nimbus</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-potent-nimbus",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 104,
+        "originalName": "Potent Nimbus",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 2,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Résonance puissante",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Gnose 3+.</p><p><strong>Effet :</strong> Le Nimbus signature du personnage est particulièrement écrasant. Chaque fois qu’un autre personnage le scrute avec la Vision du Mage, celui-ci subit les effets du Nimbus immédiat du mage et de la Complication correspondante.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 104 — Potent Resonance</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-potent-resonance",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 104,
+        "originalName": "Potent Resonance",
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Prélature",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Statut (Prophètes du Trône) •••.</p><p><strong>Effet :</strong> Un Prophète ayant bien servi son Exarque patron peut lancer des sorts en son nom. Il entend les voix des Tyrans dans son sommeil et comprend directement leurs exigences. Un portail de fer noir se forme au plus profond de son Oneiros et son daimon — la Goétie représentant son désir de progresser — se déforme sous l’agenda de l’Exarque. Chaque niveau de l’Atout accorde un nouvel effet.</p><ul class=\"cofd-fr-bullets\"><li><strong>Vase choisi (•) :</strong> le personnage obtient l’État persistant Commandements du Mystère.</li><li><strong>Épée (••) :</strong> le personnage peut employer le symbolisme de son Exarque patron comme Yantra de patron lors de ses incantations, valant un bonus égal à la moitié de ses points de Prélature, arrondie au supérieur.</li><li><strong>Couronne (•••) :</strong> le personnage obtient un Accomplissement fondé sur le symbolisme de son Exarque. Les quatre grands Archigéniteurs accordent notamment : Panopticon — Couronne de Vision : avec Portée sympathique, le personnage compte comme possédant une connexion sympathique Faible avec tout sujet avec lequel il n’a normalement aucun lien, et réduit les effets d’Occultation et des pouvoirs semblables de ses points d’Espace. Paternoster — Couronne de Doctrine : ajoutez les points de Prime à la Gnose pour calculer la réserve de Mana ; chaque point effectif au-delà de 10 ajoute 10 Mana, et le personnage peut soigner les dégâts résistants par restauration du Schéma. Praetorian — Couronne de Fureur : lorsqu’un adversaire l’attaque en utilisant un ou plusieurs Atouts de combat, le Prophète peut réduire chacun de ces Atouts d’un nombre de points égal à ses points de Forces, empêchant les techniques ainsi « perdues » ; il ne dépense pas de Mana pour activer ou changer d’Armure du Mage. Hegemony — Couronne d’Obligation : le personnage obtient un Vice supplémentaire, regagne 1 Mana lorsqu’il récupère de la Volonté grâce à l’un ou l’autre de ses Vices et réduit les Portes de ses adversaires en Manœuvre sociale de ses points de Psyché. Le Conteur peut créer des Couronnes pour d’autres Exarques.</li><li><strong>Temple (••••) :</strong> si une pierre d’âme du personnage est incorporée à une Demesne, celle-ci devient une Verge supernelle liée à son Exarque et abritant des Entités supernelles loyales au Trône. Ajouter une pierre d’âme d’un Prophète lié par Prélature à un autre Exarque fait s’effondrer le Temple et détruit immédiatement toutes les pierres d’âme impliquées.</li></ul><p><strong>Inconvénient :</strong> Lorsque les Exarques donnent un ordre, ils exigent qu’il soit accompli sans délai. Le personnage ne peut gagner des Battements arcaniques grâce à ses autres Obsessions pendant un chapitre qu’après en avoir déjà gagné un en suivant l’Obsession conférée par Commandements du Mystère.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 104 — Prelacy</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-prelacy",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 104,
+        "originalName": "Prelacy",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 4,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Sanctum",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Lieu sûr.</p><p><strong>Effet :</strong> Votre personnage possède un Sanctum où il peut pratiquer son Art à l’abri des regards. Il peut s’agir d’une grotte sombre, d’un appartement, d’une dimension de poche ou de tout autre lieu qu’il puisse sécuriser. Cet Atout doit être lié à Lieu sûr et peut être partagé au sein d’une cabale.</p><p>Dans le Sanctum, ajoutez les points de cet Atout à la Gnose du personnage pour déterminer le nombre de sorts qu’il peut contrôler. Il peut quitter le Sanctum tout en conservant ce bénéfice sur les sorts déjà lancés. Cependant, s’il a dépassé la limite normale de sa Gnose et ajoute ensuite un autre sort contrôlé, le bénéfice disparaît et il doit compter l’Allonge comme s’il avait lancé chacun de ces sorts sans le bonus du Sanctum.</p><p>Pour trois points supplémentaires, qui ne comptent pas dans la limite normale de 1 à 5, le Sanctum peut contenir une Demesne.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 105 — Sanctum</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-sanctum",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 105,
+        "originalName": "Sanctum",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Nom d’Ombre",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effet :</strong> Votre personnage a développé une persona magique particulièrement forte et devient presque une autre personne lorsqu’il agit comme mage. Lorsque vous achetez cet Atout, définissez son Nom d’Ombre et son symbolisme. Le personnage peut employer ces symboles comme outil de persona lors de ses incantations, avec un bonus égal aux points de l’Atout.</p><p>Ajoutez également les points de Nom d’Ombre comme valeur de Résistance aux sorts qui tentent de l’identifier ou de le cibler avec Portée sympathique lorsqu’il se trouve dans sa persona ordinaire, ainsi qu’aux sorts utilisant Sympathie temporelle pour viser une époque où il se trouvait dans cette persona. Enfin, appliquez ces points comme malus aux jets de Compétences ordinaires destinés à établir que sa persona magique et sa personne ordinaire sont la même personne.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 105 — Shadow Name</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-shadow-name",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 105,
+        "originalName": "Shadow Name",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 3,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Techné",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Statut (Conseil Libre) •.</p><p><strong>Effet :</strong> Votre personnage utilise les pratiques libertines pour transformer des styles magiques culturels, des sciences et des formes artistiques en outils de magie. Choisissez un domaine — par exemple les réseaux informatiques. Tant qu’il intègre ce domaine à son incantation, le personnage le traite comme un outil d’Ordre du Conseil Libre. Il peut également traiter la présence de Dormeurs pratiquant ce domaine comme un outil d’Ordre séparé, à condition que le sort ne soit pas évident.</p><p>Si tous les mages participant à une incantation en travail d’équipe possèdent cet Atout avec le même domaine, le jet d’incantation du meneur bénéficie de 8-Again. Cet Atout peut être acheté plusieurs fois pour représenter différents domaines d’étude.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 105 — Techne</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-techne",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 105,
+        "originalName": "Techne",
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "folderPath": "Atouts des Éveillés",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Déni actif",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Intégrité.</p><p><strong>Effet :</strong> En dépensant un point de Volonté au cours d’un incident susceptible de provoquer un point de rupture, le personnage peut activement refuser de reconnaître l’événement et n’effectue pas le jet. Cela exige de la concentration. Cet aveuglement volontaire l’empêche également de « voir » les événements liés au Supernel : tant qu’il ignore ainsi la scène avec succès, il ne compte pas comme témoin d’une magie supernelle et ne contribue pas au risque de Paradoxe. Il provoque néanmoins la Dissonance et subit la Quiétude, car cet état de déni ne peut être maintenu indéfiniment.</p><p><strong>Inconvénient :</strong> Chaque fois que le personnage ignore ainsi un point de rupture potentiel, il subit l’État Sous tension.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 303 — Actively Oblivious</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-actively-oblivious",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 303,
+        "originalName": "Actively Oblivious",
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "folderPath": "Atouts des Dormeurs",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Dormeur communautaire",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Intégrité, Empathie ••+.</p><p><strong>Effet :</strong> Lorsque le personnage dirige, guide ou protège au moins un autre Dormeur, l’amélioration de dés appliquée à la réserve de Paradoxe est aggravée d’un cran. Ainsi, un groupe de deux ou trois Dormeurs incluant le personnage accorde 8-Again au jet de Paradoxe, et une circulation légère lui accorde la qualité Action routinière.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 303 — Communal Sleeper</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-communal-sleeper",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 303,
+        "originalName": "Communal Sleeper",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "folderPath": "Atouts des Dormeurs",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Sens du détail",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Intégrité.</p><p><strong>Effet :</strong> Chaque fois qu’un personnage Éveillé ou Somnambule échoue à un jet fondé sur Investigation ou Perception, si votre personnage tente ensuite ce même type d’action, il obtient un succès exceptionnel à trois succès au lieu de cinq.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 303 — Detail Oriented</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-detail-oriented",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 303,
+        "originalName": "Detail Oriented",
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "folderPath": "Atouts des Dormeurs",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Menteur",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Intégrité.</p><p><strong>Effet :</strong> L’existence même du personnage renforce le Mensonge. Sa présence augmente le risque de Paradoxe de deux dés au lieu d’un et ajoute deux dés aux jets de Dissonance.</p><p><strong>Inconvénient :</strong> Le personnage possède l’État Ouvert vis-à-vis des entités abyssales et subit un malus de −1 aux jets de point de rupture causés par l’Abysse.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 303 — Liar</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-liar",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 303,
+        "originalName": "Liar",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "folderPath": "Atouts des Dormeurs",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Sous tension",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Intégrité 5 ou moins.</p><p><strong>Effet :</strong> Le personnage a déjà repoussé de nombreuses fois la Vérité déstabilisante du monde et a appris à tenir, au prix d’une certaine fragilité. Lorsqu’il fait face à un point de rupture d’Intégrité provoqué par un effet supernel ou abyssal, il peut prendre l’État Sous tension à la place.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 303 — Strained</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-strained",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 303,
+        "originalName": "Strained",
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "folderPath": "Atouts des Dormeurs",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Porte-étendard",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Somnambule.</p><p><strong>Effet :</strong> Tout Somnambule peut supporter le poids de sorts supplémentaires pour un Éveillé, mais votre personnage y excelle. Il peut porter un sort supplémentaire pour un mage Éveillé par point de cet Atout.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 306 — Banner-Bearer</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-banner-bearer",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 306,
+        "originalName": "Banner-Bearer",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 3,
+        "folderPath": "Atouts des Somnambules",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Impassible",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Somnambule.</p><p><strong>Effet :</strong> Tant que la peur ou le dégoût est d’origine magique et extérieure au personnage, il n’a jamais à effectuer de jet pour y résister et Résiste automatiquement aux sorts qui chercheraient à lui imposer ces réactions. Cela inclut les effets de Psyché destinés à l’effrayer, ceux de Vie destinés à le révulser, etc. Si l’effet exploite un État ou un Vice dont le personnage souffre déjà, il reste vulnérable, mais traitez son Calme comme supérieur de deux points.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 306 — Deadpan</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-deadpan",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 306,
+        "originalName": "Deadpan",
+        "contentVersion": "0.7.0",
+        "ratingMin": 3,
+        "ratingMax": 3,
+        "folderPath": "Atouts des Somnambules",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Sommeil agité",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Le personnage a subi au moins trois points de rupture à cause d’une exposition au Supernel ou à l’Abysse et est désormais considéré comme un Somnambule, même s’il ne l’était pas au début de la chronique.</p><p><strong>Effet :</strong> Cette exposition répétée l’a endurci. Il obtient un bonus de +2 pour résister aux points de rupture déclenchés par tout ce qui relève de l’Abysse ou du Supernel.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 307 — Fitful Slumber</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-fitful-slumber",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 307,
+        "originalName": "Fitful Slumber",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "folderPath": "Atouts des Somnambules",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Aimé",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Somnambule.</p><p><strong>Effet :</strong> Quelqu’un — ou quelque chose — aime le personnage avec une force et une vérité suffisantes pour modifier la façon dont la magie circule jusqu’à lui et depuis lui. Tant que cet être existe, rien ni personne d’autre ne peut former une connexion sympathique Forte avec le personnage, même si lui-même peut former une sympathie Forte avec d’autres sujets. De plus, si le personnage subit des malus de blessures ou a dépensé plus de la moitié de sa Volonté, l’être qui l’aime le sait.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 307 — Loved</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-loved",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 307,
+        "originalName": "Loved",
+        "contentVersion": "0.7.0",
+        "ratingMin": 3,
+        "ratingMax": 3,
+        "folderPath": "Atouts des Somnambules",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Voix par procuration",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Somnambule, Mentor •+.</p><p><strong>Effet :</strong> Le Mentor du personnage ne participe pas toujours directement à la société Éveillée, mais y possède un certain poids. Le personnage agit souvent comme son représentant et est traité comme s’il parlait en son nom. Il a accès à un Atout de Statut possédé par son Mentor et peut l’utiliser lorsque celui-ci lui a donné l’autorité nécessaire.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 307 — Proxy Voice</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-proxy-voice",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 307,
+        "originalName": "Proxy Voice",
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "folderPath": "Atouts des Somnambules",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Accordé aux reliques",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Somnambule.</p><p><strong>Effet :</strong> Le personnage n’est pas Éveillé, mais peut néanmoins accéder à la magie contenue dans les Artefacts. Chaque activation lui coûte un point de Volonté. Les jets d’activation d’un Artefact peuvent utiliser la Volonté du personnage ou la réserve d’activation de l’Artefact.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 307 — Relic Attuned</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-relic-attuned",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 307,
+        "originalName": "Relic Attuned",
+        "contentVersion": "0.7.0",
+        "ratingMin": 3,
+        "ratingMax": 3,
+        "folderPath": "Atouts des Somnambules",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Martyr rituel",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Somnambule.</p><p><strong>Effet :</strong> Lorsqu’un Paradoxe se produit pendant l’incantation d’un sort à laquelle le personnage assiste, il peut prendre sur lui l’État de Paradoxe à la place de l’Éveillé, à condition que cet État puisse réellement affecter un Somnambule. Les effets ne concernant qu’un Nimbus ou d’autres traits réservés aux Éveillés ne peuvent pas être absorbés. Le Somnambule reçoit les Battements et les désavantages correspondants ; les Battements arcaniques deviennent des Battements ordinaires.</p><p>Tant que le personnage conserve l’État de Paradoxe, l’Éveillé qu’il en a libéré subit envers lui l’État Humilié. Le Somnambule garde l’État de Paradoxe jusqu’à ce que l’Éveillé résolve Humilié ou qu’il choisisse de libérer lui-même l’Éveillé de cet État, selon ce qui survient en premier.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 307 — Ritual Martyr</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-ritual-martyr",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 307,
+        "originalName": "Ritual Martyr",
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "folderPath": "Atouts des Somnambules",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Expérience rituelle",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Somnambule, Occultisme ••.</p><p><strong>Effet :</strong> Le personnage comprend suffisamment les outils et symboles de la magie pour préparer efficacement un rituel, même s’il n’en perçoit pas la Vérité. Faites un jet approprié pour rassembler les éléments ou préparer l’espace rituel — par exemple Intelligence + Informatique pour un rituel Techné du Conseil Libre, ou Astuce + Occultisme pour réunir des ingrédients secrets d’un rituel du Mysterium.</p><p>Chaque succès devient un dé bonus d’incantation conservé par le Somnambule. Les mages participant au rituel peuvent ensuite « acheter » ces dés en dépensant de la Volonté : chaque mage ne peut en acheter qu’un, et chaque achat retire un dé de la réserve du Somnambule. Les dés bonus de cet Atout ne comptent pas dans la limite de Yantras imposée par la Gnose.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 307 — Ritual Savvy</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-ritual-savvy",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 307,
+        "originalName": "Ritual Savvy",
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "folderPath": "Atouts des Somnambules",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Somnambule",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Intégrité.</p><p><strong>Effet :</strong> Le personnage est considéré comme un Somnambule. Il est immunisé à la Malédiction des Dormeurs, ne provoque pas de Dissonance et suit toutes les autres règles des Somnambules. Cet Atout n’est pas nécessaire pour un personnage possédant déjà un autre Atout surnaturel représentant un pouvoir interne ou un quelconque gabarit surnaturel.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 307 — Sleepwalker</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-sleepwalker",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 307,
+        "originalName": "Sleepwalker",
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "folderPath": "Atouts des Somnambules",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Insaisissable",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Somnambule.</p><p><strong>Effet :</strong> Le personnage sait quand se faire discret et comment éviter que les soupçons ne retombent sur lui. Dépensez un point de Volonté pour activer cet effet : les personnages Éveillés accuseront d’abord un autre suspect plausible s’il en existe un. Cela n’empêche pas cet autre personnage d’être innocenté ni les soupçons de revenir ensuite vers le Somnambule, mais peut lui donner le temps de préparer sa défense ou de s’enfuir.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 307 — Slippery</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-merit-slippery",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 307,
+        "originalName": "Slippery",
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "folderPath": "Atouts des Somnambules",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  }
+]

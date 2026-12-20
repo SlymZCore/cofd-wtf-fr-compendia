@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Faible éclairage",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Inclinaison environnementale.</p><p>Effet : –2 aux jets de Perception qui reposent sur la vue, y compris les attaques à distance. Le malus passe à –3 à moyenne portée et à –4 à longue portée.</p><p>Déclenchement : pénombre naturelle, lumière vacillante ou stroboscopes.</p><p>Fin : trouver, apporter ou créer une source de lumière.</p><hr><p class=\"cofd-fr-source\"><em>Mage: The Awakening Second Edition, p. 323 — Poor Light</em></p></div>",
+      "isEnvironmental": true,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mage-tilts-poor-light",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 323,
+        "originalName": "Poor Light",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  }
+]

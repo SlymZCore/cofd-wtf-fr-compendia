@@ -1,0 +1,96 @@
+[
+  {
+    "name": "Premier trimestre",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>The first three months of the pregnancy. A person at this stage may not realize she’s pregnant. She may experience nausea, fatigue, and flu-like symptoms. As a result of that fatigue, she suffers a –1 to Initiative and any Stamina-related rolls. She can still do just as much physically; she’s just worn out. Most pregnant people also report extraordinarily vivid dreams. As a result of these dreams, the character regains an additional point of Willpower when she can sleep for four hours or more.</p><p>Beat: When you come to the realization that you are in fact pregnant, take a Beat. This Beat can only be earned once this trimester.</p><p>Resolution: Start of the second trimester, or end of the pregnancy.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 294–295 — First Trimester</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-pregnancy-first-trimester",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 294,
+        "originalName": "First Trimester",
+        "contentVersion": "0.10.0",
+        "folderPath": "Grossesse",
+        "sourceEndPage": 295
+      }
+    }
+  },
+  {
+    "name": "Deuxième trimestre",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>The second trimester is freeing. A pregnant person feels energetic and creative. She gains an additional dot of Stamina for this trimester. This cannot take her above her normal maximum, but does affect other static traits like Health levels. She also suffers a –2 modifier to all extended action dice pools, as any given task can turn quickly to thoughts and worry over the future.</p><p>Beat: When the character first feels the baby move, or quickening, take a Beat. This Beat can only be earned once this trimester.</p><p>Resolution: Start of the third trimester, or the end of the pregnancy.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 295 — Second Trimester</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-pregnancy-second-trimester",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 295,
+        "originalName": "Second Trimester",
+        "contentVersion": "0.10.0",
+        "folderPath": "Grossesse"
+      }
+    }
+  },
+  {
+    "name": "Troisième trimestre",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Now the pregnant person turns inwards. Her thoughts take on stillness as she prepares for coming changes to her life. She gains an additional die to all Wits and Composure rolls during this trimester. Her body has experienced some of the most dramatic changes imaginable. Even her brain changes to accommodate the growth of her fetus, so that she grows more forgetful and sometimes confused. She has one less dot of Dexterity and one less dot of Resolve over the course of this trimester. This does change related static traits like Willpower.</p><p>Beat: When the character gives birth, in a scene or during downtime, take a Beat. This Beat can only be earned once this trimester.</p><p>Resolution: Birth or, otherwise, the end of the pregnancy.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 295 — Third Trimester</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-pregnancy-third-trimester",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 295,
+        "originalName": "Third Trimester",
+        "contentVersion": "0.10.0",
+        "folderPath": "Grossesse"
+      }
+    }
+  }
+]

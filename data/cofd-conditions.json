@@ -1,0 +1,662 @@
+[
+  {
+    "name": "Amnésie",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Il manque une partie des souvenirs de votre personnage. Une période entière de sa vie a tout simplement disparu. Cela provoque d’immenses difficultés avec ses amis et ses proches.</p><p><strong>Résolution :</strong> Quelque chose de problématique lié à cette période refait surface, comme un ancien mandat d’arrêt oublié ou un vieil ennemi.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 288 — AMNESIA</em></p>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-amnesia",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 288,
+        "originalName": "AMNESIA",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Aveugle",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage ne peut pas voir. Tout jet exigeant la vue ne peut utiliser qu’un <strong>dé de chance</strong>. Si un autre sens peut raisonnablement remplacer la vue, effectuez plutôt le jet avec un <strong>malus de −3</strong>. En situation de combat, elle subit à la place les effets de la Tilt <strong>Aveuglé</strong> (voir p. 281).</p><p>Cette Condition peut être prise comme Condition persistante.</p><p><strong>Résolution :</strong> La limitation ou la difficulté accroît un danger immédiat.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 288 — BLIND</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-blind",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 288,
+        "originalName": "BLIND",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Brisé",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Quoi que vous ayez fait ou vu, quelque chose s’est brisé en vous. Vous parvenez à peine à rassembler la volonté nécessaire pour faire votre travail, et tout ce qui est émotionnellement plus intense qu’une voix qui s’élève vous fait tressaillir et reculer.</p><p>Appliquez <strong>−2 à tous les jets Sociaux et à tous les jets impliquant Résolution</strong>, ainsi que <strong>−5 à toute utilisation d’Intimidation</strong>.</p><p><strong>Résolution :</strong> Vous reculez devant une confrontation ou échouez à un jet à cause de cette Condition. Si vous regagnez un point d’Intégrité, perdez un autre point d’Intégrité ou obtenez un succès exceptionnel à un point de rupture, vous pouvez vous débarrasser de cette Condition.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 288 — BROKEN</em></p>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-broken",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 288,
+        "originalName": "BROKEN",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Lié",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a établi un lien profond avec un animal. Elle bénéficie de <strong>+2 à tous les jets visant à influencer ou persuader cet animal</strong>. En présence de votre personnage, l’animal peut ajouter le score de <strong>Dressage</strong> de celui-ci à ses jets pour résister à la coercition ou à la peur. L’animal peut également ajouter une fois le score de Dressage de votre personnage à un jet de dés.</p><p><strong>Compétence exemple :</strong> Dressage.</p><p><strong>Résolution :</strong> L’animal lié meurt.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 288 — BONDED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-bonded",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 288,
+        "originalName": "BONDED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Connecté",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a établi des relations au sein d’un groupe précis. Tant qu’elle possède cette Condition, elle bénéficie de <strong>+2 à tous les jets liés à ce groupe</strong>.</p><p>Elle peut à la place se débarrasser de cette Condition pour obtenir une seule fois un <strong>bonus de +3</strong> à une action visant à influencer le groupe ou à travailler avec lui.</p><p><strong>Compétences exemples :</strong> Politique, Entregent.</p><p><strong>Résolution :</strong> La Condition est utilisée ; les ponts sont brûlés.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 288 — CONNECTED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-connected",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 288,
+        "originalName": "CONNECTED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Estropié",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage possède une capacité très limitée à marcher, voire aucune. Sa Vitesse effective est de <strong>1</strong>. Elle doit compter sur un fauteuil roulant ou un autre appareil pour se déplacer.</p><p>La Vitesse d’un fauteuil roulant manuel est égale à la <strong>Force</strong> du personnage et exige l’utilisation de ses mains. Un fauteuil électrique possède une Vitesse de <strong>3</strong>, mais laisse les mains libres.</p><p>Une blessure peut infliger cette Condition temporairement ; dans ce cas, elle disparaît lorsque la blessure guérit et que le personnage retrouve sa mobilité.</p><p><strong>Résolution :</strong> Le handicap provoque un danger ou une entrave grave.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 288 — CRIPPLED</em></p>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-crippled",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 288,
+        "originalName": "CRIPPLED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "En manque",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage souffre d’une dépendance. Privée de ce dont elle dépend, elle ne parvient ni à se concentrer ni à se maîtriser. Retirez <strong>un dé</strong> de ses réserves basées sur la <strong>Vigueur, la Résolution et le Sang-froid</strong>. Cela n’affecte pas les Traits dérivés ; seuls les jets utilisant ces Attributs sont concernés.</p><p>Un personnage souffrant d’une addiction peut prendre cette Condition comme Condition persistante.</p><p><strong>Résolution :</strong> S’abandonner au Vice dont le personnage est privé ; suivre une thérapie.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 288 — DEPRIVED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-deprived",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 288,
+        "originalName": "DEPRIVED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Secret embarrassant",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage possède un secret dans son passé qui pourrait revenir le hanter. Si ce secret devient public, il risque l’ostracisme, voire l’arrestation. Si le secret est révélé, cette Condition devient la Condition <strong>Notoriété</strong>.</p><p><strong>Résolution :</strong> Le secret est révélé.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 289 — EMBARRASSING SECRET</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-embarrassing-secret",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 289,
+        "originalName": "EMBARRASSING SECRET",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Fugue",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Quelque chose de terrible s’est produit et, plutôt que de l’affronter ou de le laisser vous briser, votre esprit l’a rejeté. Vous êtes sujet à des pertes de connaissance et à des périodes de temps manquantes.</p><p>Chaque fois que les circonstances ressemblent trop à la situation qui a provoqué cette Condition, le joueur effectue un jet de <strong>Résolution + Sang-froid</strong>. En cas d’échec, le Conteur contrôle votre personnage pendant la scène suivante ; livré à lui-même, celui-ci cherche à éviter le conflit et à quitter les lieux.</p><p><strong>Résolution :</strong> Vous subissez les effets de cette Condition. Si vous regagnez un point d’Intégrité, perdez un autre point d’Intégrité ou obtenez un succès exceptionnel à un point de rupture, vous pouvez vous débarrasser de cette Condition.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 289 — FUGUE</em></p>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-fugue",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 289,
+        "originalName": "FUGUE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Coupable",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage éprouve un sentiment profond de culpabilité et de remords. Cette Condition apparaît couramment après un jet de point de rupture réussi.</p><p>Tant qu’elle l’affecte, il subit <strong>−2 aux jets de Résolution ou de Sang-froid</strong> effectués pour se défendre contre des jets de <strong>Subterfuge, Empathie ou Intimidation</strong>.</p><p><strong>Résolution :</strong> Le personnage répare ce qu’il a fait ; il avoue ses crimes.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 289 — GUILTY</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-guilty",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 289,
+        "originalName": "GUILTY",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Informé",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage dispose d’un vaste ensemble d’informations issues de ses recherches sur le sujet qu’elle a étudié. Lorsque vous effectuez un jet lié à ce sujet, vous pouvez vous débarrasser de cette Condition.</p><p>Si le jet avait échoué, considérez-le à la place comme ayant obtenu <strong>un succès</strong>. S’il avait réussi, considérez-le comme un <strong>succès exceptionnel</strong>. Le jet bénéficiant d’Informé peut utiliser n’importe quelle Compétence pertinente. Par exemple, un personnage Informé (Loups-garous) pourrait exploiter ses recherches pour construire avec Artisanat un piège à ours en argent.</p><p>Les <strong>jets de combat ne peuvent pas bénéficier</strong> de cette Condition.</p><p><strong>Compétences exemples :</strong> Érudition, Investigation, Occultisme, Science.</p><p><strong>Résolution :</strong> Utiliser la Condition pour obtenir son bénéfice.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 289 — INFORMED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-informed",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 289,
+        "originalName": "INFORMED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Inspiré",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage est profondément inspiré. Lorsqu’il entreprend une action directement liée à cette inspiration, vous pouvez résoudre cette Condition. Regagnez <strong>1 point de Volonté</strong> et considérez le jet comme un <strong>succès exceptionnel à partir de 3 succès</strong> au lieu de 5.</p><p><strong>Compétences exemples :</strong> Artisanat, Expression.</p><p><strong>Résolution :</strong> Utiliser la Condition pour obtenir son bénéfice.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 289 — INSPIRED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-inspired",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 289,
+        "originalName": "INSPIRED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Sous pression",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a été soumis à un chantage, trompé, convaincu ou autrement placé dans une position où quelqu’un peut le pousser à faire ce qu’il veut. Notez cette Condition sous la forme <strong>Sous pression (Personnage)</strong>. Vous pouvez posséder plusieurs instances de cette Condition, associées à différentes personnes.</p><p>Chaque fois que cette personne vous demande quelque chose, vous pouvez vous débarrasser de la Condition si votre personnage fait ce qui lui est demandé, <strong>sans effectuer de jet pour résister</strong>.</p><p><strong>Compétences exemples :</strong> Empathie, Persuasion, Subterfuge.</p><p><strong>Résolution :</strong> Se débarrasser de la Condition comme indiqué ; retourner la situation contre la personne qui exerce cette pression.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 289 — LEVERAGED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-leveraged",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 289,
+        "originalName": "LEVERAGED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Perdu",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage ne sait absolument pas où elle se trouve ni comment atteindre son objectif. Elle ne peut progresser vers celui-ci avant de s’être orientée et d’avoir déterminé sa position.</p><p>Cela exige une action réussie d’<strong>Astuce + Entregent</strong> en ville ou d’<strong>Astuce + Survie</strong> dans la nature.</p><p><strong>Résolution :</strong> Abandonner l’objectif ; réussir à s’orienter.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 289 — LOST</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-lost",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 289,
+        "originalName": "LOST",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Folie",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a vu ou fait quelque chose qui l’a arrachée à la réalité. Il ne s’agit pas d’une maladie mentale issue de la chimie du cerveau — cela, au moins, pourrait être traité. Cette folie est le produit d’une altération surnaturelle ou de la vision de quelque chose que l’humanité n’était jamais destinée à comprendre.</p><p>Le Conteur dispose d’une réserve de dés égale à <strong>10 − Intégrité du personnage</strong>. Une fois par chapitre, il peut appliquer ces dés comme <strong>modificateur négatif</strong> à n’importe quel jet Mental ou Social effectué par le personnage.</p><p><strong>Résolution :</strong> Le personnage échoue à un jet à cause de cette Condition. Si vous regagnez un point d’Intégrité, perdez un autre point d’Intégrité ou obtenez un succès exceptionnel à un point de rupture, vous pouvez vous débarrasser de cette Condition.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 289 — MADNESS</em></p>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-madness",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 289,
+        "originalName": "MADNESS",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Muet",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage ne peut pas parler. Toute communication doit passer par l’écriture, les gestes ou la langue des signes. Une maladie, une blessure ou un pouvoir surnaturel peut infliger temporairement cette Condition ; dans ce cas, elle disparaît lorsque le personnage retrouve sa voix.</p><p><strong>Résolution :</strong> La limitation ou la difficulté de communication accroît un danger immédiat.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 290 — MUTE</em></p>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-mute",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 290,
+        "originalName": "MUTE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Notoriété",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Que votre personnage ait réellement commis quelque chose d’horrible ou non, les mauvaises personnes pensent que c’est le cas. Cela provoque le dégoût ou l’ostracisme du grand public.</p><p>Votre personnage subit <strong>−2 à tous les jets Sociaux</strong> contre ceux qui connaissent sa notoriété. En utilisant la <strong>manœuvre sociale</strong> (p. 81), il doit ouvrir <strong>une Porte supplémentaire</strong> si sa cible connaît cette notoriété. Cette Condition provient souvent de rumeurs ou de campagnes de diffamation.</p><p><strong>Compétences :</strong> Subterfuge, Entregent.</p><p><strong>Résolution :</strong> L’histoire est réfutée ou le nom du personnage est lavé.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 290 — NOTORIETY</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-notoriety",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 290,
+        "originalName": "NOTORIETY",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Obsession",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Quelque chose occupe l’esprit de votre personnage et elle n’arrive pas à s’en défaire. Tant qu’elle se conforme à son obsession, explore l’émotion correspondante ou poursuit autrement l’objet de son obsession, elle bénéficie de la qualité <strong>9-again sur tous ses jets</strong>. Lorsqu’elle ne le fait pas, elle perd la qualité 9-again.</p><p><strong>Résolution :</strong> Satisfaire l’obsession ; suivre une thérapie.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 290 — OBSESSION</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-obsession",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 290,
+        "originalName": "OBSESSION",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Ébranlé",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Quelque chose a profondément effrayé votre personnage. Chaque fois qu’elle entreprend une action que cette peur pourrait gêner, vous pouvez choisir <strong>avant d’effectuer le jet</strong> de faire automatiquement échouer celui-ci et de vous débarrasser de cette Condition.</p><p>Cette Condition peut être imposée par un jet de dégénérescence réussi.</p><p><strong>Compétences exemples :</strong> Bagarre, Armes à feu, Intimidation, Armes.</p><p><strong>Résolution :</strong> Faire échouer un jet comme indiqué.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 290 — SHAKEN</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-shaken",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 290,
+        "originalName": "SHAKEN",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Troublé",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a vu quelque chose de surnaturel — pas assez manifeste pour la terroriser, mais incontestablement d’un autre monde. La manière dont elle réagit vous appartient, mais cette expérience la captive et absorbe son attention.</p><p>Vous pouvez vous débarrasser de cette Condition lorsque sa peur et sa fascination la poussent à faire quelque chose qui gêne le groupe ou complique la situation : partir seule examiner un bruit étrange, passer toute la nuit à faire des recherches, fuir au lieu de tenir sa position, etc.</p><p><strong>Résolution :</strong> Se débarrasser de la Condition comme indiqué.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 290 — SPOOKED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-spooked",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 290,
+        "originalName": "SPOOKED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Inébranlable",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage est confiant et déterminé. Après avoir échoué à un jet, vous pouvez résoudre cette Condition pour considérer à la place l’action comme si vous aviez obtenu <strong>un succès</strong>.</p><p>Si le jet était un <strong>dé de chance</strong>, vous pouvez résoudre la Condition pour lancer à la place <strong>un seul dé normal</strong>.</p><p><strong>Résolution :</strong> Utiliser la Condition comme indiqué.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 291 — STEADFAST</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-steadfast",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 291,
+        "originalName": "STEADFAST",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Sous le charme",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a des papillons dans le ventre. Notez cette Condition sous la forme <strong>Sous le charme (Personnage)</strong>. Il peut en posséder plusieurs instances, représentant son affection pour plusieurs personnes.</p><p>Il subit <strong>−2 à tous les jets qui nuiraient à l’objet de son affection</strong>. Celui-ci bénéficie de <strong>+2 à tous ses jets Sociaux</strong> contre lui. Si cette personne entreprend une manœuvre sociale contre le personnage Sous le charme, son niveau d’Impression est considéré comme supérieur d’un cran, jusqu’à un maximum de Parfaite.</p><p><strong>Compétences exemples :</strong> Persuasion, Subterfuge.</p><p><strong>Résolution :</strong> Faire pour l’objet de son affection quelque chose qui met le personnage en danger ; choisir d’échouer à un jet visant à résister à une action sociale de cette personne.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 291 — SWOONED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-swooned",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 291,
+        "originalName": "SWOONED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  }
+]

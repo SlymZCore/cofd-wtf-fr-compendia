@@ -1,0 +1,218 @@
+[
+  {
+    "name": "Forge Undead",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam holds power over life itself. It can resurrect any corpse it can perceive, regardless of decay or the state of the body, by spending two Essence per point of Health the idigam chooses to invest in the dead flesh, up to the creature’s usual maximum Health. The total invested dictates the creature’s new maximum Health for the duration of the resurrection. Of course, this isn’t true life, but merely an extension of the idigam’s power — the revived being cannot resist his master’s will, and the idigam can withdraw that life at any time. A res urrected creature has their former personalities and abilities, but cannot restore Willpower through any means except con suming human flesh; devouring the meat of a single human corpse restores all expended Willpower points.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 142</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-dread-forge-undead",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 142,
+        "originalName": "Forge Undead",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Reliquary",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam invests a small portion of its being into an object. It places a Numen, Dread Power, or Essence Shaping power into the item, along with a single point of Corpus; anyone holding the item can use the power within, using the idigam’s dice pool as appropriate. The idigam pays up to half the Essence cost of the power, while the user pays the remain der; characters without an Essence pool must spend a point of Willpower to use the reliquary at all, but the idigam has to pay the full Essence cost in such circumstances. As an instant action costing 10 Essence, the idigam can immediately travel to the location of one of its reliquaries, regardless of distance or being in a different realm of existence. It can destroy a reliquary with a touch; when a reliquary is destroyed, by the idigam or an outside force, the idigam regains the invested point of Corpus. If destroyed by an outside force, however, the idigam also suffers a point of aggravated damage.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 142</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-dread-reliquary",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 142,
+        "originalName": "Reliquary",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Render Spirit",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam can unmake spirits to release their pure Essence. The prey must be incapacitated or unresisting, and the idigam must spend a point of Willpower to initiate the process. The spirit quickly dissolves into Essence points equal to its Rank + total value of its Attributes + its current Essence pool. This Essence lingers in the location for a scene, and can be accessed in the same way as a locus.</p><p>The idigam possess many strange and monstrous Dread Powers, including the new abilities possessed by the Moon- Banished and Earth-Bound detailed in this chapter.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 142</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-dread-render-spirit",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 142,
+        "originalName": "Render Spirit",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Gauntlet Grab",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam reaches across the Gauntlet and snatches a victim across from the other side. This is treated as a grappling attempt and costs the idigam Essence points equal to the local Gauntlet strength. Should the idigam be successful, the prey immediately moves to the idigam’s side of the Gauntlet and the grapple continues as normal.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 142</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-dread-gauntlet-grab",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 142,
+        "originalName": "Gauntlet Grab",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Gauntlet Stasis",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam forces the victim into an oubliette within the Gauntlet itself. With a successful Power + Finesse roll opposed by the prey’s Resolve + Primal Urge or Resistance, the idigam traps the victim within the Gauntlet for a number of days equal to the idigam’s Rank; the idigam must touch the victim and spend 5 points of Essence to activate the power. The victim is held in stasis, aware but unable to act and unaf fected by the passage of time. The idigam suffers a cumulative -1 penalty each time it uses this Dread Power on the same prey within a month.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 142</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-dread-gauntlet-stasis",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 142,
+        "originalName": "Gauntlet Stasis",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Mass Manipulation",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam can subtly sway the minds of those around it. As an Instant action, the idigam spends three points of Essence and rolls its Power + Finesse; any human in the scene whose Composure is equal to or less than the number of successes rolled has their Doors reduced by two for the purposes of social maneuvers against them that further the idigam’s agenda. These social maneuvers do not need to be performed by the idigam itself. The effects of Mass Manipulation last for a month.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 142</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-dread-mass-manipulation",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 142,
+        "originalName": "Mass Manipulation",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  }
+]

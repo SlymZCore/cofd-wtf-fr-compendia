@@ -1,0 +1,529 @@
+[
+  {
+    "name": "Handicap du bras",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un ou les deux bras du personnage ne fonctionnent plus, à la suite de dégâts nerveux, nécrose, amputation, fracture mal remise ou traumatismes répétés.</p><p><strong>Effet :</strong> Applique les effets du Tilt <strong>Bras hors d’usage</strong>. Un bras : lâchez ce qui est tenu et subissez les malus de main non directrice pour la plupart des jets. Deux bras : dé de chance pour les jets exigeant de la dextérité manuelle et −3 aux autres actions Physiques. Contrairement au Tilt, cette Condition ne peut pas être résolue sans traitement approprié.</p><p><strong>Origine :</strong> Peut découler du Tilt Bras hors d’usage ou de dégâts aggravés ; la perte d’un bras l’impose toujours.</p><p><strong>Chronique (optionnel) :</strong> Si le membre est intact mais atteint neurologiquement ou musculosquelettiquement, un échec à un jet de Dextérité ou de Force nécessitant ce bras peut imposer la Condition pour une scène.</p><p><strong>Résolution :</strong> Traitement médical ou surnaturel approprié ; une prothèse peut aider.</p><p><strong>Beat :</strong> La Condition empêche une action ou vous ratez un jet qu’elle pénalise.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 57 — Arm Disability</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-arm-disability",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 57,
+        "originalName": "Arm Disability",
+        "contentVersion": "0.5.0",
+        "folderPath": "Traumatismes durables"
+      }
+    }
+  },
+  {
+    "name": "Agonie chronique",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage souffre de douleurs chroniques, souvenir durable de ses blessures. Les crises appliquent les effets du Tilt <strong>Agonie</strong>.</p><p><strong>Origine :</strong> Les dégâts aggravés et les blessures à la tête sont des causes courantes.</p><p><strong>Chronique (obligatoire) :</strong> Après toute période de stress ou d’effort physique, lancez <strong>Vigueur</strong>. Un échec impose la Condition pour une scène. Vous pouvez convenir d’autres déclencheurs, comme une lumière vive.</p><p><strong>Résolution :</strong> Traitement médical ou surnaturel approprié. Des antidouleurs ou traitements adaptés peuvent la contrôler ; les substances addictives peuvent aussi imposer Dépendant.</p><p><strong>Beat :</strong> Vous ratez un jet pénalisé par la Condition ou elle empêche le personnage d’agir.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 57 — Chronic Agony</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-chronic-agony",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 57,
+        "originalName": "Chronic Agony",
+        "contentVersion": "0.5.0",
+        "folderPath": "Traumatismes durables"
+      }
+    }
+  },
+  {
+    "name": "Maladie chronique",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’exposition à une toxine ou une maladie a laissé des séquelles persistantes. Cette Condition applique les effets du Tilt <strong>Malade modéré</strong> : −1 à toutes les actions, puis −1 supplémentaire tous les deux tours jusqu’à −5.</p><p><strong>Origine :</strong> Échouer à un jet contre une source possédant une Toxicité peut provoquer cette Condition.</p><p><strong>Chronique (obligatoire) :</strong> Par défaut, lancez <strong>Vigueur</strong> lorsqu’un stress physique ou psychologique survient. Un échec impose la Condition pour une scène. D’autres déclencheurs peuvent être définis.</p><p><strong>Résolution :</strong> Traitement médical ou surnaturel approprié ; le Conteur peut également décider qu’elle finit par disparaître. Des médicaments peuvent la contrôler.</p><p><strong>Beat :</strong> Le personnage rate un jet pendant une crise.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 57 — Chronic Sickness</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-chronic-sickness",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 57,
+        "originalName": "Chronic Sickness",
+        "contentVersion": "0.5.0",
+        "folderPath": "Traumatismes durables"
+      }
+    }
+  },
+  {
+    "name": "Surdité",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Une lésion du cerveau ou d’une ou des deux oreilles entraîne une surdité. Cette Condition applique les effets du Tilt <strong>Assourdi</strong> : une oreille, −3 aux jets de Perception ; deux oreilles, dé de chance aux jets de Perception et −2 aux jets de combat.</p><p><strong>Origine :</strong> Situations causant le Tilt Assourdi, blessures à la tête ou dégâts aggravés.</p><p><strong>Chronique (optionnel) :</strong> Infections, atteintes neurologiques ou structurelles peuvent rendre la surdité intermittente ; les bruits violents peuvent la déclencher pour une scène, ou un autre déclencheur peut être convenu.</p><p><strong>Résolution :</strong> Traitement médical ou surnaturel approprié. Une aide auditive, un implant cochléaire ou une technologie similaire peut aider.</p><p><strong>Beat :</strong> Échouer à un jet de Perception à cause de la surdité.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 58 — Deaf</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-deaf",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 58,
+        "originalName": "Deaf",
+        "contentVersion": "0.5.0",
+        "folderPath": "Traumatismes durables"
+      }
+    }
+  },
+  {
+    "name": "Handicap de la jambe",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’une des jambes du personnage ne fonctionne plus. Comme pour un handicap du bras, cela peut venir d’une mauvaise guérison, de lésions nerveuses, de nécrose ou d’une amputation.</p><p><strong>Effet :</strong> Applique les effets du Tilt <strong>Jambe hors d’usage</strong> : Vitesse divisée par deux et −2 aux jets Physiques impliquant le mouvement. Si les deux jambes sont touchées, utilisez plutôt la Condition Handicapé. Contrairement au Tilt, cette Condition exige un traitement approprié pour disparaître.</p><p><strong>Origine :</strong> Souvent issue du Tilt Jambe hors d’usage ou de dégâts aggravés ; la perte d’une jambe l’impose toujours.</p><p><strong>Chronique (optionnel) :</strong> Si la jambe est intacte mais atteinte neurologiquement ou musculosquelettiquement, échouer à un jet nécessitant cette jambe peut imposer la Condition pour une scène.</p><p><strong>Résolution :</strong> Traitement médical ou surnaturel approprié ; une prothèse peut aider.</p><p><strong>Beat :</strong> Échouer à un jet Physique pénalisé ou subir un autre désavantage à cause de la Condition.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 58 — Leg Disability</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-leg-disability",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 58,
+        "originalName": "Leg Disability",
+        "contentVersion": "0.5.0",
+        "folderPath": "Traumatismes durables"
+      }
+    }
+  },
+  {
+    "name": "Temps manquant",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Vous avez un goût de viande rouge dans la bouche. Vous êtes ailleurs, sans savoir comment vous êtes arrivé là. Quelque chose d’autre dirige vos actes et poursuit sa propre mission.</p><p>Au début d’un chapitre, lancez <strong>Résolution + Sang-froid − Conditionnement subliminal</strong>, opposé à une réserve du Conteur de <strong>10 − Intégrité du personnage</strong>. Si le Conteur l’emporte, la prochaine fois que le personnage dort ou perd connaissance, il introduit la nouvelle situation dans laquelle il se réveille ; si le chapitre commence en pleine action, reportez l’épisode au prochain moment dramatiquement approprié.</p><p>Si le Conteur réussit <strong>trois fois</strong>, le personnage a accompli pendant ses fugues suffisamment d’étapes pour pouvoir achever sa mission : résolvez Temps manquant et remplacez-la par <strong>Fin de partie</strong>.</p><p><strong>Résolution :</strong> Obtenir un succès exceptionnel sur un point de rupture ; réaffirmer son identité individuelle plutôt que son rôle d’actif, par exemple en accomplissant une Aspiration ; ou laisser la Condition s’activer trois fois.</p><p><strong>Beat :</strong> Vous vous réveillez et découvrez les conséquences de vos propres actions.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 83 — Missing Time</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-missing-time",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 83,
+        "originalName": "Missing Time",
+        "contentVersion": "0.5.0",
+        "folderPath": "Micro-gabarits/Dreamers"
+      }
+    }
+  },
+  {
+    "name": "Fin de partie",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage a préparé toutes les étapes de sa mission et son exécution finale approche. C’est sa dernière chance d’éviter l’atrocité : sécurité neutralisée, arme en place, cible au bon endroit. Dans quelques heures, sa programmation s’activera et l’achèvement des objectifs deviendra sa seule motivation. Tous les jets servant à accomplir la mission bénéficient de <strong>8-again</strong>.</p><p><strong>Résolution :</strong> Empêcher l’activation finale ou rendre la mission impossible. Résister au conditionnement est une <strong>action étendue et contestée de Résolution + Sang-froid</strong>, opposée à une réserve pertinente pour chaque étape de la mission, déterminée par l’histoire. La Condition disparaît aussi si le personnage accomplit volontairement la mission selon ses propres termes.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 83 — Endgame</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-endgame",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 83,
+        "originalName": "Endgame",
+        "contentVersion": "0.5.0",
+        "folderPath": "Micro-gabarits/Dreamers"
+      }
+    }
+  },
+  {
+    "name": "Symptômes latents",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage est infecté par quelque chose qui ne se comporte comme aucune maladie normale. Aucun symptôme visible pour l’instant, mais il sait que l’Infection est là. Les autres toxines et maladies ont beaucoup de mal à l’atteindre : <strong>+2 à tous les jets de Vigueur</strong> pour résister aux agents pathogènes.</p><p>Lorsqu’il reçoit une Condition liée à un fort stress émotionnel, comme Coupable, Secret embarrassant ou Privé, résolvez Symptômes latents et remplacez-la par <strong>Symptômes aigus</strong>.</p><p><strong>Résolution :</strong> Subir un stress émotionnel extrême comme ci-dessus.</p><p><strong>Beat :</strong> Localiser un objet occulte vers lequel l’Infection peut se propager.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 87 — Latent Symptoms</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-latent-symptoms",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 87,
+        "originalName": "Latent Symptoms",
+        "contentVersion": "0.5.0",
+        "folderPath": "Micro-gabarits/Infectés"
+      }
+    }
+  },
+  {
+    "name": "Symptômes aigus",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Infection commence à se manifester physiquement : décolorations cutanées, saignements par les pores et autres stigmates. Le personnage subit <strong>−2 aux actions Sociales</strong>, sauf Intimidation. La maladie est pleinement active et agressive ; les maladies ordinaires ne peuvent plus l’affecter.</p><p>S’il s’abstient d’utiliser ses capacités surnaturelles pendant un nombre de jours égal à son Atout <strong>Porteur</strong>, il peut remplacer cette Condition par Symptômes latents.</p><p><strong>Résolution :</strong> Si, durant un chapitre, le personnage accumule plus de dégâts d’origine surnaturelle que sa Vigueur, remplacez par <strong>Flambée symptomatique</strong>. Ou s’il s’abstient de pouvoirs pendant Porteur jours, revenez à Symptômes latents.</p><p><strong>Beat :</strong> Atteindre son objectif par des moyens occultes alors que ce n’était pas strictement nécessaire.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 87 — Acute Symptoms</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-acute-symptoms",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 87,
+        "originalName": "Acute Symptoms",
+        "contentVersion": "0.5.0",
+        "folderPath": "Micro-gabarits/Infectés"
+      }
+    }
+  },
+  {
+    "name": "Flambée symptomatique",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Infection est désormais atrocement visible : excroissances organiques et inorganiques, marques surnaturelles et stigmates manifestes. Ajoutez le niveau de <strong>Porteur</strong> au nombre de Portes nécessaires pour influencer socialement le personnage. Il reçoit en outre <strong>+2</strong> aux jets visant à utiliser ou propager l’Infection.</p><p>Lorsque le personnage tombe à <strong>0 Volonté</strong> et que l’une de ses trois dernières cases de Santé est marquée de dégâts létaux, remplacez cette Condition par <strong>Infection progressive</strong>.</p><p><strong>Résolution :</strong> Se reposer pendant un nombre de jours égal aux points de Porteur, ou voir sa santé poussée à bout comme ci-dessus.</p><p><strong>Beat :</strong> Acquérir un objet mystique et permettre à l’Infection d’accomplir son cycle de vie.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 87 — Symptomatic Flareup</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-symptomatic-flareup",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 87,
+        "originalName": "Symptomatic Flareup",
+        "contentVersion": "0.5.0",
+        "folderPath": "Micro-gabarits/Infectés"
+      }
+    }
+  },
+  {
+    "name": "Infection progressive",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Infection tue désormais son malheureux hôte en consommant son corps pour survivre assez longtemps pour achever son cycle. Il est à peine reconnaissable comme humain.</p><p>Tous les échecs sur des actions Sociales deviennent des <strong>échecs dramatiques</strong> face à la panique qu’il inspire — ce qui accorde néanmoins un Beat. Chaque utilisation active d’un Atout surnaturel lui inflige <strong>1 létal</strong>. Il est maintenant lui-même infectieux pour les autres humains.</p><p>Sa seule chance consiste à trouver un individu ou une entité capable de réduire la Condition, ou à se traiter lui-même avec une action étendue d’<strong>Intelligence + le plus faible de Médecine ou Occultisme</strong>. Le nombre de succès requis est égal au <strong>nombre total de points achetés dans les Atouts d’Infection</strong>. Sur un succès, remplacez cette Condition par Symptômes latents et acceptez une Condition persistante convenue avec le Conteur.</p><p><strong>Résolution :</strong> Mourir ou mettre l’Infection en rémission comme décrit ci-dessus.</p><p><strong>Beat :</strong> Propager l’Infection à de nouveaux hôtes.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 87 — Progressive Infection</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-progressive-infection",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 87,
+        "originalName": "Progressive Infection",
+        "contentVersion": "0.5.0",
+        "folderPath": "Micro-gabarits/Infectés"
+      }
+    }
+  },
+  {
+    "name": "Fixé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage se concentre sur une seule pensée ou instruction. Il subit <strong>−2 à toutes les actions</strong> pour le reste de la scène ou jusqu’à ce que l’ordre soit accompli. Si l’ordre ne peut raisonnablement pas être exécuté dans ce lieu et ce délai, l’effet ne dure qu’un tour, pendant lequel son esprit erre dans la confusion. Plusieurs applications pendant la même scène peuvent ajouter des instructions, mais le malus ne se cumule pas.</p><p><strong>Beat :</strong> Le personnage agit contre sa Vertu pour satisfaire la fixation.</p><p><strong>Résolution :</strong> Accomplir l’ordre.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 150 — Fixated</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-fixated",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 150,
+        "originalName": "Fixated",
+        "contentVersion": "0.5.0",
+        "folderPath": "Conditions générales"
+      }
+    }
+  },
+  {
+    "name": "Traqué",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Quelqu’un représentant une menace sérieuse pour la sécurité et le bien-être physique ou émotionnel du personnage est à ses trousses. Ses persécuteurs peuvent chercher la violence directe ou simplement vouloir le tourmenter.</p><p><strong>Beat :</strong> Les persécuteurs retrouvent le personnage.</p><p><strong>Résolution :</strong> Mettre fin à la persécution par des moyens légaux, un changement de vie qui coupe l’accès des persécuteurs, ou des moyens plus directs, généralement violents.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 150 — Hunted</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-hunted",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 150,
+        "originalName": "Hunted",
+        "contentVersion": "0.5.0",
+        "folderPath": "Conditions générales"
+      }
+    }
+  },
+  {
+    "name": "Léthargique",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage est vidé et accablé par le manque de sommeil. Tant qu’il possède cette Condition, il <strong>ne peut pas dépenser de Volonté</strong>. Toutes les six heures sans dormir, il subit un malus cumulatif de <strong>−1 à toutes les actions</strong>. À chaque intervalle de six heures, lancez <strong>Vigueur + Résolution</strong> avec ce malus pour résister à l’endormissement jusqu’au prochain coucher du soleil.</p><p><strong>Source possible :</strong> un vampire psychique luttant contre le sommeil.</p><p><strong>Résolution :</strong> Dormir une journée entière, du lever au coucher du soleil.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 150 — Lethargic</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-lethargic",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 150,
+        "originalName": "Lethargic",
+        "contentVersion": "0.5.0",
+        "folderPath": "Conditions générales"
+      }
+    }
+  },
+  {
+    "name": "Distrait",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage ne prête pas attention à ce qui se passe autour de lui. Il est conscient de son environnement mais ne traite pas consciemment les informations. Tous ses jets de <strong>Perception sont réduits à un dé de chance</strong>.</p><p><strong>Résolution :</strong> Être alerté par un bruit fort ou être attaqué.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 150 — Oblivious</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-oblivious",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 150,
+        "originalName": "Oblivious",
+        "contentVersion": "0.5.0",
+        "folderPath": "Conditions générales"
+      }
+    }
+  },
+  {
+    "name": "Agresseur réticent",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage ne veut réellement pas blesser sa victime, mais il va se forcer à le faire. Il peut être soumis à une pression énorme, agir par devoir ou être contraint.</p><p>Il doit dépenser <strong>1 Volonté chaque tour</strong> pour tenter une attaque. Il peut se défendre normalement même s’il ne peut ou ne veut pas payer cette Volonté.</p><p><strong>Source possible :</strong> Atout Pacificateur.</p><p><strong>Résolution :</strong> Ne pas rencontrer la victime ni ses associés pendant un chapitre, ou voir la victime devenir l’agresseur en visant le personnage, ses amis ou ses alliés. Si la Condition disparaît simplement après un chapitre, elle n’accorde pas de Beat.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 150 — Reluctant Aggressor</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-reluctant-aggressor",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 150,
+        "originalName": "Reluctant Aggressor",
+        "contentVersion": "0.5.0",
+        "folderPath": "Conditions générales"
+      }
+    }
+  },
+  {
+    "name": "Surveillé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage est surveillé de manière peu discrète : véhicules inhabituels près de chez lui, poubelles fouillées, domicile cambriolé. Au début de chaque chapitre, le Conteur lance une réserve égale au <strong>nombre de succès obtenus sur le jet ayant créé cette Condition</strong>. Lorsque ce total cumulé atteint <strong>10 succès</strong>, la Condition se résout.</p><p><strong>Beat :</strong> Aucun.</p><p><strong>Résolution :</strong> La réserve du Conteur atteint 10 succès, ou le personnage expose ou arrête activement la surveillance. Si l’État est responsable, cela peut exiger des recours juridiques lorsqu’ils existent.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 150 — Surveilled</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-condition-surveilled",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 150,
+        "originalName": "Surveilled",
+        "contentVersion": "0.5.0",
+        "folderPath": "Conditions générales"
+      }
+    }
+  }
+]

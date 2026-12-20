@@ -1,0 +1,49 @@
+[
+  {
+    "name": "Rites ouverts et fermés",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les sorciers de l’Égypte ptolémaïque structurent leurs rites autour d’éléments symboliques témoignant de leur intention. Le supplément distingue les rites ouverts des rites fermés. Un Arisen peut contribuer un point d’un Pilier approprié pour remplacer un élément du rite et en renforcer l’effet. Les p. 30–31 détaillent la distinction et donnent un exemple consacré à Arès.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 30–31</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dark-rules-rites-ouverts-et-fermes",
+        "sourceBook": "Dark Eras Companion",
+        "sourcePage": 30,
+        "originalName": "Rites ouverts et fermés",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sorcellerie égyptienne",
+        "sourceEndPage": 31
+      }
+    }
+  }
+]

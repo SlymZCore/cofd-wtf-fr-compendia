@@ -1,0 +1,1512 @@
+[
+  {
+    "name": "Atavisme",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Vous subissez d’antiques souvenirs ancestraux qui éveillent colère et pulsions violentes ; la cause de ces souvenirs doit être détruite.</p><p>Face à la source de l’Atavisme, votre personnage doit effectuer une <strong>attaque totale</strong> à chaque tour (voir p. 168), ou dépenser de la Volonté pour éviter d’attaquer. Lorsqu’elle est en danger ou soumise à un stress intense, elle réagit violemment. Elle doit dépenser de la Volonté pour entreprendre une action non violente en réponse à une menace ou à une source de stress.</p><p><strong>Sources possibles :</strong> Succomber à la Lunacie.</p><p><strong>Résolution :</strong> Votre personnage obtient un succès exceptionnel contre la source de sa rage, ou cette source obtient un succès exceptionnel contre elle. Elle peut aussi subir un point de rupture pour avoir blessé une personne innocente.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 306 — ATAVISM</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-atavism",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 306,
+        "originalName": "ATAVISM",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Frappé d’émerveillement",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage contemple une figure glorieuse et terrifiante, et quelque chose dans son cerveau la pousse à s’agenouiller et ramper. Elle subit <strong>−2 à ses jets d’attaque</strong> contre la source de cette Condition.</p><p>Elle subit également <strong>−3 aux jets contestés</strong> contre les actions Sociales de cette source, ainsi que <strong>−3 à son Sang-froid et à sa Résolution</strong> contre les actions et pouvoirs que la source utilise sur elle.</p><p><strong>Sources possibles :</strong> Compulsion issue de pouvoirs surnaturels.</p><p><strong>Résolution :</strong> La source de la Condition quitte la présence du personnage ou cesse de lui infliger la Lunacie.</p><p><strong>Beat :</strong> Votre personnage accomplit une action qui sert les exigences de la source de la Condition.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 306 — AWESTRUCK</em></p>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-awestruck",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 306,
+        "originalName": "AWESTRUCK",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Interdit",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage subit une puissante compulsion spirituelle qui exige un comportement précis. Contrevenir à l’interdit est difficile et provoque un sentiment de répulsion ou de profonde erreur.</p><p>Elle subit <strong>−3 à toutes les réserves de dés</strong> utilisées pour accomplir une action qui enfreint le comportement imposé par l’interdit. Si le viol de l’interdit ne nécessite aucun jet, elle subit à la place <strong>−2 à toutes ses réserves de dés</strong> jusqu’à ce qu’elle corrige la transgression ou que la Condition prenne fin.</p><p>Dans le cas de l’interdit imposé par un totem de meute, le totem sait immédiatement qu’une transgression a eu lieu et perd <strong>1 Essence</strong>. S’il n’a plus d’Essence, il subit à la place la Condition <strong>En manque</strong> jusqu’à ce qu’il récupère de l’Essence.</p><p><strong>Sources possibles :</strong> Faible Harmonie, violation de l’interdit d’un totem, divers Dons et rites.</p><p><strong>Résolution :</strong> Si l’interdit n’est pas persistant, la Condition se résout lorsque son respect cause à votre personnage un revers important. Sinon, la résolution dépend de la nature de l’interdit.</p><p><strong>Beat :</strong> Le respect de l’interdit cause à votre personnage un revers important.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 306 — BAN</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-ban",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 306,
+        "originalName": "BAN",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Berserk",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Une étincelle de rage berserk a été allumée dans votre personnage. La fureur exige qu’elle frappe autour d’elle et le voile rouge qui descend sur son esprit lui permet difficilement de distinguer amis et ennemis.</p><p>À chaque tour, elle doit réussir <strong>Résolution + Sang-froid</strong> ou attaquer la cible la plus proche avec les armes dont elle dispose. Même en cas de succès, elle subit <strong>−3 à toutes les actions autres qu’attaquer la cible la plus proche</strong>.</p><p><strong>Sources possibles :</strong> Divers Dons et capacités qui éveillent une forme de la rage des Uratha chez les non-loups-garous.</p><p><strong>Résolution :</strong> Le personnage tombe inconscient ; il ne reste plus aucune cible à attaquer ; la source de la Lunacie quitte sa présence ou cesse de lui infliger la Lunacie.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 306 — BERSERK</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-berserk",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 306,
+        "originalName": "BERSERK",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Confus",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage n’arrive pas à réfléchir clairement. Elle subit <strong>−2 à tous les jets d’Intelligence et d’Astuce</strong>.</p><p><strong>Sources possibles :</strong> Surcharge sensorielle, certains Dons.</p><p><strong>Résolution :</strong> Prendre une demi-heure pour se vider l’esprit ; subir n’importe quelle quantité de dégâts létaux.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 307 — CONFUSED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-confused",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 307,
+        "originalName": "CONFUSED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Soumis",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a été remise à sa place par la violence et la domination d’un autre. Elle subit <strong>−2 à tous les jets Physiques et Sociaux</strong> visant à s’opposer au personnage qui lui a infligé cette Condition, sauf si elle dépense de la Volonté.</p><p><strong>Sources possibles :</strong> Un autre personnage établit sa supériorité sur le vôtre ; certains pouvoirs surnaturels.</p><p><strong>Résolution :</strong> Le personnage blesse ou intimide avec succès celui qui lui a infligé la Condition ; il regagne de la Volonté grâce à son Archétype de Sang.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 307 — COWED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-cowed",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 307,
+        "originalName": "COWED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Rusé",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage est Rusée. Elle trompe, dupe, se faufile et charme. Cela rend les gens autour d’elle méfiants, parce qu’ils savent qu’elle est retorse et intelligente.</p><p>Les personnages qui tentent de détecter ses mensonges ou de remarquer qu’elle se déplace furtivement bénéficient de <strong>+2</strong> à leurs jets d’Empathie, Investigation ou autres jets appropriés. Votre personnage le sait et peut exploiter cette méfiance pour détourner l’attention de ses véritables objectifs.</p><p><strong>Sources possibles :</strong> Faire flamboyer les marques de Renom de Ruse avec de l’Essence.</p><p><strong>Résolution :</strong> Après qu’au moins une personne a utilisé le bonus de +2, vous pouvez choisir de vous débarrasser de cette Condition pour ajouter le <strong>Renom de Ruse</strong> de votre personnage en <strong>succès automatiques</strong> à une action de Larcin, Furtivité ou Subterfuge, même si le jet n’obtient aucun succès.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 307 — CUNNING</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-cunning",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 307,
+        "originalName": "CUNNING",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Délire",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage n’arrive plus à donner du sens au monde qu’elle perçoit et évite donc tout ce qui pourrait la forcer à remettre sa vision de la réalité en question.</p><p>Face au surnaturel, ou à quelque chose qu’elle soupçonne d’être la source de cette Condition, elle <strong>fuit</strong>. Si elle ne peut pas fuir, elle se referme complètement. Chaque action qu’elle entreprend autre que fuir exige la dépense d’<strong>1 point de Volonté</strong>.</p><p><strong>Sources possibles :</strong> Succomber à la Lunacie.</p><p><strong>Résolution :</strong> Votre personnage réaffirme son sens de la réalité en dépensant de la Volonté et en apprenant quelque chose de nouveau et de profondément secret au sujet de la source de la Condition.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 307 — DELUSION</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-delusion",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 307,
+        "originalName": "DELUSION",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Démoralisé",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage est démoralisée et hésitante face à l’ennemi. Dépenser un point de Volonté n’ajoute que <strong>+1 dé</strong> à sa réserve d’attaque au lieu des trois habituels. Elle subit également <strong>−4 à l’Initiative</strong> et <strong>−2 à la Résolution et au Sang-froid</strong> lorsqu’ils servent à résister ou contester une réserve de dés.</p><p><strong>Sources possibles :</strong> Échouer à la toute dernière étape d’une entreprise capitale ; certains Dons.</p><p><strong>Résolution :</strong> Obtenir un succès exceptionnel sur un jet d’attaque ; gagner un combat ; survivre à un combat sans subir de blessure ; une semaine s’écoule.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 307 — DEMORALIZED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-demoralized",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 307,
+        "originalName": "DEMORALIZED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Proie facile",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Par négligence ou ignorance, votre personnage laisse derrière lui une piste claire que n’importe quel chasseur peut suivre. Toutes les tentatives visant à le trouver par recherche ou pistage gagnent <strong>+2 dés</strong>.</p><p><strong>Sources possibles :</strong> Échec dramatique lors d’une action de pistage contestée.</p><p><strong>Résolution :</strong> Un chasseur retrouve votre personnage et lui fait du mal — physiquement, mentalement ou socialement — lui faisant prendre conscience de sa négligence.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 307 — EASY PREY</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-easy-prey",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 307,
+        "originalName": "EASY PREY",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Surcharge d’Essence",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a tenté de canaliser des forces immensément puissantes au travers de son Essence et en a perdu le contrôle. Des étincelles et des flammes sans chaleur crépitent autour d’elle.</p><p>Chaque fois qu’elle dépense <strong>1 Essence</strong>, elle doit réussir un jet de <strong>Vigueur</strong> ou subir <strong>1 dégât létal</strong>. Chaque fois qu’une attaque la blesse, elle perd également <strong>1 Essence</strong>.</p><p><strong>Sources possibles :</strong> Certains Dons.</p><p><strong>Résolution :</strong> Le personnage vide entièrement sa réserve d’Essence ou met les énergies en surcharge à la terre par l’intermédiaire d’un puissant conduit spirituel.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 307 — ESSENCE OVERLOAD</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-essence-overload",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 307,
+        "originalName": "ESSENCE OVERLOAD",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Épuisé",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage est épuisée jusqu’à la corde et a désespérément besoin d’un vrai repos. Elle subit <strong>−2 à toutes les actions Physiques</strong> et aux jets visant à rester consciente.</p><p><strong>Sources possibles :</strong> Privation de sommeil, cauchemars persistants, certains Dons.</p><p><strong>Résolution :</strong> Le personnage bénéficie d’un sommeil réparateur.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 307 — EXHAUSTED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-exhausted",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 307,
+        "originalName": "EXHAUSTED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Glorieux",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage est Glorieuse. Elle a affronté des adversaires supérieurs, accompli de grands actes de courage et vécu pour raconter l’histoire. Cela impressionne les témoins et attire leur attention.</p><p>Les personnes ainsi impressionnées s’en prendront à votre personnage en premier. Les disputes et les attaques contre elle gagnent <strong>+2 dés</strong>. Votre personnage peut impressionner les témoins en encaissant cette pression puis en retournant la situation contre ses adversaires.</p><p><strong>Sources possibles :</strong> Faire flamboyer les marques de Renom de Gloire avec de l’Essence.</p><p><strong>Résolution :</strong> Après qu’au moins une personne a utilisé le bonus de +2, vous pouvez vous débarrasser de cette Condition pour ajouter le <strong>Renom de Gloire</strong> de votre personnage en succès automatiques à une action d’Expression, Intimidation ou Persuasion, même si elle n’obtient aucun succès au jet.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 308 — GLORIOUS</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-glorious",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 308,
+        "originalName": "GLORIOUS",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Honorable",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage est Honorable. Elle manie l’honnêteté comme certains Uratha manient leurs griffes. Elle se bat loyalement et poursuit une proie équitable. Elle n’abuse pas de ceux qui sont déjà à terre et ne profite pas des innocents.</p><p>Les personnes qui connaissent son Honneur tenteront de la tromper ou de profiter d’elle ; tous les jets de ce genre gagnent <strong>+2 dés</strong>. Lorsque votre personnage supporte ce poids, sa dignité humble lui confère une aura de grâce et de respect.</p><p><strong>Sources possibles :</strong> Faire flamboyer les marques de Renom d’Honneur avec de l’Essence.</p><p><strong>Résolution :</strong> Après qu’au moins une personne a utilisé le bonus de +2, vous pouvez vous débarrasser de cette Condition pour ajouter le <strong>Renom d’Honneur</strong> de votre personnage en succès automatiques à une action d’Empathie, Politique ou Entregent, même sans succès au jet.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 308 — HONORABLE</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-honorable",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 308,
+        "originalName": "HONORABLE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Inspiré",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage est profondément inspirée. Lorsqu’elle entreprend une action liée à cette inspiration, vous pouvez choisir de résoudre cette Condition. Un succès exceptionnel sur ce jet ne nécessite alors que <strong>3 succès au lieu de 5</strong>, et vous regagnez <strong>1 point de Volonté</strong>.</p><p><strong>Sources possibles :</strong> Succès exceptionnel avec Artisanat ou Expression ; Atout Inspirant.</p><p><strong>Résolution :</strong> Dépenser cette inspiration pour pousser votre personnage vers une réussite plus grande, comme indiqué ci-dessus.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 308 — INSPIRED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-inspired",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 308,
+        "originalName": "INSPIRED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Prédateur invisible",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a infiltré avec un tel succès le domaine de sa proie que celle-ci demeure inconsciente de sa présence. Tant que cette Condition est active, la proie subit <strong>−2 à tous les jets visant à détecter ou préparer l’arrivée du chasseur</strong>.</p><p><strong>Sources possibles :</strong> Succès exceptionnel lors d’une action de pistage.</p><p><strong>Résolution :</strong> Le chasseur inflige des dégâts ou nuit autrement à sa proie, que ce soit par une attaque, une manipulation sociale ou le vol de ses possessions.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 308 — INVISIBLE PREDATOR</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-invisible-predator",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 308,
+        "originalName": "INVISIBLE PREDATOR",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Isolé",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a été séparé de son groupe, attiré à l’écart, acculé et isolé. Ses amis hésitent à lui porter assistance ; ils semblent déjà résignés à son sort.</p><p>Avec cette Condition, votre personnage ne peut ni bénéficier ni participer à des <strong>actions en équipe</strong> (voir p. 162). De plus, il ne profite pas de la réduction de Défense provoquée par des attaquants multiples : chaque ennemi qu’il affronte conserve sa <strong>Défense complète</strong>, quel que soit le nombre d’attaques déjà subies ce tour.</p><p><strong>Sources possibles :</strong> Aspect du Chasseur Isolant de l’Elodoth.</p><p><strong>Résolution :</strong> Subir un malus de blessure dû à des dégâts létaux ou aggravés, ou subir une blessure létale dans la dernière case de Santé du personnage.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 308 — ISOLATED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-isolated",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 308,
+        "originalName": "ISOLATED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Sous pression",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a été soumis à un chantage, trompé, convaincu ou autrement placé sous la pression d’un autre individu. Il peut posséder plusieurs Conditions Sous pression imposées par des personnages différents.</p><p>Chaque fois que le personnage désigné vous demande quelque chose, vous pouvez résoudre cette Condition si votre personnage <strong>obéit sans effectuer de jet pour résister</strong>.</p><p><strong>Sources possibles :</strong> Un autre personnage découvre des informations compromettantes à votre sujet.</p><p><strong>Résolution :</strong> Obéir à une demande comme décrit ci-dessus, ou imposer à votre tour la Condition Sous pression à l’individu concerné.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 308 — LEVERAGED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-leveraged",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 308,
+        "originalName": "LEVERAGED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Pisteur découragé",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a perdu confiance en ses capacités après avoir échoué à retrouver sa proie. Elle subit <strong>−2 à tous ses jets de pistage</strong> tant que cette Condition demeure.</p><p><strong>Sources possibles :</strong> Échec dramatique lors d’une action de pistage.</p><p><strong>Résolution :</strong> Le chasseur parvient à suivre sa proie malgré le malus et retrouve confiance en ses capacités.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 308 — LOST TRACKER</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-lost-tracker",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 308,
+        "originalName": "LOST TRACKER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Attiré",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a été attirée vers une action. Elle est absolument convaincue d’avoir vu ou entendu là-bas quelque chose qu’elle doit vérifier, ou a repéré quelque chose qu’elle veut examiner, et toute son attention se fixe dessus.</p><p>Elle s’éloigne d’un groupe d’alliés qui ne sont pas eux aussi Attirés sans les prévenir ; l’idée d’appeler des renforts ne lui vient même pas à l’esprit avant qu’une menace réelle ne se manifeste. Si elle examine la distraction sans rien trouver, elle réagit de la même manière aux autres distractions du même type rencontrées tant que la Condition dure.</p><p>Si des alliés non Attirés remarquent ce qu’elle fait et tentent de la convaincre de rester, elle donne le meilleur argument possible pour expliquer pourquoi ils doivent la laisser partir seule ; les tentatives visant à la convaincre du contraire subissent <strong>−5</strong>. La retenir de force ou l’empêcher de partir la convaincra probablement que quelque chose ne va pas chez ses alliés : soit ils sont aveuglés face au danger qu’elle doit vérifier, soit ils deviennent fous et constituent eux-mêmes une menace dont elle doit s’éloigner. Elle agit alors aussi intelligemment que possible pour y parvenir.</p><p><strong>Sources possibles :</strong> Certains Dons.</p><p><strong>Résolution :</strong> Le personnage examine l’appât et rencontre une menace ; une heure s’écoule.</p><p><strong>Beat :</strong> Votre personnage provoque désordre et confusion parmi ses alliés.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 309 — LURED</em></p>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-lured",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 309,
+        "originalName": "LURED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Folie",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a vu ou fait quelque chose qui l’a arrachée à la réalité. Il ne s’agit pas d’une maladie mentale issue de la chimie du cerveau — cela, au moins, pourrait être traité. Cette folie est le produit d’une altération surnaturelle ou de la vision de quelque chose que l’humanité n’était jamais destinée à comprendre.</p><p>Le Conteur dispose d’une réserve de dés égale à <strong>10 − Intégrité du personnage</strong>. Une fois par chapitre, il peut appliquer ces dés comme modificateur négatif à n’importe quel jet Mental ou Social du personnage.</p><p><strong>Sources possibles :</strong> Visions surnaturelles ; perte d’un point d’Intégrité.</p><p><strong>Résolution :</strong> Regagner un point d’Intégrité, perdre un autre point d’Intégrité ou obtenir un succès exceptionnel à un point de rupture.</p><p><strong>Beat :</strong> Le personnage échoue à un jet à cause de cette Condition.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 309 — MADNESS</em></p>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-madness",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 309,
+        "originalName": "MADNESS",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Souillure lunaire",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a été contaminée par la souillure déformante de Luna. De temps à autre, sa peau rampe ou frémit de manière étrange et désagréable. Elle subit la Tilt <strong>Empoisonné</strong> tant que la Condition dure.</p><p>La première fois qu’elle voit la pleine lune après avoir reçu Souillure lunaire, elle est frappée de spasmes atroces et doit accumuler <strong>5 succès</strong> sur une action étendue de <strong>Résolution + Sang-froid</strong>, chaque jet représentant une minute. Si elle réussit, la Condition prend fin et la douleur cesse. Si elle échoue à l’un des jets, elle adopte immédiatement la forme <strong>Dalu</strong> et gagne la régénération d’un loup-garou ayant Instinct primal 1. Elle entre également en <strong>Wasu-Im</strong>. Elle redevient normale au lever du soleil, moment où la Condition prend fin.</p><p><strong>Sources possibles :</strong> Être mordu par un loup-garou utilisant certains Dons.</p><p><strong>Résolution :</strong> Résister à la transformation ; le soleil se lève après la transformation ; le personnage s’empoisonne avec de l’aconit.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 309 — MOON TAINT</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-moon-taint",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 309,
+        "originalName": "MOON TAINT",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Mystifié",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a affronté un Ithaeur et ressent désormais partout la terreur des étendues spirituelles. Il ne trouve de réconfort que dans le Voile.</p><p>Soustrayez la valeur actuelle du Voile (voir p. 101) à <strong>6</strong>. Le résultat devient un <strong>malus à toutes les actions Mentales</strong> du personnage. Si ce malus dépasse son Sang-froid, il ne bénéficie de la qualité <strong>10-again sur aucun jet</strong>.</p><p>Utilisée sur un esprit, la Condition fonctionne à l’inverse : soustrayez le modificateur du Voile de toutes ses actions, car l’esprit devient effrayé par le monde humain.</p><p><strong>Sources possibles :</strong> Aspect du Chasseur Mystique de l’Ithaeur.</p><p><strong>Résolution :</strong> Subir un malus de blessure dû à des dégâts létaux ou aggravés, ou subir une blessure létale dans la dernière case de Santé.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 309 — MYSTIFIED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-mystified",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 309,
+        "originalName": "MYSTIFIED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Paranoïaque",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a été réduite à une paranoïa galopante. Elle sursaute à la moindre ombre, voit des menaces partout et a du mal à faire confiance.</p><p>Elle subit <strong>−2 aux jets de Perception, aux actions Sociales et aux réserves utilisées pour faire appel aux Atouts Alliés, Contacts, Mentor, Serviteur, Personnel et Statut</strong>.</p><p><strong>Sources possibles :</strong> Certains Dons.</p><p><strong>Résolution :</strong> Une semaine entière sans qu’aucune menace ne se manifeste réellement ; un ami ou allié obtient un succès exceptionnel à une action Sociale visant à convaincre le personnage qu’il est digne de confiance.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 309 — PARANOID</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-paranoid",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 309,
+        "originalName": "PARANOID",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Pur",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage est Pure. Elle respecte le Serment de la Lune en toutes choses et est connue pour placer ses devoirs ancestraux au-dessus de tout le reste. Pour certains, cela ressemble à une faiblesse qu’ils peuvent exploiter. Ils sont tentés de mettre à l’épreuve son respect du Serment, par malveillance, jalousie, incrédulité ou autre raison.</p><p>Tous les jets visant à la tenter de se déshonorer gagnent <strong>+2 dés</strong>. Lorsqu’elle résiste à cette tentation, elle porte le terrifiant manteau de ses ancêtres.</p><p><strong>Sources possibles :</strong> Faire flamboyer les marques de Renom de Pureté avec de l’Essence.</p><p><strong>Résolution :</strong> Après qu’au moins une personne a utilisé le bonus de +2, vous pouvez vous débarrasser de cette Condition pour ajouter le <strong>Renom de Pureté</strong> du personnage en succès automatiques à une action d’Athlétisme, Bagarre ou Survie, même sans succès au jet.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 309 — PURE</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-pure",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 309,
+        "originalName": "PURE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Réception",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>À la suite de son expérience de la Lunacie, votre personnage s’est ouverte au monde des esprits. Elle ne peut pas résister à la possession (voir p. 190) et <strong>exsude de l’Essence</strong>.</p><p>Chaque jour, elle génère une quantité d’Essence égale à sa <strong>Résolution</strong>. Les esprits peuvent la consommer en la touchant, mais les loups-garous doivent manger sa chair ; ils gagnent cette Essence en plus de celle normalement obtenue en mangeant de la chair humaine.</p><p>Lorsqu’elle subit un échec dramatique à une action, elle peut <strong>glisser dans le Hisil</strong> au lieu de subir les conséquences normales de cet échec dramatique.</p><p><strong>Sources possibles :</strong> Succomber à la Lunacie.</p><p><strong>Résolution :</strong> Votre personnage court un grave danger à cause de son expérience du Hisil.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 310 — RECEPTION</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-reception",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 310,
+        "originalName": "RECEPTION",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Résigné",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a affronté son chasseur et la bête terrifiante lui a révélé l’essence de la fatalité. Il peut toujours combattre ou fuir, mais une part de lui accueille désormais la délivrance que représente la mort.</p><p>Votre personnage ne peut pas dépenser de Volonté pour ajouter des dés ou de la résistance à une action visant à se défendre contre une menace mortelle. Il peut toujours alimenter des Dons ou entreprendre d’autres actions, mais sa défense personnelle devient au mieux hésitante.</p><p><strong>Sources possibles :</strong> Aspect du Chasseur Monstrueux du Cahalith.</p><p><strong>Résolution :</strong> Subir un malus de blessure dû à des dégâts létaux ou aggravés, ou subir une blessure létale dans la dernière case de Santé.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 310 — RESIGNED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-resigned",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 310,
+        "originalName": "RESIGNED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Paranoïa du Hisil",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a été frappée d’une panique surnaturelle. Elle est nerveuse, constamment sur le qui-vive, convaincue que chaque ombre peut cacher des crocs acérés et une mort soudaine.</p><p>Elle subit <strong>−2 à tous les jets de Perception</strong>. Tout échec à un jet de Perception devient un <strong>échec dramatique</strong> : elle croit apercevoir un attaquant ou une menace du coin de l’œil et réagit avec panique ; si elle porte une arme à feu, elle risque fort de tirer sur les ombres.</p><p>La peur rend la pensée rationnelle difficile : elle subit également <strong>−2 à toutes les réserves basées sur Intelligence ou Astuce</strong>.</p><p><strong>Sources possibles :</strong> Certains Dons.</p><p><strong>Résolution :</strong> Le personnage atteint un endroit sûr ; elle obtient un succès exceptionnel sur un jet de Perception.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 310 — SHADOW PARANOIA</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-shadow-paranoia",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 310,
+        "originalName": "SHADOW PARANOIA",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Ébranlé",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Quelque chose a sévèrement effrayé votre personnage. Chaque fois qu’elle entreprend une action que cette peur pourrait gêner, vous pouvez choisir de <strong>faire échouer le jet</strong> et de résoudre cette Condition.</p><p><strong>Sources possibles :</strong> Affronter un point de rupture.</p><p><strong>Résolution :</strong> Le personnage cède à sa peur et échoue à un jet comme décrit ci-dessus.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 310 — SHAKEN</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-shaken",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 310,
+        "originalName": "SHAKEN",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Fouetté par l’Ombre",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage n’a pas réussi à maîtriser les lois de l’Ombre et paie maintenant le prix de son orgueil. Tant que la Condition dure, elle subit <strong>−2 à tous les jets impliquant une interaction avec l’Ombre et ses habitants</strong>.</p><p><strong>Sources possibles :</strong> Échec dramatique lors d’un rite.</p><p><strong>Résolution :</strong> Accomplir un rite avec succès ; avoir une interaction significative avec une Pierre de touche spirituelle ; méditer dans l’Ombre.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 310 — SHADOWLASHED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-shadowlashed",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 310,
+        "originalName": "SHADOWLASHED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Siskur-Dah",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage participe au <strong>Siskur-Dah, la Chasse sacrée</strong>. Elle gagne un bénéfice particulier selon la tribu du maître du rite.</p><p><strong>Griffes de Sang :</strong> Votre personnage peut percevoir les marques de Renom d’une proie loup-garou. Elles brillent clairement d’une lumière argentée — ou rouge ardent pour les Purs — et une action réflexive lui permet de lire la valeur de chacun de ses Renoms.</p><p><strong>Ombres d’Os :</strong> Votre personnage peut toucher et frapper avec ses armes naturelles les entités éphémères désignées comme proies.</p><p><strong>Chasseurs des Ténèbres :</strong> Votre personnage perçoit constamment l’état du Voile autour d’elle : sa valeur actuelle et toute augmentation ou diminution par rapport à sa force habituelle. Si la proie de la chasse est responsable de ce changement, elle le sait. Elle peut également sentir toute autre brèche dans la réalité que la proie a traversée au cours du dernier mois lunaire, notamment les passages vers des lieux ou royaumes autres que l’Ombre.</p><p><strong>Maîtres de Fer :</strong> Pendant qu’elle chasse la proie, votre personnage peut choisir quelle Condition de Lunacie elle inflige aux humains.</p><p><strong>Seigneurs des Tempêtes :</strong> Votre personnage perçoit clairement une proie Possédée, Influencée ou Réclamée. Si elle regarde, par exemple, un humain Ridden qui est la proie de la chasse, elle voit l’esprit lové à l’intérieur de lui.</p><p><strong>Sources possibles :</strong> Rite de la Chasse sacrée ; bénédiction personnelle d’un Premier-Né.</p><p><strong>Résolution :</strong> La proie est mise à terre — il n’est pas nécessaire de la tuer — ou la meute rompt le Siskur-Dah en entreprenant une action importante poursuivant un objectif autre que la chasse.</p><p><strong>Beat :</strong> Votre personnage obtient un succès exceptionnel lors d’une action impliquant la proie.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 310 — SISKUR-DAH</em></p>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-siskur-dah",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 310,
+        "originalName": "SISKUR-DAH",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Troublé",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a vu quelque chose de surnaturel — pas assez manifeste pour la terroriser, mais incontestablement d’un autre monde. Sa manière de réagir vous appartient, mais cette expérience la captive et domine son attention.</p><p><strong>Sources possibles :</strong> Affronter un point de rupture ; rencontrer le surnaturel.</p><p><strong>Résolution :</strong> La peur et la fascination du personnage la poussent à faire quelque chose qui gêne le groupe ou complique la situation : partir seule examiner un bruit étrange, passer toute la nuit à faire des recherches, fuir au lieu de tenir sa position, etc.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 310 — SPOOKED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-spooked",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 310,
+        "originalName": "SPOOKED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Inébranlable",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage est confiante et déterminée. Lorsqu’elle échoue à un jet, vous pouvez résoudre cette Condition pour traiter le résultat comme si elle avait obtenu <strong>un succès</strong>. Si le jet était un dé de chance, vous pouvez résoudre la Condition pour lancer à la place <strong>un seul dé normal</strong>.</p><p><strong>Sources possibles :</strong> Affronter un point de rupture.</p><p><strong>Résolution :</strong> Utiliser cette Condition comme décrit ci-dessus.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 311 — STEADFAST</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-steadfast",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 311,
+        "originalName": "STEADFAST",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Accroc",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage rencontre une complication au cours d’une action étendue. Chaque jet suivant de cette action étendue subit un <strong>malus de −3</strong>.</p><p>Cette Condition n’accorde pas de Beat lorsqu’elle est résolue.</p><p><strong>Sources possibles :</strong> Échec lors d’un rite ou de l’utilisation d’une Facette.</p><p><strong>Résolution :</strong> L’action étendue prend fin.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 311 — STUMBLED</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-stumbled",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 311,
+        "originalName": "STUMBLED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Fanfaronnant",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage a subi de plein fouet l’essence d’un Rahu. Il est persuadé qu’il peut triompher malgré la fureur du loup-garou.</p><p>Il ne peut en aucune manière se préparer à affronter le Rahu ou sa meute — acheter des armes, poser des pièges ou modifier sa routine habituelle — sans d’abord dépenser <strong>1 point de Volonté</strong> et effectuer une action étendue et réflexive de <strong>Résolution + Sang-froid</strong>. Vous pouvez effectuer un jet par tour, mais chaque jet exige la dépense d’un point de Volonté supplémentaire. Le nombre de succès à atteindre est égal à la <strong>Pureté du Rahu</strong>.</p><p><strong>Sources possibles :</strong> Aspect du Chasseur Dominant du Rahu.</p><p><strong>Résolution :</strong> Subir un malus de blessure dû à des dégâts létaux ou aggravés, ou subir une blessure létale dans la dernière case de Santé.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 311 — SWAGGERING</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-swaggering",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 311,
+        "originalName": "SWAGGERING",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Épris",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage est attiré par quelqu’un et se montre vulnérable lorsqu’il s’agit de cette personne. Il peut ressentir les fameux « papillons dans le ventre » ou simplement rester constamment conscient de l’objet de son affection. Un personnage peut posséder plusieurs instances de cette Condition pour représenter son affection envers plusieurs personnes.</p><p>Il subit <strong>−2 à tous les jets qui nuiraient à la personne désignée</strong>, laquelle gagne également <strong>+2 à tous ses jets Sociaux</strong> contre lui. Si cette personne entreprend une manœuvre sociale contre le personnage Épris, le niveau d’Impression est considéré comme supérieur d’un cran, jusqu’à un maximum de Parfaite.</p><p><strong>Sources possibles :</strong> Être la cible d’un succès exceptionnel sur un jet de Persuasion ou Subterfuge ; être aidé par un autre personnage à satisfaire son Vice, pour un humain.</p><p><strong>Résolution :</strong> Votre personnage fait pour son intérêt amoureux quelque chose qui le met en danger, ou choisit d’échouer à un jet visant à résister à une action Sociale de cette personne.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 311 — SWOONING</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-swooning",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 311,
+        "originalName": "SWOONING",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Focalisation symbolique",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage est emplie de la puissance symbolique du rite qu’elle vient d’invoquer et en devient le canal. Lors de ses interactions avec des esprits, elle obtient un <strong>succès exceptionnel avec 3 succès au lieu de 5</strong>, et son <strong>Rang spirituel effectif augmente de 1</strong>.</p><p><strong>Sources possibles :</strong> Succès exceptionnel pendant un rite.</p><p><strong>Résolution :</strong> Obtenir un succès exceptionnel lors d’une interaction avec un esprit ; entrer en Wasu-Im ; briser l’un de ses interdits.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 311 — SYMBOLIC FOCUS</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-symbolic-focus",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 311,
+        "originalName": "SYMBOLIC FOCUS",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Inconscient du danger",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage est abasourdi et confus, distrait et replié sur lui-même. Il est tellement absorbé intérieurement qu’il ne remarque plus le loup, proverbial ou littéral, à sa porte.</p><p>Réduisez son <strong>Sang-froid de Ruse de l’Irraka − 1</strong>, avec un minimum de <strong>−1</strong>. Par exemple, si l’Irraka possède Ruse 4, le Sang-froid est réduit de 3.</p><p><strong>Sources possibles :</strong> Aspect du Chasseur Bienheureux de l’Irraka.</p><p><strong>Résolution :</strong> Subir un malus de blessure dû à des dégâts létaux ou aggravés, ou subir une blessure létale dans la dernière case de Santé.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 311 — UNAWARE</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-unaware",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 311,
+        "originalName": "UNAWARE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Intraçable",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Grâce à son soin et à son attention aux détails, votre personnage laisse très peu de traces que d’autres pourraient suivre. Toutes les tentatives visant à la pister subissent <strong>−2 dés</strong>.</p><p><strong>Sources possibles :</strong> Succès exceptionnel lors d’une action de pistage.</p><p><strong>Résolution :</strong> Cette Condition gêne un nombre de tentatives de pistage dirigées contre elle égal à la plus élevée de ses valeurs de <strong>Survie ou Entregent</strong>.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 311 — UNTRACEABLE</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-untraceable",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 311,
+        "originalName": "UNTRACEABLE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Sage",
+    "type": "condition",
+    "img": "icons/svg/aura.svg",
+    "system": {
+      "description": "<p>Votre personnage est Sage. Elle recherche en toutes choses la réponse intelligente et raisonnée. Elle examine ses réussites et ses échecs passés, ainsi que ceux des autres, afin de choisir une ligne de conduite plus avisée.</p><p>Cela pousse autrui à mettre sa sagesse à l’épreuve et à remettre en question les fondements de ses connaissances. Tous les jets visant à <strong>contester ou remettre en cause ses conseils gagnent +2 dés</strong>. Lorsqu’elle démontre que son raisonnement était juste, sa compréhension du monde s’en trouve renforcée.</p><p><strong>Sources possibles :</strong> Faire flamboyer les marques de Renom de Sagesse avec de l’Essence.</p><p><strong>Résolution :</strong> Après qu’au moins une personne a utilisé le bonus de +2, vous pouvez vous débarrasser de cette Condition pour ajouter le <strong>Renom de Sagesse</strong> du personnage en succès automatiques à une action d’Investigation, Médecine ou Occultisme, même sans succès au jet.</p><p><strong>Beat :</strong> —</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 311 — WISE</em></p>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-wise",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 311,
+        "originalName": "WISE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Résonant",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le sujet de cette Condition se trouve dans la sphère d’influence d’un esprit.</p>\n<p><strong>Cause de la Condition :</strong> Cette Condition est courante et apparaît naturellement. Si un objet, un phénomène, une personne ou un lieu correspond d’une manière ou d’une autre au domaine d’un esprit, il possède cette Condition. Tout ce qui correspond à la description de l’une des Influences d’un esprit compte comme possédant cette Condition, liée à cet esprit.</p>\n<p>Les rites d’invocation destinés à attirer un esprit particulier vers un lieu fonctionnent en y instillant les qualités qui produisent cette Condition. Enfin, un esprit de Rang élevé peut utiliser une Influence de <strong>Création</strong> pour provoquer lui-même les conditions nécessaires.</p>\n<p><strong>Fin de la Condition :</strong> La Condition prend fin si le phénomène qui la crée disparaît. Une forêt cesse d’être Résonante pour un esprit des arbres lorsque les humains abattent tous les arbres ; un esprit du chagrin ne peut plus Influencer quelqu’un qui a guéri et laissé sa douleur derrière lui ; un esprit du feu doit partir lorsque le feu est éteint. Les rites de bannissement peuvent temporairement supprimer cette Condition.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 188 — RESONANT</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-resonant",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 188,
+        "originalName": "RESONANT",
+        "contentVersion": "0.4.4",
+        "category": "spirit-manifestation-condition"
+      }
+    }
+  },
+  {
+    "name": "Ouvert",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le lieu, l’objet, l’animal ou la personne couvert par une Condition <strong>Résonant</strong> a été préparé à accepter l’esprit qui lui est lié. Cet esprit peut désormais tenter de s’<strong>Entraver</strong> au sujet de la Condition ou, si la Condition affecte un lieu, de se <strong>Matérialiser</strong>.</p>\n<p><strong>Prérequis :</strong> La Condition Résonant pour le même phénomène auquel cette Condition est liée.</p>\n<p><strong>Cause de la Condition :</strong> Cette Condition résulte généralement d’un ajustement minutieux de la Condition Résonant au cours d’une action étendue, le sujet et l’esprit agissant de concert pendant un nombre de scènes égal au <strong>Rang</strong> de l’esprit ou à la <strong>Résolution</strong> d’un sujet vivant, selon la valeur la plus élevée.</p>\n<p>L’utilisation d’une Influence de <strong>Renforcement</strong> permet à un esprit de faire temporairement passer Résonant à Ouvert par une action instantanée. Enfin, la Lunacie et certains Tells de Sang-de-Loup peuvent provoquer spontanément la Condition Ouvert, livrant le sujet à un esprit sans que celui-ci ait à fournir le moindre effort.</p>\n<p><strong>Fin de la Condition :</strong> La Condition prend fin si la Condition prérequise est supprimée. Les rites d’exorcisme fonctionnent en retirant cette Condition et en la ramenant à son prérequis.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 189 — OPEN</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-open",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 189,
+        "originalName": "OPEN",
+        "contentVersion": "0.4.4",
+        "category": "spirit-manifestation-condition"
+      }
+    }
+  },
+  {
+    "name": "Contrôlé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’objet, la créature ou la personne couvert par une Condition <strong>Ouvert</strong> a été préparé au point que l’esprit peut désormais tenter de le <strong>Revendiquer</strong>, fusionnant avec lui de manière permanente.</p>\n<p><strong>Prérequis :</strong> Le sujet visé doit posséder la Condition Ouvert, liée à l’esprit qui tente de provoquer cette Condition.</p>\n<p><strong>Cause de la Condition :</strong> Cette Condition résulte de l’utilisation répétée de l’Effet de Manifestation <strong>Possession</strong> par l’esprit qui en est à l’origine. Celui-ci doit avoir réussi à posséder le sujet à un nombre d’occasions distinctes égal à la <strong>Volonté</strong> de l’esprit ou du sujet, selon la valeur la plus élevée. Si une Condition Possédé est retirée avant la fin de sa durée, l’esprit perd toute progression vers le nombre de possessions requis.</p>\n<p><strong>Fin de la Condition :</strong> Mettre fin avec succès à la Condition Contrôlé, ou à une Condition Revendiqué qui en découle, contre la volonté de l’esprit supprime cette Condition et ramène le sujet à Ouvert.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 189 — CONTROLLED</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-controlled",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 189,
+        "originalName": "CONTROLLED",
+        "contentVersion": "0.4.4",
+        "category": "spirit-manifestation-condition"
+      }
+    }
+  },
+  {
+    "name": "Reaching",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit a ouvert un conduit à travers le <strong>Voile</strong>, lui permettant d’utiliser ses Influences et ses Numina pour affecter l’autre côté. Les Numina portant la mention <strong>[R]</strong> peuvent être utilisés avec cette Condition.</p>\n<p>Les personnages capables de percevoir les esprits dans le Crépuscule peuvent détecter la présence du conduit avec un jet réussi d’<strong>Astuce + Sang-froid</strong>.</p>\n<p><strong>Cause de la Condition :</strong> Cette Condition résulte de l’Effet de Manifestation Reaching et dure une scène.</p>\n<p><strong>Fin de la Condition :</strong> À la fin de la scène, la Condition disparaît.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 190 — REACHING</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-reaching",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 190,
+        "originalName": "REACHING",
+        "contentVersion": "0.4.4",
+        "category": "spirit-manifestation-condition"
+      }
+    }
+  },
+  {
+    "name": "Portail de l’Ombre",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un trou a été percé dans le <strong>Voile</strong> à cet endroit. Les esprits, les meutes — et même les humains imprudents — peuvent le traverser sans utiliser de pouvoir. Le Portail de l’Ombre est visible même pour les êtres matériels, car le monde des Ombres et le monde matériel se mêlent.</p>\n<p><strong>Cause de la Condition :</strong> Cette Condition peut être créée en utilisant l’Effet de Manifestation <strong>Portail de l’Ombre</strong> sur une Condition Ouvert.</p>\n<p><strong>Fin de la Condition :</strong> À la fin de la scène, la Condition disparaît.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 190 — SHADOW GATE</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-shadow-gate",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 190,
+        "originalName": "SHADOW GATE",
+        "contentVersion": "0.4.4",
+        "category": "spirit-manifestation-condition"
+      }
+    }
+  },
+  {
+    "name": "Matérialisé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit est passé d’une substance éphémère à une substance matérielle, se Manifestant sous une forme physique. Toutes les règles concernant les Traits des esprits éphémères continuent de s’appliquer, à l’exception des effets liés au fait d’être dans le Crépuscule. Cette Condition protège l’esprit de la perte d’Essence pendant toute sa durée.</p>\n<p><strong>Cause de la Condition :</strong> Cette Condition est créée lorsqu’un esprit utilise l’Effet de Manifestation <strong>Matérialisation</strong> sur une Condition Ouvert. Si la Condition Ouvert utilisée affecte un objet ou une personne, l’esprit doit se matérialiser à un nombre de mètres égal ou inférieur à son Rang.</p>\n<p><strong>Fin de la Condition :</strong> La Matérialisation dure une heure par succès obtenu sur le jet d’activation. Lorsque la durée prend fin, l’esprit retourne dans le Crépuscule. Un contact physique avec son fléau ou la suppression d’une Condition prérequise met fin à cette Condition prématurément.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 190 — MATERIALIZED</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-materialized",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 190,
+        "originalName": "MATERIALIZED",
+        "contentVersion": "0.4.4",
+        "category": "spirit-manifestation-condition"
+      }
+    }
+  },
+  {
+    "name": "Entravé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit s’est lié à un objet ou à une créature. Tant qu’il demeure Entravé, il est protégé de la perte d’Essence. L’esprit reste dans le Crépuscule et doit demeurer à moins de cinq mètres de son entrave. La plupart des esprits qui s’entravent se cachent littéralement à l’intérieur de leur entrave si celle-ci est assez grande pour les contenir.</p>\n<p>L’esprit paie <strong>1 Essence de moins</strong> pour utiliser ses Influences sur son entrave, mais il ne peut utiliser ni ses Influences ni ses Numina sur une autre cible tant que l’entrave subsiste.</p>\n<p><strong>Prérequis :</strong> Le sujet visé doit posséder la Condition Ouvert, liée à l’esprit qui tente de provoquer cette Condition.</p>\n<p><strong>Cause de la Condition :</strong> Cette Condition est créée lorsqu’un esprit utilise l’Effet de Manifestation <strong>Entrave</strong>.</p>\n<p><strong>Fin de la Condition :</strong> Les entraves sont permanentes à moins que les Conditions prérequises ne prennent fin, ou que le sujet de l’entrave soit détruit ou tué s’il s’agit d’un être vivant. L’esprit peut mettre volontairement fin à la Condition grâce à l’Effet de Manifestation <strong>Désentrave</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 190 — FETTERED</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-fettered",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 190,
+        "originalName": "FETTERED",
+        "contentVersion": "0.4.4",
+        "category": "spirit-manifestation-condition"
+      }
+    }
+  },
+  {
+    "name": "Poussé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Cet animal ou cet hôte humain a servi d’entrave à un esprit. L’esprit peut lire les pensées du sujet avec un jet réussi de <strong>Puissance + Finesse</strong>, contesté par <strong>Résolution + Instinct primal</strong>. Un succès révèle les pensées de surface.</p>\n<p>L’esprit peut pousser l’hôte à entreprendre une action précise avec un jet réussi de <strong>Puissance + Finesse</strong>, contesté par <strong>Résolution + Sang-froid</strong>. Si l’esprit l’emporte, l’impulsion est créée. Suivre cette impulsion rapporte un <strong>Beat</strong> à l’hôte.</p>\n<p><strong>Cause de la Condition :</strong> Cette Condition est créée lorsqu’un esprit utilise l’Effet de Manifestation Entrave.</p>\n<p><strong>Fin de la Condition :</strong> La Condition Poussé prend fin lorsque l’Entrave qui lui est liée prend fin.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 190 — URGED</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-urged",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 190,
+        "originalName": "URGED",
+        "contentVersion": "0.4.4",
+        "category": "spirit-manifestation-condition"
+      }
+    }
+  },
+  {
+    "name": "Possédé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Cet objet, ce cadavre ou cet être vivant est temporairement contrôlé par un esprit. Les hôtes vivants sont plongés dans un état proche du coma durant la possession ; ils vivent cette période comme un trou dans leur mémoire, hormis certains souvenirs qui peuvent ressurgir dans leurs rêves ou lors de moments de stress. L’esprit ne peut utiliser ni Numina ni Influences lorsqu’il contrôle l’hôte, mais il est protégé de la perte d’Essence tant que dure la possession.</p>\n<p>L’esprit peut dépenser <strong>1 Essence par tour</strong> pour soigner un point de dégâts contondants ou létaux, ou un point de Structure perdu à cause de dégâts. Un cadavre mort de ses blessures commence la Possession dans un état d’incapacité.</p>\n<p>Les esprits qui possèdent des objets inanimés ou des cadavres disposent d’un contrôle important sur leur hôte. Un esprit contrôlant un objet ne peut lui faire accomplir que ce qu’il pourrait normalement faire lorsqu’il est manipulé : actionner des interrupteurs, faire fonctionner une machine, utiliser un clavier ou tourner des commandes. Si un jet est nécessaire, utilisez la <strong>Finesse</strong> de l’esprit.</p>\n<p>Les cadavres et autres hôtes articulés capables de mouvement, comme les mannequins ou les robots industriels, utilisent leurs propres Attributs Physiques, mais les Attributs de l’esprit pour les jets Sociaux ou Mentaux. En dépensant 1 Essence, l’esprit peut utiliser ses propres Attributs à la place de ceux de l’hôte pour une tâche Physique pendant un tour, mais cela inflige un point de dégâts létaux ou une perte d’un point de Structure à l’hôte.</p>\n<p>Les hôtes vivants demandent davantage de temps avant que l’esprit n’obtienne un contrôle complet et utilisent toujours leurs propres Attributs. L’esprit peut lire l’esprit de l’hôte avec un jet de Finesse à <strong>−4</strong>, utiliser ses Compétences Physiques à <strong>−3</strong>, et ses Compétences Sociales et Mentales à <strong>−4</strong>. Réduisez ces pénalités d’un dé par jour pendant lequel l’esprit est resté Entravé à l’hôte.</p>\n<p>Pour posséder un hôte, l’esprit doit demeurer dans le Crépuscule, superposé à celui-ci. Si l’hôte touche le fléau de l’esprit ou est blessé par une arme fabriquée à partir de ce fléau, l’esprit subit des dégâts à son Corpus.</p>\n<p><strong>Cause de la Condition :</strong> Cette Condition est créée lorsqu’un esprit utilise l’Effet de Manifestation <strong>Possession</strong>. L’objet ou la victime doit posséder la Condition Ouvert liée à l’esprit.</p>\n<p><strong>Fin de la Condition :</strong> La possession dure une scène, à moins que l’esprit ne l’abandonne plus tôt ou que l’hôte ne soit tué ou détruit. Les abjurations, exorcismes et contacts forcés avec les fléaux ou interdits peuvent pousser l’esprit à libérer son hôte.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 190 — POSSESSED</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-possessed",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 190,
+        "originalName": "POSSESSED",
+        "contentVersion": "0.4.4",
+        "category": "spirit-manifestation-condition"
+      }
+    }
+  },
+  {
+    "name": "Revendiqué",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un objet, cadavre, être vivant ou personne Revendiqué est possédé de manière permanente et fusionne avec l’esprit concerné. Contrairement aux victimes d’une Possession, un Revendiqué vivant n’est pas plongé dans un état de fugue : il reste mentalement actif tandis que son âme et l’esprit qui le Revendique fusionnent progressivement pendant plusieurs jours.</p>\n<p>Pendant cette période de fusion, le sujet subit tous les effets de la Condition <strong>Poussé</strong>. Une fois par jour, à partir du moment où la Condition Revendiqué est créée, ajoutez définitivement un point d’un Attribut de l’esprit à l’un des Attributs de l’hôte. <strong>Puissance</strong> peut augmenter Force, Intelligence ou Présence ; <strong>Finesse</strong> peut augmenter Astuce, Dextérité ou Manipulation ; <strong>Résistance</strong> peut augmenter Vigueur, Sang-froid ou Résolution. La forme physique de l’hôte commence à muter, prenant une apparence influencée par l’hôte d’origine et l’esprit.</p>\n<p>Les cadavres Revendiqués ajoutent les points d’Attributs de la même manière, mais commencent avec tous leurs Attributs Mentaux et Sociaux à 0. Les objets inanimés commencent avec Dextérité 0, mais utilisent Structure et Solidité à la place de Force et commencent eux aussi le processus avec leurs Attributs Mentaux et Sociaux à 0. Les cadavres et les objets inanimés ne subissent pas la Condition Poussé durant la fusion, puisqu’ils ne possèdent pas d’esprit propre à déformer.</p>\n<p>Les Revendiqués peuvent utiliser les Influences de l’esprit, mais pas ses Numina ni ses Effets de Manifestation. Ils peuvent développer des <strong>Pouvoirs d’effroi</strong> uniques. Dès que la Condition Revendiqué commence, l’esprit est protégé de la perte d’Essence. L’être hybride résultant possède le Trait Essence, l’interdit et le fléau de l’esprit, mais il est matériel. Les Revendiqués qui étaient autrefois des esprits peuvent traverser le Voile à un locus avec un jet réussi d’<strong>Intelligence + Présence</strong>.</p>\n<p><strong>Cause de la Condition :</strong> Cette Condition est créée lorsqu’un esprit utilise l’Effet de Manifestation <strong>Revendication</strong>.</p>\n<p><strong>Fin de la Condition :</strong> Pour un hôte vivant, la Revendication est permanente à moins que l’esprit ne décide de s’en détacher. Il effectue alors un jet de sa <strong>Puissance + Finesse</strong> d’origine, pénalisé par son propre Rang, contesté par <strong>Résolution + Sang-froid</strong> de l’hôte Revendiqué, y compris les points gagnés par la Revendication. Si l’esprit réussit, il se sépare de l’hôte.</p>\n<p>Les anciens hôtes restent marqués physiquement et mentalement. Leur apparence revient à la normale au même rythme qu’elle a muté, et les points d’Attribut supplémentaires disparaissent à raison de <strong>deux par jour</strong>. Le Trait Essence et les Pouvoirs d’effroi développés disparaissent immédiatement.</p>\n<p>Chez les hôtes non vivants, la Revendication n’est que temporaire. Une fois la fusion achevée, l’hôte perd un point d’un Attribut Physique — ou son équivalent pour un objet — tous les trois jours. Lorsque l’un de ces Attributs atteint 0, l’hôte se désintègre et l’esprit est libéré dans le Crépuscule.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 191 — CLAIMED</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-condition-claimed",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 191,
+        "originalName": "CLAIMED",
+        "contentVersion": "0.4.4",
+        "category": "spirit-manifestation-condition"
+      }
+    }
+  }
+]

@@ -1,0 +1,1561 @@
+[
+  {
+    "name": "Acuité sonore",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La Machine-Dieu utilise les anges pour obtenir la majorité de ses renseignements. Certains ont accès aux informations grâce à l’observation directe tandis que d’autres les puisent à la source. Quelques anges sont ainsi chargés d’espionner le monde au profit de leur maître et passent des heures à écouter les mortels avant de faire leur rapport. Ils sont pour cela équipés de systèmes qui leur permettent de capter le moindre son. De nombreux démons trouvent qu’un tel sens surdéveloppé est utile non seulement pour espionner les autres, mais aussi pour éviter les pièges.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Les oreilles du démon sont modifiées. Il peut avoir un système de filtrage des sons, ou aucune oreille et un simple volet métallique par-dessus chaque orifice. Ses oreilles peuvent être de simples renfoncements sur les côtés de sa tête, ou être cerclées de lumières clignotantes.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon entend aux niveaux soniques et subsoniques. Il capte tous les niveaux sonores et toutes les fréquences sans effort, et sans jamais souffrir d’un volume trop élevé. En se concentrant, il est même capable d’entendre des sons qui ont été déformés ou étouffés par des objets solides, comme des murs. Il distingue également des sources de son différentes dans un lieu bruyant, ce qui lui permet d’identifier et de remonter leur origine. Le démon obtient un bonus de +3 à tous ses jets de Perception liés à l’audition. Il ne peut être surpris et est immunisé aux effets assourdissants. Cela ne signifie pas pour autant que son audition porte jusqu’à l’autre bout d’un immeuble : les ondes sonores finissent pas être si distordues qu’elles en disparaissent, à mesure qu’elles s’éloignent de leur source, et il est impossible – même pour un démon – d’entendre des sons qui n’existent plus.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 194</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-acuite-sonore",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 194,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Armure de plates",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges conçus pour protéger la Machine-Dieu et ses créations se meuvent sans encombre avec leurs armures de plates. L’armure prend la forme d’une protection aux jointures bien articulées, garantissant la mobilité et la dextérité de l’ange malgré son aspect imposant. Les démons qui sont souvent amenés à combattre estiment que cette capacité de forme est d’une grande utilité.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Des plaques recouvrent le démon de la tête aux pieds. Elles peuvent être faites de métal, d’épaisse chitine, ou de feuilles de plastique résistant. Les articulations sont souples, offrant une mobilité qui serait autrement impossible dans une armure complète.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon ne peut retirer son armure qui fait partie de son corps, mais elle restreint moins ses mouvements que la plupart des armures lourdes. L’armure couvre la totalité de son corps, ne laissant aucune zone exposée à une attaque ciblée. La protection a une valeur de 3/2 et un malus de Défense et de Vitesse de -1.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 195</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-armure-de-plates",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 195,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Attaque rapide",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges conçus pour le combat à mains nues ont des réflexes incroyablement rapides. Ils peuvent enchaîner les coups sur une cible sans que celle-ci n’ait la moindre chance de riposter, et les démons possédant cette capacité ont le dessus sur des assaillants multiples.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon possède des tatouages ondulant sur la surface de ses mains et de ses bras et remontant jusqu’à son torse.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon obtient un bonus de +2 à son Initiative. Après avoir réussi avec succès une attaque sur la cible, et jusqu’à la fin du combat, le démon peut réinitialiser son Initiative pour agir à nouveau avant elle, et ce tant qu’il continue à attaquer la même cible. Si la cible est mise hors d’état de combattre ou que le démon change de cible, son Initiative revient à sa valeur normale.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 195</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-attaque-rapide",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 195,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Bras de rivetage",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Construire une Infrastructure est parfois tout aussi important que de paver une route ou d’ériger un bâtiment. Les anges en charge de la construction et de la supervision des Infrastructures ont toujours les outils nécessaires à portée de main. Certains démons jugent que cette capacité de forme sert aussi bien d’arme que d’outil de construction.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Un bras entier se transforme en une espèce d’outil, comme un pistolet à clous ou une riveteuse.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut invoquer l’arme à la place de sa main en action réflexe. Elle fait partie de son corps et ne peut être déposée ou retirée. Le pistolet tire des projectiles qui se manifestent à l’intérieur du démon, il n’a donc pas à s’inquiéter de recharger ou de tomber à court de munitions. Il peut attaquer avec ce pistolet en faisant un jet d’Astuce + Armes à feu. Le pistolet possède un score de dégâts de 3L et ne pénalise pas l’Initiative. S’il est utilisé comme objet pour bâtir un élément approprié, il offre un bonus de +2 au jet concerné. Le démon peut utiliser n’importe quel Atout d’Armes à feu avec cette arme, comme Fusillade ou Adresse au tir.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 195</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-bras-de-rivetage",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 195,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Champ EMP",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un ange conçu pour mener des missions de sabotage et de guérilla, ou simplement chargé de reconfigurer des Infrastructures, est équipé d’implants électromagnétiques capables de perturber l’électronique ou de plonger des quartiers entiers dans le noir. Les démons qui conservent ou apprennent cette capacité cherchent à détruire des Infrastructures de la Machine-Dieu.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> La peau du démon brille comme si elle était faite d’un sombre métal poli et des câbles et circuits discrets flottent autour de ses bras et de ses mains.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut activer une impulsion électromagnétique en action instantanée. Dépensez un point d’Éther et faites un jet d’Intelligence + Primum. Tous les composants électroniques dans un rayon d’un mètre cinquante par succès tombent en panne, rendus inutilisables par la surcharge.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 195</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-champ-emp",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 195,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Corps glissant",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les Infrastructures mécaniques possèdent des rouages et des éléments en mouvement qui doivent être huilés et graissés pour continuer à fonctionner correctement. Si le recours au sang et aux sacrifices suffit en général à entretenir les plus grandes machines, certains spécimens plus petits doivent également être remontés et ajustés à l’occasion. Les anges s’occupant de ces Infrastructures possèdent des altérations qui leur permettent de faire tourner les rouages mineurs entre deux grands sacrifices d’entretien, là où les démons possédant cette capacité peuvent se tirer de faux pas et d’embuscades.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> La peau du démon est couverte d’une sorte de résidu huileux. Ce peut être une pellicule sombre et visqueuse ou fine et transparente.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> L’huile protège le démon lorsque quelqu’un essaie de le saisir, lui offrant un bonus de +3 à sa Défense. Toujours dans le cadre d’une lutte, il possède un bonus de +3 pour prendre le dessus sur son adversaire lorsqu’il tente d’Esquiver une manœuvre. Le démon est également capable de se faufiler dans des recoins étroits et compte comme étant une Taille plus petite dans ces situations-là.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 195</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-corps-glissant",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 195,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Crampons",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges chargés de l’entretien et de l’agencement des Infrastructures sont souvent modifiés afin d’être de bons grimpeurs, ce qui leur permet d’accéder aisément à toutes les parties d’un bâtiment, peu importe sa taille ou son emplacement. Les démons vivant dans des régions montagneuses choisissent souvent de conserver cette capacité, et il en va de même pour ceux vivant en ville et aimant grimper aux façades des immeubles.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> De grands crochets dépassent de la chair du démon au niveau des chevilles. Ces crampons peuvent être faits de métal ou d’os.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon est capable de grimper sur n’importe quelle surface verticale, peu importe la hauteur ou l’inclinaison. Il ajoute un bonus de +3 à ses jets normaux de Force + Sports pour escalader et grimpe de 6 mètres au lieu de 3. Les crampons peuvent être utilisés comme une arme d’appoint, dont le score de dégâts est 1L et qui n’impose aucun malus à l’Initiative.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 195</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-crampons",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 195,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Crocs et griffes",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Certains anges ont été conçus pour remplir la mission sordide d’assassiner ou de mutiler leurs cibles. Ils ont souvent l’allure d’horribles créatures biomécaniques hérissées de crocs et de griffes en acier, capables d’entailler et d’éviscérer leurs victimes. De nombreux démons choisissent de conserver cet aspect afin de mieux se défendre, tandis que d’autres, plus agressifs, y voient un moyen d’intimider leurs ennemis.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Des griffes de métal ou d’os dépassent des doigts du démon et des crocs s’étendent au-delà de ses lèvres. Ces éléments ne ressemblent pas toujours à leurs équivalents organiques, un démon pourrait très bien avoir des griffes ressemblant à des faucilles et des dents en forme d’aiguilles.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Les griffes et crocs fonctionnent comme des armes d’appoint ayant un score de dégâts de 2L et pouvant être utilisées lors d’une Lutte. Ces armes n’ont pas de modificateur d’Initiative.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 196</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-crocs-et-griffes",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 196,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Détecter les anges",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Tous les anges sont des agents de la Machine-Dieu et peuvent reconnaître cette affiliation lorsqu’ils croisent un confrère. Certains ont été conçus pour rechercher et détruire les entités surnaturelles non angéliques, telles que les Déchaînés, et ce malgré la protection de leurs Couvertures. Les démons qui ont conservé cette capacité l’ont adaptée pour qu’elle fonctionne à l’envers, leur rendant plus facile la détection d’êtres angéliques.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon possède de longues vrilles faites de fils de cuivre qui flottent sur sa tête tels des cheveux. Ces filaments luisent d’une lumière blanche diffuse.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon ressent l’utilisation de pouvoirs angéliques sur les gens et les lieux. Chaque fois qu’il se trouve dans une zone où un ange a utilisé des Numina dans les 24 heures précédentes, ou lorsqu’il rencontre une personne actuellement sous les effets d’un Numen angélique, il fait un jet d’Astuce + Investigation pour remarquer cet effet. S’il a déjà croisé ce pouvoir par le passé, il peut définir très précisément de quel Numen il s’agit.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 196</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-detecter-les-anges",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 196,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Force surhumaine",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges qui œuvrent sur des Infrastructures physiques doivent souvent soulever et déplacer de pesantes machines et certains doivent aussi défendre ces mêmes Infrastructures. Ils jouissent pour cela d’une force exceptionnelle qui les rend extrêmement efficaces, si ce n’est incroyablement brutaux. Tout démon qui souhaite avoir l’avantage en combat rapproché ferait bien de conserver ou d’acquérir cette capacité de forme.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon arbore des muscles tendus et gonflés sous sa peau. Il peut avoir de véritables câbles d’acier tressé en lieu et place des muscles, ou disposer d’un système de vérins hydrauliques.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> La force brute du démon augmente. Il obtient un bonus de +2 sur tous ses jets de Force.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 196</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-force-surhumaine",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 196,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Intelligence surhumaine",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges sont des créatures intelligentes et rusées et entièrement dévouées à l’accomplissement de leur mission ; cela est d’autant plus vrai lorsqu’ils sont chargés d’analyser, de catégoriser ou de collecter des données, tâche plus simple pour des individus ayant des capacités dignes d’un super ordinateur, dépassant de loin le niveau d’intelligence moyen de leurs confrères. Les démons disposant de cette capacité peuvent se connecter temporairement au vaste réseau d’informations emmagasinées par les agents de la Machine-Dieu, ce qui leur confère une parcelle de la sapience des anges.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> C’est sur la tête du démon que se voit cette modification : il peut être chauve, la peau de son crâne brillant comme du chrome, à moins que sa tête ne soit plus large que la normale et marquée de circuits imprimés, de puces, de microprocesseurs et autres condensateurs.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon est capable d’analyser les informations à une vitesse supérieure et est plus intelligent. Il obtient un bonus de +2 à tous les jets d’Intelligence.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 196</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-intelligence-surhumaine",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 196,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Lame de main",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges conçus pour la guerre et le meurtre se servent souvent de lames ou d’autres armes de corps à corps, mais au lieu de devoir rééquiper les armes perdues, elles sont forgées à même la chair de l’ange, prévenant la perte ou le vol et rendant leur entretien régulier plus simple. Les démons combattants ont tendance à développer cette capacité de forme (ou à la conserver de leur passé angélique) afin d’être toujours armés dans les pires situations.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Une grande arme émerge de l’une des mains du démon, prenant la forme qu’il souhaite. Ce peut être une épée longue médiévale ou une matraque en acier télescopique moderne ; quelle que soit sa forme, cette arme fait partie de son corps.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut invoquer l’arme à la place de sa main ou la ranger en action réflexe. Lorsqu’il utilise l’arme, il ne peut être désarmé sans qu’on ne lui sectionne son membre. L’arme possède un score de dégâts de 4L et impose un malus de -3 à l’Initiative. Le démon peut utiliser n’importe quel Atout de Combat qu’il possède qui s’appliquerait normalement à une telle arme, comme Défense armée ou Armes lourdes.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 196</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-lame-de-main",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 196,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Réflexes surhumains",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges devant chasser, poursuivre, enlever ou tuer des gens, sont dotés de réflexes surnaturels. Ils comprennent les notions de précision et de doigté, et préfèrent avoir recours à la subtilité qu’à la force brute. Les démons qui préfèrent la précision et la vitesse ont tendance à conserver ou acquérir cette capacité.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon est fin et élancé. Ses articulations sont des gonds et des rouages mécaniques bien huilés, à moins qu’il ne possède des pistons qui appuient les mouvements de ses muscles.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> La vitesse et l’agilité du démon sont accrues. Il obtient un bonus de +2 sur tous les jets de Dextérité.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 196</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-reflexes-surhumains",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 196,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Regard électrique",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges conçus pour gérer des circuits électriques et des Infrastructures informatiques complexes ont souvent la capacité de voir et comprendre les signaux électriques avec lesquels ils travaillent. Ce don est extrêmement utile aux démons lorsqu’ils tentent d’intercepter des signaux ou d’espionner des communications.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> De la friture et autres parasites emplissent les yeux du démon comme s’il s’agissait de vieux téléviseurs.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon voit les signaux électriques tout autour de lui, dans les objets qu’ils traversent et le long des câbles. Il peut distinguer les signaux entre eux et aisément remonter jusqu’à leur source. Avec un succès sur un jet d’Intelligence + Calme, le démon peut isoler un signal précis et en comprendre la transmission, qu’il soit analogique ou digital. Il peut écouter les conversations téléphoniques ou voir la télévision simplement en se concentrant sur le signal.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 196</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-regard-electrique",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 196,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Résistance mentale",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Lors de certaines missions, un ange peut devoir interagir avec d’autres créatures surnaturelles, et les agents de la Machine-Dieu ont par conséquent été forgés avec des défenses mentales naturelles capables de résister à toute tentative de détournement. Un démon confronté régulièrement au stress et aux pressions mentales pourrait adopter cette capacité.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> La peau du démon luit d’une vague teinte bleutée et est glaciale au toucher.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon est capable de résister aux influences surnaturelles. Lors d’un jet pour résister à un pouvoir surnaturel, il bénéficie d’un bonus de +2.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 197</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-resistance-mentale",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 197,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Solide comme un roc",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Certaines Infrastructures sont si vitales à leur créateur qu’elles doivent être constamment surveillées. Les anges conçus pour assurer leur protection sont des statues, figés en une pose et veillant sur les lieux sans jamais attirer l’attention. Ils sont faits de marbre et ne s’animent que pour défendre l’Infrastructure en cas de menace. Les démons qui sont plus doués pour encaisser les coups que les esquiver adoptent souvent cette capacité de forme.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> La peau du démon s’endurcit et devient impénétrable ; elle est faite entre autres de granit ou de marbre.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut dépenser un point d’Éther pour convertir tous les dégâts d’une seule attaque d’Aggravés à Létaux ou de Létaux à Contondants. Une fois que les dégâts ont été diminués une première fois, ils ne peuvent être à nouveau diminués ; les dégâts Aggravés ne peuvent jamais devenir Contondants grâce à l’usage de ce pouvoir. Le démon peut dépenser plusieurs points d’Éther par tour de cette manière pour diminuer les dégâts de différentes attaques.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 197</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-solide-comme-un-roc",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 197,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Taille immense",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Certains composants de la Machine-Dieu peuvent couvrir l’ampleur et la largeur de toute une ville et requièrent d’immenses quantités d’énergie et de supervision pour assurer leur bon fonctionnement. Créer, entretenir, ou même détruire de grands éléments nécessite souvent qu’un ange à la carrure impressionnante génère correctement et utilise toute l’énergie adéquate. De nombreux démons adoptent cette capacité dans une optique d’auto-défense.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Lorsque le démon adopte sa forme démoniaque, sa peau se détend et il devient un monstre immense.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Adopter cette forme augmente de 4 la Taille du démon.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 197</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-taille-immense",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 197,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Vision nocturne",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges qui mènent leurs missions de nuit ou dans des lieux sombres ont été conçus pour être capables de voir dans le noir. Les démons adoptent souvent cette capacité afin de mieux appréhender les combats nocturnes ainsi que pour explorer les recoins sombres des Infrastructures de la Machine-Dieu.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Les yeux du démon deviennent verts. Ce peut être un fluide qui remplit les capillaires de ses yeux, ou une lueur verte vive qui sature complètement son regard.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon voit dans le noir, distinguant les détails comme s’il était en plein jour. Il obtient un bonus de +2 sur ses jets de Perception.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 197</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-vision-nocturne",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 197,
+        "contentVersion": "0.7.0",
+        "category": "Modification",
+        "folderPath": "Modifications"
+      }
+    }
+  },
+  {
+    "name": "Aiguillon de queue",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>De nombreux anges chargés d’éliminer des personnes utilisent la force brute, en les tuant avec une arme voire à mains nues, mais il arrive qu’ils doivent assassiner lentement et discrètement leur victime. Ces anges injectent alors un poison à leur victime avant de quitter les lieux, sachant qu’elle mourra bien assez tôt. Les démons possédant cette capacité s’en servent pour neutraliser leurs adversaires au combat.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon possède une queue préhensile dont le dard à l’extrémité est recouvert de poison. La queue peut être organique, comme celle d’un scorpion, ou mécanique, sous la forme d’un épais câble électrique ou en acier.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Lors d’un corps à corps avec un adversaire, le démon peut effectuer une attaque avec sa queue. Le joueur fait un jet de Dextérité + Sports – Défense. La queue n’inflige aucun dégât en cas de succès mais injecte à la place un poison très dangereux, donnant à la victime la Complication Empoisonné.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 197</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-aiguillon-de-queue",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 197,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Aura de givre",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>De nombreux éléments de la Machine-Dieu utilisent des technologies de pointe pour fonctionner et certains d’entre eux sont faits de matériaux supraconducteurs qui nécessitent des températures extrêmement basses pour être utilisables. Les anges supervisant leur fonctionnement doivent créer l’environnement adéquat à leur tâche, tandis que les démons possédant cette capacité s’en servent pour neutraliser des machines et leurs adversaires.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon semble être recouvert d’une fine couche de givre, des cristaux se formant sur ses doigts et son visage. La glace peut être faite de n’importe quel fluide, ou le démon peut avoir en permanence une fine brume de condensation d’eau autour de lui. Dans tous les cas son corps dégage du froid.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> En tant qu’action instantanée, le démon peut dépenser un point d’Éther pour invoquer le froid autour de lui et le diriger. Le froid emplit un espace de la taille d’une petite maison ou d’une seule grande pièce, changeant l’environnement en un Froid extrême pendant une heure. Toute personne qui entre dans la zone durant cette période obtient la Complication Froid extrême, qui persiste après qu’elle quitte les lieux et ce jusqu’à ce qu’elle reçoive des soins médicaux, comme dans le cas d’une hypothermie.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 197</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-aura-de-givre",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 197,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Beauté inhumaine",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges sont des créatures à la fois terribles et merveilleuses. Ceux qui ont été créés pour tenter et séduire sont dotés d’une beauté physique exceptionnelle et d’une aura de séduction. Les démons adoptent souvent cette capacité pour rendre leur quotidien plus facile et s’attirer les faveurs d’alliés.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Tout comme le démon peut avoir une forme monstrueuse, il peut également se montrer incroyablement beau et séduisant. Les traits du démon sont terribles, mais ils suscitent en même temps l’admiration. Ses cheveux brillent d’une teinte étrange, sa peau luit doucement et son corps entier émet une agréable chaleur.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon obtient un bonus de +2 sur tous les jets Sociaux qui seraient influencés par son apparence. Selon le contexte, cela peut affecter Expression, Intimidation, Persuasion, Subterfuge, ou d’autres jets encore. Le démon peut aussi activer son aura en tant qu’action réflexe, et toute personne qui l’aperçoit se dédie immédiatement à ses vœux. Le joueur fait un jet de Présence + Intimidation contre Calme et en cas de succès, toutes les personnes l’observant obtiennent l’État Inspiré ou En pâmoison, le démon décidant au cas par cas lors de l’activation.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 198</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-beaute-inhumaine",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 198,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Cornes démoniaques",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Certains anges prennent l’apparence d’anges et démons mythologiques afin de mieux construire certains types d’Infrastructures. Ceux dotés de cornes sont souvent des créatures intimidantes conçues pour répandre la peur et instiller une ferveur religieuse chez les humains – en plus d’être de redoutables adversaires en combat.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon possède de grandes cornes poussant de son front qui peuvent être normales (comme celles d’un animal), avoir une forme iconique, ou faites de métal.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut effectuer une attaque de corps à corps avec sa tête en faisant un jet de Force + Bagarre. L’attaque possède un score de dégâts de 1L et inflige la Complication Assommé.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 198</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-cornes-demoniaques",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 198,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Décharge électrique",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>De nombreuses créations mineures de la Machine-Dieu doivent façonner des Infrastructures ou en faciliter le fonctionnement. Les anges conçus dans ce but possèdent souvent des courants électriques internes afin de faire redémarrer des machines éteintes ou se défendre si nécessaire, tandis que les démons utilisent ce pouvoir pour détruire les mêmes Infrastructures et saboter les créations de leur ancien maître.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le système nerveux du démon et sa peau se chargent d’électricité, le courant pulsant en lui sous la forme de vagues bleues.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> L’électricité peut être emmagasinée dans les mains du démon et déchargée sous la forme d’une action instantanée. Il peut choisir d’alimenter un appareil qui fonctionne normalement sous batterie ou en étant branché sur une prise terrestre et, à l’inverse, il peut désactiver un appareil électrique pendant dix minutes d’un simple toucher. Le joueur peut également dépenser un point d’Éther pour que la charge électrique entoure le démon, le champ électrique lui offrant un score de protection de 2/0. Lorsque le champ électrique est actif, le démon peut s’en servir comme d’une arme, avec une attaque de contact réussie qui inflige 6C de dégâts sans malus d’Initiative.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 198</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-decharge-electrique",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 198,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Drain d'Essence",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges chargés d’assurer la protection de la Machine-Dieu et des Infrastructures sont régulièrement confrontés à d’autres créatures surnaturelles. Ils se sont adaptés pour éliminer toute menace qu’elles pourraient représenter pour leurs projets. Le moyen le plus simple de contrecarrer l’attaque d’une telle créature reste de la priver de ce qui la rend surnaturelle, et c’est précisément ce que font ces anges redoutables qui retournent les pouvoirs de leurs ennemis contre eux. Les démons possédant cette capacité sont heureux de s’en servir contre les anges ou d’autres créatures surnaturelles afin d’être tout aussi dangereux.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Les mains et doigts du démon deviennent noirs et brillent comme s’ils étaient recouverts d’huile.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon est capable de voler l’Éther d’un autre démon ou l’Essence d’un ange, la changeant en Éther pour son propre usage. Ce pouvoir nécessite que le démon soit en contact avec la cible et fasse une attaque de contact réussie contre une victime non consentante. Le joueur fait un jet d’Astuce + Occultisme + Primum – Résolution pour voler un nombre de points d’Essence égal aux succès obtenus. À la discrétion du Conteur, cet effet peut fonctionner sur des créatures surnaturelles n’utilisant pas l’Éther ou l’Essence.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 198</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-drain-d-essence",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 198,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Forme fluide",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges se retrouvent souvent dans des situations où ils doivent adhérer à un plan précis sans la moindre déviation ou le moindre compromis. S’ils sont immunisés aux distractions émotionnelles, il arrive cependant que des obstacles physiques les empêchent de remplir leurs fonctions. Un ange chargé d’une tâche particulièrement longue ou éprouvante est programmé pour s’adapter aux circonstances les plus difficiles, tandis que les démons possédant cette capacité de forme ont appris à fonctionner en ignorant les problèmes physiques et émotionnels.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon semble être composé d’une substance fluide. Ce peut être du métal liquide comme du mercure, ou une sorte de substance organique visqueuse comme du sang ou du pétrole brut.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon gère mieux le stress mental et la fatigue physique lorsqu’il endosse sa forme démoniaque. Si le démon est affecté par un État ou une Complication normale, il diminue tout malus de dé imposé à ses actions par cet effet jusqu’à ce qu’il ne souffre plus que d’un malus de -1. Tous les autres effets de cet État ou cette Complication s’appliquent toujours. Ceci ne s’applique pas aux États démoniaques dont le démon pourrait souffrir.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 198</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-forme-fluide",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 198,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Gloire et effroi",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Tous les anges sont capables de se montrer intimidants lorsqu’ils doivent effrayer ou éliminer des humains problématiques, et certains ont la capacité surnaturelle d’impressionner et de paralyser ceux qui les entourent, ce qui est un excellent moyen de contrôler une foule. De nombreux démons reconnaissent l’utilité de cette tactique lorsqu’ils vivent des situations critiques dans des espaces bondés.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon est l’incarnation même des forces surnaturelles, et quelque chose chez lui sème la peur dans le cœur de ceux qui l’observent. Il peut avoir du sang qui s’écoule de plaies ouvertes, une chaleur intense qui émane de son corps, ou dégager une aura glaciale.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon obtient un bonus de +3 à ses jets d’Intimidation. En tant qu’action réflexe, il peut faire un jet de Présence + Intimidation pour infliger la Complication Insensible aux personnes voyant le démon, à raison d’une personne par succès. Si le démon tente d’ouvrir des Portes, il peut utiliser cette action comme Grands moyens. Le démon peut utiliser son aura sur une personne plusieurs fois dans le tour, mais il doit faire une action à chaque fois pour réaffirmer son intimidation, ce qui peut être aussi simple que de blesser la victime ou de faire un étalage de sa force.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 198</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-gloire-et-effroi",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 198,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Lecture de pensées",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Au cœur de toute stratégie se trouve la capacité à prédire les intentions de l’ennemi, et la Machine-Dieu n’en manque pas. Aussi puissante soit-elle, elle n’est pas omnisciente, et elle utilise alors ses anges pour découvrir les plans de ses adversaires. S’ils doivent parfois interroger ou torturer une victime pour obtenir des informations, il arrive que des anges plus subtils se voient confier la capacité de lire dans les pensées de leurs victimes pour accéder directement au savoir recherché. Le plus souvent, le sujet de ces recherches intrusives ignore jusqu’à la présence de l’ange. Un démon qui sait lire dans les esprits possède un avantage majeur lorsqu’il mène une enquête ou fait affaire avec quelqu’un.</p><p>succès Type de souvenir ou de pensée Un souvenir inoffensif ou quelconque, ou une pensée qui n’occupait pas l’esprit de la victime Un souvenir oublié Un souvenir ou une pensée que la victime tente de cacher Un souvenir ou une pensée que la victime tente de cacher et qu’il serait douloureux de se remémorer 5+ Un souvenir ou une pensée que la victime réprime et a oublié à cause de sa nature douloureuse</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Les yeux du démon sont entièrement recouverts d’un voile cuivré, ce peut être l’œil lui-même qui prend cette teinte, à moins que l’orbite ne soit recouverte de fins fils de cuivres.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon doit seulement voir sa cible, cette dernière n’a pas besoin de voir le démon ou de savoir qu’il est présent. En tant qu’action réflexe, le joueur fait un jet d’Astuce + Persuasion + Primum contre Résolution + Primum. En cas de succès, le démon lit les pensées immédiates de la victime pendant aussi longtemps qu’il se concentre. S’il souhaite voir une chose à laquelle la victime ne pense pas à l’instant présent, il peut tenter de rechercher cette pensée en dépensant un point de Volonté et en faisant un jet d’Astuce + Subterfuge – Résolution en tant qu’action étendue (nombre de succès requis = variable, voir le tableau ; un jet par minute). Le nombre de succès requis pour ce jet est basé sur la complexité et l’enfouissement de la pensée que le démon souhaite trouver. La pensée doit être suffisamment brève pour être entièrement décrite en une seule phrase. Nombre de</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 199</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-lecture-de-pensees",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 199,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Peau miroir",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Certaines missions peuvent exiger qu’un ange accomplisse une tâche en ayant le moins d’impact possible sur son environnement ; il doit être silencieux et invisible, tout en interagissant physiquement avec des cibles. Ces anges sont alors conçus pour se fondre dans le décor et prendre l’apparence de leur environnement. Certains démons souhaitent rester invisibles sous leur forme démoniaque et adoptent par conséquent cette même capacité de camouflage.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> La peau du démon est couverte de millions de miroirs minuscules qui sont idéalement orientés pour refléter son environnement, lui permettant de rester camouflé.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Tant que le démon est immobile, il est complètement invisible à l’œil humain, mais peut toujours être détecté par les appareils ou pouvoirs qui détectent la chaleur ou les auras. Cette capacité marche en dépit de toute autre capacité de forme qui pourrait avoir des effets visibles comme le fait de briller ou d’être entouré de champs électriques. Lorsque le démon se déplace, il est toujours quasiment invisible, mais le mouvement de ses miroirs risque de le trahir. Le démon obtient un bonus de +3 sur ses jets de Furtivité ; tout observateur passif subit un malus de -1 pour le remarquer avec un jet d’Astuce + Calme.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 200</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-peau-miroir",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 200,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Résistance au feu",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Tous les anges n’ont pas été créés pour accomplir des missions sur la surface de la Terre, certains devant œuvrer près de son noyau. Ceux-ci résistent à la chaleur et au feu, ce qui leur permet de faire leur travail sans craindre d’être blessés. Les Gardiens apprécient tout particulièrement cette capacité à ne pas subir de dégâts lors d’une explosion ou en progressant dans un bâtiment en proie aux flammes.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> La peau du démon montre des signes de sa résistance surnaturelle. Elle peut être noire et dure, avec des braises visibles sous la surface, comme de la roche volcanique, ou faite d’un métal résistant à la chaleur, comme le tungstène ou le rhénium.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon est complètement immunisé aux effets du feu et des températures élevées. Il ne subit pas de dégâts provenant du feu ni de Complications environnementales liées à la chaleur.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 200</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-resistance-au-feu",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 200,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Résistance électrique",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La plupart des créations de la Machine-Dieu sont de nature mécanique et ont besoin d’une source d’énergie pour fonctionner. Les anges qui sont conçus pour créer et s’occuper des structures possèdent un matériel intégré qui les rend résistants aux courants électriques qu’ils manipulent quotidiennement. Les démons apprécient une telle résistance lorsqu’ils font face aux instruments de la Machine-Dieu.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> La peau du démon montre des signes de sa résistance surnaturelle : elle peut être recouverte d’un fin maillage de cuivre qui imite une cage de Faraday, ou faite d’un matériau résistif, comme le verre ou le quartz.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon est complètement immunisé aux effets de l’électricité. Il ne subit aucun dégât s’il est touché par un courant électrique et ne subit aucune Complication négative ni État.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 200</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-resistance-electrique",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 200,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Résistance environnementale",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges doivent souvent interagir avec des éléments sauvages et des matières premières brutes lors de leurs missions qui les envoient parfois au centre de la Terre ou en en Antarctique pour installer les pièces nécessaires à la création d’une Infrastructure. Ces individus voient leurs corps renforcés par des couches de protection qui les immunisent aux ravages des éléments, et les démons adoptent cette capacité pour les mêmes raisons.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> La peau du démon est couverte d’une fine couche d’isolant qui s’adapte à son environnement, fournissant toujours une protection adéquate. Le revêtement ressemble souvent à une sorte de Téflon.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon est immunisé à tout effet négatif provenant des Complications environnementales.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 200</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-resistance-environnementale",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 200,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Salive acide",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges envoyés détruire un immeuble ou une structure sans laisser de traces sont souvent dotés de cette capacité. La structure est dissoute en quelques heures, ne laissant qu’une trace sombre au sol à la place. Les démons peuvent également utiliser l’acide dans leurs affrontements contre les agents de la Machine-Dieu.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon possède des muqueuses acides. Ce peut être de l’ichor noir qui crépite et siffle lorsqu’il touche le sol ou une substance verte qui suinte de sa bouche et de ses yeux.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon sécrète un acide toxique qui brûle la plupart des matières. Il peut cracher cet acide jusqu’à une portée de 10 mètres. C’est une attaque à distance qui utilise un jet de Dextérité + Sports – Défense. L’acide offre à l’arme un score de dégâts de 0A et inflige des dégâts de Solidité de 2 à toute protection que la victime porte. Le démon peut utiliser cet acide lorsqu’il mord quelqu’un comme score de dégâts dans le cadre d’une lutte.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 200</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-salive-acide",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 200,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Sonar",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges créés pour pourchasser des gens possèdent des logiciels sensoriels supplémentaires qui leur permettent de détecter les mouvements autour d’eux. Ce sont des chasseurs redoutables et terrifiants, étant donné qu’aucun obstacle ne semble entraver leur chemin une fois leur proie repérée. Les démons qui souhaitent retrouver des personnes cachées ou qui doivent opérer régulièrement dans le noir développent souvent cette capacité.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Les yeux du démon deviennent noirs. Ce peut être une ombre qui les voile, ou l’entièreté de ses yeux qui se remplissent d’une substance sombre. Certains démons ayant cette capacité de forme n’ont même pas d’yeux. Quelle que soit leur apparence, ils voient normalement.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon perçoit tout déplacement dans un rayon de 6 mètres autour de lui. Il ressent les vibrations des pas malgré toute barrière physique qui pourrait se trouver entre lui et l’objet ou l’entité en mouvement. Il peut voir toute personne qui échappe à sa vision directe, mais n’est autrement pas cachée ou dissimulée. Cette capacité lui permet également de savoir quand les gens tentent de se cacher, même aux moyens d’aides surnaturelles. Le joueur fait un jet d’Astuce + Investigation + Primum opposé à la Dextérité + Furtivité pour découvrir l’emplacement exact où une personne chercherait à se cacher. Si la personne dissimulée utilise un pouvoir surnaturel, cette capacité de forme fonctionne comme une Confrontation mentale.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 200</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-sonar",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 200,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Vision clairvoyante",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Certains anges ont été conçus pour superviser de grands projets impliquant un nombre important d’éléments mineurs, souvent disséminés dans des endroits variés, et ils possèdent des composants informatiques leur permettant de voir tous les éléments d’un même lieu afin d’être plus productifs. Les démons haut placés trouvent cette capacité utile pour garder un œil sur des personnes ou des biens, tandis que d’autres y voient une méthode d’espionnage efficace, même si elle peut s’avérer onéreuse.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Les yeux du démon deviennent complètement blancs, sans pupille ou iris visibles.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut voir une personne ou un lieu avec une clarté parfaite, peu importe la distance qui les sépare physiquement. Il doit avoir rencontré la personne ou visité le lieu durant le mois dernier afin d’utiliser Vision clairvoyante, et se concentrer pour maintenir la vision active. Si quoi que ce soit force le démon à entreprendre une action avant qu’il ne choisisse de cesser de se concentrer, il perd la vision de la personne ou du lieu et obtient l’État Captivé.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 201</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-vision-clairvoyante",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 201,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Vision des auras",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La plupart des créatures transmettent leur état émotionnel et mental à travers leurs expressions faciales et leur langage corporel, ainsi que via d’autres signaux subtils invisibles à l’œil nu. Les anges qui sont amenés à interagir socialement avec des personnes ont des programmes qui leur permettent de comprendre les émotions et concepts qui les dépasseraient autrement. Les démons trouvent extrêmement utile de jauger les émotions des personnes présentes, et cette Technologie permet également de dénicher les créatures surnaturelles qui se cacheraient dans une foule.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Une lumière bleue diffuse illumine les yeux du démon.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut voir de manière tangible les émotions et sentiments. Il sait interpréter les nuances du langage corporel et des expressions faciales humaines, et il distingue même les secrets qu’un individu pourrait ignorer cacher.</p><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\"><strong class=\"cofd-fr-label\">Coût  :</strong> Aucun<br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés  :</strong> Astuce + Investigation<br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action  :</strong> Réflexe</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique  :</strong> Le joueur pose une question comme s’il venait d’obtenir un succès ; le Conteur devrait lui donner une information fausse ou confuse.</p><p class=\"cofd-fr-result\"><strong>Échec  :</strong> Le démon est incapable d’interpréter quoi que ce soit vis-à-vis de cette personne.</p><p class=\"cofd-fr-result\"><strong>Succès  :</strong> Le joueur pose une question par succès au Conteur au sujet d’un individu. Les réponses à ces questions doivent refléter la capacité du démon à lire les signes du langage corporel de la personne ainsi que les éléments surnaturels qui pourraient définir son âme.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel  :</strong> Le démon obtient davantage d’informations sur les secrets de sa cible. Vous trouverez ci-dessous des exemples de questions et des réponses possibles. Questions génériques • De quelle humeur est cette personne ? Une émotion vive marque les traits de son visage, et le démon ressent soudainement des idées qui sont normalement complètement étrangères aux Déchaînés. • De quoi cette personne a-t-elle peur en ce moment ? Un éclat de terreur se lit dans le regard de la victime, la crainte de souffrir ou l’inquiétude d’être percé à jour. • Quel est le Vice de la personne ou l’une de ses Aspirations ? Un sourire masqué en pensant à un plaisir coupable, l’image d’un lieu ou d’une personne lointaine. • Cette personne est-elle contrôlée par quelqu’un d’autre ? Elle cherche discrètement du regard son maître, des sillons de couleur lumineux s’éloignent d’elle. • Cette personne est-elle une créature surnaturelle, et si j’en ai déjà croisé un spécimen auparavant, de quel genre ? Des volutes noires entourent un vampire, des câbles électroniques un démon. • À qui, parmi les personnes présentes, cette personne souhaitet-elle nuire le plus ? Elle jette un rapide coup d’œil en direction de la victime visée.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 201</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_mental.investigation"
+        ],
+        "macro": "",
+        "comment": "Astuce + Investigation",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-vision-des-auras",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 201,
+        "contentVersion": "0.7.0",
+        "category": "Technology",
+        "folderPath": "Technologies"
+      }
+    }
+  },
+  {
+    "name": "Ailes",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges possèdent des ailes pour de nombreuses raisons, que ce soit le besoin d’atteindre des lieux élevés ou la nécessité de couvrir de grandes zones en peu de temps, mais certaines ont un rôle plus subtil, leur présence ne servant qu’à inspirer la crainte ou le respect. Les démons souhaitant voyager rapidement et sans attirer l’attention apprécient pour leur part la capacité de voler.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> De grandes ailes ornent le dos du démon. Leur apparence dépend du choix du joueur : elles peuvent êtres épaisses et faites de cuir, couvertes de plumes blanches duveteuses, ou être faites de tissu tendu par-dessus un mécanisme.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut voler et ajouter un facteur d’espèce de 10 à sa Vitesse lorsqu’il le fait.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 201</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-ailes",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 201,
+        "contentVersion": "0.7.0",
+        "category": "Propulsion",
+        "folderPath": "Propulsions"
+      }
+    }
+  },
+  {
+    "name": "Attache",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Certains anges sont conçus pour créer des Infrastructures et doivent se déplacer aisément et le plus vite possible sur leur chantier. Ils possèdent ainsi des attaches qui leur permettent de s’agripper à la structure et de se mouvoir prestement, ou de manipuler des objets lointains sans dépenser trop d’énergie. Les démons qui conservent cet aspect en font un usage légèrement différent pour diverses tâches utilitaires, et il arrive parfois qu’ils se servent de leurs corps modifiés en situation de combat.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon possède un appendice divers lui permettant de s’accrocher : il peut s’agir d’un long bras métallique rétractile qui se déplie depuis son corps, d’une queue préhensile en forme de fouet, d’un élément aussi simple qu’une corde ou aussi spectaculaire qu’un rayon d’énergie qui le relie à d’autres objets comme s’ils étaient pris dans un champ magnétique.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon est capable de s’agripper à des objets dans un rayon de 20 m et de se hisser jusqu’à eux. C’est une capacité particulièrement utile pour grimper des surfaces verticales, mais elle peut également être utilisée sur des plans horizontaux. Le démon fait une attaque de contact à distance avec un jet de Force + Sports pour s’agripper à l’objet. Une fois agrippé, il se déplace de sa Vitesse de course vers l’objet à chaque tour jusqu’à l’atteindre. Le démon peut transporter des choses lors de son déplacement, y compris une autre personne. Si le démon attrape une personne avec son attache au lieu d’un objet, il peut choisir de tirer la personne jusqu’à lui. Après avoir réussi une attaque de toucher avec un jet de Force + Sports – Défense, la victime est considérée comme étant agrippée. À chaque tour, si le démon remporte l’action opposée, il peut tirer son adversaire vers lui en tant que Manœuvre. Le joueur peut également faire un jet à son tour pour utiliser les manœuvres Maintenir et Restreindre qui peuvent être utilisées durant cette lutte.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 201</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-attache",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 201,
+        "contentVersion": "0.7.0",
+        "category": "Propulsion",
+        "folderPath": "Propulsions"
+      }
+    }
+  },
+  {
+    "name": "Batterie au plasma",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges chargés des livraisons, que ce soit des éléments destinés à une Infrastructure ou des messages provenant de la Machine-Dieu, doivent être rapides et s’adapter à n’importe quelle circonstance. Les individus les plus rapides sont composés de plasma, d’ions qui peuvent être accélérés et projetés sur de longues distances. Les démons conservent cette capacité de forme pour augmenter leur vitesse ainsi que pour les avantages défensifs qu’elle procure.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon est alimenté par du plasma : ses veines en sont emplies, sa peau luit et l’on discerne les ondes des ions qui y ricochent. Lorsque la batterie est active, les veines du démon se mettent à luire d’un éclat électrique.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Les réflexes du démon sont fulgurants et aucune prouesse athlétique ne semble le fatiguer. Il ne subit pas de malus de Défense lorsqu’il est attaqué plusieurs fois dans le même tour. S’il affronte un adversaire unique, il obtient un bonus de +2 à sa Défense. Il soustrait également la Défense des attaques à distance. En tant qu’action réflexe durant son tour, le démon peut dépenser un point d’Éther pour activer sa Batterie au plasma pour se déplacer à une vitesse de course et effectuer une action. Le démon soustrait toujours sa Défense des attaques faites contre lui ce tour-ci, et il bénéficie toujours de sa Vitesse comme décrit ci-dessus.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 202</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-batterie-au-plasma",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 202,
+        "contentVersion": "0.7.0",
+        "category": "Propulsion",
+        "folderPath": "Propulsions"
+      }
+    }
+  },
+  {
+    "name": "Déphasage",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La Machine-Dieu imprègne le monde entier, des fragments de ses machines sont disséminés ici et là, et même dans d’autres plans. Les anges censés entretenir ces installations reculées doivent pouvoir passer librement de la Terre au domaine de la Machine-Dieu. Les démons ayant cette capacité font rarement une transition complète hors du monde, craignant de trop attirer l’attention de la Machine-Dieu, se contentant au lieu de cela de se déplacer juste assez loin hors du monde pour devenir intangibles.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le corps du démon émet un discret bourdonnement électrique et devient partiellement transparent à mesure qu’il disparaît et reparaît.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut dépenser un point d’Éther pour passer d’un état physique à un état éthéré, lui permettant de voyager à travers les objets solides à demi-Vitesse. Une fois l’objet traversé, il reprend sa forme physique. Le démon ne peut tenir et transporter d’objets lorsqu’il est Déphasé, même si tous les vêtements qu’il porte suivent le même processus que lui. De même, il ne peut emmener quelqu’un avec lui lorsqu’il traverse un objet solide, et il ne peut conférer la capacité Déphasage à qui que ce soit d’autre. Le Déphasage permet dans une certaine mesure de se protéger des attaques, tout objet physique ayant une chance de passer à travers le démon. L’effet peut être activé pour donner à toutes les attaques faites contre lui un malus de -2.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 202</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-dephasage",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 202,
+        "contentVersion": "0.7.0",
+        "category": "Propulsion",
+        "folderPath": "Propulsions"
+      }
+    }
+  },
+  {
+    "name": "Distorsion spatiale",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges furtifs sont conçus avec des équipements spéciaux leur permettant de distordre l’espace autour de leur corps, changeant leur taille et leur forme. Ces capacités leur valent d’être affectés à des cambriolages pour dérober des informations ou à l’espionnage d’individus importants pour les plans de la Machine-Dieu. Les démons possédant cette capacité de forme aiment se faufiler dans toutes sortes d’endroits interdits pour obtenir leurs informations.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le corps du démon prend une apparence en deux dimensions, peu importe l’angle duquel on l’observe.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> En tant qu’action instantanée, le démon peut distordre l’espace autour de lui pour se rendre plus petit. Il peut avoir l’épaisseur d’une feuille de papier ou ne faire que 80 cm de haut. La taille et la masse du démon ne changent pas, c’est seulement l’espace qui se déforme autour de lui et qui crée l’impression d’une taille réduite. Le démon peut aisément passer à travers des espaces exigus et des recoins étroits. En dépensant un point d’Éther, il déforme l’espace autour de lui pour devenir si fin qu’il est quasiment invisible. Le joueur fait un jet d’Intelligence + Occultisme pour disparaître un nombre de tours égal aux succès obtenus. Toute personne recherchant le démon doit faire un jet d’Astuce + Investigation et obtenir davantage de succès qu’il n’en a obtenu lorsqu’il a activé Distorsion spatiale.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 202</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-distorsion-spatiale",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 202,
+        "contentVersion": "0.7.0",
+        "category": "Propulsion",
+        "folderPath": "Propulsions"
+      }
+    }
+  },
+  {
+    "name": "Longs membres",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges chargés de transmettre des messages ou des colis sont créés pour se déplacer le plus vite possible, aux dépens du reste. Ils ont des corps légers et élancés et de fines jambes musclées leur permettant de traverser tout type de terrains, même accidentés, à toute vitesse et sans risque de perdre l’équilibre. Certains démons recherchent la même capacité à se déplacer rapidement sans sacrifier leur équilibre ou leur agilité.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Les membres du démon s’allongent et deviennent élancés tels de gracieux fuseaux, lui permettant de se déplacer avec une grâce et une vitesse irréelles.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon obtient un bonus de +2 aux jets de Sports (mais pas à la Défense) et augmente sa Vitesse de 5.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 202</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-longs-membres",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 202,
+        "contentVersion": "0.7.0",
+        "category": "Propulsion",
+        "folderPath": "Propulsions"
+      }
+    }
+  },
+  {
+    "name": "Téléportation",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les anges qui doivent rallier de nombreux lieux différents au cours de leur mission sont conçus pour se déplacer le plus vite possible sans le moindre effort, et les démons apprécient la capacité de se téléporter, que ce soit pour se déplacer simplement ou fuir un poursuivant.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon est recouvert d’un lacis de veines qui réagissent lorsqu’il active la téléportation. Elles peuvent luire d’une certaine couleur ou pulser et bouger sous sa peau en préparation du déplacement.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> En tant qu’action réflexe à son tour, le démon peut dépenser un point d’Éther pour se téléporter dans n’importe quel lieu, présent dans son champ de vision. Il peut se téléporter luimême et tout petit objet qu’il transporte sur lui, mais il ne peut transporter d’autre personne.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 202</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-teleportation",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 202,
+        "contentVersion": "0.7.0",
+        "category": "Propulsion",
+        "folderPath": "Propulsions"
+      }
+    }
+  },
+  {
+    "name": "Aura de corruption",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Il arrive que les structures et immeubles bâtis par l’homme gênent la construction de véritables Infrastructures et doivent être détruits pour faire de la place. Mais parfois, ces bâtiments ne peuvent simplement être rasés ou démolis avec des explosifs et doivent être lentement dégradés par le temps. Les anges chargés de raser ces bâtiments possèdent la faculté de corrompre et de dégrader leurs fondations. Une fois affaibli, le bâtiment peut être détruit par des moyens naturels, ou laissé à l’érosion du temps. Les démons utilisent cette essence corruptrice pour diverses raisons, comme détruire des preuves, désarmer des ennemis, ou semer la ruine dans les Infrastructures de la Machine-Dieu.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> L’aura est perceptible et même tangible, le démon en est nimbé, et elle semble suinter de sa peau. Elle peut prendre la forme de vapeurs toxiques verdâtres ou avoir l’odeur du soufre et des cendres.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut activer son aura qui érode et dégrade toute structure non naturelle dans un rayon d’un mètre cinquante autour de lui. Le démon et ses possessions sont immunisés à sa propre aura.</p><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\"><strong class=\"cofd-fr-label\">Coût  :</strong> 1 Éther<br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés  :</strong> Présence + Occultisme<br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action  :</strong> Instantanée</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique  :</strong> L’aura du démon se retourne contre lui et commence à ronger les objets qu’il porte et même son propre corps. L’équipement du démon subit un dégât de Structure et le démon souffre d’un dégât contondant tous les deux tours.</p><p class=\"cofd-fr-result\"><strong>Échec  :</strong> L’aura du démon n’a aucun effet sur les objets qui l’entourent.</p><p class=\"cofd-fr-result\"><strong>Succès  :</strong> Toute structure de grande taille subit un dégât de Structure toutes les cinq minutes tant qu’elle est située dans l’Aura. Les objets plus petits, comme les armes de poing, une radio, ou un téléphone, subissent les mêmes dégâts au rythme d’un point de Structure tous les deux tours.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel  :</strong> Le démon peut diriger son aura pour qu’elle corrompe la matière organique en plus des objets inanimés ; elle fait faner les fleurs et mourir les plantes, et inflige 1 point de dégâts contondants tous les deux tours aux créatures vivantes et mortes-vivantes dans son aire d’effet.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 203</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_mental.occult"
+        ],
+        "macro": "",
+        "comment": "Présence + Occultisme",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-aura-de-corruption",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 203,
+        "contentVersion": "0.7.0",
+        "category": "Process",
+        "folderPath": "Processeurs"
+      }
+    }
+  },
+  {
+    "name": "Extensions mécaniques",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La Machine-Dieu crée des anges aux membres multiples pour construire ou réparer ses Infrastructures, car mieux vaut avoir un seul de ces serviteurs spécifiques pour accomplir un travail précis qu’en créer plusieurs aux appendices réguliers. Les démons qui conservent ces aspects, ou choisissent de les développer, trouvent ces appendices supplémentaires utiles quand ils détruisent ces mêmes Infrastructures, sans parler du fait que ces membres s’avèrent également très utiles au combat.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Une paire supplémentaire de bras mécaniques complètement fonctionnels, faits de métal et de plastique, dépasse du torse du démon. Il contrôle ces membres séparément de ses bras normaux, mais ils fonctionnent en parfaite symbiose.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut utiliser ses bras mécaniques pour tenir davantage d’objets ou pour aider dans toute tâche manuelle. Par exemple, il pourrait tenir un bouclier et une arme à deux mains et avoir encore une main de libre pour tout autre usage. Si le démon utilise tous ses bras sur la même tâche, comme frapper avec une épée à deux mains, plaquer un adversaire, ou escalader une surface à pic, il obtient un bonus de +3 à sa Force. Les membres supplémentaires peuvent également aider le démon à se protéger contre une attaque. S’il possède au moins deux mains ne tenant pas d’arme, il obtient un bonus de +3 à sa Défense. Les bras étant faits de métaux, ils infligent des dégâts létaux et non contondants lors des attaques à mains nues.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 203</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-extensions-mecaniques",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 203,
+        "contentVersion": "0.7.0",
+        "category": "Process",
+        "folderPath": "Processeurs"
+      }
+    }
+  },
+  {
+    "name": "Guérison des blessures",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Certains anges ont été conçus pour faire preuve d’endurance au combat et sont normalement des serviteurs chargés de la protection d’une personne ou d’un objet ayant de l’importance aux yeux de leur créateur. Si ces anges sont forts ou rapides, d’incessantes escarmouches peuvent finir par avoir raison d’eux, malgré leur résilience. Ils sont alors dotés de composants informatiques spéciaux qui leur permettent de soigner les dégâts au fil du temps, rendant la tâche plus ardue à leurs ennemis. Les démons développent cette capacité s’ils sont amenés à combattre régulièrement.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon est recouvert de cicatrices. Ce peut être des traces de soudure sur sa peau métallique, ou des papules rouges sur sa chair.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut guérir ses blessures par réflexe. Lors de son tour, le démon soigne la case de Santé remplie la plus à droite tant qu’il s’agit de dégâts contondants ou létaux.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 203</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-guerison-des-blessures",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 203,
+        "contentVersion": "0.7.0",
+        "category": "Process",
+        "folderPath": "Processeurs"
+      }
+    }
+  },
+  {
+    "name": "Gueule caverneuse",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Il arrive que la Machine-Dieu veuille que des humains disparaissent. Le plus souvent, il suffit de les laisser mourir dans un accident, ou de les tuer rapidement dans le cadre d’un plan bien plus vaste. Il arrive également que leur mort elle-même soit la finalité du plan, la Machine-Dieu devant par exemple consommer un humain pour lubrifier ses rouages ou pour augmenter les chances qu’un résultat précis se produise dans son Infrastructure. Dans tous les cas, elle envoie un ange pour dévorer la personne. Mais il ne suffit pas de tuer un humain et de le consommer : il faut le tuer en l’ingérant, en mâchant son corps encore hurlant. Les démons possédant cette capacité de forme sont ravis de croquer à pleines dents leur nouvelle vie, et à l’occasion des agents de la Machine-Dieu.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> La bouche du démon devient plus fine et s’étend d’une oreille à l’autre ; lorsqu’il l’ouvre, sa mâchoire se décuple pour obtenir une ouverture maximale. L’intérieur de sa gueule est garni de rangées concentriques de dents d’acier aiguisées comme des lames de rasoir.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut manger quasiment n’importe quoi tant qu’il peut ouvrir en grand sa gueule. Face à des objets plus larges, il peut les mordre en leur infligeant 2 points de dégâts de Structure jusqu’à ce que l’objet ou le bâtiment soit complètement détruit. Si la morsure vise une créature de chair et de sang, elle fonctionne comme une arme ayant un score de dégâts de 2A.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 203</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-gueule-caverneuse",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 203,
+        "contentVersion": "0.7.0",
+        "category": "Process",
+        "folderPath": "Processeurs"
+      }
+    }
+  },
+  {
+    "name": "Images multiples",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le don d’ubiquité est un avantage important pour les anges qui doivent pratiquer des tâches complexes seuls. Un serviteur possédant des images multiples peut par exemple utiliser plusieurs machines imposantes à la fois. Les démons sont malheureusement incapables de complètement se dupliquer depuis qu’ils ont perdu leur statut angélique, mais ils peuvent à la place créer des images fantômes d’eux-mêmes qui peuvent tout de même se montrer effrayantes.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon arbore de petits symboles en forme de dièse sur son corps, à la manière de tatouages. Chaque dièse représente une image de lui-même, et lorsque ce pouvoir est activé, chaque représentation quitte son corps et apparaît à ses côtés. Ces images sont toujours reflétées par les miroirs, même lorsque le pouvoir n’est pas actif.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut créer une légion de démons identiques. Ces images ne sont pas réelles et ne peuvent effectuer aucune action, se contentant à la place d’imiter celles du démon d’origine. Ce ne sont pas des répliques parfaites, mais elles semblent réelles au point d’effrayer toute personne voyant l’apparition de ce millier de clones.</p><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\"><strong class=\"cofd-fr-label\">Coût  :</strong> 1 Éther<br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés  :</strong> Manipulation + Intimidation + Primum contre Calme + Primum<br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action  :</strong> Réflexe</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique  :</strong> Le démon est le seul à voir ces images, et elles lui semblent plus réelles qu’elles ne devraient l’être, il a l’impression de faire partie de chacune d’entre elles. Il ne peut se concentrer sur quoi que ce soit et est profondément distrait. Le démon obtient l’État Désorienté jusqu’à la fin de la scène.</p><p class=\"cofd-fr-result\"><strong>Échec  :</strong> Les images n’apparaissent pas.</p><p class=\"cofd-fr-result\"><strong>Succès  :</strong> La légion de démons est une vision de cauchemar. Ceux qui voient le démon sont affectés par la Complication Folie. Au mieux, voir autant de démons à la fois fait diversion, et cette confusion profite au personnage. Déterminer quelle image est réellement le démon nécessite d’obtenir un succès sur un jet d’Astuce + Investigation. Le démon est considéré comme étant à couvert partiel contre toute personne qui n’a pas déterminé quelle image était la vraie.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel  :</strong> Le démon peut choisir d’infliger l’État Démence à toute personne affectée par la Complication Folie.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 204</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.manipulation",
+          "skills_social.intimidation",
+          "demon_traits.primum"
+        ],
+        "macro": "",
+        "comment": "Manipulation + Intimidation + Primum contre Calme + Primum",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-images-multiples",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 204,
+        "contentVersion": "0.7.0",
+        "category": "Process",
+        "folderPath": "Processeurs"
+      }
+    }
+  },
+  {
+    "name": "Modification corporelle",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Il arrive qu’un ange ait besoin de s’adapter pour réagir rapidement à une menace imprévue et qu’il reçoive alors des plug-ins et des extensions lui permettant de passer d’un état de veille à celui d’un combattant réactif et sur le qui-vive. Tous les types de démons trouvent un intérêt dans cette capacité extrêmement polyvalente.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Des signes d’altération marquent le corps du démon. Les individus faits de chair ont des cicatrices profondes et noircies tandis que ceux ayant un corps métallique ou en pierre arborent d’importantes fissures et sillons.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> En action réflexe durant son tour, le démon peut réattribuer un nombre de points d’Attributs physiques depuis un ou plusieurs Attributs vers un autre. Il ne peut jamais réduire un Attribut en dessous d’un point et les limites normales d’Attribut s’appliquent toujours aux points redistribués.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 204</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-modification-corporelle",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 204,
+        "contentVersion": "0.7.0",
+        "category": "Process",
+        "folderPath": "Processeurs"
+      }
+    }
+  },
+  {
+    "name": "Nuée d'insectes",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Lors de certaines missions un ange doit insuffler une peur panique dans le cœur des mortels, et quoi de mieux pour cela qu’un serviteur dont le corps est en fait une immense nuée d’insectes, en particulier des cafards ou des mouches ? L’ange peut aisément poursuivre sa victime ou s’enfuir en s’insinuant sous les portes ou en se faufilant dans des brèches, avant de reprendre sa forme normale. Les démons trouvent cette capacité très pratique pour s’infiltrer en passant par des fissures infimes ou éviter des situations dangereuses.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon est composé de millions de minuscules insectes biomécaniques. Il peut s’agir de mouches, de cafards, ou de toute autre créature, qui lorsqu’elles se rassemblent forment le corps complet du démon.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> En tant qu’action réflexe, le démon peut dépenser un point d’Éther et ordonner aux insectes de se séparer, devenant effectivement une nuée ; une autre action réflexe doit être utilisée pour se reformer comme une entité solide. Tant que les insectes sont séparés, le démon ne peut être tué à moins que chaque insecte ne soit tué individuellement. Le démon est considéré comme étant un Essaim et il inflige la Complication environnementale Essaim à ses victimes (voir p. 163). S’il perd plus de la moitié des insectes de sa nuée, que ce soit dû à des attaques ou à une séparation physique, il devient inconscient dès qu’il quitte sa forme démoniaque.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 204</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-nuee-d-insectes",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 204,
+        "contentVersion": "0.7.0",
+        "category": "Process",
+        "folderPath": "Processeurs"
+      }
+    }
+  },
+  {
+    "name": "Pluie de flammes",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Il arrive que la Machine-Dieu souhaite ravager de grands terrains, raser des villes entières, ou du moins décimer de vastes espaces. Les anges chargés de cette tâche ont des installations qui leur permettent d’invoquer le feu et la foudre depuis le ciel afin de détruire une zone en un rien de temps. Les démons utilisent cette capacité avec parcimonie, conscients que la destruction qu’ils causeront attirera inexorablement l’attention des autorités humaines, voire de leur ancien maître.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le corps du démon dégage de la chaleur, de fines volutes de fumée peuvent émaner de lui, de petites flammèches peuvent danser au bout de ses doigts, ou du napalm peut suinter de sa peau, laissant des traces de pas fumantes dans son sillage.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut invoquer une pluie de feu tombant du ciel dans une zone de 10 mètres de diamètre, comme s’il pleuvait du napalm. Le feu colle à tout ce qu’il touche et se change rapidement en conflagration.</p><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\"><strong class=\"cofd-fr-label\">Coût  :</strong> 1 Éther<br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés  :</strong> Intelligence + Primum<br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action  :</strong> Instantanée</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique  :</strong> Le démon invoque les flammes mais ne les contrôle pas, le feu brûle sans faiblir autour de lui, le mettant en danger. Appliquez la Complication Fournaise (p. 390) à la zone.</p><p class=\"cofd-fr-result\"><strong>Échec  :</strong> Aucun feu ne tombe des cieux et la température de la zone ne change pas.</p><p class=\"cofd-fr-result\"><strong>Succès  :</strong> Une pluie de feu s’abat sur la zone créant plusieurs départs de flammes. Le démon peut tenter de diriger le feu vers des cibles avec un jet d’Astuce + Occultisme – Défense. Toute personne touchée par les flammes subit automatiquement des dégâts d’une valeur de 3L. Le feu ne brûle pas éternellement, ne durant qu’un tour par point de Primum.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel  :</strong> Appliquez la Complication Fournaise à la zone, mais le démon contrôle où et à quelle vitesse le feu se propage.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 204</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.intelligence",
+          "demon_traits.primum"
+        ],
+        "macro": "",
+        "comment": "Intelligence + Primum",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-pluie-de-flammes",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 204,
+        "contentVersion": "0.7.0",
+        "category": "Process",
+        "folderPath": "Processeurs"
+      }
+    }
+  },
+  {
+    "name": "Projection d'épines",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Certains anges sont envoyés dans des missions de reconnaissance risquées, mais pas au point de justifier une protection maximale ou un vaste arsenal. L’ange est à la place équipé d’un mécanisme d’auto-défense qui lui permet de gérer rapidement tout problème de sécurité, peu importe à quel point la situation semble mal engagée. Les épines sont conçues pour transpercer la chair, déchirant les entrailles de la malheureuse victime. Les démons qui doivent œuvrer seuls évoluent souvent pour développer cette capacité de forme afin de mieux gérer des situations où ils sont en infériorité numérique.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> La peau du démon est couverte d’un million de minuscules épines barbelées, si fines qu’elles ressemblent à des poils. Elles peuvent être organiques et fonctionner exactement comme celles d’un animal, ou avoir été créées de toutes pièces et s’apparenter à de minuscules lames ou aiguilles synthétiques.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut dépenser un point d’Éther pour activer cette capacité et projeter des épines en salve autour de lui. Il fait une attaque avec un jet de Force + Sports contre toute personne située dans un rayon de 3 mètres et inflige un point de dégâts létaux à chaque cible touchée. Les épines agissent comme un poison léger à mesure qu’elles s’enfoncent dans la chair. Si l’adversaire subit des dégâts de la salve d’épines, il est alors affecté par la Complication Empoisonné. Les protections diminuent normalement les dégâts et empêchent les aiguilles de s’enfoncer. Retirer les épines demande un certain temps et des efforts ; la victime doit bénéficier de soins médicaux. Elle peut être hospitalisée pendant une journée, ou obtenir un succès sur un jet d’action étendue d’Astuce + Médecine.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 205</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-projection-d-epines",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 205,
+        "contentVersion": "0.7.0",
+        "category": "Process",
+        "folderPath": "Processeurs"
+      }
+    }
+  },
+  {
+    "name": "Protocole d'égide",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un ange chargé de défendre un rouage important ou toute une Infrastructure doit pouvoir survivre à n’importe quel carnage, il est équipé d’outils défensifs qui s’adaptent à toutes les attaques possibles, et n’est donc jamais pris au dépourvu. Les démons possédant cette capacité sont souvent les premiers sur la ligne de front.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Un petit bouclier pousse de l’une des mains du démon, prenant la forme qu’il souhaite : ce peut être un petit disque parfaitement circulaire fait de bois ou de métal, ou un os plat et énorme dépassant de l’un de ses bras.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut faire apparaître son petit bouclier en une action réflexe. Le bouclier offre un couvert partiel et un bonus de +2 à sa Défense, mais il n’inflige aucun malus à son Initiative. Il peut également être utilisé comme une arme ayant un score de dégâts de 1L. De plus, le démon peut en action réflexe dépenser un point d’Éther pour que le bouclier grandisse afin de créer une barrière autour de lui, lui offrant une protection supplémentaire d’une valeur de 2/2 qui se cumule avec toute autre protection, qu’elle vienne d’un pouvoir ou de sa tenue.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 205</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-protocole-d-egide",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 205,
+        "contentVersion": "0.7.0",
+        "category": "Process",
+        "folderPath": "Processeurs"
+      }
+    }
+  },
+  {
+    "name": "Torche de magnésium",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Une grande partie des messages de la Machine-Dieu ne sont pas transmis grâce aux mots, mais à travers des systèmes complexes de codes et de signaux, et les anges conçus pour transmettre certains de ces messages peuvent changer leurs corps en des flambeaux lumineux qui contiennent des séquences codées destinées à ceux qui sauront les déchiffrer. Les démons trouvent cette méthode d’envoi de messages inutile, mais la lumière qu’elle produit est si vive qu’ils en ont détourné l’application pour éblouir leurs adversaires.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> La peau du démon luit d’une lumière blanche diffuse qui éclaire dans un rayon d’un mètre cinquante. Il peut augmenter à volonté l’intensité de la lumière jusqu’à ce qu’elle soit aussi vive que du magnésium en combustion.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut activer la lumière vive.</p><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\"><strong class=\"cofd-fr-label\">Coût  :</strong> 1 Éther<br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés  :</strong> Présence + Intimidation contre Astuce + Sports<br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action  :</strong> Instantanée</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique  :</strong> Le démon ne parvient pas à activer la Torche de magnésium, qui dans son dysfonctionnement l’embrase momentanément et lui brûle la peau et les bras. Il obtient un glitch majeur de marque.</p><p class=\"cofd-fr-result\"><strong>Échec  :</strong> Le démon ne parvient pas à activer la lumière.</p><p class=\"cofd-fr-result\"><strong>Succès  :</strong> Toute personne voyant le démon reçoit l’État Aveuglé (et par conséquent la Complication Aveuglé) durant cinq minutes. La lumière est assez vive pour être aperçue de loin.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel  :</strong> Toute personne voyant le démon reçoit l’État Aveuglé jusqu’à la fin de la scène au lieu d’une durée de cinq minutes.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 205</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.intimidation"
+        ],
+        "macro": "",
+        "comment": "Présence + Intimidation contre Astuce + Sports",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-torche-de-magnesium",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 205,
+        "contentVersion": "0.7.0",
+        "category": "Process",
+        "folderPath": "Processeurs"
+      }
+    }
+  },
+  {
+    "name": "Voix de l'ange",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La communication entre les anges et la Machine-Dieu se fait par bien des moyens, mais la plupart du temps sous forme électronique, de la même manière qu’un modem envoie et reçoit des signaux grâce à une ligne téléphonique. Les démons qui conservent cette capacité ne sont plus connectés à la Machine-Dieu, mais ils sont toujours capables d’envoyer des signaux électroniques. Ils ont appris à les modifier pour qu’ils prennent la forme de brefs chuintements électroniques et de hurlements statiques assourdissants.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> La voix du démon présente des échos électroniques comme si elle était filtrée par un appareil de modification sonore.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon peut dépenser un point d’Éther pour activer ce pouvoir, laissant s’échapper un hurlement déchirant qui agresse les tympans des personnes présentes. Le joueur fait un jet de Présence + Expression + Primum – le Calme de la cible pour infliger des dégâts contondants à toute personne pouvant l’entendre. La Protection ne peut diminuer ces dégâts. Toute personne blessée ainsi obtient la Complication Assourdi.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 205</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-voix-de-l-ange",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 205,
+        "contentVersion": "0.7.0",
+        "category": "Process",
+        "folderPath": "Processeurs"
+      }
+    }
+  },
+  {
+    "name": "Vol de souvenir",
+    "type": "formAbility",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/form-ability.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>De temps à autre, quelqu’un voit ce qu’il se passe dans les coulisses du domaine de la Machine-Dieu, malgré les tentatives de cette dernière pour dissimuler ses plans. Le plus souvent, ces gens n’ont aucune valeur et un ange est envoyé pour les tuer, mais il arrive que l’ange doive garder cette personne en vie pour une raison particulière et qu’il se contente d’effacer ses souvenirs de l’événement avant de le laisser poursuivre sa route. Un démon intelligent comprend qu’une telle capacité l’aide à faire profil bas.</p><h3 class=\"cofd-fr-section\">Description de la forme</h3><p class=\"cofd-fr-rules\"><strong>Apparence  :</strong> Le démon possède un câble ou un fil qui dépasse de sa tête. L’extrémité du câble ressemble à une prise jack, qu’il peut connecter au cerveau de sa cible.</p><p class=\"cofd-fr-rules\"><strong>Système  :</strong> Le démon doit toucher sa cible et engager une lutte. Il insère alors sa prise jack dans le cerveau de la victime mais ne lui inflige aucun dégât. Une fois la victime connectée au démon, elle est incapacitée et entre dans un état de transe, à la merci du hacker.</p><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\"><strong class=\"cofd-fr-label\">Coût  :</strong> 1 Éther<br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés  :</strong> Manipulation + Subterfuge – le Calme de la cible<br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action  :</strong> Étendue (succès requis = la Volonté de la cible ; un jet représente 5 à 10 minutes)</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique  :</strong> Le démon est submergé par les souvenirs de sa victime qui affluent de manière confuse et ininterrompue, noyant ses sens. Il ne peut comprendre ses pensées et doit se déconnecter de la victime. Jusqu’à la fin de la scène, le démon subit un malus de -3 sur toutes les actions Mentales qu’il entreprend alors qu’il se remet du choc.</p><p class=\"cofd-fr-result\"><strong>Échec  :</strong> Le démon est incapable d’accéder aux souvenirs de la victime et doit se déconnecter.</p><p class=\"cofd-fr-result\"><strong>Succès  :</strong> Le démon peut accéder aux souvenirs de la victime, dont il obtient l’équivalent d’une heure de souvenirs au terme d’un court téléchargement. Il peut choisir d’appliquer de discrets changements aux souvenirs qu’il consulte en effaçant les souvenirs d’origine et en hébergeant les nouvelles versions, mais cela double le temps nécessaire entre chaque jet à 10 minutes. Des changements subtils sont simples à effectuer et ne nécessitent rien d’autre qu’un peu plus de temps. Ces altérations incluent le changement des personnes avec qui la victime a interagi, leur apparence ou leur voix. Si les changements sont trop notables, comme un changement de lieu, du nombre de personnes impliquées, ou une réécriture complète des événements, chaque jet subit un malus de -2.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel  :</strong> Le joueur peut choisir l’une des options p. 288 ou peut infliger l’État Amnésique à la victime.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 206</em></p></div>",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.manipulation",
+          "skills_social.subterfuge"
+        ],
+        "macro": "",
+        "comment": "Manipulation + Subterfuge – le Calme de la cible",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-form-vol-de-souvenir",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 206,
+        "contentVersion": "0.7.0",
+        "category": "Process",
+        "folderPath": "Processeurs"
+      }
+    }
+  }
+]

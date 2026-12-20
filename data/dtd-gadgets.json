@@ -1,0 +1,414 @@
+[
+  {
+    "name": "Gadget encodé",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un gadget encodé est un objet dans lequel un Encodage a été intégré. Il permet à son utilisateur de déclencher cet Encodage à travers l’objet, selon les règles de création et d’activation des gadgets du livre. Le pouvoir intégré, ses déclencheurs et ses limites doivent être définis lors de la création du gadget ; cet Item sert de fiche de référence et non de modèle imposant un Encodage précis.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, chapitre des Gadgets</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Demon",
+      "magicClass": "Gadget",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-gadget-gadget-encode",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 184,
+        "contentVersion": "0.7.0",
+        "folderPath": "Gadgets — règles de création"
+      }
+    }
+  },
+  {
+    "name": "Gadget exploité",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un gadget exploité contient un Exploit intégré. Il met donc à disposition un effet beaucoup plus puissant et voyant qu’un gadget encodé, avec les risques et coûts propres à l’Exploit intégré. Le pouvoir, le coût et les conditions d’activation dépendent du gadget créé ; cet Item sert de fiche de référence plutôt que de créer artificiellement un équipement qui n’existe pas dans le livre.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, chapitre des Gadgets</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Demon",
+      "magicClass": "Gadget",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-gadget-gadget-exploite",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 184,
+        "contentVersion": "0.7.0",
+        "folderPath": "Gadgets — règles de création"
+      }
+    }
+  },
+  {
+    "name": "Manuel d’utilisation — Erreur courante",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/gadget.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Exemple de Gadget encodé : un manuel d’utilisation dans lequel l’Encodage <strong>Erreur courante</strong> a été intégré. La lecture du manuel pénalise les jets d’Érudition de ses lecteurs conformément à l’effet fixé lors de l’Intégration.</p><p>Les caractéristiques matérielles exactes et la condition de déclenchement sont déterminées lors de la création du Gadget.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 185 — Manuel d’utilisation — Erreur courante</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Demon",
+      "magicClass": "Gadget",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-gadget-example-common-misconception",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 185,
+        "contentVersion": "0.7.0",
+        "folderPath": "Exemples — Gadgets encodés",
+        "kind": "gadget-example"
+      }
+    }
+  },
+  {
+    "name": "Badge de société — Non-personne",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/gadget.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Exemple de Gadget encodé : un badge de société dans lequel <strong>Non-personne</strong> est intégré. Son effet rend difficile le souvenir de l’identité de son porteur.</p><p>Les caractéristiques matérielles exactes et la condition de déclenchement sont déterminées lors de l’Intégration.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 185 — Badge de société — Non-personne</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Demon",
+      "magicClass": "Gadget",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-gadget-example-nonperson-badge",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 185,
+        "contentVersion": "0.7.0",
+        "folderPath": "Exemples — Gadgets encodés",
+        "kind": "gadget-example"
+      }
+    }
+  },
+  {
+    "name": "Dés pipés par le destin — Coup du hasard",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/gadget.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Exemple de Gadget encodé : des dés contenant <strong>Coup du hasard</strong>, conçus pour favoriser la personne qui les lance.</p><p>Le livre ne fixe pas de caractéristiques d’équipement supplémentaires pour cet exemple ; elles dépendent du support et de l’Intégration.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 185 — Dés pipés par le destin — Coup du hasard</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Demon",
+      "magicClass": "Gadget",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-gadget-example-luck-dice",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 185,
+        "contentVersion": "0.7.0",
+        "folderPath": "Exemples — Gadgets encodés",
+        "kind": "gadget-example"
+      }
+    }
+  },
+  {
+    "name": "Sifflet — Le sang-froid avant tout",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/gadget.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Exemple de Gadget encodé : un sifflet contenant <strong>Le sang-froid avant tout</strong>, capable de figer momentanément les combattants lorsqu’il est utilisé.</p><p>La condition de déclenchement et tout jet d’activation sont fixés lors de l’Intégration.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 185 — Sifflet — Le sang-froid avant tout</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Demon",
+      "magicClass": "Gadget",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-gadget-example-cooler-heads-whistle",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 185,
+        "contentVersion": "0.7.0",
+        "folderPath": "Exemples — Gadgets encodés",
+        "kind": "gadget-example"
+      }
+    }
+  },
+  {
+    "name": "Flûte-conque — Bouc émissaire",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/gadget.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Exemple de Gadget exploité : une flûte à champagne en forme de conque contenant l’Exploit <strong>Bouc émissaire</strong>. Toute personne qui y boit reçoit l’État <strong>Rejeté</strong>.</p><p>Comme tous les Gadgets exploités, l’objet est manifestement étrange et sert de réserve d’Éther ; ses autres paramètres sont définis par l’Intégration.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 186 — Flûte-conque — Bouc émissaire</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Demon",
+      "magicClass": "Gadget",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-gadget-example-scapegoat-flute",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 186,
+        "contentVersion": "0.7.0",
+        "folderPath": "Exemples — Gadgets exploités",
+        "kind": "gadget-example"
+      }
+    }
+  },
+  {
+    "name": "Rasoir spectral — Couverture éphémère",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/gadget.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Exemple de Gadget exploité : un rasoir droit qui bourdonne et émet de fines volutes de brouillard, dans lequel <strong>Couverture éphémère</strong> est intégré. Il est capable de trancher la substance des fantômes.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 186 — Rasoir spectral — Couverture éphémère</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Demon",
+      "magicClass": "Gadget",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-gadget-example-ephemeral-cover-razor",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 186,
+        "contentVersion": "0.7.0",
+        "folderPath": "Exemples — Gadgets exploités",
+        "kind": "gadget-example"
+      }
+    }
+  },
+  {
+    "name": "Gants du faux ami — Forcer une relation",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/gadget.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Exemple de Gadget exploité : une paire de gants blancs brodés de serpents gris semblant se mouvoir, contenant <strong>Forcer une relation</strong>. Toute personne serrant la main du porteur le considère immédiatement comme un ami très cher.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 186 — Gants du faux ami — Forcer une relation</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Demon",
+      "magicClass": "Gadget",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-gadget-example-force-relationship-gloves",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 186,
+        "contentVersion": "0.7.0",
+        "folderPath": "Exemples — Gadgets exploités",
+        "kind": "gadget-example"
+      }
+    }
+  }
+]

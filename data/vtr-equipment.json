@@ -1,0 +1,1754 @@
+[
+  {
+    "name": "Cache",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+1 à 3 dés supplémentaires, Solidité 2, Taille 1-5, Structure 5, Disponibilité • à •••</p><p>Effets : Une cache est un emplacement dissimulé et protégé servant à stocker des objets, généralement des armes. Son usage est de tenir des objets importants à l’écart d’yeux indiscrets. Une cache ne peut jamais faire plus de la moitié de la Taille de l’objet qui la contient. Par exemple, une voiture de Taille 6 ne pourra pas contenir une cache d’une Taille supérieure à 3. Une cache peut contenir deux objets de sa Taille, et un nombre raisonnable d’objets de plus petite Taille. Sa Disponibilité détermine son nombre de dés supplémentaires, lesquels s’ajoutent aux jets de dissimulation et se soustraient aux jets de fouille pour la trouver. EXPRESSION</p><p>Entraînement anti-interrogatoire •••• +3 Interrogateur « méchant fl ic » ••• +2 Thérapie de déprogrammation ••• +2</p><p>Avocat à la défense ••• +3 Négociateur pour prise d’otages •••• +3 Séducteur professionnel ••• +2</p><p>Acteur amateur •• +2 Escroquerie ••• +2 Organisateur de paris clandestins ••• +2</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 5,
+        "max": 5
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-cache",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Cache",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Casque de communication",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité 0, Taille 1, Structure 1, Disponibilité ••</p><p>Effets : Un casque de communication permet à des personnages de se maintenir en contact constant. Selon leur niveau de perfectionnement, ils fonctionnent sur des distances différentes, mais la plupart des modèles de commerce fonctionnent dans un rayon d’à peu près soixante mètres. Une alternative courante consiste en une conférence téléphonique avec téléphones portables et casques Bluetooth. Si les utilisateurs sont entraînés à agir de concert, ils bénéficient des dés supplémentaires pour toute action coordonnée. Dans le cas d’un Travail d’équipe, les dés supplémentaires ne s’ajoutent qu’au jet final. Si les utilisateurs ne sont pas habitués, le bonus est réduit à +1, et chaque utilisateur doit faire un jet réflexe d’Astuce + Calme pour participer efficacement.</p><p>Une surface dense peut obstruer le signal du casque. Dans le cas d’une obstruction dont la Solidité est supérieure à 3, tout auditeur doit faire un jet d’Astuce + Calme pour comprendre les messages transmis. Chaque point de Solidité au-delà de 4 impose un malus de -1 au jet.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-casque-de-communication",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Casque de communication",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Couteau suisse",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+1 dé supplémentaire, Solidité 3, Taille 1, Structure 4, Disponibilité •</p><p>Effets : Parfois, votre personnage doit pouvoir se déplacer facilement, si bien qu’il serait malaisé de transporter toute une caisse à outils. Dans de tels cas, un couteau suisse peut être un accessoire précieux. Il permet de couper ou dénuder des câbles, d’ouvrir des bouteilles, de gratter des numéros de série et bien d’autres choses en cas de besoin. Un couteau suisse confère un petit bonus à quantité de jets d’Artisanat et autres tâches du genre, mais surtout, il peut rendre une action possible quand elle aurait pu ne pas l’être faute d’avoir le bon équipement. Il peut également servir d’arme, avec un score de dégâts létaux de 0, mais il impose à son utilisateur un malus de -1 aux jets d’attaque.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186–187</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 3,
+      "structure": {
+        "value": 4,
+        "max": 4
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-couteau-suisse",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Couteau suisse",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental",
+        "sourceEndPage": 187
+      }
+    }
+  },
+  {
+    "name": "Effets spéciaux",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité 2, Taille 5, Structure 3, Disponibilité •••</p><p>Effets : « Effets spéciaux » est un terme générique pour tous les trucs et astuces utilisés par les parcs d’attraction et par les prestidigitateurs pour berner un public. Un personnage peut s’en servir comme distraction ou comme moyen de défense. Par exemple, l’illusion du fantôme de Pepper est relativement facile à mettre en place avec les bons outils. Elle nécessite un grand miroir, un panneau de verre, un objet et une source de lumière. Elle projette une illusion du reflet de l’objet, donnant ainsi l’impression de voir un « fantôme ».</p><p>En plus d’offrir des dés supplémentaires, des effets spéciaux ont de fortes chances de tromper leurs spectateurs, au moins dans un premier temps. À moins d’avoir des raisons de se méfier, il est fort probable qu’une personne tombera dans le panneau. Ainsi, elle pourra perdre un temps précieux ou être menée dans un piège.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 187</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 5,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-effets-speciaux",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 187,
+        "originalName": "Effets spéciaux",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Encre ultraviolette",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité 1, Taille 1, Structure 2, Disponibilité •</p><p>Effets : L’encre ultraviolette, plus couramment appelée encre invisible, est un moyen indémodable de faire passer des messages au vu et au su d’autrui. Étant donné que l’œil nu ne peut percevoir l’encre sans une lumière ultraviolette, un personnage peut rédiger des messages à l’intention de destinataires avertis. L’encre invisible permet également de faire passer des informations sensibles par des moyens de transmission ordinaires. Si quelqu’un fait l’objet d’une surveillance hostile, un message ultraviolet griffonné sur un banal magazine sera bien plus facile à récupérer incognito que, par exemple, une lettre suspecte glissée sous sa porte. Et si vous voulez montrer le chemin jusqu’à une cachette secrète, quel meilleur moyen que de camoufler les indications ?</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 187</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-encre-ultraviolette",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 187,
+        "originalName": "Encre ultraviolette",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Enregistreur de frappe",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité S/O Taille S/O, Structure S/O, Disponibilité ••</p><p>Effets : Un enregistreur de frappe sert à une chose : il enregistre les touches tapées sur un clavier, l’objectif étant généralement d’enregistrer des informations incriminantes ou des mots de passe. En général, un enregistreur de frappe est combiné à un autre logiciel pour transmettre les données captées. La principale difficulté pour l’intrus en puissance reste d’installer le logiciel. Un e-mail piégé n’est pas un moyen fiable de s’insinuer dans un ordinateur en particulier, mais à l’échelle d’une grande organisation, il y a des chances qu’un membre morde à l’hameçon. Une clef USB marche à merveille, mais requiert un accès direct et physique à l’ordinateur ciblé. Les dés supplémentaires du logiciel s’appliquent lorsqu’il s’agit de pénétrer un réseau ou de trouver des informations importantes.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 187</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-enregistreur-de-frappe",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 187,
+        "originalName": "Enregistreur de frappe",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Enregistreur numérique",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+1 ou +2 dés supplémentaires, Solidité 1, Taille 1, Structure 2, Disponibilité • ou ••</p><p>Effets : Ces dix dernières années, les enregistreurs numériques sont devenus plus petits, plus efficaces et plus accessibles. Aujourd’hui, n’importe quel étudiant peut posséder un appareil de la taille d’une pièce qui aurait fait pâlir d’envie les agences de renseignement des années 80. Les modèles les plus courants confèrent un bonus de +1 à tous les jets pour capter des mots ou des sons en général. Ce bonus s’applique également à tout jet de dissimulation. Des modèles plus onéreux peuvent donner un bonus de +2. Avec un jet d’Intelligence + Informatique (majoré du bonus associé), un personnage peut s’opposer à un jet visant à cacher une conversation ou masquer des bruits.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 187</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-enregistreur-numerique",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 187,
+        "originalName": "Enregistreur numérique",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Glowstick",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité 1, Taille 1, Structure 1, Disponibilité •</p><p>Effets : Un glowstick contient un mélange de produits chimiques qui émet une lumière suffisante pour y voir dans une zone restreinte. La plupart des glowsticks de commerce durent 2 heures ; ceux utilisés par la police et autres organisations professionnelles peuvent tenir jusqu’à 12 heures. Leur petite taille et leur étanchéité fait que leur utilité ne diminue pas sous l’eau ou sous la pluie. En termes de jets, ils fonctionnent de la même manière qu’une lampe torche, mais ne peuvent pas être utilisés pour aveugler une cible, étant donné que la fluorescence qu’ils émettent est extrêmement diffuse. Ils sont aussi très pratiques à porter, ce qui peut avoir une forte utilité stratégique pour un groupe opérant en situation de faible luminosité : si chacun porte un bâton lumineux à sa ceinture, toute disparition pourra immédiatement être remarquée.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 187</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-glowstick",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 187,
+        "originalName": "Glowstick",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Kit de codage",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+5 dés supplémentaires, Solidité 1, Taille 2, Structure 1, Disponibilité •</p><p>Effets : Un kit de codage est un ensemble d’outils ayant pour fonction d’élaborer et d’interpréter un code destiné à des individus spécifiques. Un exemple connu est le codage par livre, qui consiste à utiliser la page, le paragraphe et le mot d’un certain livre pour mettre au point un cryptage. Ainsi, le message est incompréhensible à toute personne en dehors de la confidence. Dans le cas du codage par livre, on choisit généralement un livre auquel tous les destinataires du message peuvent aisément avoir accès. Ainsi, il n’est jamais nécessaire de transmettre la méthode de déchiffrage en même temps que le code.</p><p>Un cryptage bien élaboré est difficile à élucider. Le bonus de dés est converti en malus pour tout jet consistant à déchiffrer le code sans en connaître la méthode de chiffrage.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 187</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 5,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-kit-de-codage",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 187,
+        "originalName": "Kit de codage",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Kit d’enquêteur",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité 2, Taille 3, Structure 2, Disponibilité ••</p><p>Effets : Un kit d’enquêteur est rempli d’outils utiles à une enquête, tels que des loupes, de la poudre à empreintes, du matériel d’enregistrement, du ruban adhésif, des produits d’analyse et des sachets d’échantillons. Le kit lui-même confère des bonus aux jets d’Investigation, mais sa principale utilité est de transporter les preuves afin de les analyser ailleurs. Bien utilisé, il permet aux enquêteurs de réaliser l’essentiel de leur travail dans un autre lieu et au rythme qui leur convient.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 188</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-kit-denqueteur",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 188,
+        "originalName": "Kit d’enquêteur",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Kit de premiers secours",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+0 ou +1 dé supplémentaire, Solidité 1, Taille 2, Structure 3, Disponibilité • ou ••</p><p>Effets : Un kit de premiers secours contient tout le nécessaire pour stabiliser une blessure et empêcher que l’état du patient ne s’aggrave jusqu’à ce qu’il puisse recevoir un traitement adéquat. La version à un point ne fournit pas de dés supplémentaires, elle permet simplement de réaliser les soins. La version à deux points, mieux fournie, confère quant à elle un bonus de +1 aux jets de soins.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 188</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-kit-de-premiers-secours",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 188,
+        "originalName": "Kit de premiers secours",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Lampe torche",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+1 dé supplémentaire, Solidité 2, Taille 1, Structure 3, Disponibilité •</p><p>Effets : Dans un monde de ténèbres, une lampe torche peut être votre meilleure amie. Sa principale utilité est celle à laquelle on s’attend : tracer un chemin à travers l’inconnu. Son bonus se soustrait à tout malus dû au manque de lumière, et s’ajoute à tout jet pour fouiller dans le noir. Une lampe torche plus massive peut aussi faire office de massue de fortune. On peut également s’en servir pour aveugler un malheureux. Un jet de Dextérité + Sports, minoré de la Défense de la cible si celle-ci est avertie, permet d’orienter le faisceau convenablement. Le joueur de la victime fait alors un jet de Vigueur opposé aux succès obtenus. Si votre personnage obtient plus de succès que la victime, celle-ci est Aveuglée pendant 1 tour. Si la victime possède des sens particulièrement aiguisés, elle est Aveuglée pendant 2 tours.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 188</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-lampe-torche",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 188,
+        "originalName": "Lampe torche",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Logiciel de piratage",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité S/O, Taille S/O, Structure S/O, Disponibilité •••</p><p>Effets : On peut trouver un peu partout des logiciels à deux balles, mais dégoter un logiciel de piratage performant et fiable est une autre paire de manches. Avec un bon logiciel, un pirate peut décoder les mots de passe, passer les pare-feux et accomplir bien d’autres opérations informatiques nuisibles. Au-delà des dés supplémentaires qu’il confère, un tel logiciel fait également tampon entre le pirate et le personnel de sécurité. Toute tentative de tracer le pirate se fait en deux étapes : la première pour identifier le logiciel, puis une seconde pour remonter à la source. En termes de jeu, cela veut dire que le personnel de sécurité doit réussir deux jets, ce qui laisse l’occasion au pirate de se retirer avant de se faire repérer.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 188</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-logiciel-de-piratage",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 188,
+        "originalName": "Logiciel de piratage",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Luminol",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité 0, Taille 1, Structure 1, Disponibilité •</p><p>Effets : Le luminol est un produit chimique qui réagit à certains métaux contenus dans le sang humain ainsi que dans d’autres fluides corporels. Cette réaction provoque une faible luminescence visible dans l’obscurité qui persiste pendant une trentaine de secondes. Le luminol existe en spray et peut détecter des traces minimes, même après un nettoyage minutieux. En plus d’indiquer le lieu exact de crimes violents, le luminol peut être utile pour pister une personne ou un animal blessé. Les dés supplémentaires du luminol s’appliquent à tout jet pour suivre la pistes de traces de fluides ou pour reconstituer les événements d’une scène de crime.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 188</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-luminol",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 188,
+        "originalName": "Luminol",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Matériel de surveillance",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité 2, Taille 2, Structure 2, Disponibilité •••</p><p>Effets : Du matériel de surveillance courant consiste généralement en des détecteurs de mouvement, des caméras et des moniteurs. Des versions plus perfectionnées peuvent utiliser des senseurs infrarouges, des scanners barométriques et du matériel plus complexes encore. Quoi qu’il en soit, le principe du matériel de surveillance est de guetter, détecter et au besoin pister quiconque entre ou part d’un lieu. Souvent, cela implique le verrouillage de la zone pénétrée. À moins que la personne ne soit consciente de la présence de matériel de surveillance et ne l’évite activement, sa présence sera remarquée et enregistrée. Si elle essaie de l’éviter, elle doit faire un jet de Dextérité + Discrétion opposé à l’Intelligence + Ordinateur ou Intelligence + Artisanat (selon que le système soit numérique ou analogique) de l’installateur du matériel. L’installateur peut ajouter à son jet les dés supplémentaires de cet équipement. Si l’intrus obtient le plus de succès, il passe inaperçu. Autrement, il se fait repérer.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 188</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-materiel-de-surveillance",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 188,
+        "originalName": "Matériel de surveillance",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Matériel de survie",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+1 ou +2 dés supplémentaires, Solidité 2, Taille 2 ou 3, Structure 3, Disponibilité • ou •••</p><p>Effets : Le terme « matériel de survie » regroupe tout équipement requis pour survivre en environnement hostile, qu’il s’agisse de tentes, de nourriture en conserve, de vêtements anti-pluie, de sacs de couchage, d’eau pure ou de toute autre chose qu’une personne peut utiliser pour survivre hors de sa maison douillette. Il existe deux niveaux : basique et avancé. Le niveau basique confère un +1 et diminue le niveau d’environnement effectif de 1 (voir « Environnements extrêmes », p. 184), tandis que le niveau avancé va jusqu’à +2 et diminue de 2 le niveau d’environnement effectif. Il reste cependant inefficace contre un environnement de niveau 5. Un personnage habile peut être capable de reconvertir ou récolter de quoi se faire un matériel de survie basique, mais un équipement avancé nécessite des articles très spécialisés. Un matériel de survie basique peut s’appliquer à presque tout type d’environnement, mais un matériel avancé doit être adapté à un environnement particulier.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 188</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-materiel-de-survie",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 188,
+        "originalName": "Matériel de survie",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Ordinateur",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+1 à +4 dés supplémentaires, Solidité 2, Taille 3, Structure 2, Disponibilité • à ••••</p><p>Effets : Dans les pays développés, quasiment chaque foyer possède un ordinateur. Leur taille, leur usage et leur prix varie grandement, depuis des modèles vieux de dix ans à peine capables de surfer sur Internet jusqu’à des machines dernier cri qui peuvent traiter des gigaoctets de données par seconde. Dans le monde d’aujourd’hui, bien des vies tournent autour de l’informatique. La carrière et la vie personnelle entières de certaines personnes reposent sur le numérique. La Disponibilité de l’ordinateur détermine les dés supplémentaires qu’il confère.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 189</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 4,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-ordinateur",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 189,
+        "originalName": "Ordinateur",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Outils de garagiste",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Basique (Boîte à outils) : +1 dé supplémentaire, Solidité 2, Taille 2, Structure 3, Disponibilité •</p><p>Avancé (Garage) : +2 dés supplémentaires, Disponibilité •</p><p>Effets : Des outils de garagiste sont nécessaires pour toute réparation automobile qui dépasse le stade du basique. Des tâches importantes, comme le remplacement du moteur ou de la transmission, peuvent même nécessiter un garage bien fourni doté d’équipement lourd. Si le temps n’est pas un problème, tout personnage compétent doté d’une Spécialité d’Artisanat en Automobiles peut résoudre les problèmes courants d’un véhicule sans faire de jets. Des modifications ou des améliorations complexes, ou la réparation de dégâts sérieux, requièrent toujours des efforts plus intensifs, symbolisés par un jet étendu d’Intelligence + Artisanat.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 189</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-outils-de-garagiste",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 189,
+        "originalName": "Outils de garagiste",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Ruban adhésif",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+1 dé supplémentaire, Solidité 1, Taille 1, Structure 2, Disponibilité •</p><p>Effets : L’utilité du ruban adhésif n’a comme limites que l’inventivité de son utilisateur. Il permet de renforcer une barricade, stabiliser le manche d’une arme, maîtriser un prisonnier, réparer une canalisation percée et ainsi de suite. Dans la plupart des cas, le ruban adhésif confère un bonus de +1 aux jets d’Artisanat. Si on l’utilise pour immobiliser quelqu’un, tout jet pour se libérer subit un malus de -3 et doit venir à bout de la Structure du ruban.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 189</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-ruban-adhesif",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 189,
+        "originalName": "Ruban adhésif",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Smartphone",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+1 à +2 dés supplémentaires, Solidité 2, Taille 1, Structure 1, Disponibilité • à •••</p><p>Effets : Les fonctionnalités basiques d’un smartphone sont d’émettre des appels, envoyer des textos et des e-mails, prendre des photos, gérer un emploi du temps et naviguer sur Internet. Avec l’ajout de quelques logiciels, le Smartphone peut devenir le couteau suisse de l’ère électronique. Bien qu’il n’ait pas la capacité de traitement d’un ordinateur de bureau, un smartphone dernière génération peut accomplir quasiment les mêmes tâches sans problème.</p><p>La plupart des gadgets les plus répandus ont leur équivalent en applications smartphone. Le scan et le traçage GPS sont des classiques pour l’enquêteur amateur. Des logiciels de reconnaissance faciale permettent de détecter un visage dans une foule avec une relative précision. Il est possible de photographier un texte et de le retranscrire, rendant ainsi la traduction de tomes anciens aisée. Un smartphone peut contenir l’équivalent d’une bibliothèque en textes et peut faire des recherches automatisées. Il peut donner des indications avec images à l’appui. Enfin, on sous-estime trop vite la valeur d’un bête jeu quand il faut rester en planque durant des heures.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 189</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-smartphone",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 189,
+        "originalName": "Smartphone",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Talc",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité S/O, Taille 1, Structure S/O, Disponibilité •</p><p>Effets : L’usage le plus évident du talc est de préserver le derrière d’un nourrisson des irritations, mais il peut également être utilisé pour repérer une intrusion en le plaçant sur un point d’accès. S’il a du talc sur lui, un personnage doit obtenir 5 succès à un jet de Dextérité + Furtivité pour circuler sans laisser de traces. En obtenir moins que ça ne fait que rendre ses traces de pas et de doigts plus vagues. Certains enquêteurs du paranormal utilisent le talc pour donner aux fantômes et à d’autres entités invisibles un vecteur de communication.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 189</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-talc",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 189,
+        "originalName": "Talc",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Traceur GPS",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+3 dés supplémentaires, Solidité 2, Taille 2, Structure 2, Disponibilité ••</p><p>Effets : Depuis l’avènement du téléphone portable moderne, la plupart des gens portent en permanence sur eux un appareil GPS. Avec un peu de savoir-faire et en ayant accès au téléphone d’une personne, votre personnage peut pister le moindre de ses mouvements (du moment que la personne en question ne va pas dans une grotte, dans un tunnel ou dans des égouts). Certains personnages peuvent échanger leurs informations GPS dans l’éventualité où l’un d’entre eux s’égarerait ou pour suivre quelqu’un sans être remarqué. Placer subrepticement un téléphone sur une personne peut également fournir un moyen de pistage des plus efficace.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 189</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-traceur-gps",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 189,
+        "originalName": "Traceur GPS",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mental"
+      }
+    }
+  },
+  {
+    "name": "Arme à impulsion électrique",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+0 dé supplémentaire, Solidité 2, Taille 1, Structure 2, Disponibilité •, •• ou •••</p><p>Effets : Une arme à impulsion électrique est conçue pour administrer une énorme quantité d’électricité à un assaillant dans le but de paralyser ses muscles et de le mettre à terre. En tant que moyen de défense, elle laisse le temps à la victime en puissance de s’enfuir ou de chercher de l’aide. En tant que moyen d’attaque, elle laisse la victime sans défense, prête à être maîtrisée ou pire. Cet appareil existe en deux variétés (une tenue en main et l’autre sous forme de pistolet) et en trois intensités (1 à 3, ce qui correspond à leur Disponibilité). Le premier modèle possède des électrodes à ses extrémités, et sa batterie a une autonomie maximale de cinquante utilisations. Le second modèle tire de petites fléchettes jusqu’à une distance de 5 mètres, liées au pistolet au moyen d’un câble. Son autonomie est semblable à l’autre modèle, mais il fonctionne grâce à une cartouche d’air comprimé qui doit être remplacée après chaque tir.</p><p>Le modèle tenu en main s’utilise avec un jet de Dextérité + Armes blanches, minoré de la Défense de la victime. Le modèle pistolet fonctionne avec Dextérité + Armes à feu, également minoré de la Défense de la victime. Dans les deux cas, un jet réussi inflige 1 point de dégât létal à la victime, et celle-ci subit l’équivalent des succès obtenus en malus à son prochain jet. Dans le cas du pistolet, les fléchettes restent fichées dans le corps de la victime, ce qui ajoute automatiquement 3 succès à chaque tour. Celles-ci peuvent être retirées par un jet de Force + Vigueur, minoré des succès obtenus par l’attaquant. Dans le cas du modèle tenu en main, l’attaquant peut faire en sorte de maintenir le contact par un jet de Force + Armes blanches, minoré du score le plus élevé entre la Force et la Défense de l’adversaire. Lorsque les succès accumulés dépassent la Taille de la victime, sa coordination neuromusculaire lâche et elle s’écroule. Une fois le choc électrique terminé, la victime reste dans cet état pendant [10 – Vigueur] tours.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 189–190</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-arme-a-impulsion-electrique",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 189,
+        "originalName": "Arme à impulsion électrique",
+        "contentVersion": "0.10.0",
+        "folderPath": "Physique",
+        "sourceEndPage": 190
+      }
+    }
+  },
+  {
+    "name": "Bélier",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+4 dés supplémentaires, Solidité 3, Taille 4, Structure 8, Disponibilité ••</p><p>Effets : Un bélier sert à défoncer des portes et autres obstacles par l’application d’une force directe et concentrée. L’utilisation d’un bélier consiste en un Travail d’équipe (voir p. 173) pouvant inclure jusqu’à 4 participants. Le meneur ajoute alors les dés supplémentaires du bélier à son jet. Un bélier ignore 2 points de Solidité.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 190</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 3,
+      "structure": {
+        "value": 8,
+        "max": 8
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 4,
+      "size": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-belier",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 190,
+        "originalName": "Bélier",
+        "contentVersion": "0.10.0",
+        "folderPath": "Physique"
+      }
+    }
+  },
+  {
+    "name": "Bombe lacrymogène (Bombe au poivre)",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+1 dé supplémentaire, Solidité 2, Taille 1, Structure 1, Disponibilité •</p><p>Effets : Une bombe lacrymogène, ou bombe au poivre, est un mélange de produits chimiques (en majorité de la capsaïcine, l’élément « brûlant » du piment) en aérosol, conçu pour neutraliser une menace. Un civil peut s’en servir comme arme d’autodéfense, tandis que la police l’utilise pour maîtriser des criminels. Utiliser une bombe lacrymogène se fait avec un jet de Dextérité + Sports ou de Dextérité + Armes à feu. Chaque mètre change la portée : 1m = portée courte, 2m = portée moyenne et 3m = portée longue. La Défense d’un adversaire se soustrait au jet, mais si le vent n’est pas trop fort, l’utilisateur bénéficie du +1 dé supplémentaire pour son jet.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 190</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-bombe-lacrymogene-bombe-au-poivre",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 190,
+        "originalName": "Bombe lacrymogène (Bombe au poivre)",
+        "contentVersion": "0.10.0",
+        "folderPath": "Physique"
+      }
+    }
+  },
+  {
+    "name": "Chausse-trapes",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité 2, Taille 2, Structure 3, Disponibilité ••</p><p>Effect: Les chausse-trapes sont de petites pièces de métal de forme pyramidale, de sorte qu’elles pointent toujours vers le haut. Ainsi, marcher (ou rouler) sur un champ de chausse-trapes est aussi problématique que douloureux. Les caractéristiques fournies ici partent du principe qu’assez de chausse-trapes ont été disposées pour remplir un couloir ou autre passage étroit.</p><p>Marcher sur des chausse-trapes cause 1 point de dégât létal. Les chausse-trapes ignorent 1 point de protection ou de Solidité. Un jet de Dextérité + Sports, minoré du bonus des chaussetrapes, est nécessaire pour circuler sans dommages au milieu de celles-ci. De plus, le personnage ne peut se mouvoir qu’à la moitié de sa Vitesse (arrondie à l’inférieur).</p><p>Un personnage peut dissimuler des chausse-trapes, bien que cela soit difficile. Un jet d’Astuce + Larcin – 3 est requis, non modifié par le bonus des chausse-trapes.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 191</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-chausse-trapes",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 191,
+        "originalName": "Chausse-trapes",
+        "contentVersion": "0.10.0",
+        "folderPath": "Physique"
+      }
+    }
+  },
+  {
+    "name": "Corde",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+1 dé supplémentaire, Solidité 2, Taille 3, Structure 2, Disponibilité •</p><p>Effets : La corde est l’un des plus vieux outils humains. Pratique, simple, efficace, elle est restée indémodable. Une bonne corde ajoute son dé supplémentaire à tout jet d’Artisanat approprié et à toute autre action où elle peut s’avérer utile. Utilisée pour ligoter, sa Solidité (ou sa Force effective) est équivalente au score de l’utilisateur en Artisanat, reflétant l’effet de nœuds bien faits. Dans ce cadre, une Spécialité associée compte comme un +1 au score d’Artisanat de l’utilisateur. Certains, qu’ils soient interrogateurs, fétichistes du shibari ou scouts, sont capables de prodiges en matière de nœuds, aptes à laisser quelqu’un entièrement et irrémédiablement immobile.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 191</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-corde",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 191,
+        "originalName": "Corde",
+        "contentVersion": "0.10.0",
+        "folderPath": "Physique"
+      }
+    }
+  },
+  {
+    "name": "Kit de crochetage",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité 2, Taille 2, Structure 2, Disponibilité ••</p><p>Effets : Un kit de crochetage est constitué de crochets, d’outils et de tiges pour manipuler les serrures et ouvrir les verrous. Un bon kit contient une variété d’outils capables de venir à bout d’à peu près n’importe quelle serrure. Un personnage doté d’un tel objet et d’au moins 1 point en Larcin pourra crocheter une serrure sans faire de jet si le temps n’est pas un problème. Dans le cas contraire, les dés supplémentaires s’ajoutent aux jets de Dextérité + Larcin.</p><p>Il existe également un kit portable d’une Disponibilité de •. Sa Taille est de 1, sa Structure de 1, et il est bien plus aisé à cacher. Cependant, il ne confère que +1 dé supplémentaire, et un jet sera forcément nécessaire, étant donné que le kit ne contiendra vraisemblablement pas les outils adéquats pour une serrure donnée.</p><p>Un kit de crochetage ne fonctionne que sur des serrures mécaniques. Une serrure numérique nécessite des outils de piratage et de décryptage. Il est possible de se procurer un crocheteur numérique d’une Disponibilité de •••, mais il ne fonctionnera logiquement que sur un type précis de serrure, comme par exemple les lecteurs de carte utilisés dans les hôtels. Un crocheteur numérique a une Taille de 2, ou de 1 s’il est intégré à un ordinateur portable ou à un smartphone.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 191</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-kit-de-crochetage",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 191,
+        "originalName": "Kit de crochetage",
+        "contentVersion": "0.10.0",
+        "folderPath": "Physique"
+      }
+    }
+  },
+  {
+    "name": "Masque à gaz",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+5 dés supplémentaires, Solidité 1, Taille 2, Structure 3, Disponibilité ••</p><p>Effets : Un masque à gaz est un appareil filtrant porté contre le visage qui empêche l’inhalation de substances chimiques nocives. Avec un masque à gaz en état de marche, un personnage peut supporter la présence de toxines légères aussi longtemps que nécessaire, tandis que d’autres pourront subir des dégâts sur la durée ou avoir besoin de faire des jets pour rester conscients. Cependant, des toxines plus puissantes pourront nécessiter des jets, auquel cas le masque à gaz confère +5 dés supplémentaires.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 191</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 5,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-masque-a-gaz",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 191,
+        "originalName": "Masque à gaz",
+        "contentVersion": "0.10.0",
+        "folderPath": "Physique"
+      }
+    }
+  },
+  {
+    "name": "Matériel d’escalade",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité 3, Taille 2, Structure 2, Disponibilité ••</p><p>Effets : Du matériel d’escalade est constitué de cordes, de courroies, de pitons, de mousquetons, de crochets et d’autres outils du même genre destinés à grimper. Son utilité est double. Tout d’abord, les dés supplémentaires s’ajoutent à tout jet de Force + Sports pour escalader. Ensuite, utilisé correctement (avec un jet d’Astuce + Sports), il permet de retenir un personnage, l’empêchant de chuter de plus de 3 mètres.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 191</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 3,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-materiel-descalade",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 191,
+        "originalName": "Matériel d’escalade",
+        "contentVersion": "0.10.0",
+        "folderPath": "Physique"
+      }
+    }
+  },
+  {
+    "name": "Menottes",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>D+2 dés supplémentaires, Solidité 4, Taille 1, Structure 4, Disponibilité •</p><p>Effets : Une bonne paire de menottes en acier est conçue pour retenir même quelqu’un de remarquablement fort. Mettre des menottes à quelqu’un contre son gré est une action de lutte particulière. Faites un jet de Force + Bagarre – Force de l’adversaire. En cas de succès, la victime se retrouve menottée.</p><p>Se libérer d’une paire de menottes nécessite un jet de Force + Vigueur – 4. Chaque succès obtenu réduit la Structure des menottes de 1. Des menottes réduites à 0 en Structure sont cassées. Chaque tentative inflige 1 point de dégât contondant.</p><p>Un personnage peut également essayer de glisser ses mains hors des menottes avec un jet de Dextérité + Sports – 4. Si le jet est un succès, le personnage se libère et subit 1 point de dégât contondant. En cas d’échec, le personnage se déboîte le pouce et subit 1 point de dégât létal.</p><p>Pour un personnage menotté, toute tentative d’action reposant sur l’habileté manuelle se fait avec un malus de -4, ou -2 si les mains sont menottées par devant. Tout jet Social sur des inconnus se fait avec un malus de -3. Aujourd’hui, nombre de forces de police et d’agences de sécurité préfèrent utiliser des colliers de serrage en plastique solide plutôt que des menottes. Ils sont moins résistants (Solidité 3), mais étant donné qu’ils maintiennent les poignets bien plus resserrés, ils imposent un malus de -5 par derrière et -3 par devant. Il est également possible de les couper.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 191–192</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 4,
+      "structure": {
+        "value": 4,
+        "max": 4
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-menottes",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 191,
+        "originalName": "Menottes",
+        "contentVersion": "0.10.0",
+        "folderPath": "Physique",
+        "sourceEndPage": 192
+      }
+    }
+  },
+  {
+    "name": "Modérateur de son",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité 2, Taille 1, Structure 2, Disponibilité ••</p><p>Effets : Un modérateur de son est plus connu sous le nom trompeur de « silencieux » répandu par le cinéma et d’autres médias. Il s’agit d’un cylindre placé à l’extrémité du canon d’une arme qui altère et réduit le son des coups de feu. Utiliser un modérateur de son présente bien des avantages mineurs, mais on en dégagera deux notables : la précision à courte portée et la dissimulation.</p><p>Précision améliorée : La disposition du modérateur fait que la balle passe par un canon plus long, et homogénéise l’expulsion de gaz chauds qui peuvent légèrement affecter la trajectoire du projectile. En termes de jeu, le score de dégât d’une arme à feu avec modérateur est réduit de -1 en raison du ralentissement de la balle, mais le tireur bénéficie d’un bonus de +2 à portée courte.</p><p>Position dissimulée : Le son change énormément, à tel point que la plupart des gens n’identifient pas le bruit comme celui d’un coup de feu et ne parviennent souvent pas à en déterminer la localisation. Un modérateur réduit également de beaucoup l’éclat du tir, ce qui aide le tireur à rester dissimulé. Un personnage essayant de reconnaître un tel tir doit réussir un jet d’Astuce + Armes à feu – 2. Tout personnage essayant de localiser le tireur d’après le son du coup de feu subit également un malus de -2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 192</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-moderateur-de-son",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 192,
+        "originalName": "Modérateur de son",
+        "contentVersion": "0.10.0",
+        "folderPath": "Physique"
+      }
+    }
+  },
+  {
+    "name": "Pied-de-biche",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité 3, Taille 2, Structure 4, Disponibilité •</p><p>Effets : Un pied-de-biche est un morceau d’acier recourbé utilisé pour ouvrir les caisses de livraison, les portes coincées et toute autre chose qu’une personne normale ne pourrait débloquer à la main. Ses dés supplémentaires s’ajoutent à tout jet où un levier est utile. Lorsque votre personnage s’en sert pour ouvrir quelque chose, il retranche 2 points à la Solidité du verrou ou de l’obstacle. Enfin, un pied-de-biche peut être utilisé comme arme (voir le tableau p. 180).</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 192</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 3,
+      "structure": {
+        "value": 4,
+        "max": 4
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-pied-de-biche",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 192,
+        "originalName": "Pied-de-biche",
+        "contentVersion": "0.10.0",
+        "folderPath": "Physique"
+      }
+    }
+  },
+  {
+    "name": "Piège à ours",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité 3, Taille 2, Structure 5, Disponibilité ••</p><p>Effets : Un piège à ours est un engin de métal qui ressemble à des mâchoires cruelles. Lorsqu’un humain ou un gros animal marche sur le piège, celui-ci se referme sur sa jambe. Du fait de la forme en dents de scie du piège, il peut infliger des hémorragies graves ou même des fractures. Le piège inflige 3 dégâts létaux et ignore 2 points de protection ou de Solidité. Un personnage pris dans le piège peut tenter de s’en dégager par une action instantanée. Cela nécessite un jet de Force + Vigueur minoré du bonus de dés du piège du fait de la douleur et de la puissance des mâchoires. En cas d’échec, le personnage subit 1 point de dégât létal alors que les mâchoires s’enfoncent encore plus. Les créatures dénuées de pouces opposables ne peuvent se dégager de cette façon et doivent s’arracher au piège.</p><p>Du fait de sa taille et de sa masse, peu discrètes, il est difficile de camoufler un piège à ours. Tout jet en ce sens subit un malus équivalent au bonus de dés du piège à ours.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 192</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 3,
+      "structure": {
+        "value": 5,
+        "max": 5
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-piege-a-ours",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 192,
+        "originalName": "Piège à ours",
+        "contentVersion": "0.10.0",
+        "folderPath": "Physique"
+      }
+    }
+  },
+  {
+    "name": "Tenue de camouflage",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+2 dés supplémentaires, Solidité 1, Taille 2, Structure 3, Disponibilité ••</p><p>Effets : Une tenue de camouflage permet à son porteur de se fondre suffisamment dans le décor pour qu’un œil non averti ne le remarque pas. Pour être efficace, les teintes de la tenue doivent être adaptées à l’environnement : vert et brun pour une forêt, gris dans une zone urbaine, etc. Une tenue de camouflage appropriée ajoute ses dés supplémentaires à tout jet pour passer inaperçu.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 192</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-tenue-de-camouflage",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 192,
+        "originalName": "Tenue de camouflage",
+        "contentVersion": "0.10.0",
+        "folderPath": "Physique"
+      }
+    }
+  },
+  {
+    "name": "Déguisement",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+1 à +3 dés supplémentaires, Solidité 1, Taille 3, Structure 2, Disponibilité • à •••</p><p>Effets : Un bon déguisement peut être très utile pour s’intégrer à un groupe d’inconnus ou pour passer inaperçu dans une foule où l’on n’a pas sa place. Si le costume se prête à la situation, aucun jet n’est nécessaire pour se fondre dans la masse. Tout jet pour repérer activement l’intrus subit un malus équivalent aux dés supplémentaires du déguisement, tandis que le personnage déguisé bénéficie des dés supplémentaires en bonus pour rester incognito.</p><p>Avec un déguisement, un personnage peut imiter le premier point d’un Atout Social qui serait logique dans le cadre de la scène. Par exemple, le personnage ne peut pas faire apparaître de l’argent, mais il peut mettre ses consommations sur une ardoise inexistante, ce qui équivaudrait à un • en Ressources. Un jet de Calme + Subterfuge est nécessaire pour garder la face devant une personne suspicieuse, opposé à l’Astuce + Subterfuge de cette dernière. Les dés supplémentaires s’appliquent pour le menteur, mais n’affectent pas l’autre personne.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 192</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-deguisement",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 192,
+        "originalName": "Déguisement",
+        "contentVersion": "0.10.0",
+        "folderPath": "Social"
+      }
+    }
+  },
+  {
+    "name": "Liquide",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+1 à +5 dés supplémentaires, Solidité 1, Taille 2, Structure 1, Disponibilité • à •••••</p><p>Effets : Ceci représente une liasse de billets, une valise remplie d’argent, un numéro de compte à l’étranger ou tout autre moyen de transfert d’argent. Il ne s’agit pas de la même chose que l’Atout Ressources, étant donné qu’il ne s’agit pas d’une rentrée d’argent régulière. Cependant, dans le cadre d’un jet social où un pot-de-vin serait utile, du liquide peut être dépensé pour obtenir un nombre de dés supplémentaires équivalent à sa Disponibilité. Il peut aussi être dépensé pour acquérir un objet de Disponibilité égale. Pour des utilisations plus détaillées, considérez que la somme en jeu équivaut aux revenus mensuels offerts par l’Atout Ressources au même niveau.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 192–193</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 5,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-liquide",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 192,
+        "originalName": "Liquide",
+        "contentVersion": "0.10.0",
+        "folderPath": "Social",
+        "sourceEndPage": 193
+      }
+    }
+  },
+  {
+    "name": "Mode",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>+1 à +3 dés supplémentaires, Solidité 1, Taille 2, Structure 1, Disponibilité • à •••••</p><p>Les États représentent différentes manières dont les événements ont pu affecter votre personnage, et ce qu’il peut faire pour s’en remettre. Les joueurs ne peuvent pas acheter des États ; ils les acquièrent par le biais d’événements en jeu, et ceux-ci persistent jusqu’à ce que des critères de résolution soient satisfaits. Un personnage ne peut pas avoir plusieurs fois le même État, à moins que ceux-ci ne s’appliquent à des choses bien distinctes. Par exemple, votre personnage peut avoir à la fois l’Illusion que des araignées grouillent sous sa peau et celle que ses amis veulent sa mort. Chacune doit être résolue séparément. Un personnage peut acquérir un État de diverses façons. Les Disciplines peuvent imposer certains États à leurs victimes, la plupart négatifs. Un joueur qui accomplit un succès exceptionnel peut également choisir d’acquérir un État lié aux circonstances, et traverser un point de rupture peut s’accompagner de l’acquisition d’un État. Le Conteur peut également choisir d’accorder des États selon le déroulement de l’histoire. Les résolutions indiquées pour chaque État représentent les méthodes les plus courantes d’y mettre fin. D’autres circonstances peuvent également résoudre un État s’il est logique qu’elles y mettent un terme. Discutez avec le Conteur de la résolution d’un État. Lorsque votre personnage résout un État, vous acquérez un Battement. Si un État part au bout de sa limite de temps intrinsèque, vous n’acquérez pas de Battement ; attendre qu’un État parte ne compte pas comme une résolution. Certains États portent le qualificatif « Persistant ». Cela signifie qu’ils vont probablement durer longtemps et ne pourront être résolus de façon permanente que par de grands efforts dans ce but précis. Une fois par chapitre, un personnage peut acquérir un Battement lorsqu’un État Persistant a un impact sur sa vie. Effets : Ne jamais sous-estimer l’impact de la dernière mode. À l’instar d’un déguisement, des vêtements à la mode permettent à un personnage de s’intégrer. Cependant, le but d’être à la mode est d’attirer l’attention, pas de se fondre dans la masse. Il ne s’agit pas d’être un anonyme, mais de se faire remarquer. Bien entendu, les vêtements choisis doivent être adaptés au cadre. Une tenue punk-chic serait par exemple fort déplacée au sein d’un cocktail. Dans le cas d’une tenue qui jure, les dés supplémentaires deviennent à la place un malus à toutes les Compétences Sociales.</p><p>Les dés supplémentaires conférés par une tenue à la mode correspondent à la moitié de sa Disponibilité, arrondie au supérieur.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 193</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-equipment-mode",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 193,
+        "originalName": "Mode",
+        "contentVersion": "0.10.0",
+        "folderPath": "Social"
+      }
+    }
+  }
+]

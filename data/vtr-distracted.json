@@ -1,0 +1,33 @@
+[
+  {
+    "name": "Distrait",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage est harcelé par une multitude de petits assauts qui l’empêchent de réfléchir correctement. Il ne peut pas prendre d’actions étendues et subit un malus de -2 dés à tout jet reposant sur la perception, la concentration ou la précision. Résoudre cet État ne rapporte pas un Battement.</p><p>Sources potentielles : Être au sein d’un essaim.</p><p>Résolution : Quittez l’essaim.</p><p>Battement : S/O</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 303 — Distracted</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-distracted-distracted",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 303,
+        "originalName": "Distracted",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Saignement",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage saigne abondamment d’une plaie ouverte.</p><p><strong>Effet :</strong> Il subit un <strong>malus de blessure de −1</strong>, ou augmente de 1 la gravité d’un malus de blessure existant. À chaque tour où il continue de saigner, il subit automatiquement <strong>1 contondant</strong>.</p><p><strong>Cause :</strong> Une arme à feu ou une arme tranchante qui inflige en une seule attaque plus de dégâts que la Vigueur de la victime peut provoquer ce Tilt.</p><p><strong>Fin :</strong> Passer un tour à exercer une pression avec un tissu ou poser un garrot arrête le saignement. Toute forme de guérison accélérée, même 1 contondant, y met également fin. Les morts-vivants y sont immunisés.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 143 — Bleeding</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-tilt-bleeding",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 143,
+        "originalName": "Bleeding",
+        "contentVersion": "0.5.0",
+        "folderPath": "Nouveaux Tilts"
+      }
+    }
+  },
+  {
+    "name": "En feu",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage a pris feu et continuera de brûler tant qu’il n’éteint pas les flammes.</p><p><strong>Effet :</strong> Il subit automatiquement chaque tour des dégâts égaux à <strong>1 + niveau de chaleur du feu</strong>, en plus du Tilt Aveuglé.</p><p><strong>Cause :</strong> Se trouver dans la zone d’une arme incendiaire ou d’un lance-flammes, ou être couvert d’essence puis enflammé.</p><p><strong>Fin :</strong> Il faut au moins un tour pour se couvrir d’eau ou d’une substance appropriée. Se jeter au sol et rouler réduit le niveau de chaleur de 1 par tour jusqu’à extinction. Une autre personne peut étouffer ou battre les flammes avec une couverture ou similaire, une action instantanée réduisant la chaleur de 1 par tour.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 143 — Burning</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-tilt-burning",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 143,
+        "originalName": "Burning",
+        "contentVersion": "0.5.0",
+        "folderPath": "Nouveaux Tilts"
+      }
+    }
+  },
+  {
+    "name": "Armure percée",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Des impacts répétés ou une attaque dévastatrice ont éventré l’armure.</p><p><strong>Effet :</strong> Divisez par deux toutes les valeurs d’armure, arrondies à l’inférieur, jusqu’à réparation ou réajustement.</p><p><strong>Cause :</strong> Subir en une seule attaque plus de dégâts que la valeur d’armure générale, de la part d’une arme de gros calibre ou d’un instrument perforant.</p><p><strong>Fin :</strong> Prendre quelques tours pour remplacer l’armure, ou la réparer hors combat. Les armures surnaturelles peuvent se réparer automatiquement ou être immunisées, au choix du Conteur.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 143 — Pierced Armor</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-tilt-pierced-armor",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 143,
+        "originalName": "Pierced Armor",
+        "contentVersion": "0.5.0",
+        "folderPath": "Nouveaux Tilts"
+      }
+    }
+  },
+  {
+    "name": "Cloué",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un membre ou un vêtement du personnage est fixé à une surface par un projectile ou une arme.</p><p><strong>Effet :</strong> La cible ne peut pas se déplacer. Sa Défense est divisée par deux et elle ne peut pas entreprendre d’action exigeant la mobilité complète du corps, comme certains jets d’Athlétisme.</p><p><strong>Cause :</strong> Une arme perforante peut viser un membre avec <strong>−3 en plus de la Défense</strong> ou un vêtement avec <strong>−5</strong>. Pour un membre, infliger au moins autant de dégâts que la Vigueur suffit ; pour un vêtement, un seul succès suffit. Une lance peut aussi clouer une cible, mais l’attaquant doit abandonner l’arme.</p><p><strong>Fin :</strong> Arracher un membre sans outils exige <strong>Force + Vigueur −3</strong> ; sur un succès, la cible subit 1 létal en se libérant. Avec des outils ou chirurgicalement, utilisez <strong>Force + Artisanat −2</strong> sans dégâts supplémentaires en cas de succès. Se libérer d’un vêtement cloué demande une action.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 143 — Pinned</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-tilt-pinned",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 143,
+        "originalName": "Pinned",
+        "contentVersion": "0.5.0",
+        "folderPath": "Nouveaux Tilts"
+      }
+    }
+  }
+]

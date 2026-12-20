@@ -1,0 +1,326 @@
+[
+  {
+    "name": "Forme de Crépuscule",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Si l’entité entre dans le monde matériel, elle le fait dans le <strong>Crépuscule</strong>. Cet Effet ne coûte rien.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 131 — TWILIGHT FORM</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-manifest-twilight-form",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 131,
+        "originalName": "TWILIGHT FORM",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Discorporation",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>En cas d’urgence, l’entité peut volontairement se <strong>Discorporer</strong> comme si elle avait perdu tout son Corpus à cause de dégâts létaux — une manière douloureuse d’échapper à une entité plus puissante qui menace de la tuer définitivement. Cet Effet ne coûte rien.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 131 — DISCORPORATE</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-manifest-discorporate",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 131,
+        "originalName": "DISCORPORATE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Reach",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Esprit uniquement.</strong> En dépensant <strong>1 Essence</strong>, l’esprit s’applique la Condition <strong>Reaching</strong>. Le jet d’activation subit une pénalité égale à la Force locale du Voile.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 131 — REACHING</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-manifest-reaching",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 131,
+        "originalName": "REACHING",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Brèche dans le Voile",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Esprit uniquement — nécessite la Condition Résonant.</strong> En dépensant <strong>3 Essence</strong>, l’esprit se force à travers le Voile : il retourne dans le Hisil depuis le monde matériel, ou entre dans le monde matériel sous Forme de Crépuscule. Le jet d’activation subit une pénalité égale à la Force locale du Voile.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 131 — GAUNTLET BREACH</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-manifest-gauntlet-breach",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 131,
+        "originalName": "GAUNTLET BREACH",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Portail avernien",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Fantôme, ange ou esprit lié à la mort uniquement — nécessite la Condition Open.</strong> En dépensant <strong>3 Essence</strong>, l’entité ouvre un portail voisin vers les Enfers et applique la Condition <strong>Underworld Gate</strong> au lieu.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 131 — AVERNIAN GATEWAY</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-manifest-avernian-gateway",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 131,
+        "originalName": "AVERNIAN GATEWAY",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Portail vers le Hisil",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Esprit ou ange de Rang 3+ uniquement — nécessite la Condition Open.</strong> En dépensant une quantité d’Essence égale à la <strong>Force du Voile</strong>, l’entité ouvre un portail vers le Hisil que lui-même et d’autres entités peuvent emprunter, appliquant la Condition <strong>Shadow Gate</strong> au lieu. Le jet d’activation subit une pénalité égale à la Force locale du Voile.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 131 — SHADOW GATEWAY</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-manifest-shadow-gateway",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 131,
+        "originalName": "SHADOW GATEWAY",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Image",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite une Condition Anchor, Résonant ou Infrastructure.</strong> En dépensant <strong>1 Essence</strong>, l’entité peut rendre sa Forme de Crépuscule visible aux êtres matériels pendant une scène.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 131 — IMAGE</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-manifest-image",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 131,
+        "originalName": "IMAGE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Matérialisation",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Open.</strong> En dépensant <strong>3 Essence</strong>, l’entité peut quitter sa Forme de Crépuscule et acquérir la Condition <strong>Materialized</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 131 — MATERIALIZE</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-manifest-materialize",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 131,
+        "originalName": "MATERIALIZE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Liaison",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Open.</strong> En dépensant <strong>2 Essence</strong>, l’entité s’applique la Condition <strong>Fettered</strong>. Les êtres vivants ciblés contestent le jet avec <strong>Résolution + Sang-froid + Tolérance surnaturelle</strong>. En cas de succès, ils acquièrent la Condition <strong>Urged</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 131 — FETTER</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-manifest-fetter",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 131,
+        "originalName": "FETTER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Déliaison",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Fettered.</strong> En dépensant <strong>1 Essence</strong>, l’entité suspend temporairement la Condition Fettered pour une scène, ce qui lui permet d’utiliser d’autres Manifestations ou de se déplacer dans le Crépuscule. À la fin de la scène, toutes les Manifestations utilisées pendant ce temps prennent immédiatement fin. Si l’entité n’est pas revenue à portée de son Fetter lorsque l’effet se termine, elle tombe immédiatement en dormance.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 131 — UNFETTER</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-manifest-unfetter",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 131,
+        "originalName": "UNFETTER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Possession",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Open.</strong> En dépensant <strong>3 Essence</strong>, l’entité prend temporairement le contrôle d’un objet, d’un cadavre ou d’une créature, appliquant la Condition <strong>Possessed</strong> à la cible. Les cibles vivantes contestent le jet avec <strong>Résolution + Sang-froid + Tolérance surnaturelle</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 131 — POSSESS</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-manifest-possess",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 131,
+        "originalName": "POSSESS",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Prise permanente",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Controlled.</strong> En dépensant <strong>5 Essence</strong>, l’entité prend définitivement le contrôle d’un objet, d’une créature ou d’un cadavre, appliquant la Condition <strong>Claimed</strong>. Les cibles vivantes contestent le jet avec <strong>Résolution + Sang-froid + Tolérance surnaturelle</strong>. L’entité doit posséder les Manifestations <strong>Fetter</strong> et <strong>Possess</strong> pour pouvoir acquérir Claim.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 131 — CLAIM</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-manifest-claim",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 131,
+        "originalName": "CLAIM",
+        "contentVersion": "0.4.1"
+      }
+    }
+  }
+]

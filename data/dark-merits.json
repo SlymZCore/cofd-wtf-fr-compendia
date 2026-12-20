@@ -1,0 +1,123 @@
+[
+  {
+    "name": "Svikiro",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Svikiro (•••)</p><p>Prerequisite: Resolve •••, Composure •••, Awakened or Sleepwalker</p><p>Effect: Your character is a medium among the Shona. He cannot suffer the Claimed Condition, and you may purchase Social Merits to represent the relationships he has forged with ephemeral entities. Choose wamasikati or wedzinza when you purchase this Merit. A wamasikati has successfully attracted the attention of one or more shavi or foreign varoyi. She has the Resonant or Anchor Condition when interacting with any ephemeral entity and can sense the presence of these beings if they are within five yards. The wamasikati can spend a point of Willpower to gain the Open Condition with regards to an ephemeral entity within five yards. This Condition lasts until she ends it by spending a point of Willpower. A wedzinza has been chosen by one or more of his ancestors to convey their will to the living. He has the Open Condition when interacting with the ghost of anyone from his mutupo. The wedzinza may spend a point of Willpower to reduce this to the Anchor or Resonant Condition until she spends another point of Willpower to end this effect. The wedzinza can sense his ancestors and other ghosts of his mutupo within five yards. By spending a point of Willpower, he can communicate with these ghosts even if they are in Twilight.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 123–124</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dark-merits-svikiro",
+        "sourceBook": "Dark Eras Companion",
+        "sourcePage": 123,
+        "originalName": "Svikiro",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mwenemutapa",
+        "sourceEndPage": 124,
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Svikiro Channel",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Svikiro Channel (• or •••)</p><p>Prerequisite: Svikiro Merit</p><p>Effect: When the svikiro is Fettered, he can communicate with the entity fettered to him. He can also permit the in habiting entity to use its Numina and Influences on a target of his choosing within five yards of him, but this does not compel the entity to do so. At three dots, the svikiro may compel the entity to use one of its Numina or Influences as if they were his own by spending a point of Willpower and defeating the entity on a Resolve + Composure roll contested by its Rank + Resistance. He cannot force the being to violate its Ban or approach its Bane.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 124</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dark-merits-svikiro-channel",
+        "sourceBook": "Dark Eras Companion",
+        "sourcePage": 124,
+        "originalName": "Svikiro Channel",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mwenemutapa",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Svikiro Ridden",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Svikiro Ridden (• or •••)</p><p>Prerequisite: Svikiro Merit</p><p>Effect: The svikiro remains aware of events while she is Possessed and can communicate telepathically with the entity possessing her, whether to negotiate with the entity or assist it. If she chooses to cooperate with the entity, it does not suffer the usual penalties to actions it takes with her body. With three dots, the svikiro can exert some control over the actions of an ephemeral entity that has possessed him. By spending a point of Willpower and succeeding on a Resolve + Composure roll contested by the possessing entity’s Rank + Resistance, the svikiro can control it as if their roles were reversed. This lasts until the end of the scene unless the ephem eral entity successfully uses the Possession Manifestation on the svikiro or the medium comes into contact with the entity’s Bane. The svikiro cannot force the entity to act in a way that is inimi cal to it, including approaching its Bane or disobeying its Ban.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 124</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dark-merits-svikiro-ridden",
+        "sourceBook": "Dark Eras Companion",
+        "sourcePage": 124,
+        "originalName": "Svikiro Ridden",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mwenemutapa",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Svikiro Nganga",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Svikiro Nganga (••)</p><p>Prerequisite: Svikiro Merit</p><p>Effect: The svikiro enjoys the benefits of both wamasikati and wedzinza.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 124</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dark-merits-svikiro-nganga",
+        "sourceBook": "Dark Eras Companion",
+        "sourcePage": 124,
+        "originalName": "Svikiro Nganga",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mwenemutapa",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  }
+]

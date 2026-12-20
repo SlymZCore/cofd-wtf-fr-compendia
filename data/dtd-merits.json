@@ -1,0 +1,219 @@
+[
+  {
+    "name": "Cachette",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\">\n<p><strong>Effet :</strong> Votre personnage possède un abri dans lequel il peut se replier lorsque les choses tournent mal. La cachette fait partie de l’Infrastructure qui fait fonctionner la Couverture du personnage, même si le démon peut y accéder quelle que soit l’identité qu’il endosse. Son entrée est ancrée à un point précis du monde réel, mais le lieu lui-même existe hors de l’espace tridimensionnel. Les cachettes sont conçues pour être sûres, non confortables : au mieux, ce sont des espaces sombres et sans fenêtres de la taille d’une chambre.</p>\n<h3 class=\"cofd-fr-section\">Avantages de base</h3>\n<ul class=\"cofd-fr-bullets\">\n<li><strong>Zone conjurée :</strong> la cachette est une conjuration contre les anges. Cette conjuration dure indéfiniment, mais peut être brisée.</li>\n<li><strong>Stase :</strong> le temps ne s’écoule plus dans une cachette. Les êtres qui s’y trouvent ne vieillissent pas et n’ont ni faim ni soif. En revanche, les blessures et maladies n’y guérissent pas sans intervention surnaturelle. Un humain qui y passe plus de jours que sa Résolution + Calme doit subir un point de rupture avec un malus de −2.</li>\n<li><strong>Indécelable :</strong> tout jet visant à découvrir l’entrée, par enquête, observation ou pouvoir occulte, subit un malus égal aux points de Cachette. Une personne à qui l’emplacement a été révélé, ou qui l’a découvert malgré ce malus, peut ensuite transmettre cette information.</li>\n</ul>\n<h3 class=\"cofd-fr-section\">Options achetées avec les points de Cachette</h3>\n<ul class=\"cofd-fr-bullets\">\n<li><strong>Arsenal (•–•••••) :</strong> une fois par chapitre, la cachette fournit gratuitement une arme dont les dégâts sont égaux aux points investis dans Arsenal, deux armes dont les dégâts valent Arsenal −1, et un nombre raisonnablement illimité d’armes dont les dégâts valent Arsenal −2 ou moins. Les armes peuvent changer d’un chapitre à l’autre.</li>\n<li><strong>Pas de Crépuscule (•) :</strong> le Crépuscule n’existe pas dans la cachette. Tout être éphémère qui y entre se Manifeste immédiatement et complètement. Il peut toutefois encore franchir l’entrée avant d’être à l’intérieur.</li>\n<li><strong>Autodestruction (•) :</strong> le démon peut sacrifier la cachette et perdre tous les points qui y sont investis pour infliger un point de dégâts létaux par point à toute personne et toute chose qui s’y trouve. Les survivants ont un tour pour sortir avant la disparition du lieu. Le démon n’a pas besoin d’être présent. Les points perdus peuvent être réassignés selon la Garantie des Atouts.</li>\n<li><strong>Liée à une Couverture (••) :</strong> la cachette n’existe que lorsque le démon endosse une Couverture précise. À chaque retour à cette identité, la cachette se réinitialise : ses dégâts sont réparés, tandis que tout objet ou toute personne qui y avait été laissé a disparu.</li>\n<li><strong>Porte dissimulée (••) :</strong> tant que le personnage est dans la cachette, son entrée physique cesse d’exister. Les êtres éphémères qui en connaissent l’emplacement peuvent encore tenter de la franchir, mais détruire le mur où devrait se trouver la porte ne donne aucun accès.</li>\n<li><strong>Accès facile (•••) :</strong> en dépensant 1 Éther, le personnage peut transformer n’importe quelle porte en entrée de sa cachette. Une seule porte à la fois peut y mener. Lorsqu’une personne quitte la cachette, elle ressort toujours par la dernière porte qu’elle a utilisée pour entrer.</li>\n</ul>\n<p>Un personnage peut posséder plusieurs cachettes, chacune achetée comme un Atout séparé.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 120 — Cachette</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-merit-cachette",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 120,
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "folderPath": "Atouts démoniaques",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Cultistes",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p>Effet : Vous avez fondé une secte basée sur votre identité démoniaque (ce groupe n’a donc aucun lien avec l’une de vos identités de Couverture). Ses membres croient en vous et obéiront à vos ordres, mais leur loyauté dépend avant tout de vos points dans cet Atout. Les cultistes, peu importe leur niveau, peuvent avoir ou non des pactes signés avec le démon, mais cet Atout ne couvre pas ces détails. Si un démon souhaite concevoir un pacte avec un cultiste, le joueur doit gérer cela avec le Conteur normalement. À deux points, le culte croit que vous parlez au nom d’un démon, mais ignore que vous en êtes un. Toute démonstration de pouvoir, à moins de prendre votre forme démoniaque complète, est vue comme une manifestation des « dons faits par notre maître ». Ces cultistes peuvent fournir leur aide sous la forme de Ressources 3, Alliés 3, ou Personnel 3 une fois par histoire. Ils n’effectueront aucune tâche qui provoquerait un point de rupture chez une personne normalement constituée (à la discrétion du Conteur). Ils ne trahiront pas le démon auprès d’une autorité supérieure, qu’elle soit ordinaire (le FBI) ou surnaturelle (un ange impressionnant). À trois points, le culte est conscient que le personnage est un démon, mais ils croient qu’il n’est qu’un serviteur d’un mal plus puissant (ou d’une entité bienveillante, selon la façon dont il se présente). Le culte est prêt à effectuer des tâches qui sont illégales ou qui pourraient potentiellement causer un point de rupture, mais ils refuseront d’enlever, blesser ou tuer d’autres personnes. En plus des avantages fournis par un culte à deux points, le groupe peut aider le démon en transportant certains objets, en se livrant à des actes de vandalisme, en lui servant de chauffeur lorsqu’il doit s’échapper, et en lui fournissant du matériel et des soins médicaux (rien ne dit qu’un médecin ne puisse pas être membre d’un culte). Une fois par chapitre, le démon peut faire appel au savoir du culte, obtenant un bonus de +3 à n’importe quel jet dans lequel le culte pourrait logiquement l’aider. Le culte ne dénoncera pas le démon si ses membres se font interroger par des autorités terrestres, mais des activités illégales répétées et l’absence d’un plan pour ne pas se faire capturer mèneront tôt ou tard à la chute d’un cultiste, qui permettra à son insu de remonter la piste jusqu’au démon, ce qui risque d’exposer sa Couverture. À quatre points, le culte voit dans le démon un puissant émissaire de l’Enfer. Ils ne sont pas prêts à se suicider s’il l’ordonne, mais ils commettront des meurtres, des agressions ou des enlèvements sans ciller, en plus de tous les avantages procurés par les niveaux inférieurs de cet Atout. Le démon peut envoyer les cultistes accomplir toutes sortes de tâches discutables et ils ne craqueront pas face à un interrogatoire mené par des autorités terrestres. Enfin, à cinq points, certains des cultistes sont des stigmatisés ou possèdent des Atouts surnaturels. Le démon peut faire appel à ses cultistes pour user de leurs talents. Ils savent pertinemment ce qu’est le démon et que la Machine-Dieu est un ennemi (à moins qu’il ne soit un Intégrateur). Si le démon souhaite signer un pacte d’âme avec un cultiste, le joueur doit comme d’habitude jouer la scène où il persuade l’humain en question, mais le cultiste en sera certainement honoré.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 121</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-merit-cultistes",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 121,
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 5,
+        "folderPath": "Atouts démoniaques",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Desseins multiples",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p>Effet : Votre personnage est une âme complexe ; il adhère simultanément aux philosophies de deux Desseins. De manière plus pragmatique, il obtient les États des deux Desseins différents.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 121</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-merit-desseins-multiples",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 121,
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "folderPath": "Atouts démoniaques",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Forme terrible",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effet :</strong> La forme démoniaque de votre personnage est exceptionnellement puissante et polyvalente. Référez-vous aux règles de création de la forme démoniaque.</p><ul class=\"cofd-fr-bullets\"><li><strong>Modification corporelle (•) :</strong> votre forme démoniaque possède une Modification additionnelle.</li><li><strong>Avancée technologique (••) :</strong> votre forme démoniaque possède une Technologie additionnelle.</li><li><strong>Propulsion de jet (•••) :</strong> votre forme démoniaque possède une Propulsion additionnelle.</li><li><strong>Processeur double cœur (••••) :</strong> votre forme démoniaque possède un Processeur additionnel.</li></ul><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 121 — Forme terrible</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-merit-forme-terrible",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 121,
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 4,
+        "folderPath": "Atouts démoniaques",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Infrastructure détournée",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p>Effet : Votre personnage a détourné une petite Infrastructure de la Machine-Dieu, la déconnectant du complexe plus large et en en prenant le contrôle. Quelle qu’ait été sa fonction d’origine, elle ne peut désormais que produire de l’Éther, ce qui revient un peu à faire tourner un générateur au propane dans le seul but de récupérer l’eau qu’il rend. Au début de chaque chapitre, votre Infrastructure détournée génère un point d’Éther par point dans cet Atout. Votre personnage doit se rendre physiquement dans son Infrastructure pour collecter cet Éther ; s’il ne peut s’y rendre durant ce chapitre, l’Infrastructure peut stocker jusqu’à 10 points d’Éther. Tout Éther excédentaire est perdu. La quantité d’Éther qu’une Infrastructure détournée génère ne dicte pas quelle est sa taille, mais celles qui génèrent davantage d’Éther ont tendance à être plus étranges : elles ont des écoulements fluorescents, d’étranges tempêtes électriques et autres anomalies. Cette Infrastructure est aussi difficile à trouver que les autres, du moins en ce qui concerne les humains, mais d’autres démons peuvent braconner l’Éther qu’elle génère s’ils la découvrent. Les Infrastructures détournées possèdent des Piliers. Vous devez décider quelle forme prend cet objet et où il se trouve. S’il est détruit, l’Infrastructure cessera de fonctionner et de générer de l’Éther. Dans cette éventualité, vous pouvez redistribuer les points de cet Atout (voir la Garantie des Atouts, p. 290).</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 121</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-merit-infrastructure-detournee",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 121,
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 3,
+        "folderPath": "Atouts démoniaques",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Professionnel accompli (Dessein)",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p>Effet : Votre personnage peut résoudre l’État de son Dessein deux fois par chapitre au lieu d’une seule. Vous ne pouvez choisir cet Atout si vous êtes l’un des Insondables. Si vous possédez l’Atout Desseins multiples, vous pouvez acheter cet Atout pour chaque Dessein auquel vous adhérez.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 122</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-merit-professionnel-accompli-dessein",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 122,
+        "contentVersion": "0.7.0",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "folderPath": "Atouts démoniaques",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Transformation versatile",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p>Effet : Lorsque vous vous transformez partiellement sous votre forme démoniaque (voir Transformation partielle, p. 194), cela vous coûte 1 point d’Éther pour toutes les deux capacités de forme manifestées. Vous n’avez pas à en manifester deux à la fois si vous ne le souhaitez pas.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 122</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-merit-transformation-versatile",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 122,
+        "contentVersion": "0.7.0",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "folderPath": "Atouts démoniaques",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  }
+]

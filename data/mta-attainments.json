@@ -1,0 +1,1417 @@
+[
+  {
+    "name": "Contresort — Mort",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La connaissance d’un Arcane apprend au mage à défaire les Imagos formés avec cet Arcane. Pour utiliser cet Accomplissement, le mage doit voir son rival lancer le sort grâce à la Vision du Mage active ; une fois le sort déclenché et seulement perçu par la Vision périphérique, il est trop tard.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Contresort est une <strong>Confrontation de Volontés</strong> entre <strong>Gnose + Arcane</strong> du lanceur et <strong>Gnose + Arcane</strong> du mage qui contre. Il peut contrer tout sort utilisant cet Arcane et vise toujours l’Arcane le plus élevé du sort. Contrer un mage dont le score dans l’Arcane concerné est supérieur coûte <strong>1 Mana</strong>. Contresort est une <strong>action instantanée</strong>. En combat, un mage employant la Vision du Mage active peut tenter de contrer même si le lanceur agit avant lui dans l’Initiative, à condition de ne pas avoir déjà utilisé son action.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 192 — Counterspell (Death)</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-counterspell-death",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 192,
+        "originalName": "Counterspell (Death)",
+        "contentVersion": "0.7.0",
+        "folderPath": "Mort/•",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Contresort — Destin",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La connaissance d’un Arcane apprend au mage à défaire les Imagos formés avec cet Arcane. Pour utiliser cet Accomplissement, le mage doit voir son rival lancer le sort grâce à la Vision du Mage active ; une fois le sort déclenché et seulement perçu par la Vision périphérique, il est trop tard.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Contresort est une <strong>Confrontation de Volontés</strong> entre <strong>Gnose + Arcane</strong> du lanceur et <strong>Gnose + Arcane</strong> du mage qui contre. Il peut contrer tout sort utilisant cet Arcane et vise toujours l’Arcane le plus élevé du sort. Contrer un mage dont le score dans l’Arcane concerné est supérieur coûte <strong>1 Mana</strong>. Contresort est une <strong>action instantanée</strong>. En combat, un mage employant la Vision du Mage active peut tenter de contrer même si le lanceur agit avant lui dans l’Initiative, à condition de ne pas avoir déjà utilisé son action.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 192 — Counterspell (Fate)</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-counterspell-fate",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 192,
+        "originalName": "Counterspell (Fate)",
+        "contentVersion": "0.7.0",
+        "folderPath": "Destin/•",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Contresort — Forces",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La connaissance d’un Arcane apprend au mage à défaire les Imagos formés avec cet Arcane. Pour utiliser cet Accomplissement, le mage doit voir son rival lancer le sort grâce à la Vision du Mage active ; une fois le sort déclenché et seulement perçu par la Vision périphérique, il est trop tard.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Contresort est une <strong>Confrontation de Volontés</strong> entre <strong>Gnose + Arcane</strong> du lanceur et <strong>Gnose + Arcane</strong> du mage qui contre. Il peut contrer tout sort utilisant cet Arcane et vise toujours l’Arcane le plus élevé du sort. Contrer un mage dont le score dans l’Arcane concerné est supérieur coûte <strong>1 Mana</strong>. Contresort est une <strong>action instantanée</strong>. En combat, un mage employant la Vision du Mage active peut tenter de contrer même si le lanceur agit avant lui dans l’Initiative, à condition de ne pas avoir déjà utilisé son action.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 192 — Counterspell (Forces)</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-counterspell-forces",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 192,
+        "originalName": "Counterspell (Forces)",
+        "contentVersion": "0.7.0",
+        "folderPath": "Forces/•",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Contresort — Vie",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La connaissance d’un Arcane apprend au mage à défaire les Imagos formés avec cet Arcane. Pour utiliser cet Accomplissement, le mage doit voir son rival lancer le sort grâce à la Vision du Mage active ; une fois le sort déclenché et seulement perçu par la Vision périphérique, il est trop tard.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Contresort est une <strong>Confrontation de Volontés</strong> entre <strong>Gnose + Arcane</strong> du lanceur et <strong>Gnose + Arcane</strong> du mage qui contre. Il peut contrer tout sort utilisant cet Arcane et vise toujours l’Arcane le plus élevé du sort. Contrer un mage dont le score dans l’Arcane concerné est supérieur coûte <strong>1 Mana</strong>. Contresort est une <strong>action instantanée</strong>. En combat, un mage employant la Vision du Mage active peut tenter de contrer même si le lanceur agit avant lui dans l’Initiative, à condition de ne pas avoir déjà utilisé son action.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 192 — Counterspell (Life)</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-counterspell-life",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 192,
+        "originalName": "Counterspell (Life)",
+        "contentVersion": "0.7.0",
+        "folderPath": "Vie/•",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Contresort — Matière",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La connaissance d’un Arcane apprend au mage à défaire les Imagos formés avec cet Arcane. Pour utiliser cet Accomplissement, le mage doit voir son rival lancer le sort grâce à la Vision du Mage active ; une fois le sort déclenché et seulement perçu par la Vision périphérique, il est trop tard.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Contresort est une <strong>Confrontation de Volontés</strong> entre <strong>Gnose + Arcane</strong> du lanceur et <strong>Gnose + Arcane</strong> du mage qui contre. Il peut contrer tout sort utilisant cet Arcane et vise toujours l’Arcane le plus élevé du sort. Contrer un mage dont le score dans l’Arcane concerné est supérieur coûte <strong>1 Mana</strong>. Contresort est une <strong>action instantanée</strong>. En combat, un mage employant la Vision du Mage active peut tenter de contrer même si le lanceur agit avant lui dans l’Initiative, à condition de ne pas avoir déjà utilisé son action.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 192 — Counterspell (Matter)</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-counterspell-matter",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 192,
+        "originalName": "Counterspell (Matter)",
+        "contentVersion": "0.7.0",
+        "folderPath": "Matière/•",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Contresort — Psyché",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La connaissance d’un Arcane apprend au mage à défaire les Imagos formés avec cet Arcane. Pour utiliser cet Accomplissement, le mage doit voir son rival lancer le sort grâce à la Vision du Mage active ; une fois le sort déclenché et seulement perçu par la Vision périphérique, il est trop tard.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Contresort est une <strong>Confrontation de Volontés</strong> entre <strong>Gnose + Arcane</strong> du lanceur et <strong>Gnose + Arcane</strong> du mage qui contre. Il peut contrer tout sort utilisant cet Arcane et vise toujours l’Arcane le plus élevé du sort. Contrer un mage dont le score dans l’Arcane concerné est supérieur coûte <strong>1 Mana</strong>. Contresort est une <strong>action instantanée</strong>. En combat, un mage employant la Vision du Mage active peut tenter de contrer même si le lanceur agit avant lui dans l’Initiative, à condition de ne pas avoir déjà utilisé son action.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 192 — Counterspell (Mind)</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-counterspell-mind",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 192,
+        "originalName": "Counterspell (Mind)",
+        "contentVersion": "0.7.0",
+        "folderPath": "Psyché/•",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Contresort — Prime",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La connaissance d’un Arcane apprend au mage à défaire les Imagos formés avec cet Arcane. Pour utiliser cet Accomplissement, le mage doit voir son rival lancer le sort grâce à la Vision du Mage active ; une fois le sort déclenché et seulement perçu par la Vision périphérique, il est trop tard.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Contresort est une <strong>Confrontation de Volontés</strong> entre <strong>Gnose + Arcane</strong> du lanceur et <strong>Gnose + Arcane</strong> du mage qui contre. Il peut contrer tout sort utilisant cet Arcane et vise toujours l’Arcane le plus élevé du sort. Contrer un mage dont le score dans l’Arcane concerné est supérieur coûte <strong>1 Mana</strong>. Contresort est une <strong>action instantanée</strong>. En combat, un mage employant la Vision du Mage active peut tenter de contrer même si le lanceur agit avant lui dans l’Initiative, à condition de ne pas avoir déjà utilisé son action.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 192 — Counterspell (Prime)</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-counterspell-prime",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 192,
+        "originalName": "Counterspell (Prime)",
+        "contentVersion": "0.7.0",
+        "folderPath": "Prime/•",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Contresort — Espace",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La connaissance d’un Arcane apprend au mage à défaire les Imagos formés avec cet Arcane. Pour utiliser cet Accomplissement, le mage doit voir son rival lancer le sort grâce à la Vision du Mage active ; une fois le sort déclenché et seulement perçu par la Vision périphérique, il est trop tard.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Contresort est une <strong>Confrontation de Volontés</strong> entre <strong>Gnose + Arcane</strong> du lanceur et <strong>Gnose + Arcane</strong> du mage qui contre. Il peut contrer tout sort utilisant cet Arcane et vise toujours l’Arcane le plus élevé du sort. Contrer un mage dont le score dans l’Arcane concerné est supérieur coûte <strong>1 Mana</strong>. Contresort est une <strong>action instantanée</strong>. En combat, un mage employant la Vision du Mage active peut tenter de contrer même si le lanceur agit avant lui dans l’Initiative, à condition de ne pas avoir déjà utilisé son action.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 192 — Counterspell (Space)</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-counterspell-space",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 192,
+        "originalName": "Counterspell (Space)",
+        "contentVersion": "0.7.0",
+        "folderPath": "Espace/•",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Contresort — Esprit",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La connaissance d’un Arcane apprend au mage à défaire les Imagos formés avec cet Arcane. Pour utiliser cet Accomplissement, le mage doit voir son rival lancer le sort grâce à la Vision du Mage active ; une fois le sort déclenché et seulement perçu par la Vision périphérique, il est trop tard.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Contresort est une <strong>Confrontation de Volontés</strong> entre <strong>Gnose + Arcane</strong> du lanceur et <strong>Gnose + Arcane</strong> du mage qui contre. Il peut contrer tout sort utilisant cet Arcane et vise toujours l’Arcane le plus élevé du sort. Contrer un mage dont le score dans l’Arcane concerné est supérieur coûte <strong>1 Mana</strong>. Contresort est une <strong>action instantanée</strong>. En combat, un mage employant la Vision du Mage active peut tenter de contrer même si le lanceur agit avant lui dans l’Initiative, à condition de ne pas avoir déjà utilisé son action.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 192 — Counterspell (Spirit)</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-counterspell-spirit",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 192,
+        "originalName": "Counterspell (Spirit)",
+        "contentVersion": "0.7.0",
+        "folderPath": "Esprit/•",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Contresort — Temps",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La connaissance d’un Arcane apprend au mage à défaire les Imagos formés avec cet Arcane. Pour utiliser cet Accomplissement, le mage doit voir son rival lancer le sort grâce à la Vision du Mage active ; une fois le sort déclenché et seulement perçu par la Vision périphérique, il est trop tard.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Contresort est une <strong>Confrontation de Volontés</strong> entre <strong>Gnose + Arcane</strong> du lanceur et <strong>Gnose + Arcane</strong> du mage qui contre. Il peut contrer tout sort utilisant cet Arcane et vise toujours l’Arcane le plus élevé du sort. Contrer un mage dont le score dans l’Arcane concerné est supérieur coûte <strong>1 Mana</strong>. Contresort est une <strong>action instantanée</strong>. En combat, un mage employant la Vision du Mage active peut tenter de contrer même si le lanceur agit avant lui dans l’Initiative, à condition de ne pas avoir déjà utilisé son action.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 192 — Counterspell (Time)</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-counterspell-time",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 192,
+        "originalName": "Counterspell (Time)",
+        "contentVersion": "0.7.0",
+        "folderPath": "Temps/•",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Yeux des morts",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le mage détecte les fantômes et les phénomènes de Crépuscule liés à la mort grâce à sa Vision périphérique. Avec la Vision de Mort active, il voit automatiquement les âmes et les fantômes dans le Crépuscule.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Un fantôme qui utilise un pouvoir pour se cacher provoque une Confrontation de Volontés. En dépensant <strong>1 Mana</strong>, le mage peut interagir physiquement avec les fantômes pendant une scène : leur parler, les toucher et même les frapper. Il devient en retour vulnérable à leurs interactions.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 192 — Eyes of the Dead</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-lesser-death",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 192,
+        "originalName": "Eyes of the Dead",
+        "contentVersion": "0.7.0",
+        "folderPath": "Mort/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Durée conditionnelle",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le mage peut ajouter à un sort une condition qui met fin à son effet et, en échange, prolonger sa Durée.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Dépensez <strong>1 Mana</strong> pour ajouter une Durée conditionnelle. Une condition improbable ajoute un niveau de Durée ; une condition peu fréquente en ajoute deux ; une condition commune, qui se produira presque certainement bientôt, en ajoute trois. Lorsque la condition survient, le sort prend fin quel que soit le temps de Durée restant. Le mage doit toujours payer le Mana et l’Allonge nécessaires si la Durée devient indéfinie.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 192 — Conditional Duration</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-lesser-fate",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 192,
+        "originalName": "Conditional Duration",
+        "contentVersion": "0.7.0",
+        "folderPath": "Destin/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Force précise",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le mage maîtrise assez finement les Forces pour optimiser une application volontaire d’énergie, lors d’une attaque ordinaire ou d’un sort produisant un projectile physique.</p><h3 class=\"cofd-fr-section\">Système</h3><p>S’il dispose d’un tour complet pour calculer son action, le mage obtient la qualité <strong>9-relance</strong> sur le jet. Contre un objet immobile, il ignore <strong>2 points de Solidité</strong> et un coup réussi inflige automatiquement <strong>2 dégâts de Structure supplémentaires</strong>. Contre une cible immobile protégée, l’attaque détruit et ignore 1/1 de Protection si elle réussit. Cet Accomplissement ne fonctionne pas contre une cible se déplaçant plus vite qu’au pas.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 192 — Precise Force</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-lesser-forces",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 192,
+        "originalName": "Precise Force",
+        "contentVersion": "0.7.0",
+        "folderPath": "Forces/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Restauration du Schéma améliorée",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un Apprenti de Vie emploie le Mana avec davantage d’efficacité pour restaurer son Schéma et supporte mieux le Drain de Schéma.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Le mage soigne les dégâts contondants au rythme de <strong>1 blessure par Mana</strong> et les dégâts létaux au rythme de <strong>1 blessure pour 2 Mana</strong>, au lieu du coût normal de trois Mana par blessure. Lorsqu’il draine un Attribut Physique pour obtenir du Mana, les traits dérivés fondés sur cet Attribut ne sont pas modifiés.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 193 — Improved Pattern Restoration</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-lesser-life",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 193,
+        "originalName": "Improved Pattern Restoration",
+        "contentVersion": "0.7.0",
+        "folderPath": "Vie/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Permanence",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Modifier durablement un objet est plus facile que changer un être vivant.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Le personnage peut dépenser <strong>1 Mana</strong> au lieu d’utiliser une Allonge pour appliquer le facteur de Durée avancé à un sort dont Matière est l’Arcane le plus élevé.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 193 — Permanence</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-lesser-matter",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 193,
+        "originalName": "Permanence",
+        "contentVersion": "0.7.0",
+        "folderPath": "Matière/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Œil de l’esprit",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le mage détecte les Goéties, les autres entités astrales et les êtres qui projettent surnaturellement leur esprit hors de leur corps. Sa Vision périphérique réagit même à leur présence passive et sa Vision de Psyché active les révèle dans le Crépuscule mental.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Une Goétie qui se dissimule provoque une Confrontation de Volontés. En dépensant <strong>1 Mana</strong>, le mage peut interagir avec les Goéties pendant une scène : parler, toucher ou frapper, tout en devenant vulnérable à leurs interactions.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 193 — Mind’s Eye</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-lesser-mind",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 193,
+        "originalName": "Mind’s Eye",
+        "contentVersion": "0.7.0",
+        "folderPath": "Psyché/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Contresort universel",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un Apprenti de Prime comprend assez bien la structure de l’Imago pour la perturber directement.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Le mage peut utiliser Contresort contre <strong>n’importe quel sort Éveillé</strong>. Il lance <strong>Gnose + Prime</strong> s’il ne connaît pas l’Arcane utilisé ou si cette réserve est supérieure. Il peut aussi dépenser <strong>1 Mana</strong> pour contrer l’Arcane le plus faible du sort plutôt que son Arcane principal.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 193 — Universal Counterspell</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-lesser-prime",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 193,
+        "originalName": "Universal Counterspell",
+        "contentVersion": "0.7.0",
+        "folderPath": "Prime/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Portée sympathique",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un Apprenti d’Espace peut lancer un sort sur un sujet qu’il ne perçoit pas directement en exploitant une connexion sympathique et un Yantra représentant ce sujet.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Le sort doit normalement être à portée sensorielle ; le mage utilise un Yantra de sympathie et dépense <strong>1 Mana</strong>. Le sort est Résisté par la fragilité de la connexion sympathique. Si le mage ignore le nom sympathique du sujet, le niveau de Résistance augmente de un.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 193 — Sympathetic Range</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-lesser-space",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 193,
+        "originalName": "Sympathetic Range",
+        "contentVersion": "0.7.0",
+        "folderPath": "Espace/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Yeux de l’Esprit",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le mage détecte les phénomènes spirituels du Crépuscule grâce à sa Vision périphérique et voit automatiquement les esprits et êtres projetés dans le Crépuscule avec sa Vision d’Esprit active.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Un esprit utilisant un pouvoir de dissimulation provoque une Confrontation de Volontés. En dépensant <strong>1 Mana</strong>, le mage peut interagir avec les esprits pendant une scène : parler, toucher ou frapper, tout en devenant vulnérable à leurs interactions.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 193 — Spirit Eyes</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-lesser-spirit",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 193,
+        "originalName": "Spirit Eyes",
+        "contentVersion": "0.7.0",
+        "folderPath": "Esprit/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Sympathie temporelle",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le mage peut employer un sort de Temps contre le passé d’un sujet.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Le mage doit lancer le sort sur le sujet tel qu’il existe maintenant, à portée sensorielle, employer un Yantra de sympathie et dépenser <strong>1 Mana</strong>. Le sort est Résisté par la fragilité de la sympathie temporelle, augmentée de un si le mage ignore le nom sympathique du sujet. Cet Accomplissement peut être combiné à Portée sympathique en payant les deux activations.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 193 — Temporal Sympathy</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-lesser-time",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 193,
+        "originalName": "Temporal Sympathy",
+        "contentVersion": "0.7.0",
+        "folderPath": "Temps/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Armure du Mage — Mort",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Activation :</strong> dépensez <strong>1 Mana</strong> par une action réflexe. L’Armure du Mage reste active pour la scène, même si le mage tombe inconscient, jusqu’à sa mort. Une seule Armure du Mage peut être active à la fois ; le mage peut en changer réflexivement en dépensant du Mana. Les Armures qui augmentent la Défense fonctionnent aussi contre les attaques surprises.</p><p>Un champ d’entropie donne au corps du mage une résistance semblable à celle d’un mort-vivant.</p><p><strong>Effet :</strong> les dégâts létaux provenant d’attaques cinétiques — balles, griffes, pierres, etc. — sont rétrogradés en dégâts contondants. Le mage n’a pas à effectuer de jet pour rester conscient lorsque sa piste de Santé est remplie.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 193 — Death Armor</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-armor-death",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 193,
+        "originalName": "Death Armor",
+        "contentVersion": "0.7.0",
+        "folderPath": "Mort/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Armure du Mage — Destin",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Activation :</strong> dépensez <strong>1 Mana</strong> par une action réflexe. L’Armure du Mage reste active pour la scène, même si le mage tombe inconscient, jusqu’à sa mort. Une seule Armure du Mage peut être active à la fois ; le mage peut en changer réflexivement en dépensant du Mana. Les Armures qui augmentent la Défense fonctionnent aussi contre les attaques surprises.</p><p>La chance détourne les attaques au dernier instant.</p><p><strong>Effet :</strong> ajoutez le score de Destin à la Défense et appliquez la Défense contre les armes à feu. Après une Esquive réussie, le joueur peut dépenser <strong>1 Mana</strong> pour ajouter les points de Destin comme valeur d’arme à la prochaine attaque physique du mage contre cet adversaire ; ce bonus doit être utilisé à sa prochaine action.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 193 — Fate Armor</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-armor-fate",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 193,
+        "originalName": "Fate Armor",
+        "contentVersion": "0.7.0",
+        "folderPath": "Destin/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Armure du Mage — Forces",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Activation :</strong> dépensez <strong>1 Mana</strong> par une action réflexe. L’Armure du Mage reste active pour la scène, même si le mage tombe inconscient, jusqu’à sa mort. Une seule Armure du Mage peut être active à la fois ; le mage peut en changer réflexivement en dépensant du Mana. Les Armures qui augmentent la Défense fonctionnent aussi contre les attaques surprises.</p><p>Les énergies des attaques sont dispersées avant d’atteindre le mage, comme par un champ de force.</p><p><strong>Effet :</strong> le score complet de Forces devient une Protection générale contre toutes les attaques physiques infligeant des dégâts, ainsi que contre les dégâts automatiques du feu et de l’électricité. Cette armure n’agit pas contre les attaques mentales ou psychiques.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 193 — Forces Armor</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-armor-forces",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 193,
+        "originalName": "Forces Armor",
+        "contentVersion": "0.7.0",
+        "folderPath": "Forces/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Armure du Mage — Vie",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Activation :</strong> dépensez <strong>1 Mana</strong> par une action réflexe. L’Armure du Mage reste active pour la scène, même si le mage tombe inconscient, jusqu’à sa mort. Une seule Armure du Mage peut être active à la fois ; le mage peut en changer réflexivement en dépensant du Mana. Les Armures qui augmentent la Défense fonctionnent aussi contre les attaques surprises.</p><p>La magie de Vie exacerbe les instincts de combat et prépare le corps à encaisser les blessures.</p><p><strong>Effet :</strong> ajoutez la moitié du score de Vie, arrondie au supérieur, comme Protection générale et comme bonus de Défense. Pour calculer la Défense, utilisez le meilleur entre Astuce et Dextérité plutôt que le plus faible.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 194 — Life Armor</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-armor-life",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 194,
+        "originalName": "Life Armor",
+        "contentVersion": "0.7.0",
+        "folderPath": "Vie/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Armure du Mage — Matière",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Activation :</strong> dépensez <strong>1 Mana</strong> par une action réflexe. L’Armure du Mage reste active pour la scène, même si le mage tombe inconscient, jusqu’à sa mort. Une seule Armure du Mage peut être active à la fois ; le mage peut en changer réflexivement en dépensant du Mana. Les Armures qui augmentent la Défense fonctionnent aussi contre les attaques surprises.</p><p>La matière environnante change de propriétés pour protéger le mage : vêtements qui se solidifient, projectiles qui s’assouplissent, humidité qui étouffe les flammes.</p><p><strong>Effet :</strong> le score complet de Matière devient une Protection générale contre toutes les attaques physiques. Cette Protection ignore la Perforation d’armure, mais n’agit pas contre les attaques mentales ou psychiques.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 194 — Matter Armor</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-armor-matter",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 194,
+        "originalName": "Matter Armor",
+        "contentVersion": "0.7.0",
+        "folderPath": "Matière/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Armure du Mage — Psyché",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Activation :</strong> dépensez <strong>1 Mana</strong> par une action réflexe. L’Armure du Mage reste active pour la scène, même si le mage tombe inconscient, jusqu’à sa mort. Une seule Armure du Mage peut être active à la fois ; le mage peut en changer réflexivement en dépensant du Mana. Les Armures qui augmentent la Défense fonctionnent aussi contre les attaques surprises.</p><p>De minuscules hésitations et doutes perturbent l’adversaire et rendent le mage difficile à atteindre.</p><p><strong>Effet :</strong> ajoutez le score de Psyché à la Défense. Après une Esquive réussie contre une attaque, le joueur peut dépenser <strong>1 Mana</strong> pour infliger la Complication <strong>Abattu</strong> à l’assaillant. Une créature surnaturelle peut s’y opposer par une Confrontation de Volontés. L’effet ne protège pas contre les menaces dépourvues de cognition.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 194 — Mind Armor</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-armor-mind",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 194,
+        "originalName": "Mind Armor",
+        "contentVersion": "0.7.0",
+        "folderPath": "Psyché/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Armure du Mage — Prime",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Activation :</strong> dépensez <strong>1 Mana</strong> par une action réflexe. L’Armure du Mage reste active pour la scène, même si le mage tombe inconscient, jusqu’à sa mort. Une seule Armure du Mage peut être active à la fois ; le mage peut en changer réflexivement en dépensant du Mana. Les Armures qui augmentent la Défense fonctionnent aussi contre les attaques surprises.</p><p>Cette armure ne protège pas contre les attaques ordinaires, mais contre les attaques purement surnaturelles.</p><p><strong>Effet :</strong> réduisez les dégâts de toute attaque entièrement surnaturelle d’un nombre égal aux points de Prime. Elle protège par exemple contre un sort dirigé ou une décharge surnaturelle, mais pas contre les griffes physiques d’un loup-garou.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 194 — Prime Armor</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-armor-prime",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 194,
+        "originalName": "Prime Armor",
+        "contentVersion": "0.7.0",
+        "folderPath": "Prime/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Armure du Mage — Espace",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Activation :</strong> dépensez <strong>1 Mana</strong> par une action réflexe. L’Armure du Mage reste active pour la scène, même si le mage tombe inconscient, jusqu’à sa mort. Une seule Armure du Mage peut être active à la fois ; le mage peut en changer réflexivement en dépensant du Mana. Les Armures qui augmentent la Défense fonctionnent aussi contre les attaques surprises.</p><p>Le mage effectue de minuscules corrections dans la géométrie de l’espace afin de déplacer les attaques hors de sa trajectoire.</p><p><strong>Effet :</strong> ajoutez le score d’Espace à la Défense et appliquez la Défense contre les armes à feu. Après une Esquive réussie, le joueur peut dépenser <strong>1 Mana</strong> pour rediriger l’attaque vers une autre cible valide ; l’attaque touche avec un nombre de succès égal au score d’Espace.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 194 — Space Armor</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-armor-space",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 194,
+        "originalName": "Space Armor",
+        "contentVersion": "0.7.0",
+        "folderPath": "Espace/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Armure du Mage — Esprit",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Activation :</strong> dépensez <strong>1 Mana</strong> par une action réflexe. L’Armure du Mage reste active pour la scène, même si le mage tombe inconscient, jusqu’à sa mort. Une seule Armure du Mage peut être active à la fois ; le mage peut en changer réflexivement en dépensant du Mana. Les Armures qui augmentent la Défense fonctionnent aussi contre les attaques surprises.</p><p>Une armure d’éphémère protège le mage contre les attaques provenant du Crépuscule et ralentit la force des coups physiques.</p><p><strong>Effet :</strong> les dégâts létaux d’attaques cinétiques et les attaques des entités éphémères sont rétrogradés en dégâts contondants.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 194 — Spirit Armor</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-armor-spirit",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 194,
+        "originalName": "Spirit Armor",
+        "contentVersion": "0.7.0",
+        "folderPath": "Esprit/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Armure du Mage — Temps",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Activation :</strong> dépensez <strong>1 Mana</strong> par une action réflexe. L’Armure du Mage reste active pour la scène, même si le mage tombe inconscient, jusqu’à sa mort. Une seule Armure du Mage peut être active à la fois ; le mage peut en changer réflexivement en dépensant du Mana. Les Armures qui augmentent la Défense fonctionnent aussi contre les attaques surprises.</p><p>Le temps s’accélère ou ralentit autour du mage, lui permettant de sortir de la trajectoire des attaques.</p><p><strong>Effet :</strong> ajoutez le score de Temps à la Défense et appliquez la Défense contre les armes à feu. Après une Esquive réussie, le joueur peut dépenser <strong>1 Mana</strong> pour réduire l’Initiative de l’attaquant des points de Temps du mage jusqu’à la fin de la scène.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 194 — Time Armor</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-armor-time",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 194,
+        "originalName": "Time Armor",
+        "contentVersion": "0.7.0",
+        "folderPath": "Temps/••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Invocation ciblée",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Avec trois points dans un Arcane, le mage peut imposer davantage de précision lors de l’invocation d’un être Supernel.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Le mage dépense <strong>1 Mana supplémentaire</strong> pendant l’invocation et désigne un second Arcane pour l’être Supernel recherché. Son Arcane principal doit toujours être l’un des deux Arcanes majeurs de la Voie du mage.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 194 — Targeted Summoning</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-targeted-summoning",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 194,
+        "originalName": "Targeted Summoning",
+        "contentVersion": "0.7.0",
+        "folderPath": "Généraux/•••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Âme inviolable",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’âme d’un Adepte de Mort est presque impossible à altérer, blesser ou déloger.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Le mage sait immédiatement lorsqu’un pouvoir tente d’altérer ou attaquer son âme, de modifier son Nimbus ou son aura, ou de le posséder. Il peut dépenser <strong>1 Mana</strong> réflexivement pour entrer en Confrontation de Volontés avec le pouvoir intrus, en utilisant <strong>Gnose + Mort</strong>.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 195 — Inviolate Soul</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-greater-death",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 195,
+        "originalName": "Inviolate Soul",
+        "contentVersion": "0.7.0",
+        "folderPath": "Mort/••••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Destin délié",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Adepte de Destin perçoit les pouvoirs qui cherchent à usurper son libre arbitre ou à modifier son destin.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Le mage sait immédiatement qu’un effet tente de le lier à un serment, contrat ou geas surnaturel, de lui imposer une compulsion surnaturelle, ou d’altérer sa destinée. Il peut dépenser <strong>1 Mana</strong> réflexivement pour une Confrontation de Volontés avec <strong>Gnose + Destin</strong>.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 195 — Unbound Fate</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-greater-fate",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 195,
+        "originalName": "Unbound Fate",
+        "contentVersion": "0.7.0",
+        "folderPath": "Destin/••••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Immunité environnementale",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Vent, feu, froid extrême et foudre sont si bien compris par l’Adepte de Forces qu’il peut presque les ignorer.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Dépensez <strong>1 Mana</strong>. Pour le reste de la scène, le personnage est immunisé aux effets des Complications environnementales et des Environnements extrêmes. Cela ne protège pas contre les sorts de Forces qui le prennent spécifiquement pour cible.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 195 — Environmental Immunity</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-greater-forces",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 195,
+        "originalName": "Environmental Immunity",
+        "contentVersion": "0.7.0",
+        "folderPath": "Forces/••••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Autonomie corporelle",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le corps du mage ne peut être altéré, blessé ou transformé surnaturellement sans sa permission.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Le mage sait immédiatement lorsqu’un pouvoir surnaturel vise à altérer son corps, le blesser, ou lui infliger une Complication personnelle. Il peut dépenser <strong>1 Mana</strong> réflexivement et entrer en Confrontation de Volontés avec <strong>Gnose + Vie</strong>.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 195 — Body Autonomy</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-greater-life",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 195,
+        "originalName": "Body Autonomy",
+        "contentVersion": "0.7.0",
+        "folderPath": "Vie/••••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Contrôle de la Solidité",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>En touchant un objet, l’Adepte peut faire varier sa résistance matérielle.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Dépensez <strong>1 Mana</strong> au contact de l’objet. Augmentez ou réduisez sa Solidité d’un nombre égal aux points de Matière du mage. La modification persiste jusqu’à la fin de la scène même après avoir lâché l’objet.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 195 — Durability Control</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-greater-matter",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 195,
+        "originalName": "Durability Control",
+        "contentVersion": "0.7.0",
+        "folderPath": "Matière/••••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Saut intuitif",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Adepte de Psyché comprend les réactions sociales et raisonne avec une rapidité extraordinaire.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Chaque fois que le joueur obtient <strong>au moins trois succès</strong> à un jet Mental ou Social, il peut dépenser <strong>1 Mana</strong> pour considérer le jet comme un succès exceptionnel et donc pouvoir appliquer un État approprié à un sujet.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 195 — Intuitive Leap</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-greater-mind",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 195,
+        "originalName": "Intuitive Leap",
+        "contentVersion": "0.7.0",
+        "folderPath": "Psyché/••••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Imprégner un objet",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le mage imprègne un objet d’un sort qu’il est capable de lancer. L’objet imprégné conserve sa magie indéfiniment et son utilisateur peut bénéficier ou déclencher le sort sans l’avoir lui-même lancé.</p><h3 class=\"cofd-fr-section\">Règles</h3><p><strong>Réserve :</strong> Gnose + Prime<br/><strong>Action :</strong> étendue ; succès requis = deux fois la somme des points de tous les Arcanes du sort, un jet par heure.<br/><strong>Coût :</strong> Mana égal au niveau de tous les Arcanes utilisés dans le sort.</p><p>Les Accomplissements ne peuvent être inclus que s’ils modifient un sort. Le sort reste sous le contrôle de sorts de son créateur tant qu’il n’est pas abandonné. L’objet peut être persistant ou conditionnel et contient initialement 1 Mana ; chaque succès supplémentaire ajouté à l’action étendue augmente sa capacité de 2 Mana.</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><ul class=\"cofd-fr-bullets\"><li><strong>Échec critique :</strong> l’objet est imprégné mais maudit, imprévisible et marqué de façon évidente par le Nimbus du créateur.</li><li><strong>Échec :</strong> aucun succès n’est accumulé ; le mage peut abandonner ou reprendre plus tard, avec une augmentation des succès requis à la discrétion du Conteur.</li><li><strong>Succès :</strong> ajoutez les succès au total ; lorsque le seuil est atteint, le sort est lié à l’objet.</li><li><strong>Succès exceptionnel :</strong> comme ci-dessus, et le sort est abandonné du contrôle du mage sans dépense de Volonté.</li></ul><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 195 — Imbue Item</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-greater-prime",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 195,
+        "originalName": "Imbue Item",
+        "contentVersion": "0.7.0",
+        "folderPath": "Prime/••••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Partout",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Adepte d’Espace étend facilement l’influence de sa magie à de grandes zones.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Le personnage peut dépenser <strong>1 Mana</strong> au lieu d’utiliser une Allonge pour employer le facteur d’Échelle avancé d’un sort.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 196 — Everywhere</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-greater-space",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 196,
+        "originalName": "Everywhere",
+        "contentVersion": "0.7.0",
+        "folderPath": "Espace/••••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Rang honorifique",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Adepte d’Esprit maîtrise si bien l’éphémère que les esprits le traitent avec le respect dû à un habitant important de l’Ombre.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Le personnage possède un <strong>Rang spirituel honorifique égal à ses points d’Esprit</strong>. Les esprits le perçoivent comme tel. Ses attaques Physiques comptent comme des fléaux contre les esprits d’au moins deux Rangs inférieurs. Il peut dépenser <strong>1 Mana</strong> pour réduire d’une Porte la résistance d’un esprit à ses Manœuvres sociales.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 196 — Honorary Rank</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-greater-spirit",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 196,
+        "originalName": "Honorary Rank",
+        "contentVersion": "0.7.0",
+        "folderPath": "Esprit/••••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Le temps en bouteille",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Adepte de Temps accomplit en quelques secondes des incantations qui demanderaient des heures aux autres mages.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Le personnage peut dépenser <strong>1 Mana</strong> au lieu d’utiliser une Allonge pour appliquer le temps d’incantation instantané à un sort.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 196 — Time in a Bottle</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-greater-time",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 196,
+        "originalName": "Time in a Bottle",
+        "contentVersion": "0.7.0",
+        "folderPath": "Temps/••••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "Créer une Rote",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un Maître peut transformer un sort improvisé qu’il connaît intimement en Rote transmissible.</p><h3 class=\"cofd-fr-section\">Système</h3><p>Le mage doit avoir maîtrisé tous les Arcanes inclus dans le sort et choisir une Compétence pour encoder l’Imago. Il entreprend une action étendue de <strong>Arcane + Compétence encodée</strong>, chaque jet représentant trois heures d’étude et de pratique, avec <strong>5 succès requis par point d’Arcane impliqué</strong>. Le joueur dépense <strong>1 Mana par jet</strong>. En cas d’échec, il doit abandonner ou accepter un État qui ne peut se résoudre avant l’achèvement ou l’abandon de la Rote.</p><p>Une fois l’Imago maîtrisé, le joueur dépense <strong>1 point de Volonté et 1 Expérience arcanique</strong>. La Rote est créée et peut être enseignée à d’autres mages ou inscrite dans un Grimoire avec le sort approprié de Prime.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 196 — Create Rote</em></p></div>",
+      "rating": 5,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-attainment-create-rote",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 196,
+        "originalName": "Create Rote",
+        "contentVersion": "0.7.0",
+        "folderPath": "Généraux/•••••",
+        "kind": "attainment"
+      }
+    }
+  },
+  {
+    "name": "La scène intacte",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Initiation à l’Héritage.</p><p>Le Questionneur développe un talent surnaturel pour atteindre les lieux importants avant que la nature, les autorités ou ceux qui dissimulent des preuves n’aient le temps de les altérer.</p><p><strong>Effet :</strong> cet Accomplissement reproduit l’effet de <em>Timing parfait</em> : ajoutez les points de <strong>Temps</strong> du mage comme dés bonus aux jets destinés à recueillir des informations à partir d’un lieu.</p><p><strong>Option — Matière • :</strong> à son arrivée, le mage peut également activer sa Vision du Mage (Matière). Si elle doit percer une dissimulation surnaturelle, elle obtient automatiquement un nombre de succès égal à ses points de Matière.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 201 — The Undisturbed Scene</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-legacy-eleventh-question-1",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 201,
+        "originalName": "The Undisturbed Scene",
+        "contentVersion": "0.7.0",
+        "folderPath": "Héritages/L’Onzième Question/•",
+        "kind": "legacy-attainment",
+        "legacy": "L’Onzième Question"
+      }
+    }
+  },
+  {
+    "name": "La réponse discrète",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Temps ••, Investigation •••.</p><p>Après avoir étudié une personne, un lieu ou un objet pendant un tour, le Questionneur observe son passé récent à travers les indices les plus subtils de son comportement et de son environnement.</p><p><strong>Effet :</strong> reproduit <em>Postcognition</em> avec une Puissance égale aux points de Temps du mage, avec les Allonges nécessaires pour une utilisation instantanée et la portée sensorielle.</p><p><strong>Option — Matière •• :</strong> le mage peut faire reprendre à des liquides ou matières particulaires dilués ou dispersés une forme qu’ils possédaient auparavant, tant qu’un résidu subsiste. Des empreintes essuyées peuvent réapparaître ou du sang nettoyé reformer sa flaque. Le mage doit toucher la zone ; l’effet reproduit <em>Modelage</em> et peut être rendu évident ou subtil.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 201 — The Unobvious Answer</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-legacy-eleventh-question-2",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 201,
+        "originalName": "The Unobvious Answer",
+        "contentVersion": "0.7.0",
+        "folderPath": "Héritages/L’Onzième Question/••",
+        "kind": "legacy-attainment",
+        "legacy": "L’Onzième Question"
+      }
+    }
+  },
+  {
+    "name": "La réponse du hasard",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Temps •••, Investigation •••, et progression supplémentaire dans l’autre Compétence exigée par l’Héritage.</p><p>Le mage extrapole le présent vers un futur où la vérité aura été révélée et en rapporte les informations qu’il y connaîtra.</p><p><strong>Effet :</strong> reproduit <em>Divination</em>, avec les Allonges affectées à l’utilisation instantanée, la portée sensorielle et les questions précises. Le Questionneur ne peut poser que des questions auxquelles il pense que son futur lui-même aura réellement découvert la réponse ; sinon, il reçoit intuitivement la réponse « Sans importance ».</p><p><strong>Option — Matière ••• :</strong> le mage remodèle intuitivement de la matière disponible en un objet pertinent pour son propre futur, notamment une enquête : copie d’une arme, vêtement important, clé nécessaire plus tard, etc. Il faut des matières premières adéquates, mais aucun outil.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 201 — The Chance Answer</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-legacy-eleventh-question-3",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 201,
+        "originalName": "The Chance Answer",
+        "contentVersion": "0.7.0",
+        "folderPath": "Héritages/L’Onzième Question/•••",
+        "kind": "legacy-attainment",
+        "legacy": "L’Onzième Question"
+      }
+    }
+  },
+  {
+    "name": "La réponse opportune",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Temps ••••, Investigation •••• et les autres prérequis de Compétence de l’Accomplissement précédent.</p><p>Après avoir construit pendant une scène un profil à partir des données connues sur un sujet, le Questionneur peut prévoir ses actions futures. Une représentation sympathique suffit et la présence du sujet n’est alors pas nécessaire.</p><p><strong>Effet :</strong> reproduit <em>Prophétie</em> avec l’Allonge affectée à la portée sensorielle.</p><p><strong>Option — Matière •••• :</strong> le mage n’a plus besoin de posséder un Yantra sympathique lorsqu’il veut affecter un sujet par magie sympathique. Temps et Matière façonnent dans le présent une représentation à partir d’empreintes du passé ou d’émanations du futur, souvent sous la forme d’une découverte fortuite au cours de l’enquête.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 201 — The Timely Answer</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-legacy-eleventh-question-4",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 201,
+        "originalName": "The Timely Answer",
+        "contentVersion": "0.7.0",
+        "folderPath": "Héritages/L’Onzième Question/••••",
+        "kind": "legacy-attainment",
+        "legacy": "L’Onzième Question"
+      }
+    }
+  },
+  {
+    "name": "L’avant-dernière réponse",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/attainment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Temps •••••, Investigation •••• et progression supplémentaire dans les autres Compétences de l’Héritage.</p><p>Après une scène de méditation, le Questionneur projette sa conscience dans son propre corps futur, jusqu’à <strong>un an</strong> en avant, et en devient la conscience dirigeante pendant une scène d’au plus une heure. Son corps présent reste inconscient jusqu’à la fin de la scène. Mourir dans le futur ne blesse pas le corps présent, mais met immédiatement fin à la projection. Dans le futur, le mage utilise les Traits qu’il possède actuellement.</p><p>Ce futur n’est qu’une trajectoire probable. Lorsque le présent atteint ce moment, si le mage ne l’a pas déjà empêché, il peut choisir de refaire exactement les mêmes actions et conserver les mêmes résultats pour ce qui dépendait de lui, ou agir autrement et rendre la suite imprévisible. Des visites ultérieures au même moment futur remplacent les précédentes.</p><p><strong>Option — Matière ••••• :</strong> lorsque le futur observé arrive, le mage peut ajouter ou supprimer des objets matériels sur sa personne ou à portée sensorielle comme avec <em>Ex Nihilo</em> ou <em>Anéantir la matière</em>, avec des facteurs combinés égaux au plus faible de ses scores de Temps ou de Matière. Cela ne peut créer ni détruire des objets magiques.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 201 — The Penultimate Answer</em></p></div>",
+      "rating": 5,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-legacy-eleventh-question-5",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 201,
+        "originalName": "The Penultimate Answer",
+        "contentVersion": "0.7.0",
+        "folderPath": "Héritages/L’Onzième Question/•••••",
+        "kind": "legacy-attainment",
+        "legacy": "L’Onzième Question"
+      }
+    }
+  }
+]

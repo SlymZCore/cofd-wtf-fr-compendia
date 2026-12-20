@@ -1,0 +1,3407 @@
+[
+  {
+    "name": "Services — disponibilité et délai",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La Disponibilité fonctionne comme pour le matériel. Il faut en général une semaine pour obtenir un service au rang indiqué, ou un jour en majorant la Disponibilité de 1. Les services illégaux peuvent exiger des Atouts appropriés. Les tableaux p. 185–186 associent chaque service à une Compétence et à un bonus de dés.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185–186</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-services-disponibilite-et-delai",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Services — disponibilité et délai",
+        "contentVersion": "0.10.0",
+        "folderPath": "",
+        "sourceEndPage": 186
+      }
+    }
+  },
+  {
+    "name": "Modifications d’équipement personnalisées",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Artisanat. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-modifications-dequipement-personnalisees",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Modifications d’équipement personnalisées",
+        "contentVersion": "0.10.0",
+        "folderPath": "Artisanat"
+      }
+    }
+  },
+  {
+    "name": "Réparation automobile",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Artisanat. Disponibilité : ••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-reparation-automobile",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Réparation automobile",
+        "contentVersion": "0.10.0",
+        "folderPath": "Artisanat"
+      }
+    }
+  },
+  {
+    "name": "Restauration d’une antiquité",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Artisanat. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-restauration-dune-antiquite",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Restauration d’une antiquité",
+        "contentVersion": "0.10.0",
+        "folderPath": "Artisanat"
+      }
+    }
+  },
+  {
+    "name": "Aide d’étudiants pour une recherche",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Erudition. Disponibilité : ••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-aide-detudiants-pour-une-recherche",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Aide d’étudiants pour une recherche",
+        "contentVersion": "0.10.0",
+        "folderPath": "Erudition"
+      }
+    }
+  },
+  {
+    "name": "Expertise d’un historien spécialisé",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Erudition. Disponibilité : •••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-expertise-dun-historien-specialise",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Expertise d’un historien spécialisé",
+        "contentVersion": "0.10.0",
+        "folderPath": "Erudition"
+      }
+    }
+  },
+  {
+    "name": "Traduction d’une langue morte",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Erudition. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-traduction-dune-langue-morte",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Traduction d’une langue morte",
+        "contentVersion": "0.10.0",
+        "folderPath": "Erudition"
+      }
+    }
+  },
+  {
+    "name": "Application pour téléphone personnalisée",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Informatique. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-application-pour-telephone-personnalisee",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Application pour téléphone personnalisée",
+        "contentVersion": "0.10.0",
+        "folderPath": "Informatique"
+      }
+    }
+  },
+  {
+    "name": "Imitation/Design graphique",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Informatique. Disponibilité : ••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-imitation-design-graphique",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Imitation/Design graphique",
+        "contentVersion": "0.10.0",
+        "folderPath": "Informatique"
+      }
+    }
+  },
+  {
+    "name": "Retouche d’image",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Informatique. Disponibilité : ••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-retouche-dimage",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Retouche d’image",
+        "contentVersion": "0.10.0",
+        "folderPath": "Informatique"
+      }
+    }
+  },
+  {
+    "name": "Enquête privée/Vérification d’antécédents",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Investigation. Disponibilité : ••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-enquete-privee-verification-dantecedents",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Enquête privée/Vérification d’antécédents",
+        "contentVersion": "0.10.0",
+        "folderPath": "Investigation"
+      }
+    }
+  },
+  {
+    "name": "Expertise de preuve",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Investigation. Disponibilité : •••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-expertise-de-preuve",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Expertise de preuve",
+        "contentVersion": "0.10.0",
+        "folderPath": "Investigation"
+      }
+    }
+  },
+  {
+    "name": "Photographie d’enquête",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Investigation. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-photographie-denquete",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Photographie d’enquête",
+        "contentVersion": "0.10.0",
+        "folderPath": "Investigation"
+      }
+    }
+  },
+  {
+    "name": "Autopsie professionnelle",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Medicine. Disponibilité : ••••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 4,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-autopsie-professionnelle",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Autopsie professionnelle",
+        "contentVersion": "0.10.0",
+        "folderPath": "Medicine"
+      }
+    }
+  },
+  {
+    "name": "Chirurgie illégale",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Medicine. Disponibilité : ••••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 4,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-chirurgie-illegale",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Chirurgie illégale",
+        "contentVersion": "0.10.0",
+        "folderPath": "Medicine"
+      }
+    }
+  },
+  {
+    "name": "Chirurgie plastique d’urgence",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Medicine. Disponibilité : ••••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 4,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-chirurgie-plastique-durgence",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Chirurgie plastique d’urgence",
+        "contentVersion": "0.10.0",
+        "folderPath": "Medicine"
+      }
+    }
+  },
+  {
+    "name": "Amulettes ou sceaux protecteurs",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Occultisme. Disponibilité : ••••. Bonus de dés : +1.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 4,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-amulettes-ou-sceaux-protecteurs",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Amulettes ou sceaux protecteurs",
+        "contentVersion": "0.10.0",
+        "folderPath": "Occultisme"
+      }
+    }
+  },
+  {
+    "name": "Consultant ésotérique/Sage",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Occultisme. Disponibilité : ••••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 4,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-consultant-esoterique-sage",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Consultant ésotérique/Sage",
+        "contentVersion": "0.10.0",
+        "folderPath": "Occultisme"
+      }
+    }
+  },
+  {
+    "name": "Exorciste",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Occultisme. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-exorciste",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Exorciste",
+        "contentVersion": "0.10.0",
+        "folderPath": "Occultisme"
+      }
+    }
+  },
+  {
+    "name": "Abréger les procédures (comprendre : pots-de-vin)",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Politique. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-abreger-les-procedures-comprendre-pots-de-vin",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Abréger les procédures (comprendre : pots-de-vin)",
+        "contentVersion": "0.10.0",
+        "folderPath": "Politique"
+      }
+    }
+  },
+  {
+    "name": "Assistant de campagne",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Politique. Disponibilité : •••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-assistant-de-campagne",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Assistant de campagne",
+        "contentVersion": "0.10.0",
+        "folderPath": "Politique"
+      }
+    }
+  },
+  {
+    "name": "Doreur d’image",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Politique. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-doreur-dimage",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Doreur d’image",
+        "contentVersion": "0.10.0",
+        "folderPath": "Politique"
+      }
+    }
+  },
+  {
+    "name": "Accès à un laboratoire",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Science. Disponibilité : ••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-acces-a-un-laboratoire",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Accès à un laboratoire",
+        "contentVersion": "0.10.0",
+        "folderPath": "Science"
+      }
+    }
+  },
+  {
+    "name": "Falsifier/Dissimuler des recherches",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Science. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-falsifier-dissimuler-des-recherches",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Falsifier/Dissimuler des recherches",
+        "contentVersion": "0.10.0",
+        "folderPath": "Science"
+      }
+    }
+  },
+  {
+    "name": "Vérification des données",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Science. Disponibilité : ••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-verification-des-donnees",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Vérification des données",
+        "contentVersion": "0.10.0",
+        "folderPath": "Science"
+      }
+    }
+  },
+  {
+    "name": "Acquisition d’armement militaire de contrebande",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Armes à feu. Disponibilité : ••••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 4,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-acquisition-darmement-militaire-de-contrebande",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Acquisition d’armement militaire de contrebande",
+        "contentVersion": "0.10.0",
+        "folderPath": "Armes à feu"
+      }
+    }
+  },
+  {
+    "name": "Réparation d’une arme à feu ancienne",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Armes à feu. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-reparation-dune-arme-a-feu-ancienne",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Réparation d’une arme à feu ancienne",
+        "contentVersion": "0.10.0",
+        "folderPath": "Armes à feu"
+      }
+    }
+  },
+  {
+    "name": "Tir de couverture par un gang",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Armes à feu. Disponibilité : •••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-tir-de-couverture-par-un-gang",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Tir de couverture par un gang",
+        "contentVersion": "0.10.0",
+        "folderPath": "Armes à feu"
+      }
+    }
+  },
+  {
+    "name": "Entraînement dans une technique de combat archaïque",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Armes blanches. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-entrainement-dans-une-technique-de-combat-archaique",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Entraînement dans une technique de combat archaïque",
+        "contentVersion": "0.10.0",
+        "folderPath": "Armes blanches"
+      }
+    }
+  },
+  {
+    "name": "Épée convenablement forgée",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Armes blanches. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-epee-convenablement-forgee",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Épée convenablement forgée",
+        "contentVersion": "0.10.0",
+        "folderPath": "Armes blanches"
+      }
+    }
+  },
+  {
+    "name": "Identifier une blessure d’une arme méconnue",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Armes blanches. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-identifier-une-blessure-dune-arme-meconnue",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Identifier une blessure d’une arme méconnue",
+        "contentVersion": "0.10.0",
+        "folderPath": "Armes blanches"
+      }
+    }
+  },
+  {
+    "name": "Cours d’autodéfense",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Bagarre. Disponibilité : •. Bonus de dés : +1.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-cours-dautodefense",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Cours d’autodéfense",
+        "contentVersion": "0.10.0",
+        "folderPath": "Bagarre"
+      }
+    }
+  },
+  {
+    "name": "Engager un garde du corps",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Bagarre. Disponibilité : •••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-engager-un-garde-du-corps",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Engager un garde du corps",
+        "contentVersion": "0.10.0",
+        "folderPath": "Bagarre"
+      }
+    }
+  },
+  {
+    "name": "Organiser un tournoi de boxe clandestin",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Bagarre. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-organiser-un-tournoi-de-boxe-clandestin",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Organiser un tournoi de boxe clandestin",
+        "contentVersion": "0.10.0",
+        "folderPath": "Bagarre"
+      }
+    }
+  },
+  {
+    "name": "Cascade/Faux accident",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Conduite. Disponibilité : •••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-cascade-faux-accident",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Cascade/Faux accident",
+        "contentVersion": "0.10.0",
+        "folderPath": "Conduite"
+      }
+    }
+  },
+  {
+    "name": "Chauffeur",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Conduite. Disponibilité : ••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-chauffeur",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Chauffeur",
+        "contentVersion": "0.10.0",
+        "folderPath": "Conduite"
+      }
+    }
+  },
+  {
+    "name": "Location d’un bus de tournée",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Conduite. Disponibilité : ••••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 4,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-location-dun-bus-de-tournee",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Location d’un bus de tournée",
+        "contentVersion": "0.10.0",
+        "folderPath": "Conduite"
+      }
+    }
+  },
+  {
+    "name": "Distraction stratégique",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Furtivité. Disponibilité : •••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-distraction-strategique",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Distraction stratégique",
+        "contentVersion": "0.10.0",
+        "folderPath": "Furtivité"
+      }
+    }
+  },
+  {
+    "name": "Filer un suspect",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Furtivité. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-filer-un-suspect",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Filer un suspect",
+        "contentVersion": "0.10.0",
+        "folderPath": "Furtivité"
+      }
+    }
+  },
+  {
+    "name": "Vandalisme ciblé",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Furtivité. Disponibilité : ••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-vandalisme-cible",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Vandalisme ciblé",
+        "contentVersion": "0.10.0",
+        "folderPath": "Furtivité"
+      }
+    }
+  },
+  {
+    "name": "Cambriolage",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Larcin. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-cambriolage",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Cambriolage",
+        "contentVersion": "0.10.0",
+        "folderPath": "Larcin"
+      }
+    }
+  },
+  {
+    "name": "Consultation en sécurité",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Larcin. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-consultation-en-securite",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Consultation en sécurité",
+        "contentVersion": "0.10.0",
+        "folderPath": "Larcin"
+      }
+    }
+  },
+  {
+    "name": "Vol d’une relique protégée",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Larcin. Disponibilité : ••••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 4,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-vol-dune-relique-protegee",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Vol d’une relique protégée",
+        "contentVersion": "0.10.0",
+        "folderPath": "Larcin"
+      }
+    }
+  },
+  {
+    "name": "Aide à la méditation",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Sports. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-aide-a-la-meditation",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Aide à la méditation",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sports"
+      }
+    }
+  },
+  {
+    "name": "Entraîneur personnel",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Sports. Disponibilité : •••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-entraineur-personnel",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Entraîneur personnel",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sports"
+      }
+    }
+  },
+  {
+    "name": "Organiser une compétition sportive",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Sports. Disponibilité : ••••. Bonus de dés : +4.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 4,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 4,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-organiser-une-competition-sportive",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Organiser une compétition sportive",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sports"
+      }
+    }
+  },
+  {
+    "name": "Dépecer et conserver un animal",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Survie. Disponibilité : •••. Bonus de dés : +1.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-depecer-et-conserver-un-animal",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Dépecer et conserver un animal",
+        "contentVersion": "0.10.0",
+        "folderPath": "Survie"
+      }
+    }
+  },
+  {
+    "name": "Étanchéification d’un abri",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Survie. Disponibilité : ••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-etancheification-dun-abri",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Étanchéification d’un abri",
+        "contentVersion": "0.10.0",
+        "folderPath": "Survie"
+      }
+    }
+  },
+  {
+    "name": "Guide",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Survie. Disponibilité : ••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 185</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-guide",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 185,
+        "originalName": "Guide",
+        "contentVersion": "0.10.0",
+        "folderPath": "Survie"
+      }
+    }
+  },
+  {
+    "name": "Acheter un animal dressé",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Animaux. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-acheter-un-animal-dresse",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Acheter un animal dressé",
+        "contentVersion": "0.10.0",
+        "folderPath": "Animaux"
+      }
+    }
+  },
+  {
+    "name": "Exclure des causes naturelles de décès",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Animaux. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-exclure-des-causes-naturelles-de-deces",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Exclure des causes naturelles de décès",
+        "contentVersion": "0.10.0",
+        "folderPath": "Animaux"
+      }
+    }
+  },
+  {
+    "name": "Identifier des déjections animales",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Animaux. Disponibilité : ••. Bonus de dés : +1.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-identifier-des-dejections-animales",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Identifier des déjections animales",
+        "contentVersion": "0.10.0",
+        "folderPath": "Animaux"
+      }
+    }
+  },
+  {
+    "name": "Arbitre neutre",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Empathie. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-arbitre-neutre",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Arbitre neutre",
+        "contentVersion": "0.10.0",
+        "folderPath": "Empathie"
+      }
+    }
+  },
+  {
+    "name": "Interrogateur « gentil flic »",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Empathie. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-interrogateur-gentil-flic",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Interrogateur « gentil flic »",
+        "contentVersion": "0.10.0",
+        "folderPath": "Empathie"
+      }
+    }
+  },
+  {
+    "name": "Séance de thérapie",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Empathie. Disponibilité : ••. Bonus de dés : +1.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-seance-de-therapie",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Séance de thérapie",
+        "contentVersion": "0.10.0",
+        "folderPath": "Empathie"
+      }
+    }
+  },
+  {
+    "name": "Cours d’élocution",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Entregent. Disponibilité : •••. Bonus de dés : +1.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-cours-delocution",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Cours d’élocution",
+        "contentVersion": "0.10.0",
+        "folderPath": "Entregent"
+      }
+    }
+  },
+  {
+    "name": "Escorte",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Entregent. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-escorte",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Escorte",
+        "contentVersion": "0.10.0",
+        "folderPath": "Entregent"
+      }
+    }
+  },
+  {
+    "name": "Restauration",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Entregent. Disponibilité : ••• ou ••••. Bonus de dés : +1 ou +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-restauration",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Restauration",
+        "contentVersion": "0.10.0",
+        "folderPath": "Entregent"
+      }
+    }
+  },
+  {
+    "name": "Accès au marché noir",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Expérience de la rue. Disponibilité : ••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-acces-au-marche-noir",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Accès au marché noir",
+        "contentVersion": "0.10.0",
+        "folderPath": "Expérience de la rue"
+      }
+    }
+  },
+  {
+    "name": "Faire passer de la marchandise de contrebande",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Expérience de la rue. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-faire-passer-de-la-marchandise-de-contrebande",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Faire passer de la marchandise de contrebande",
+        "contentVersion": "0.10.0",
+        "folderPath": "Expérience de la rue"
+      }
+    }
+  },
+  {
+    "name": "Organiser une rave party ou une fête de quartier",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Expérience de la rue. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-organiser-une-rave-party-ou-une-fete-de-quartier",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Organiser une rave party ou une fête de quartier",
+        "contentVersion": "0.10.0",
+        "folderPath": "Expérience de la rue"
+      }
+    }
+  },
+  {
+    "name": "Trouver une planque",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Expérience de la rue. Disponibilité : ••. Bonus de dés : +1.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-trouver-une-planque",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Trouver une planque",
+        "contentVersion": "0.10.0",
+        "folderPath": "Expérience de la rue"
+      }
+    }
+  },
+  {
+    "name": "Contrefaçon de document",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Expression. Disponibilité : •••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-contrefacon-de-document",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Contrefaçon de document",
+        "contentVersion": "0.10.0",
+        "folderPath": "Expression"
+      }
+    }
+  },
+  {
+    "name": "Discours de motivation",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Expression. Disponibilité : •••. Bonus de dés : +1.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-discours-de-motivation",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Discours de motivation",
+        "contentVersion": "0.10.0",
+        "folderPath": "Expression"
+      }
+    }
+  },
+  {
+    "name": "Nègre littéraire",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Expression. Disponibilité : ••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-negre-litteraire",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Nègre littéraire",
+        "contentVersion": "0.10.0",
+        "folderPath": "Expression"
+      }
+    }
+  },
+  {
+    "name": "Entraînement anti-interrogatoire",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Intimidation. Disponibilité : ••••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 4,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-entrainement-anti-interrogatoire",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Entraînement anti-interrogatoire",
+        "contentVersion": "0.10.0",
+        "folderPath": "Intimidation"
+      }
+    }
+  },
+  {
+    "name": "Interrogateur « méchant flic »",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Intimidation. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-interrogateur-mechant-flic",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Interrogateur « méchant flic »",
+        "contentVersion": "0.10.0",
+        "folderPath": "Intimidation"
+      }
+    }
+  },
+  {
+    "name": "Thérapie de déprogrammation",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Intimidation. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-therapie-de-deprogrammation",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Thérapie de déprogrammation",
+        "contentVersion": "0.10.0",
+        "folderPath": "Intimidation"
+      }
+    }
+  },
+  {
+    "name": "Avocat à la défense",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Persuasion. Disponibilité : •••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-avocat-a-la-defense",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Avocat à la défense",
+        "contentVersion": "0.10.0",
+        "folderPath": "Persuasion"
+      }
+    }
+  },
+  {
+    "name": "Négociateur pour prise d’otages",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Persuasion. Disponibilité : ••••. Bonus de dés : +3.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 4,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-negociateur-pour-prise-dotages",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Négociateur pour prise d’otages",
+        "contentVersion": "0.10.0",
+        "folderPath": "Persuasion"
+      }
+    }
+  },
+  {
+    "name": "Séducteur professionnel",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Persuasion. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-seducteur-professionnel",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Séducteur professionnel",
+        "contentVersion": "0.10.0",
+        "folderPath": "Persuasion"
+      }
+    }
+  },
+  {
+    "name": "Acteur amateur",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Subterfuge. Disponibilité : ••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-acteur-amateur",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Acteur amateur",
+        "contentVersion": "0.10.0",
+        "folderPath": "Subterfuge"
+      }
+    }
+  },
+  {
+    "name": "Escroquerie",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Subterfuge. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-escroquerie",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Escroquerie",
+        "contentVersion": "0.10.0",
+        "folderPath": "Subterfuge"
+      }
+    }
+  },
+  {
+    "name": "Organisateur de paris clandestins",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Compétence : Subterfuge. Disponibilité : •••. Bonus de dés : +2.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 186</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-services-organisateur-de-paris-clandestins",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 186,
+        "originalName": "Organisateur de paris clandestins",
+        "contentVersion": "0.10.0",
+        "folderPath": "Subterfuge"
+      }
+    }
+  }
+]

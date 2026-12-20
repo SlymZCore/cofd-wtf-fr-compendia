@@ -1,0 +1,408 @@
+[
+  {
+    "name": "Sang de Fenris-Ur",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolfblooded.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sang-de-Loup.</p><p><strong>Effet :</strong> Les Sang-de-Loup qui partagent de lointains liens avec la descendance de <strong>Fenris-Ur</strong> désirent la chasse comme nul autre Sang-de-Loup. Bien qu’il serait suicidaire de traquer et d’attaquer les Purs, ils possèdent une affinité avec l’argent, véritable fléau de ces derniers.</p><p>Les personnages possédant cet Atout bénéficient de la qualité <strong>8-again</strong> chaque fois qu’ils <strong>fabriquent ou manient des armes en argent</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 304 — Fenris-Ur’s Blood</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-wb-merit-fenris-urs-blood",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 304,
+        "originalName": "Fenris-Ur’s Blood",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Sang de Kamduis-Ur",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolfblooded.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sang-de-Loup.</p><p><strong>Effet :</strong> Dans leur sang, les Sang-de-Loup de la descendance de <strong>Kamduis-Ur</strong> savent comment piéger les fantômes. Les rites, rituels et superstitions qu’ils connaissent varient d’un Sang-de-Loup à l’autre, mais le résultat demeure le même : le Sang-de-Loup peut créer une marque ou un sceau qui emprisonne un fantôme et le maintient en place jusqu’à ce que quelqu’un puisse s’occuper du mort agité.</p><p>Effectuez un jet d’<strong>Intelligence + Occultisme</strong> en action instantanée pour créer un piège accordé à un fantôme précis. En cas de succès, le fantôme reste emprisonné dans le sceau pendant un nombre d’<strong>heures égal aux succès obtenus</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 304 — Kamduis-Ur’s Blood</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-wb-merit-kamduis-urs-blood",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 304,
+        "originalName": "Kamduis-Ur’s Blood",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Sang de Hikaon-Ur",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolfblooded.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sang-de-Loup.</p><p><strong>Effet :</strong> Les Sang-de-Loup issus de la lignée de <strong>Hikaon-Ur</strong> peuvent voir dans l’obscurité. Ils ne subissent <strong>aucun malus lorsqu’ils agissent dans le noir total</strong>.</p><p>De plus, si l’un de leurs sens leur est retiré ou rendu inutilisable, ils bénéficient d’un <strong>bonus de +2 aux jets faisant appel à leurs autres sens</strong>.</p><p>Certaines meutes font ainsi patrouiller leurs Sang-de-Loup affiliés aux <strong>Chasseurs des Ténèbres</strong> avec des bouchons d’oreilles ou un pince-nez afin de profiter volontairement de cette bénédiction.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 304 — Hikaon-Ur’s Blood</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-wb-merit-hikaon-urs-blood",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 304,
+        "originalName": "Hikaon-Ur’s Blood",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Sang de Sagrim-Ur",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolfblooded.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sang-de-Loup.</p><p><strong>Effet :</strong> La curiosité et l’inventivité des Sang-de-Loup affiliés aux <strong>Maîtres de Fer</strong> sont sans égales. Les territoires des meutes de ces Sang-de-Loup comptent donc parmi les endroits les plus dangereux au monde.</p><p>En exploitant la technologie et sa familiarité avec les systèmes, le personnage ajoute les points de son Atout <strong>Lieu sûr</strong> à tous les jets visant à fabriquer des pièges ou des dispositifs de sécurité avec les Compétences <strong>Artisanat</strong> ou <strong>Informatique</strong>, et bénéficie de la qualité <strong>8-again</strong> sur ces jets.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 304 — Sagrim-Ur’s Blood</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-wb-merit-sagrim-urs-blood",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 304,
+        "originalName": "Sagrim-Ur’s Blood",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Sang de Skolis-Ur",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolfblooded.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sang-de-Loup.</p><p><strong>Effet :</strong> Les petits-enfants de <strong>Skolis</strong> possédant cet Atout ne peuvent pas subir la Condition <strong>Influencé (Urged)</strong>.</p><p>En outre, aucune capacité surnaturelle ne peut les forcer à montrer de la faiblesse, bien qu’elle puisse toujours les contraindre à échouer ou à mourir. Jusqu’au moment même de leur mort, ils paraissent forts, vigoureux et endurants.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 304 — Skolis-Ur’s Blood</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-wb-merit-skolis-urs-blood",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 304,
+        "originalName": "Skolis-Ur’s Blood",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Enfant fantôme",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolfblooded.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sang-de-Loup.</p><p><strong>Effet :</strong> Certains Sang-de-Loup ne sont pas simplement sans affiliation : ils résistent franchement à tout lien avec la lignée familiale d’un Premier-Né. Dans ces rares cas, le Sang-de-Loup peut manifester un engagement intense envers sa meute, mais envers presque rien d’autre. Ils excellent à résister à l’engagement.</p><p>Toutes les Compétences que le personnage possède entre <strong>un et trois points</strong> gagnent la qualité <strong>9-again</strong>. Toutes celles qu’il possède à <strong>quatre ou cinq points</strong> perdent la qualité <strong>10-again</strong>.</p><p>Ils excellent à ne jamais trop s’investir.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 304 — Ghost Child</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-wb-merit-ghost-child",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 304,
+        "originalName": "Ghost Child",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Naissance sous le croissant de lune",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolfblooded.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sang-de-Loup.</p><p><strong>Effet :</strong> Les Sang-de-Loup nés sous le <strong>croissant de lune</strong> qui possèdent cet Atout sont la main gauche du fabricant de fétiches. Tout fétiche à la fabrication duquel ils participent gagne <strong>+3 en Solidité</strong> et <strong>+3 en Structure</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 305 — Crescent Moon’s Birth</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-wb-merit-crescent-moons-birth",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 305,
+        "originalName": "Crescent Moon’s Birth",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Naissance sous la pleine lune",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolfblooded.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sang-de-Loup.</p><p><strong>Effet :</strong> Sans comprendre pleinement ce que signifie être un loup-garou, les Sang-de-Loup nés sous la pleine lune ne seront jamais les tacticiens naturels que sont les Rahu. Pourtant, un Sang-de-Loup possédant cet Atout peut diriger et coordonner le reste de la meute lorsque les Uratha sont absents ou autrement occupés.</p><p>Une fois par scène, lors d’une action coordonnée planifiée à l’avance, dépensez <strong>1 point de Volonté</strong> et une <strong>action instantanée</strong>. Un nombre de personnages égal à la <strong>Présence</strong> de votre personnage peut alors bénéficier à la fois du <strong>bonus de +3</strong> normalement conféré par la dépense de Volonté et de la qualité <strong>8-again</strong>.</p><p>Votre personnage, lui, ne gagne pas les dés normalement accordés par sa dépense de Volonté.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 305 — Full Moon’s Birth</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-wb-merit-full-moons-birth",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 305,
+        "originalName": "Full Moon’s Birth",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Naissance sous la lune gibbeuse",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolfblooded.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sang-de-Loup.</p><p><strong>Effet :</strong> Les Sang-de-Loup nés sous la <strong>lune gibbeuse</strong> ne sont pas les maîtres naturels du savoir que sont les Cahalith, mais ils classent et organisent les histoires comme l’esprit de la Bibliothèque d’Alexandrie.</p><p>Choisissez une <strong>Compétence Mentale</strong>. Le personnage bénéficie de la qualité <strong>8-again</strong> sur tous les jets impliquant cette Compétence, et toute <strong>action étendue</strong> utilisant cette Compétence ne demande que <strong>la moitié du temps normal</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 305 — Gibbous Moon’s Birth</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-wb-merit-gibbous-moons-birth",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 305,
+        "originalName": "Gibbous Moon’s Birth",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Naissance sous la demi-lune",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolfblooded.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sang-de-Loup, Lieu sûr •.</p><p><strong>Effet :</strong> Un Sang-de-Loup né sous la <strong>demi-lune</strong> possède une vision d’ensemble de sa meute et, plus encore, de son territoire. Cette perspective lui fait voir le territoire comme un simple échiquier, et sa meute comme la moitié des pièces.</p><p>Il bénéficie de <strong>+2 à tous les jets de point de rupture</strong> lorsqu’il se trouve sur son territoire. De plus, <strong>une fois par chapitre</strong>, il peut choisir d’ajouter les points de son Atout <strong>Lieu sûr</strong> à un jet et de lui accorder la qualité <strong>8-again</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 305 — Half Moon’s Birth</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-wb-merit-half-moons-birth",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 305,
+        "originalName": "Half Moon’s Birth",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Naissance sous la lune noire",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolfblooded.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sang-de-Loup.</p><p><strong>Effet :</strong> Les Sang-de-Loup nés sous une <strong>lune noire</strong> sont des agents doubles naturels. Lorsqu’il accomplit une mission officielle d’espionnage pour sa meute, tout jet visant à découvrir d’où vient le Sang-de-Loup ou qui l’a envoyé <strong>échoue automatiquement</strong>.</p><p>Il ne porte aucune odeur de sa meute et ne peut pas être suivi jusqu’à son foyer. Ses ordres doivent venir directement d’un <strong>chef de meute</strong> ou avoir été expressément confiés par la <strong>figure parentale</strong> du Sang-de-Loup.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 305 — No Moon’s Birth</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-wb-merit-no-moons-birth",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 305,
+        "originalName": "No Moon’s Birth",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Lien de meute",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolfblooded.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sang-de-Loup.</p><p><strong>Effet :</strong> Les Sang-de-Loup ont naturellement leur place dans les meutes ; ils ressentent cette attraction instinctive. La force avec laquelle ils s’attachent à la meute dépend toutefois de leur investissement au service de celle-ci et de son territoire.</p><p>Avec <strong>un point</strong> dans cet Atout, le Sang-de-Loup reçoit le même respect que les Sang-de-Loup importants contrôlés par le Conteur, tels que ceux créés pendant la création de la meute (p. 90). Il peut acheter <strong>un point de l’Atout Totem</strong> et en bénéficie pleinement.</p><p>Avec <strong>trois points</strong>, le Sang-de-Loup a fait ses preuves auprès de la meute, ou bénéficie autrement d’un respect naturel de la part de ses cousins Uratha, et constitue une partie naturelle du groupe de chasse. Ces membres respectés et essentiels de la meute peuvent acheter jusqu’à <strong>cinq points dans l’Atout Totem</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 305 — Pack Bond</em></p>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-wb-merit-pack-bond",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 305,
+        "originalName": "Pack Bond",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Élevé par les loups",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolfblooded.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sang-de-Loup.</p><p><strong>Effet :</strong> Le personnage a grandi au sein d’une meute, plutôt qu’en étranger solitaire et ignorant de sa véritable nature. Ce sentiment d’appartenance a largement atténué l’horreur intérieure liée à ce qu’il était, mais lui a ajouté une autre forme de pression.</p><p>Le Sang-de-Loup sait exactement ce que sont les loups-garous, à quel point le monde des esprits est dangereux et combien le monde ordinaire est mensonger. Le personnage n’a pas besoin de réussir les jets de <strong>Sang-froid, Vigueur ou Résolution</strong> destinés à supporter quelque chose de mystiquement ou biologiquement étrange. Cela couvre aussi bien les réactions physiques que psychologiques.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 305 — Raised by Wolves</em></p>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-wb-merit-raised-by-wolves",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 305,
+        "originalName": "Raised by Wolves",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Mentaux"
+      }
+    }
+  },
+  {
+    "name": "Tell",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolfblooded.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sang-de-Loup.</p><p><strong>Effet :</strong> Le personnage développe un <strong>second Tell</strong>, choisi parmi ceux accessibles aux Sang-de-Loup. Le joueur choisit ce nouveau Tell, mais le personnage n’a aucun contrôle sur la façon dont le contact de Père Luna ou de Mère Louve se manifeste.</p><p>Avec l’autorisation du Conteur, un personnage humain peut acheter cet Atout avec des Expériences afin de représenter quelqu’un qui devient spontanément Sang-de-Loup.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 305 — Tell</em></p>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-wb-merit-tell",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 305,
+        "originalName": "Tell",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  }
+]

@@ -1,0 +1,1363 @@
+[
+  {
+    "name": "Murmures sauvages",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Pour commander, vous devez d’abord vous faire comprendre. Il en va des bêtes comme des hommes. Murmures sauvages permet de réprimer les réactions instinctives d’un animal pour le forcer à comprendre. Vous pouvez poser des questions à une créature, qui vous répond alors de son mieux. Si vous insistez légèrement, vous pouvez la forcer à vous obéir. Un Vampire astucieux utilisera des pies pour surveiller ses victimes depuis le ciel ou ordonnera aux molosses d’un gangster de déchiqueter leur propriétaire. Vous parlez à l’animal dans la langue des hommes ou, plus fréquemment, en vous exprimant au moyen de sons bestiaux.</p><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Vous pouvez commander des groupes de bêtes, comme une nuée d’oiseaux ou une horde de rats, à condition de vous trouver assez proche d’eux pour vous faire entendre et de les voir toutes. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Manipulation + Animaux + Animalisme <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> scène, un ordre transmis à un animal peut persister jusqu’à une nuit.</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> l’animal comprend votre ordre de travers, vous répondant par de fausses informations ou obéissant à une version distordue de votre ordre.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> l’animal, effrayé par la Bête, s’enfuit devant ce prédateur supérieur.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> vous pouvez communiquer avec un animal et lui demander des informations sur ce qu’il a perçu. La plupart se rappellent ce qui s’est passé depuis la nuit précédente. Les animaux rapportent leur expérience à travers le filtre de leurs propres perceptions : les chiens répondent en termes d’odeur et de bruits, tandis que les oiseaux parlent de ce qu’ils ont vu. Vous pouvez également donner à la cible un ordre simple, correspondant à une action qu’elle pourrait effectuer de son propre chef, comme « Attaque ! », « Suis-la puis reviens ici », « Ronge ces câbles ». L’animal n’obéira normalement pas plus d’une nuit à cet ordre, mais vous pouvez ajouter des conditions simples, en lui demandant par exemple de se cacher s’il est repéré ou de revenir une fois sa mission accomplie.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> l’animal exécute votre ordre à la perfection et improvise même, s’il le faut, pour rester dans l’esprit des directives que vous lui avez données.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 126</em></p></div>",
+      "cost": "aucun",
+      "discipline": "Animalism",
+      "level": 1,
+      "action": "instantanée",
+      "duration": "scène, un ordre transmis à un animal peut persister jusqu’à une nuit.",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.manipulation",
+          "skills_social.animalKen",
+          "disciplines_common.animalism"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-animalisme-murmures-sauvages",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 126,
+        "disciplineFr": "Animalisme",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Animalisme"
+      }
+    }
+  },
+  {
+    "name": "Éveiller le familier",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">On ne peut étreindre les véritables bêtes, qui n’ont pas l’Humanité nécessaire. Ce pouvoir vous permet cependant de parvenir à un compromis. En donnant un peu de votre Vitae à un animal vidé de son sang, vous pouvez l’imprégner d’un fragment de votre essence crépusculaire. Il conserve l’apparence qu’il avait à sa mort, mais peut obtenir des crocs rétractables comme un Vampire si cela correspond à son anatomie. Il ne s’agit toutefois que de leurres, tragiquement incapables de convertir le sang en Vitae. S’il a été blessé avant sa mort, l’animal en conserve les marques, mais son corps continue à fonctionner normalement. Un coyote écrasé sur la route est strié de traces de pneu mais n’a aucun os brisé, tandis qu’un corbeau à l’aile cassée parvient à voler malgré les os qui dépassent de sa plaie. L’animal ne se comporte pas normalement : il ne chasse pas pour se nourrir et les bruits ne l’effraient pas. Il dort le jour et redevient actif la nuit. Un observateur humain pourrait se rendre compte que quelque chose ne tourne pas rond, mais la plupart ne prendront pas le temps d’observer ces animaux sauf s’ils présentent des blessures atroces. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 1 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Condition :</strong> donner 1 Vitae à boire au cadavre (compris dans le coût) <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée</p><p><strong>Durée :</strong> (Puissance de sang x Vigueur de l’animal) nuits Vous nourrissez le cadavre de l’animal d’1 point de Vitae. La bête reprend l’apparence de la vie pendant (Puissance de sang x sa Vigueur) nuits. Une fois que vous avez ressuscité une bête, vous pouvez lui redonner de la Vitae. Chaque point prolonge son existence comme si vous veniez de la ramener à la vie. La créature dispose d’une intelligence embryonnaire lui permettant d’obéir à des ordres complexes que la plupart des animaux ne comprendraient pas, ainsi que d’en interpréter l’esprit plutôt que de simplement les suivre à la lettre. Le familier est considéré comme ayant 1 point en Intelligence. Les attaques infligent des dégâts contondants au familier imprégné de Vitae, comme à un Vampire. Il ne perd pas connaissance, ne meurt pas d’hémorragie et ne se décompose pas. La Vitae qui coule dans les veines cadavériques de l’animal tisse un lien entre lui et vous. Vous pouvez utiliser Murmures sauvages sur votre familier à tout moment pour communiquer avec lui et lui donner des ordres muets, à n’importe quelle distance. Vous devez toujours faire un jet de dés pour savoir s’il a su interpréter votre ordre, mais il ne résiste pas.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 126</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Animalism",
+      "level": 2,
+      "action": "instantanée",
+      "duration": "(Puissance de sang x Vigueur de l’animal) nuits",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-animalisme-eveiller-le-familier",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 126,
+        "disciplineFr": "Animalisme",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Animalisme"
+      }
+    }
+  },
+  {
+    "name": "Convoquer la chasse",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Vous imprégnez une partie de votre Vitae de l’essence de votre proie, ce qui la rend irrésistible pour les autres prédateurs et les charognards. Où que vous répandiez votre sang, que ce soit sur le sol, sur un objet ou même en éclaboussant quelqu’un, les animaux que vous appelez tenteront de le consommer. Le sang ne perd cette capacité qu’une fois que les animaux ont détruit ce sur quoi vous l’avez répandu, ou au lever du soleil, auquel cas la Vitae se dissipe comme si elle n’avait jamais existé. Vous pouvez concentrer votre appel sur un type de créatures particulier, par exemple des oiseaux ou des rats. Les herbivores de la zone affectée s’enfuient à juste titre, effrayés par le pouvoir de votre Bête. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 2 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Condition :</strong> répandre 1 Vitae sur la cible (compris dans le coût) <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Présence + Animaux + Animalisme <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> une nuit, ou jusqu’à ce que l’objet imprégné de sang soit détruit.</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> les animaux répondent à l’appel de la Bête mais se déchaînent contre vous, terrorisés.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> les animaux situés dans le rayon d’action de la Discipline éprouvent la même peur des Damnés que d’ordinaire et restent à l’écart.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> au moment de répandre la Vitae, vous choisissez d’invoquer soit tous les prédateurs et charognards, soit de vous limiter à un type d’animaux. Tous les animaux correspondants situés à (nombre de succès) pâtés de maisons en ville ou à (nombre de succès x 100) mètres en zone rurale répondent à l’appel. Une fois qu’ils ont goûté à la Vitae répandue, vous pouvez leur imposer un ordre comme si vous les aviez soumis à Murmures sauvages. Tous les animaux reçoivent le même ordre, mais celui-ci reste actif même pendant votre sommeil : les bêtes y obéissent pendant 1 nuit par succès.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> les animaux qui goûtent votre sang vous obéissent comme de véritables fanatiques. Ils ne prennent plus le temps de manger ni de dormir, uniquement alimentés par le goût de la Vitae.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 127</em></p></div>",
+      "cost": "2 Vitae",
+      "discipline": "Animalism",
+      "level": 3,
+      "action": "instantanée",
+      "duration": "une nuit, ou jusqu’à ce que l’objet imprégné de sang soit détruit.",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.animalKen",
+          "disciplines_common.animalism"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-animalisme-convoquer-la-chasse",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 127,
+        "disciplineFr": "Animalisme",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Animalisme"
+      }
+    }
+  },
+  {
+    "name": "Infection sauvage",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Vous déployez votre aura prédatrice et répandez la voracité de votre Bête tout autour de vous. Les animaux deviennent enragés en sentant l’odeur de votre sang, et les hommes risquent d’en perdre la raison, en particulier s’ils ont récemment été touchés par votre sang. Les autres Damnés témoins des effets de l’Infection sauvage reconnaissent là la Bête déchaînée et voient dans les actes des victimes le reflet de leur propre frénésie. Lorsque vous utilisez cette Discipline, vous pouvez exercer un certain contrôle sur la folie de vos victimes, en concentrant votre propre Bête sur une cible que vous voulez détruire ou un objectif que vous souhaitez atteindre. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 2 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Condition :</strong> répandre 1 Vitae sur le sol (compris dans le coût) <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Présence + Intimidation + Animalisme <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> scène</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> vous perdez le contrôle de la Bête, qui vous submerge. Vous êtes exposé à la frénésie, avec un modificateur de -2 dés au jet pour résister.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> les animaux affectés manifestent un comportement chaotique (ils courent après leur queue ou s’attaquent entre eux) mais ne deviennent pas enragés.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> tout animal qui flaire votre sang entre dans un état de rage sauvage. Il se déchaîne et attaque la cible la plus proche au mépris de sa propre sécurité. Une fois sa victime inconsciente ou morte, l’animal la dévore. Si vous le souhaitez, vous pouvez diriger une meute de créatures enragées vers une cible ou un objectif unique. Vous ne pouvez pas leur donner d’instructions complexes ni d’ordre direct, mais seulement désigner des cibles à attaquer ou une direction à suivre. Les humains et les créatures surnaturelles doivent réussir un jet réflexe (Résolution + Calme - vos succès) pour résister à votre aura prédatrice. Si la victime a touché ou absorbé votre sang lors de la nuit précédente, elle subit un malus de -3 dés. En cas d’échec, la victime est soumise à votre autorité. Les Vampires et les loups-garous entrent en frénésie, et c’est vous qui désignez leurs victimes. Les humains et autres créatures surnaturelles entrent dans une sorte de transe primitive et doivent attaquer la cible ou s’en approcher si elle n’est pas à portée. En l’absence de directive, vos victimes se tournent les unes contre les autres. Une créature surnaturelle peut dépenser 1 point de Volonté pour ignorer vos ordres, mais elle demeure en frénésie.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> en déchaînant votre Bête, vous assouvissez momentanément sa faim. Vous recevez l’État Repu (p. 306).</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 127</em></p></div>",
+      "cost": "2 Vitae",
+      "discipline": "Animalism",
+      "level": 4,
+      "action": "instantanée",
+      "duration": "scène",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.intimidation",
+          "disciplines_common.animalism"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-animalisme-infection-sauvage",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 127,
+        "disciplineFr": "Animalisme",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Animalisme"
+      }
+    }
+  },
+  {
+    "name": "Maître des lieux",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Vous marquez votre territoire avec de la Vitae, à la manière des animaux qui se servent d’urine ou d’excréments. Vous devez entourer votre domaine d’un cercle de Vitae pour revendiquer sa possession, et devez en avoir expulsé les éventuels résidents précédents. Lorsque vous définissez votre territoire, vous devez en arpenter tout le périmètre. Certains Damnés s’entaillent les mains et les bras et déambulent avec dignité en répandant derrière eux une traînée de sang épais. D’autres courent comme des fous en éclaboussant les surfaces d’hémoglobine et de fluides vitaux comme des bêtes sauvages. Une fois votre territoire marqué, vous avez connaissance de tout ce qui s’y passe. Vous pouvez y contrôler les animaux, y convoquer des individus ou les en bannir, et forcer les autres Vampires à quitter les lieux. La plupart des Damnés s’installent dans de petites zones, comme un simple bâtiment ou un modeste jardin public. Un Vampire puissant peut s’approprier un grand parc ou un château, mais il doit auparavant s’assurer qu’il ne sera pas interrompu dans son entreprise : plus d’un Damné a découvert qu’une meute de loups-garous courroucés s’était déjà approprié les lieux alors qu’il n’en avait pas encore fini le tour. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 3-9 Vitae et 1 Volonté Conditions : vous devez faire le tour complet de votre nouveau territoire en le marquant à l’aide de Vitae. 3 points de Vitae suffisent pour une petite maison ou un jardin, 6 pour un pâté de maisons, et 9 pour un château. Vous devez vous assurer qu’aucun autre Vampire n’est présent dans la zone ; la plupart des Damnés vont même jusqu’à expulser tous les habitants surnaturels. La Discipline fonctionne même si votre domaine contient des loups-garous ou d’autres monstres, mais ils en subiront les effets… et en déduiront que vous êtes la source de leurs ennuis. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> 1 semaine par point de Puissance de sang, plus longtemps si vous restez sur votre territoire. Vous marquez votre territoire, qui reste imprégné pendant au moins 1 semaine par point de Puissance de sang. Les effets de cette Discipline ne disparaissent toutefois que si vous quittez votre territoire après cette durée. À en croire certaines rumeurs, le territoire d’antiques Vampires encore en torpeur demeurerait toujours actif de nos jours. Le territoire d’un Vampire repousse la plupart des créatures. Les animaux et les bêtes sauvages n’y pénètrent pas et se débattront pour s’enfuir si on les y force, sauf s’ils sont sous l’emprise des pouvoirs du propriétaire. Les humains et les créatures surnaturelles, autres Vampires compris, doivent réussir un jet réflexe de Calme + Puissance de sang pour entrer ou demeurer dans la zone créée. À moins d’obtenir un succès exceptionnel, un effroi indicible leur inflige un malus de -3 dés à toute action dans l’enceinte du territoire. Ceux que vous invitez explicitement à entrer ne subissent pas ce malus, ce qui vaut aussi pour les animaux sur lesquels vous utilisez Murmures sauvages ou Convoquer la chasse. Les animaux goules en sont également dispensés. Lorsque vous vous trouvez dans votre territoire, vous sentez automatiquement si une personne ou un animal en franchit les limites. Si l’intrus est un Vampire, vous avez une idée de sa Puissance de sang. Vous pouvez toujours vaguement localiser tous les occupants de votre domaine ; seules les méthodes surnaturelles comme les Disciplines peuvent brouiller cette perception, ce qui se résout par une Confrontation mentale.</p><p>Puisque vous êtes le maître incontesté de votre territoire, une créature en frénésie ne peut pas vous attaquer ni dépenser de Volonté pour résister aux ordres que vous lui donnez via Infection sauvage. Les ordres transmis par Murmures sauvages durent indéfiniment ou jusqu’à ce que l’animal ciblé quitte votre domaine. Enfin, vous pouvez emprunter les sens d’un animal que vous avez ranimé via Éveiller le familier tant qu’il reste dans le domaine, et vous en servir pour transmettre des ordres aux autres créatures au moyen de Murmures sauvages.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 127</em></p></div>",
+      "cost": "3-9 Vitae et 1 Volonté",
+      "discipline": "Animalism",
+      "level": 5,
+      "action": "instantanée",
+      "duration": "1 semaine par point de Puissance de sang, plus longtemps si vous restez sur votre territoire.",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-animalisme-maitre-des-lieux",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 127,
+        "disciplineFr": "Animalisme",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Animalisme"
+      }
+    }
+  },
+  {
+    "name": "Instinct bestial",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">La Bête se concentre sur le danger et les faiblesses. Lorsque vous empruntez son acuité sensorielle, vous pouvez savoir si quelqu’un est sur le point de vous attaquer ou localiser la personne la plus faible alentour. La Bête détecte des détails inaccessibles aux sens ordinaires, aussi cette Discipline permet-elle de déjouer Occultation au moyen d’une Confrontation mentale (voir p. 125). <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> variable, car l’usage de la Discipline demande un certain effort. La première utilisation par scène est gratuite, mais chaque utilisation suivante coûte 1 Vitae. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Astuce + Empathie + Auspex <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> vous posez une question comme si vous aviez obtenu un succès et le Conteur vous donne soit une fausse information, soit une version biaisée de la vérité.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> vos sens sont brouillés, votre Bête ne détecte aucun point faible pour le moment.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> vous pouvez poser une question au Conteur. Celui-</p><p>Contact</p><p>Il est plus facile d’utiliser Auspex sur autrui après avoir établi un contact intime pendant un temps. Il ne s’agit pas forcément de rapports sexuels : tout contact rapproché prolongé suffit. Extraire une balle du flanc de quelqu’un ou lui couper soigneusement le bras, par exemple, dévoile les secrets de sa nature. Un contact intime de ce genre confère un bonus de +3 au jet du Vampire qui utilise Auspex.</p><p>ci doit répondre par le biais des images dont se sert la Bête pour vous transmettre l’information. Ce niveau d’Auspex ne permet de répondre qu’aux questions concernant le danger et les faiblesses immédiats, dont vous trouverez quelques exemples ci-dessous, accompagnés des impressions transmises par la Bête. <strong>Succès exceptionnel :</strong> vous pouvez poser deux questions. Exemples de question :</p><ul class=\"cofd-fr-bullets\"><li><strong>Quelle personne présente est la plus susceptible de me donner ce que je désire ?</strong> Du sang palpite dans la jugulaire du sujet. Un bruit de pièces résonne dans sa poche.</li><li><strong>Quelle est la personne/créature présente la plus susceptible de se laisser aller à un accès de violence ?</strong> Les mains du sujet sont maculées de sang. Une odeur de poudre émane de lui.</li><li><strong>Quelle est la personne présente la plus effrayée ?</strong> Une odeur d’urine émane du pantalon du sujet. Il émet un gémissement plaintif.</li><li><strong>Quelle personne/objet est la/le plus susceptible de me blesser ?</strong> Du sang sur un broyeur à voitures. Des ondes de rage incandescente émanent du sujet.</li><li><strong>Quelle personne présente est la plus proche de la frénésie ?</strong> Le visage du sujet se contracte en un rictus de rage. Vous sentez un goût de bile dans la bouche lorsque vous lui faites face.</li><li><strong>Un des Vampires présents utilise-t-il Auspex 5 ?</strong> Des volutes de fumée grise flottent dans l’air. La sensation que quelqu’un vient de marcher sur votre tombe.</li></ul><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 128</em></p></div>",
+      "cost": "variable, car l’usage de la Discipline demande un certain effort. La première utilisation par scène est gratuite, mais chaque utilisation suivante coûte 1 Vitae.",
+      "discipline": "Auspex",
+      "level": 1,
+      "action": "instantanée",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_social.empathy",
+          "disciplines_unique.auspex"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-auspex-instinct-bestial",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 128,
+        "disciplineFr": "Auspex",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Auspex"
+      }
+    }
+  },
+  {
+    "name": "Perceptions extraordinaires",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Vous vous concentrez sur un seul sujet et percez la vérité sous les couches de mensonges et de faux-semblants. La Bête renifle ses secrets les plus sombres et ce qu’il ne veut révéler à personne. À vous de voir ce que vous ferez de ces informations. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> variable. La première utilisation par scène est gratuite, mais chaque utilisation suivante lors de la même scène et sur la même cible coûte 1 Vitae. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Intelligence + Empathie + Auspex <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> vous posez une question comme si vous aviez obtenu un succès et le Conteur vous donne une information fausse ou équivoque.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> la Bête ne découvre aucun secret. Le sujet n’a-t-il vraiment rien à cacher ?</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> vous pouvez poser une question par succès au Conteur. Celui-ci doit répondre par le biais des images dont se sert la Bête pour vous transmettre l’information. Ce niveau d’Auspex se focalise sur les secrets et les faiblesses d’un unique personnage.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> les images vous donnent des réponses plus précises aux questions posées. Exemples de question :</p><ul class=\"cofd-fr-bullets\"><li><strong>Quelle est l’humeur de cette personne ?</strong> Une brève expression d’intense émotion se peint sur les traits du sujet. Une odeur que vous associez à l’émotion : celle du sang frais trahit la rage, et un raclement évoquant le scellement d’un tombeau symbolise l’isolement.</li><li><strong>De quoi cette personne a-t-elle peur à l’instant ?</strong> Une sensation de choc quand les lumières se braquent sur son visage. Des aboiements de chiens.</li><li><strong>Quel est le Vice/l’Élégie de cette personne ?</strong> Des chuchotements de conspirateurs. Des relents de drogue émanant d’un junkie.</li><li><strong>Quelle est l’une des vulnérabilités psychologiques de cette personne ?</strong> Un brusque et profond sentiment de dépression. Les murs et les couleurs se mettent à tanguer comme dans une hallucination.</li><li><strong>Cette personne a-t-elle commis la diablerie ?</strong> Une odeur de soufre et de sang coagulé. Un sang noir et épais dégouline du menton du sujet.</li><li><strong>Cette personne est-elle sous le contrôle d’autrui ?</strong> Des fils de marionnette relient les membres du sujet au plafond. Une voix lui murmure comment agir.</li><li><strong>Cette personne est-elle une créature surnaturelle et, si j’ai déjà vu des êtres de ce genre, de quoi s’agit-il ?</strong> Le goût de la viande fraîche. La lueur du nimbe d’un mage.</li><li><strong>À quel individu présent cette personne voudrait-elle faire le plus de mal ?</strong> Une dague ensanglantée tombe de la main du sujet et désigne la cible en question. Un goût de bile vous envahit la bouche quand vous regardez la cible du courroux du sujet.</li></ul><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 129</em></p></div>",
+      "cost": "variable. La première utilisation par scène est gratuite, mais chaque utilisation suivante lors de la même scène et sur la même cible coûte 1 Vitae.",
+      "discipline": "Auspex",
+      "level": 2,
+      "action": "instantanée",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.intelligence",
+          "skills_social.empathy",
+          "disciplines_unique.auspex"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-auspex-perceptions-extraordinaires",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 129,
+        "disciplineFr": "Auspex",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Auspex"
+      }
+    }
+  },
+  {
+    "name": "Toucher de l’esprit",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Vous pouvez concentrer les sens de la Bête sur un objet ou un lieu afin de dévoiler les secrets et de dissiper les mensonges, comme dans le cas d’un individu. Vous ne pouvez utiliser cette Discipline sur le même objet qu’une fois par scène. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Astuce + Occultisme + Auspex <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> vous posez une question comme si vous aviez obtenu un succès et le Conteur vous donne une information fausse ou équivoque.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> l’objet ne révèle aucun secret aux sens de la Bête… du moins pour cette fois.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> vous pouvez poser une question par succès au Conteur sur le lieu ou l’objet. La Bête vous répond par images plutôt que par mots. En plus des exemples de question mentionnés ci-dessous, vous pouvez poser celles proposées pour les niveaux 1 et 2 d’Auspex si elles correspondent.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> vous appréhendez pleinement la nature de l’objet ou du lieu, et bénéficiez de +1 dé supplémentaire lorsque vous l’utilisez/interagissez avec jusqu’à la fin de la scène. Exemples de question :</p><ul class=\"cofd-fr-bullets\"><li><strong>Qui a touché/possédé ceci en dernier ?</strong> Une vision de la personne touchant l’objet. La voix du sujet qui s’identifie.</li><li><strong>Quelle est l’émotion la plus intense associée à cet objet ?</strong> Une bouffée de rage. Un instant serein de clairvoyance.</li><li><strong>À quoi a servi l’objet au moment du pic émotionnel qui lui est associé ?</strong> Une vision de vous-même en train d’utiliser l’objet. Les bruits et les silhouettes spectrales de personnes qui traversent la pièce.</li></ul><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 126</em></p></div>",
+      "cost": "aucun",
+      "discipline": "Auspex",
+      "level": 3,
+      "action": "instantanée",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_mental.occult",
+          "disciplines_unique.auspex"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-auspex-toucher-de-lesprit",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 126,
+        "disciplineFr": "Auspex",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Auspex"
+      }
+    }
+  },
+  {
+    "name": "Ouvrir l’esprit",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Le Mekhet se concentre pour harmoniser ses pensées avec celles de sa victime, qu’il finit par entendre dans son propre esprit. En vous concentrant, vous pouvez projeter des idées ou des souvenirs dans l’esprit de votre cible. Avec un peu de pratique, vous pouvez communiquer sans paroles ou projeter des souvenirs entiers pour submerger les sens de votre victime. Vous pouvez également faire resurgir ses souvenirs réels en pensant à un endroit, à un lieu ou à une émotion qui forcent votre sujet à se remémorer… même s’il a enfoui ces pensées ou si on lui a effacé la mémoire par magie. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 1 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Intelligence + Entregent + Auspex contre Résolution + Puissance de sang <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> scène</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> vous réussissez à aligner vos pensées avec celles de la victime, mais vous ne parvenez pas à isoler les vôtres des siennes. Vous subissez l’État Étourdi (p. 304).</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> les pensées de la victime restent hors de portée.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> vos pensées s’alignent avec l’esprit du sujet et y restent liées jusqu’à la fin de la scène. Vous entendez ce qu’il pense comme s’il le disait à haute voix. Bien sûr, personne ne réfléchit sous forme de phrases complètes, mais vous pouvez détecter l’humeur et les intentions précises du sujet, ainsi que quelques fragments de ses réflexions et de ses objectifs actuels. Vous pouvez également lui imposer des pensées en parlant directement à son esprit ou en y projetant des images mentales et des souvenirs. En vous concentrant, vous pouvez extorquer un souvenir complet à la victime, y compris des détails qu’elle-même a oubliés ou qui ont été effacés par magie (ce qui se résout par une Confrontation mentale). Vous vivez le souvenir en question par l’intermédiaire de vos cinq sens. Si vous choisissez de le retransmettre au sujet, vous pouvez alors lui infliger un État comme Coupable, Inspiré ou Secoué selon la situation (p. 302, 305 et 307). Vous pouvez extirper d’autres souvenirs au prix d’1 Vitae par souvenir.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> vous pouvez exhumer autant de souvenirs enfouis que vous avez de points en Auspex avant de devoir payer pour en découvrir d’autres.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 130</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Auspex",
+      "level": 4,
+      "action": "instantanée",
+      "duration": "scène",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.intelligence",
+          "skills_social.socialize",
+          "disciplines_unique.auspex"
+        ],
+        "macro": "",
+        "comment": "contre Résolution + Puissance de sang",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-auspex-ouvrir-lesprit",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 130,
+        "disciplineFr": "Auspex",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Auspex"
+      }
+    }
+  },
+  {
+    "name": "Projection crépusculaire",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Votre esprit se libère du carcan de votre corps et vous projetez vos sens dans le monde. Votre forme astrale existe sous un état spectral, sans substance physique ni spirituelle, mais toujours présente sur ce plan et détectable uniquement par les Vampires dotés d’Auspex. Vous vous déplacez à une vitesse inouïe, jusqu’à n’importe quel point situé dans les limites de l’orbite de la lune, dans ce que certains Damnés nomment la « sphère lunaire ». Tandis que votre conscience parcourt le monde, votre corps ressemble à un cadavre ordinaire, excepté qu’il ne se décompose pas. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 2 Vitae</p><p><strong>Groupement de dés :</strong> Intelligence + Occultisme + Auspex <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> vos sens se détachent de votre corps, mais votre conscience est projetée à une distance considérable.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> vous ne parvenez pas à vous affranchir de votre enveloppe charnelle.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> vos sens se séparent de votre corps et peuvent voyager dans le monde. Multipliez votre Vitesse par (Auspex + Puissance de sang). Vous n’êtes pas soumis à la gravité et pouvez traverser les obstacles physiques, y compris le sol. En aucun cas vous ne pouvez interagir avec le monde physique sous cette forme. Vous voyez et entendez normalement, mais vous ne pouvez pas utiliser de Disciplines. Votre corps gît dans un état semblable à la torpeur, inconscient de ce qui l’entoure. Toutefois, si quelqu’un vous tue ou vous fait sombrer dans la torpeur, votre esprit réintègre automatiquement votre corps. En dehors de ce cas, vous devez ramener votre forme astrale dans votre enveloppe physique pour la réveiller. À chaque lever de soleil que vous passez séparé de votre corps, vous perdez 1 point de Puissance de sang, et subissez la Mort Ultime si vous tombez à 0. Vous regagnez automatiquement les points perdus en regagnant votre corps. Vous devez cependant toujours dépenser 1 point de Vitae au début de chaque nuit. Certains Vampires parlent d’une étrange magie capable d’empêcher un corps astral de reprendre son enveloppe charnelle ou de permettre à cette dernière de déambuler à sa guise : des yeux jaunes seraient alors le seul indice que quelque chose ne tourne pas rond.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> les sens du Vampire s’affranchissent sans difficulté de son corps, dont il mémorise parfaitement la localisation. Il peut dépenser par réflexe 1 point de Vitae pour retourner instantanément dans son enveloppe charnelle ou en bordure de toute barrière mystique qui aurait été dressée autour de cette dernière pour l’en empêcher.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 130</em></p></div>",
+      "cost": "2 Vitae",
+      "discipline": "Auspex",
+      "level": 5,
+      "action": "instantanée",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.intelligence",
+          "skills_mental.occult",
+          "disciplines_unique.auspex"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-auspex-projection-crepusculaire",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 130,
+        "disciplineFr": "Auspex",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Auspex"
+      }
+    }
+  },
+  {
+    "name": "Présence terrifiante",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Vous déployez une aura troublante et tous ceux qui vous entourent ont l’impression que le monde se déforme. Même s’ils vous remarquent à peine, ils ressentent une onde de crainte et d’incertitude. Le monde leur paraît plus froid, et tout leur semble un peu plus distant. Ils ont l’impression qu’on les observe même s’ils sont seuls, et l’espace d’un battement de cœur, ils voient se manifester des vérités horribles dans le monde qui les entoure. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> scène Jusqu’à la fin de la scène, vous exsudez une aura de peur qui vous octroie plusieurs avantages. Vos points de Cauchemar s’ajoutent à tous vos jets d’Intimidation ordinaires. Les gens se rendent inconsciemment compte que c’est vous qui suscitez cette peur et s’écartent de vous. Vos victimes peuvent agir contre vous, mais le cœur n’y est pas : elles ne peuvent dépenser de la Volonté que pour se protéger, pas pour améliorer leurs actions. Un Vampire peut se déchaîner contre cette aura de peur grâce à son aura prédatrice (voir Se déchaîner p. 92). S’il réussit, il n’est pas affecté par Présence terrifiante. En tant qu’action réflexe, vous pouvez invoquer de brèves illusions. La nourriture d’une personne semble soudain grouiller d’asticots, tandis qu’une autre découvre une tête coupée dans son assiette au moment de lever son couteau. Une femme tourne une poignée de porte, mais découvre que sa main est couverte de sang lorsqu’elle la retire. Ces illusions ne peuvent affecter que deux sens chacune et doivent rester modestes : pas plus grandes qu’un petit chien, pas plus sonores qu’un cri. Elles ne durent qu’un tour ou deux au plus, mais se révèlent toujours troublantes. Vous choisissez qui peut voir chaque illusion et ne pouvez en projeter qu’une à la fois. Bien qu’effrayantes et dégoûtantes, ces illusions ne peuvent infliger ni dégâts ni douleur réelle.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 130</em></p></div>",
+      "cost": "aucun",
+      "discipline": "Nightmare",
+      "level": 1,
+      "action": "instantanée",
+      "duration": "scène",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-cauchemar-presence-terrifiante",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 130,
+        "disciplineFr": "Cauchemar",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Cauchemar"
+      }
+    }
+  },
+  {
+    "name": "Visage bestial",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Il vous suffit d’un regard pour transformer la peur d’une victime en effroi insurmontable. Si vous savez ce que craint la victime, vous pouvez choisir d’intensifier cette peur spécifique. Sinon, vous suscitez une terreur vague qui naît sans qu’elle sache précisément ce qui l’angoisse à ce point. Quoi qu’il en soit, la victime s’enfuit immédiatement. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 1 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Présence + Empathie + Cauchemar contre Calme + Puissance de sang <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> opposée, la résistance se fait par réflexe</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> la tentative tourne court. Bien que la victime voie la matérialisation de ses peurs, elle les surmonte et regagne 1 point de Volonté.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> la peur de la victime la trouble, mais elle ne s’enfuit pas.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> la victime subit l’État Terrifié (p. 307). Si vous activez Présence terrifiante, vous pouvez vous définir vous-même comme en étant la source.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> vous avez une vision précise de ce que craint la victime. Cela ne vous confère aucun avantage direct en termes de règles, seulement un élément supplémentaire à exploiter.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 131</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Nightmare",
+      "level": 2,
+      "action": "opposée, la résistance se fait par réflexe",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.empathy",
+          "disciplines_unique.nightmare"
+        ],
+        "macro": "",
+        "comment": "contre Calme + Puissance de sang",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-cauchemar-visage-bestial",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 131,
+        "disciplineFr": "Cauchemar",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Cauchemar"
+      }
+    }
+  },
+  {
+    "name": "Grande illusion",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">En effleurant l’esprit de la victime, vous déclenchez une illusion que vous seul pouvez comprendre. Ce que vous lui faites croire ne correspond pas à la réalité telle qu’elle la conçoit, et cette discordance lui inflige une peur qui la prend aux tripes. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 2 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Manipulation + Empathie + Cauchemar contre Calme + Puissance de sang <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> opposée, la résistance se fait par réflexe <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> 1 nuit</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> la victime ne croit pas à ce dont vous avez voulu la persuader… mais vous, si. Vous subissez l’État Illusionné (p. 305) jusqu’à la fin de la scène. L’illusion dont vous êtes victime est la même que celle que vous vouliez infliger. Si vous souhaitiez que Daniel croie que tous ses amis le haïssent, vous croyez à présent « les amis de Daniel le haïssent », et non « mes amis me haïssent ».</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> l’illusion apparaît brièvement dans le regard de la victime… et disparaît aussitôt.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> il suffit de quelques mots et la victime subit l’État Illusionné (p. 305). C’est vous qui définissez ce qu’elle croit, mais pas sa réaction. Vous ne pouvez pas non plus infliger une illusion qui suscite des pulsions meurtrières ou autodestructrices. Vous pouvez persuader la victime que ses amis la haïssent, mais pas qu’elle doit les agresser. L’illusion dure une nuit, ou un nombre de nuits égal à votre Puissance de sang si vous activez Présence terrifiante.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> vous infligez des illusions intenses à la victime. Elles durent trois nuits. Si vous activez Présence terrifiante, votre Puissance de sang compte double.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 131</em></p></div>",
+      "cost": "2 Vitae",
+      "discipline": "Nightmare",
+      "level": 3,
+      "action": "opposée, la résistance se fait par réflexe",
+      "duration": "1 nuit",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.manipulation",
+          "skills_social.empathy",
+          "disciplines_unique.nightmare"
+        ],
+        "macro": "",
+        "comment": "contre Calme + Puissance de sang",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-cauchemar-grande-illusion",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 131,
+        "disciplineFr": "Cauchemar",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Cauchemar"
+      }
+    }
+  },
+  {
+    "name": "Cauchemar éveillé",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Après avoir altéré les certitudes de vos victimes et attisé leurs peurs, vous pouvez désormais susciter des hallucinations troublantes dignes de ce que vit un Vampire en torpeur. Ces illusions affreuses sont comme tous les bons cauchemars : même la vision la plus innocente ne tarde pas à tourner à l’horreur dès qu’une victime prend le temps de se concentrer dessus. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 1 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Présence + Empathie + Cauchemar contre la plus haute valeur de Calme + Puissance de sang du groupe <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> opposée, la résistance se fait par réflexe <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> scène</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> vous commencez à halluciner et vous êtes terrifié par une vision que vous êtes le seul à percevoir. Vous devez immédiatement faire un jet pour résister à la frénésie.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> vos victimes n’hallucinent pas, ou leurs visions ne les affectent pas vraiment.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> vous inf ligez une unique hallucination (une altération ou un ajout à l’un des éléments présents dans la scène) à vos victimes pour une durée d’une scène.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> vos victimes subissent pour le reste de la nuit la réalité modifiée que vous projetez. Cette terrible hallucination affecte tous les sens, bien qu’elle ne modifie qu’une personne, un objet ou un élément du décor. Il peut s’agir d’inverser les couleurs d’un bâtiment, de faire naître un monstre qui file vos victimes ou de vous donner une apparence cauchemardesque. Concertez-vous avec le Conteur pour déterminer l’étendue possible du changement apporté. Une fois la vision instaurée, vous pouvez contrôler la façon dont elle réagit tant qu’elle reste en votre présence, mais une fois que vous êtes séparé de vos victimes, l’hallucination réagit d’elle-même. Vous n’avez aucun effort à fournir pour l’alimenter, et elle perdure jusqu’à son terme, même si vous subissez la Mort Ultime. Déchaîner les peurs de la Bête confère à ce mirage un aspect cauchemardesque, même si votre but n’est pas de susciter l’effroi. Les yeux d’une poupée suivent vos victimes dans la pièce ; le gentil inconnu sourit trop, et ce sourire sonne faux ; le doux ruisseau a des reflets impossibles et quelque chose d’étrange y nage. Cauchemar ne peut jamais créer d’image sereine, mais aussi horribles que soient ces hallucinations, elles n’infligent ni dégâts ni réelle douleur. Utilisé seul, Cauchemar éveillé n’affecte qu’une personne. Avec Présence terrifiante, il peut affecter tous ceux qui se trouvent en votre présence, quel que soit leur nombre, mais ils subissent tous la même hallucination et perçoivent à peu près la même chose.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 131</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Nightmare",
+      "level": 4,
+      "action": "opposée, la résistance se fait par réflexe",
+      "duration": "scène",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.empathy",
+          "disciplines_unique.nightmare"
+        ],
+        "macro": "",
+        "comment": "contre la plus haute valeur de Calme + Puissance de sang du groupe",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-cauchemar-cauchemar-eveille",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 131,
+        "disciplineFr": "Cauchemar",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Cauchemar"
+      }
+    }
+  },
+  {
+    "name": "Terreur mortelle",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">En tant que Nosferatu, vous pouvez faire surgir d’horribles visions des tréfonds de l’âme de votre victime. Vous déformez tout ce qui l’entoure pour matérialiser une de ses pires terreurs. La victime perd le sommeil, ses cheveux blanchissent et il arrive même que son cœur s’arrête. Vous ne pouvez pas invoquer la terreur à partir de rien ; la victime doit déjà être apeurée. Certains Damnés implantent une illusion ou invoquent une horreur illusoire pour mettre la victime dans cet état. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 1 Vitae et 1 Volonté <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Présence + Intimidation + Cauchemar - Calme de la victime <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Condition :</strong> vous devez avoir infligé l’État Terrifié ou Illusionné à la victime. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> la victime affronte ses peurs sans fléchir. Elle bénéfice d’un bonus de +3 pour résister à Cauchemar pendant une semaine.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> le cœur de la victime bat la chamade et elle transpire abondamment, mais elle ne fléchit pas.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> la réaction à la peur bouleverse la victime, qui subit 1 point de dégât létal par succès. Si elle survit, elle en gardera les marques à vie (un tic nerveux, une mèche de cheveux blancs…) et subit l’État Brisé (p. 302). Si vous activez Présence terrifiante, la victime perd également 1 point de Calme par succès. Ces points se régénèrent au même rythme que des dégâts létaux.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> vous pouvez sentir et savourer la peur de la victime. Si celle-ci meurt, vous regagnez 1 point de Volonté.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 132</em></p></div>",
+      "cost": "1 Vitae et 1 Volonté",
+      "discipline": "Nightmare",
+      "level": 5,
+      "action": "instantanée",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.intimidation",
+          "disciplines_unique.nightmare"
+        ],
+        "macro": "",
+        "comment": "- Calme de la victime",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-cauchemar-terreur-mortelle",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 132,
+        "disciplineFr": "Cauchemar",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Cauchemar"
+      }
+    }
+  },
+  {
+    "name": "Célérité",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">En déchaînant sa Bête, un Vampire peut parcourir de vastes distances en un clin d’œil, intercepter un coup de poing avant que son assaillant n’ait le temps de réagir ou retirer le canon d’une arme de la tempe d’un homme avant qu’il ne puisse presser la détente. Célérité rend les Vampires si rapides que c’est à peine si l’on perçoit leurs mouvements. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> aucun ou 1 Vitae par effet actif <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> aucune (pour les effets persistants) ou réflexe (pour les effets actifs) <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> permanente (pour les effets persistants) ou 1 tour (pour les effets actifs) Comme les autres Disciplines physiques, Célérité dispose de deux types d’effets : persistants et actifs. Les effets persistants s’appliquent en permanence et ne coûtent rien. Les effets actifs sont des actions réflexes et coûtent 1 Vitae chacun. Persistant : ajoutez vos points de Célérité à votre Défense, ou à votre jet d’Esquive lorsque vous vous défendez activement. Si une attaque d’Armes à feu vous prive de votre Défense, l’assaillant subit malgré tout un malus à son attaque égal à vos points de Célérité. Vous devez toutefois être conscient d’être la cible d’une attaque pour vous défendre contre elle. Si vous êtes immobilisé, en train de dormir ou incapable de réagir à cause d’autres facteurs, Célérité ne vous octroie aucun avantage. Actif : au prix d’un peu de Vitae, Célérité vous permet des pointes de vitesse fulgurantes que l’œil a du mal à suivre. Pour chaque point de Vitae dépensé, choisissez un effet dans la liste ci-dessous. Vous pouvez dépenser plusieurs points pour bénéficier simultanément d’effets différents, mais aucun d’entre eux ne peut être utilisé plus d’une fois par tour.</p><ul class=\"cofd-fr-bullets\"><li>Vous placer immédiatement en tête d’Initiative. Cet avantage ne dure qu’un tour, au terme duquel on revient à l’ordre initial. Si plusieurs Vampires tentent simultanément de se placer en tête, on procède à une Confrontation mentale (p. 125) dont le vainqueur agit le premier.</li><li>Interrompre l’action d’un autre joueur en effectuant vousmême une brève action. Vous pouvez attaquer, ce qui vous permet de neutraliser un adversaire en pleine action. Vous pouvez vous déplacer, et ainsi éviter d’être blessé en vous plaçant hors de portée. Vous pouvez effectuer toute autre action instantanée, comme activer une Discipline ou esquiver. Vous restez toutefois limité à une seule action instantanée par tour. Vous ne pouvez pas utiliser Célérité pour porter deux attaques, ni une seule suivie d’une autre action instantanée. Vous ne pouvez pas non plus vous déplacer plus loin que votre Vitesse ne le permet lors d’un tour. Vous devez prendre la décision d’interrompre l’action d’autrui après qu’il l’a déclarée, mais avant qu’elle n’ait été effectuée (avant qu’il ne lance les dés). Une fois interrompu, le personnage doit poursuivre l’action qu’il a déclarée, si c’est toujours possible. Dans le cas contraire, il n’effectue aucune action. Le personnage en question peut également choisir de faire de son action un échec critique en échange d’un Battement. Célérité ne permet pas d’interrompre les actions réflexes ni celles dont vous n’êtes pas conscient. Enfin, cette utilisation de Célérité est épuisante : vous ne pouvez pas interrompre plus d’actions par scène que vous n’avez de points en Célérité.</li><li>Multiplier votre Vitesse par vos points de Célérité plus 1. Vous effectuez un déplacement brusque, à une vitesse inouïe, donnant presque l’impression de passer d’un point à l’autre instantanément. Vous pouvez vous servir de cette technique pour éviter d’être repéré ou pour lancer une attaque-surprise.</li></ul><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 132</em></p></div>",
+      "cost": "aucun ou 1 Vitae par effet actif",
+      "discipline": "Celerity",
+      "level": 1,
+      "action": "aucune (pour les effets persistants) ou réflexe (pour les effets actifs)",
+      "duration": "permanente (effets persistants) ou 1 tour (effets actifs)",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-celerite-celerite",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 132,
+        "disciplineFr": "Célérité",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Célérité"
+      }
+    }
+  },
+  {
+    "name": "Hypnose",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Il vous suffit de capter le regard de votre victime pour l’asservir. Le contrôle que vous exercez ne saute pas aux yeux : vous demandez simplement quelque chose à la victime, et elle obtempère. Il peut s’agir de déverrouiller une porte, de vous donner un pistolet, voire d’oublier votre rencontre. Certains Vampires cruels hypnotisent de simples passants pour leur faire endosser la responsabilité de leurs crimes. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Intelligence + Expression + Domination contre Résolution + Puissance de sang <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> la victime se rend compte que vous tentez de la contrôler. Enhardie, elle reçoit l’État Déterminé (p. 303).</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> la victime s’avère plus résistante que vous ne l’auriez cru.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> vous captez le regard de la victime une seconde seulement, ce qui suffit à lui infliger l’État Hypnotisé (p. 305).</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> votre volonté se déverse littéralement dans le cerveau de la victime, qui vous obéit au doigt et à l’œil. Vous pouvez lui donner un ordre lors de la même action qui a servi à l’hypnotiser. Une fois que vous avez infligé l’État Hypnotisé, vous pouvez donner des ordres à la victime au prix d’une action instantanée. Il doit s’agir d’injonctions directes, de quatre ou cinq mots au plus ; vous ne pouvez pas donner de directives vagues. « Suis-moi », « Abats ton mari » et « Répète après moi » conviennent, mais « Oublie », « Cède » et « Obéis-moi » se prêtent à des interprétations trop floues. Vous pouvez même bouleverser les souvenirs de la victime et énoncer un élément de la scène en cours dont elle se souviendra comme vrai. Vous êtes certes limité à des ordres simples et dépourvus d’ambiguïté, mais cinq mots suffisent parfois à obtenir des résultats spectaculaires : « Vous avez tué cet homme » et « Je n’étais pas présent » suffiront à faire accuser la victime de meurtre.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 133</em></p></div>",
+      "cost": "aucun",
+      "discipline": "Dominate",
+      "level": 1,
+      "action": "instantanée",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.intelligence",
+          "skills_social.expression",
+          "disciplines_unique.dominate"
+        ],
+        "macro": "",
+        "comment": "contre Résolution + Puissance de sang",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-domination-hypnose",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 133,
+        "disciplineFr": "Domination",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Domination"
+      }
+    }
+  },
+  {
+    "name": "Édit de fer",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Une fois directement relié à l’esprit de votre victime, vous avez le loisir de jouer avec ses pensées et ses souvenirs. Transmettre des ordres complexes nécessite plus d’énergie, mais au lieu de simplement tirer les ficelles de la victime par à-coups, vous la manipulez comme une marionnette au gré de vos caprices.</p><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\"><strong>Coût :</strong> 1 Vitae, aucun si la victime a un Vinculum avec vous <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Condition :</strong> vous devez avoir infligé l’État Hypnotisé à la victime. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée Vous pouvez désormais donner des ordres plus longs à une victime Hypnotisée : ils peuvent faire jusqu’à trois phrases et représenter un enchaînement d’actions. Il vous faut deux tours pour transmettre chaque phrase de l’ordre. Comme dans le cas d’Hypnose, votre contrôle ne s’exerce pas sur des ordres soumis à l’interprétation de la victime. Celle-ci reçoit l’État Dominé (p. 303) et obéit à vos ordres dès que vous avez fini de lui parler. Elle continue jusqu’à ce qu’elle les ait exécutés ou jusqu’au lever du soleil. Nombre de Damnés se contentent d’un ordre élémentaire : « Obéis à mes instructions directes quand je te les donne », ce qui leur confère un contrôle total sur leur pantin jusqu’au lever du soleil, même si cela ne prolonge pas la durée de l’État Hypnotisé.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 133</em></p></div>",
+      "cost": "1 Vitae, aucun si la victime a un Vinculum avec vous",
+      "discipline": "Dominate",
+      "level": 2,
+      "action": "instantanée",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-domination-edit-de-fer",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 133,
+        "disciplineFr": "Domination",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Domination"
+      }
+    }
+  },
+  {
+    "name": "Ordre dormant",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Vous disposez désormais d’assez d’influence sur votre marionnette de chair pour implanter un déclencheur dans son subconscient. Il s’agit d’une série de conditions spécifiques qui feront d’elle votre esclave lorsqu’elles seront remplies. Vous pouvez rendre la victime particulièrement influençable dès qu’elle braque une arme sur vous, la forcer à transférer tout son argent sur votre compte lorsqu’elle entend la Neuvième Symphonie de Beethoven ou ne l’autoriser à se souvenir de son fils que quand elle sent une odeur de lilas. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> aucun, mais les autres pouvoirs de Domination peuvent coûter de la Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Intelligence + Subterfuge + Domination - Résolution de la victime <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Condition :</strong> vous devez avoir infligé l’État Hypnotisé à la victime <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> une semaine ou un mois par succès (voir ci-dessous)</p><p>Contact visuel</p><p>Domination nécessite un contact visuel avec la victime. Ce contact est en réalité à sens unique : la victime doit voir les yeux du Vampire, mais l’inverse n’est pas obligatoire. Il peut s’effectuer au travers d’obstacles simples comme des lunettes de soleil ou même à verres miroirs, voire des vitres teintées, mais le pouvoir ne fonctionne pas si le sujet voit par exemple une vidéo en temps réel plutôt que le Vampire lui-même.</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> votre tentative tourne court. La victime perd l’État Hypnotisé. Pendant une semaine, chaque fois que la condition de déclenchement que vous essayiez d’implanter est remplie, elle gagne l’État Déterminé à la place (p. 303).</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> la tentative d’implantation du déclencheur ne prend pas. La victime a-t-elle réussi à lutter, ou existe-t-il une autre raison ?</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> vous pouvez implanter un nombre de conditions égal aux succès obtenus. Une fois remplies, elles déclencheront les effets spécifiques d’autres pouvoirs de Domination (dont vous devez payer le coût normalement). Ces déclencheurs restent en place une semaine par succès ou un mois par succès si la victime a un Vinculum avec vous. Pendant cette période, les effets ont lieu chaque fois que les conditions des déclencheurs sont remplies.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> vos ordres imprègnent sans difficulté l’esprit de la victime. Réduisez le coût en Vitae d’1 lorsque vous implantez Édit de fer et Esprit trompeur. Chaque déclencheur est un événement ou un stimulus sensoriel spécifique qui déclenche l’effet lié. Vous devez payer le coût en Vitae des autres pouvoirs de Domination, mais une fois seulement, pour les rattacher à n’importe quel nombre de déclencheurs. Combiner Édit de fer et Ordre dormant pour forcer un homme à se rendre dans une boîte de nuit lorsqu’il se dispute avec son épouse, ainsi qu’à remplir une clef USB d’informations secrètes issues de son travail ne coûte qu’1 point de Vitae. Décrire le déclencheur et l’effet correspondant sur la victime prend environ 2 tours par déclencheur. Les autres pouvoirs de Domination fonctionnent comme suit lorsqu’on les associe à Ordre dormant :</p><ul class=\"cofd-fr-bullets\"><li><strong>Hypnose :</strong> la victime subit l’État Hypnotisé lorsque le déclencheur agit. Si vous n’êtes pas sur place pour en profiter, l’effet se dissipe rapidement.</li><li><strong>Édit de fer :</strong> quand le déclencheur agit, la victime reçoit immédiatement l’État Dominé lié à l’ordre voulu. Comme elle se trouve sous votre influence une fois Dominée, aucun autre déclencheur ne fonctionne tant que l’État en question n’est pas résolu.</li><li><strong>Esprit trompeur :</strong> le déclencheur sert d’interrupteur pour modifier les souvenirs. Lorsqu’il agit, un souvenir émerge (ou disparaît), et ce changement s’inverse la prochaine fois que la victime rencontrera à nouveau le déclencheur.</li></ul><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 133</em></p></div>",
+      "cost": "aucun, mais les autres pouvoirs de Domination peuvent coûter de la Vitae",
+      "discipline": "Dominate",
+      "level": 3,
+      "action": "instantanée",
+      "duration": "une semaine ou un mois par succès (voir ci-dessous)",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.intelligence",
+          "skills_social.subterfuge",
+          "disciplines_unique.dominate"
+        ],
+        "macro": "",
+        "comment": "- Résolution de la victime",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-domination-ordre-dormant",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 133,
+        "disciplineFr": "Domination",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Domination"
+      }
+    }
+  },
+  {
+    "name": "Esprit trompeur",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Ceux qui maîtrisent Domination peuvent virevolter parmi les souvenirs de leurs victimes et les altérer selon leurs caprices. Ils peuvent les forcer à oublier leur famille ou à se rappeler la mort tragique d’un fils qui n’a jamais existé. Ils peuvent modifier leurs souvenirs, en remplaçant le visage d’un conjoint bien aimé par le leur, ou un voyage à Paris par un séjour à Londres. Ce pouvoir ne vous permet cependant pas de lire les souvenirs d’origine. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 2 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun Conditions : vous devez avoir infligé l’État Hypnotisé à la victime, et l’oindre d’1 Vitae ou la lui faire consommer (compris dans le coût) <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> permanente Tant que le sujet reste Hypnotisé, vous pouvez dérouler sa mémoire comme un écheveau de laine en remontant jusqu’à son enfance. Pour ce faire, vous devez soit lui faire boire votre Vitae, soit en déposer quelques gouttes sur son front. Vous pouvez créer des souvenirs à partir de rien, effacer ceux liés à un événement ou une personne, voire en changer les personnages, les situations et le lieu comme cela vous arrange. Cette altération inflige un État persistant à la victime : Faux souvenirs, voire Amnésie (p. 301), si vous effacez une vaste portion de mémoire. Vous devez parler à la victime et décrire les modifications que vous souhaitez apporter à ses souvenirs. Une altération grossière (effacer une partie de son passé, remplacer le visage de sa femme par le vôtre) prend environ une minute, mais les changements conséquents peuvent nécessiter plus de temps. Quand vous modifiez des souvenirs ou que vous en créez de nouveaux, vous pouvez en définir les éléments factuels, mais vous ne contrôlez ni les pensées ni les émotions de la victime. Vous pouvez créer un environnement propice à certaines réactions, mais pas la forcer à aimer un fils que vous venez d’inventer. Les modifications sont permanentes, sauf si vous utilisez Ordre dormant pour ne les révéler que suite à l’action d’un déclencheur.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 125</em></p></div>",
+      "cost": "2 Vitae",
+      "discipline": "Dominate",
+      "level": 4,
+      "action": "instantanée",
+      "duration": "permanente",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-domination-esprit-trompeur",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 125,
+        "disciplineFr": "Domination",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Domination"
+      }
+    }
+  },
+  {
+    "name": "Possession",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Contrôler les souvenirs et les actes d’une victime est une chose, mais pour certains Vampires, la véritable domination consiste à éradiquer entièrement sa volonté pour asservir son corps. Vous transférez votre esprit dans la victime et vous servez de son enveloppe charnelle comme si c’était la vôtre. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 1 Vitae et 1 Volonté <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Intelligence + Intimidation + Domination - Résolution de la victime Conditions : vous devez avoir infligé l’État Hypnotisé à la victime. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> réflexe <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> 1 nuit par succès</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> l’esprit de la victime ne se soumet pas à votre emprise. Son État Hypnotisé se résout immédiatement et elle regagne 1 point de Volonté.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> vous ne parvenez pas à subjuguer la victime pour le moment.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> vous vous emparez du corps de la victime pour une nuit par succès. Tant que vous êtes dans ce nouveau corps, vous utilisez les Compétences et Attributs Physiques de la victime au lieu des vôtres et vous bénéficiez de tous les Atouts Physiques ou de Combat qu’elle possède. Vous pouvez rester éveillé à l’aube en dépensant 1 point de Volonté, et le soleil ne vous inflige pas de dégâts. Si vous ne dépensez pas de Volonté, vous regagnez votre corps. Chaque nuit, vous devez dépenser 1 point de Vitae, comme d’habitude. Vous ne pouvez utiliser ni les Disciplines ni la Sorcellerie sanguine quand vous possédez autrui, et les pouvoirs surnaturels de la victime vous restent également inaccessibles, mais en dehors de cela, vous contrôlez totalement son corps. Si vous tentez de vous « suicider », la victime peut effectuer un jet de Résolution + Puissance de sang en tant qu’action réflexe, un succès lui permettant de vous expulser de sa conscience. Posséder une victime lui retire les États Hypnotisé et Dominé, et vous n’êtes pas soumis aux déclencheurs implantés par Ordre dormant tant que vous en gardez le contrôle. Une fois que vous quittez le corps, les déclencheurs l’affectent de nouveau normalement. Tant que vous contrôlez le corps de la victime, votre propre enveloppe demeure dans un état proche de la torpeur en attendant votre retour. Si vous possédez la victime assez longtemps pour que votre corps sombre dans la torpeur, vous le réintégrez aussitôt.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> vous investissez sans difficulté le corps de la victime et, quand vous le quittez, vous sortez revigoré de cette petite excursion, récupérant 1 point de Volonté.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 125</em></p></div>",
+      "cost": "1 Vitae et 1 Volonté",
+      "discipline": "Dominate",
+      "level": 5,
+      "action": "réflexe",
+      "duration": "1 nuit par succès",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.intelligence",
+          "skills_social.intimidation"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-domination-possession",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 125,
+        "disciplineFr": "Domination",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Domination"
+      }
+    }
+  },
+  {
+    "name": "Révérence",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Ce pouvoir focalise toute l’attention sur vous, même dans une pièce bondée. Vous devenez la personne la plus importante, celle que tout le monde veut côtoyer. Révérence crée une aura de puissance, l’impression que vous êtes quelqu’un d’important, comme un playboy milliardaire ou une star de cinéma. Même vêtu de lambeaux, couvert de plaies et le visage barbouillé de merde, vous donnez l’impression d’être plus cool que tout le monde, et chacun désire vous approcher. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> scène Quand vous le souhaitez, tous les yeux se braquent sur vous, et nul ne se soucie de ce que vous faites. Jusqu’à la fin de la scène, vous ne subissez plus de malus dus à vos actes ou à votre apparence aux jets Sociaux, même si vous venez de passer quelqu’un à tabac ou d’agiter un pistolet dans une boîte de nuit pleine à craquer. Avec un peu de chance, vous pourrez vous débrouiller pour échapper aux conséquences de crimes mineurs et de presque tout manquement à l’étiquette. Une fois devenu le centre de l’attention, vous ajoutez vos points de Majesté à tous vos jets de Présence lorsque vous parlez à ceux qui vous entourent. Ce bonus ne s’applique qu’aux conversations normales, pas à d’autres utilisations de Majesté. Quiconque vous prête attention soustrait également vos points de Majesté des jets d’Astuce + Calme destinés à remarquer quoi que ce soit d’autre que vous. Il vous suffit d’un mot pour amener quelqu’un à s’approcher de vous. Il ne s’agit pas là d’attraction mystique : le sujet prend simplement conscience du fait qu’il veut se trouver près de vous. Un autre Vampire peut se protéger contre Révérence au moyen de son aura prédatrice (voir Se déchaîner p. 92). En cas de succès, il n’est pas affecté par ce pouvoir.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 135</em></p></div>",
+      "cost": "aucun",
+      "discipline": "Majesty",
+      "level": 1,
+      "action": "instantanée",
+      "duration": "scène",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-majeste-reverence",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 135,
+        "disciplineFr": "Majesté",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Majesté"
+      }
+    }
+  },
+  {
+    "name": "Confident",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Vous n’avez pas besoin de crier pour vous faire entendre, et dans une foule qui vous témoigne déjà de la Révérence, parler doucement peut être le meilleur moyen d’attirer l’attention. Un murmure, un regard entendu, et vous attirez dans votre cercle un sujet dont vous devenez le confident. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Condition :</strong> vous devez avoir utilisé Révérence sur la victime. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Présence + Empathie + Majesté contre Résolution + Puissance de sang <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> opposée, la résistance se fait par réflexe</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> vous vous mélangez un peu les pinceaux et finissez par éprouver une part des sentiments que vous auriez voulu transmettre à la victime. Vous êtes affecté par l’État En pâmoison (p. 304) envers la victime.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> la victime ne se sent pas digne de rejoindre votre cercle intime pour le moment.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> vous réussissez à charmer votre victime. Elle subit l’État Charmé (p. 302).</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> résister à la force de votre personnalité se révèle incroyablement difficile. La victime subit l’État Charmé pendant des nuits plutôt que des heures.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 135</em></p></div>",
+      "cost": "aucun",
+      "discipline": "Majesty",
+      "level": 2,
+      "action": "opposée, la résistance se fait par réflexe",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.empathy"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-majeste-confident",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 135,
+        "disciplineFr": "Majesté",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Majesté"
+      }
+    }
+  },
+  {
+    "name": "Regard obsédant",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Une victime de ce niveau de Majesté recherche tellement à capter votre attention qu’elle se comporte en droguée. Les membres de votre cercle intérieur cherchent à attirer votre regard comme un junkie court après sa dose ou comme un écrivain convoite son café. Ce besoin dévorant se transforme en désespoir puis en jalousie lorsque d’autres personnes captent votre attention, ne serait-ce qu’une minute. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 1 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Condition :</strong> vous devez avoir infligé l’État Charmé ou Dévoué à la cible. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> réflexe <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> scène Vous obsédez complètement votre victime et pouvez manipuler ses sentiments et ses désirs comme de la pâte à modeler bas de gamme. Regard obsédant vous permet d’altérer l’état émotionnel de tout sujet que vous avez Charmé en le poussant à des accès de rage (voire de frénésie dans le cas des créatures surnaturelles) ou en le déprimant au point qu’il se sente complètement vide sans vous. Chaque altération de ce genre vous coûte 1 point de Vitae, mais vous pouvez appliquer simultanément la même émotion au nombre de victimes que vous voulez. Vous pouvez demander à l’un des sujets Charmés d’exécuter une tâche, qui deviendra pour lui un besoin obsessionnel. Il peut s’agir de tuer quelqu’un, de vous donner de l’argent ou de se livrer à des actes avilissants pour votre plaisir. La victime s’exécute dans les limites du raisonnable : si vos requêtes la poussent à subir des dégâts létaux ou à atteindre un point de rupture, elle sauvera d’abord sa peau, et l’État Charmé sera immédiatement résolu. Une victime Dévouée se révèle bien plus dangereuse : elle ne se suicidera pas pour vous, mais c’est son unique limite. Si votre victime atteint un point de rupture, elle ne le remarque pas (et n’effectue pas le jet de dés correspondant) tant qu’elle n’est pas débarrassée de l’État Dévoué.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 135</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Majesty",
+      "level": 3,
+      "action": "réflexe",
+      "duration": "scène",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-majeste-regard-obsedant",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 135,
+        "disciplineFr": "Majesté",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Majesté"
+      }
+    }
+  },
+  {
+    "name": "Loyauté",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Vous vantez les mérites de certains membres de votre cercle intime plus que d’autres, ce qui les rapproche d’autant plus de vous. Quelques mots suffisent pour embraser la passion qu’ils éprouvent à votre endroit. Une fois franchi le seuil de la jalousie et de l’obsession vient la loyauté absolue. Une victime fera tout pour vous ; la simple perspective de vous contrarier la traumatise. Elle ignore ses autres amis et sa famille. Il n’y a plus que vous qui comptez. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 2 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Condition :</strong> vous devez avoir infligé l’État Charmé à la cible. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Manipulation + Empathie + Majesté contre Résolution + Puissance de sang <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> opposée, la résistance se fait par réflexe</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> quelque chose met la puce à l’oreille à la victime, une note discordante la pousse à réévaluer son affection pour vous. Elle résout immédiatement l’État Charmé.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> bien que la victime vous reste dévouée, sa loyauté ne vire pas au fanatisme.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> vous inspirez une loyauté intense à la victime. Elle ferait n’importe quoi pour vous, qu’il s’agisse de vous donner son sang ou ses organes… voire de prendre une balle à votre place. Elle subit l’État Dévoué.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> l’État Dévoué dure une semaine par point de Puissance de sang.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 136</em></p></div>",
+      "cost": "2 Vitae",
+      "discipline": "Majesty",
+      "level": 4,
+      "action": "opposée, la résistance se fait par réflexe",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.manipulation",
+          "skills_social.empathy"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-majeste-loyaute",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 136,
+        "disciplineFr": "Majesté",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Majesté"
+      }
+    }
+  },
+  {
+    "name": "Idole",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Plus qu’une simple célébrité, le Vampire capable de jouer avec les désirs des gens devient un roi, une star, le genre de personnage qui ne s’abaisserait même pas à exiger la loyauté de ses fans. Ceux qui l’entourent la lui donnent spontanément, prêts à exécuter ses quatre volontés en échange d’un simple regard ou d’un sourire. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 2 Vitae et 1 Volonté <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> réflexe <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> scène Avec Idole, l’aura de supériorité conférée par Révérence atteint des sommets divins (ou blasphématoires). Vous pouvez attendre d’avoir utilisé Révérence puis l’améliorer, ou payer immédiatement le prix pour manifester votre supériorité par rapport à tous les occupants de la pièce.</p><p>Quiconque est affecté par votre pouvoir Révérence doit réussir un jet réflexe de Résolution + Puissance de sang - vos points de Majesté pour entreprendre une action susceptible de vous nuire ou de vous embarrasser de quelque façon que ce soit. En cas d’échec, la personne ne peut même pas émettre ne serait-ce qu’une blague à vos dépens. Tous les personnages en votre présence et à qui vous avez infligé l’État Charmé doivent faire un jet réflexe de Résolution + Puissance de sang - vos points de Majesté lorsque vous activez Idole. Ceux qui échouent subissent l’État Dévoué jusqu’à la fin de la scène. Ceux qui vous sont déjà Dévoués ne peuvent pas dépenser de Volonté pour agir contre vous.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 136</em></p></div>",
+      "cost": "2 Vitae et 1 Volonté",
+      "discipline": "Majesty",
+      "level": 5,
+      "action": "réflexe",
+      "duration": "scène",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-majeste-idole",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 136,
+        "disciplineFr": "Majesté",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Majesté"
+      }
+    }
+  },
+  {
+    "name": "Quidam",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Vous pouvez résorber votre aura prédatrice et vous déplacer incognito parmi la foule. Tant que vous ne faites rien pour attirer l’attention, personne ne vous remarque. Vous êtes juste un passant comme les autres, un simple élément de la vie nocturne. Votre aspect ou votre mise n’interpelle pas les gens. Vous faites partie du décor, au même titre que les rats et les graffitis. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> scène Jusqu’à la fin de la scène, le regard des gens glisse sur vous sans s’arrêter. Ils savent qu’il y a quelqu’un ici, mais ne se rappellent pas qui il s’agit ou ce à quoi il ressemblait : c’est juste « un type », taille et corpulence moyennes, cheveux et vêtements ordinaires. À moins que vous ne fassiez quelque chose pour attirer l’attention (comme dégainer un pistolet ou hurler), ou que vous ne vous trouviez à un endroit où il ne devrait y avoir personne, tout le monde vous ignore. Peu importe ce que vous portez : vous pourriez traverser la rue avec un fusil ou un cadavre sur le dos, tant que vous ne vous en servez pas pour attirer l’attention, personne ne s’en soucie et personne ne s’en souviendra. Si vous recourez à la violence contre qui que ce soit (en frappant quelqu’un ou en vous nourrissant dans une station de métro bondée par exemple), votre victime vous remarque toutefois automatiquement. Si vous faites quoi que ce soit susceptible d’attirer l’attention (ce qui ne se limite pas aux actes de violence), tous ceux qui vous entourent doivent réussir un jet d’Astuce + Calme avec un malus égal à vos points d’Occultation pour remarquer la perturbation. Votre aura prédatrice semble disparaître, et les autres Vampires ne peuvent plus la sentir.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 137</em></p></div>",
+      "cost": "aucun",
+      "discipline": "Obfuscate",
+      "level": 1,
+      "action": "instantanée",
+      "duration": "scène",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-occultation-quidam",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 137,
+        "disciplineFr": "Occultation",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Occultation"
+      }
+    }
+  },
+  {
+    "name": "Toucher de l’ombre",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">D’un seul contact, vous pouvez attribuer l’effet de Quidam à un objet ou à un animal plutôt qu’à vous-même. Le sujet « disparaît ». Dans le cas d’un bureau, par exemple, les gens remarquent inconsciemment sa présence et ne se cogneront pas dessus, mais ils seront incapables de reconnaître ce qu’ils ont sous les yeux à moins que vous ne les forciez à interagir avec. Même une équipe d’experts en criminalistique ne se souviendrait d’avoir vu un meuble qu’en examinant des photos de la scène a posteriori. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 1 Vitae Conditions : vous devez toucher l’objet à dissimuler. Dans le cas d’une victime non consentante, vous devez effectuer un jet pour la toucher comme un adversaire (voir p. 177). La Taille de l’animal ou de l’objet ne doit pas dépasser la vôtre (mais reportez-vous aux Modificateurs possibles). <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Astuce + Larcin + Occultation <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> réflexe <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> scène</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> quelque chose attire l’attention des gens sur ce que vous vouliez cacher. C’est ce qu’ils remarqueront en premier en arrivant sur les lieux, et ils auront envie d’en savoir plus.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> l’objet ou la créature ne se fond pas dans le décor.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> jusqu’à la fin de la scène, le regard des observateurs glisse sur l’objet. Vous pouvez attribuer à un objet inanimé ou à un animal les mêmes effets que Quidam : les gens détectent la présence du sujet, mais pas de façon consciente. Si un observateur est forcé d’interagir avec la cible de Toucher de l’ombre (en étant poussé contre une table ou une porte dissimulée, ou mordu par un chien « invisible »), il peut désormais en reconnaître l’existence. Comme les gens ont du mal à remarquer les objets occultés de la sorte, vous pouvez vous dissimuler derrière eux pour passer inaperçu. Pour remarquer un objet caché, un observateur doit réussir un jet d’Astuce + Calme avec un malus égal à vos points en Occultation. Une créature affectée par Toucher de l’ombre voit tout ce sur quoi vous avez exercé votre Occultation, sans jet de dés.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> même sur des photos ou des enregistrements vidéos pris pendant que le pouvoir était actif, votre sujet passe complètement inaperçu.</p><p>Modificateurs possibles –1</p><p>Augmente de 1 la Taille maximale affectée.</p><p>–2</p><p>Augmente de 2 la Taille maximale affectée.</p><p>–3</p><p>Augmente de 3 la Taille maximale affectée.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 137</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Obfuscate",
+      "level": 2,
+      "action": "réflexe",
+      "duration": "scène",
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_physical.larceny",
+          "disciplines_common.obfuscate"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-occultation-toucher-de-lombre",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 137,
+        "disciplineFr": "Occultation",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Occultation"
+      }
+    }
+  },
+  {
+    "name": "Manteau de nuit",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">D’une simple pensée, vous disparaissez des regards et des esprits. Vous ne vous fondez pas simplement dans le décor : vous disparaissez tout à fait. Vous ne produisez ni son ni odeur, même si certains signes trahissent votre passage, comme de la fumée qui dérive ou un parquet qui grince. Vous pouvez transmettre une partie de cet effet à autrui et même éclipser des personnes grâce à Toucher de l’ombre. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 1 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> aucune En conjonction avec Manteau de nuit, Toucher de l’ombre peut désormais affecter d’autres personnes. Les règles permettant de percer l’illusion de Toucher de l’ombre s’appliquent toujours. Certains Vampires font ainsi disparaître leurs proies pour s’en nourrir pendant que la foule défile tout autour d’eux. Vous pouvez également dépenser 1 point de Vitae lorsque vous activez Quidam pour disparaître totalement. Plutôt que de vous fondre dans la foule ou de passer inaperçu, vous êtes désormais inaccessible aux sens de ceux qui vous entourent. Si vous attaquez quelqu’un ou si vous criez, Manteau de nuit vous dissimule toujours et ajoute vos points d’Occultation au jet de surprise. Seule la victime que vous agressez peut vous percevoir. Si un autre Vampire arrive à vous détecter avec Auspex, au moyen d’une attaque ou par une autre méthode, il peut utiliser son aura prédatrice et se déchaîner. S’il remporte l’opposition d’auras prédatrices, le Manteau de nuit se déchire, de même que tout autre pouvoir d’Occultation que vous avez activé. Vous pouvez être suivi grâce à des traces indirectes, comme mentionné plus haut. Vous pister constitue une action étendue : l’observateur fait un jet d’Astuce + Résolution - Occultation. Un observateur Vampire bénéficie du bonus de Puissance de sang dû à ses sens de Damné. Chaque jet prend un tour et l’observateur doit obtenir un nombre de succès supérieur ou égal à votre total d’Astuce + Furtivité + Occultation. Les règles de travail d’équipe peuvent s’appliquer.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 138</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Obfuscate",
+      "level": 3,
+      "action": "aucune",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-occultation-manteau-de-nuit",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 138,
+        "disciplineFr": "Occultation",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Occultation"
+      }
+    }
+  },
+  {
+    "name": "Étranger familier",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Plutôt que de vous soustraire aux perceptions des observateurs, vous pouvez modifier la façon dont ils vous voient. Vous pouvez apparaître soit comme un individu standard (« une frêle vieille femme », « un jeune Dom Juan ») soit comme un individu spécifique (« Jason, l’ami de Tom »). Les gens vous perçoivent tel qu’ils vous imaginent en fonction de l’aspect choisi (tout le monde a une définition différente de l’aspect d’une frêle vieille femme, après tout). <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 2 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun</p><p><strong>Action :</strong> aucune Quand vous utilisez Quidam ou que vous affectez quelqu’un avec Toucher d’ombre, vous pouvez dépenser la Vitae requise pour activer ce pouvoir. Vous devez décrire l’image particulière que vous voulez projeter, qu’il s’agisse d’une catégorie subjective ou d’une personne spécifique. Si vous prenez la forme d’une personne spécifique, chaque individu présent voit et entend ce qu’il s’attend à voir et à entendre si cette personne était présente. Dans le cas d’une personne précise, vous devez savoir qu’elle existe et vous ne pouvez pas utiliser votre description pour influencer les réactions des observateurs. « La femme dont Tom va tomber amoureux » ou « un homme que Jennifer trouve digne de confiance » ne conviennent pas, car ils influencent les pensées de la victime. Vous pouvez aussi utiliser Étranger familier sur des objets via Toucher de l’ombre. Vous redéfinissez alors la façon dont les gens voient l’objet. L’objet illusoire doit être à peu près de la même taille que celui d’origine, mais il résistera à la plupart des formes d’inspection ordinaires, même si un pistolet illusoire ne tire pas plus qu’un couteau illusoire ne coupe. Le simple fait de découvrir que l’illusion ne fonctionne pas ne suffit toutefois pas à la briser : elle ne disparaît qu’à la fin de la scène.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 138</em></p></div>",
+      "cost": "2 Vitae",
+      "discipline": "Obfuscate",
+      "level": 4,
+      "action": "aucune",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-occultation-etranger-familier",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 138,
+        "disciplineFr": "Occultation",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Occultation"
+      }
+    }
+  },
+  {
+    "name": "Oubliette",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Vous créez une sorte d’univers de poche pour dissimuler un lieu aux sens ordinaires et brouiller les perceptions de ceux qui s’y trouvent. Vous pouvez transformer une ruelle en dédale dont personne ne peut s’échapper, ou donner à un simple immeuble l’apparence d’un manoir seigneurial. Vous devez marquer les limites et les issues de la zone avec votre Vitae, en imprégnant les pierres et le sol de votre sang pour soumettre l’endroit à votre volonté. Une fois que vous avez répandu votre sang, vous devez y dormir un jour entier avant de vous réveiller en tant que maître des lieux. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 3-9 Vitae et 1 Volonté Conditions : vous devez répandre votre Vitae autour du lieu dont vous souhaitez vous emparer, en marquant l’entrée, les sorties et les points importants. 3 points de Vitae suffisent pour un appartement ou une petite maison, 6 pour un immeuble ou une ruelle, et 9 pour un manoir ou un bâtiment de taille similaire. Ensuite, il vous faut dormir une journée entière dans le lieu en question. Vous pouvez répartir le processus consistant à répandre votre sang sur plusieurs nuits, mais vous devez alors passer chaque jour endormi sur place jusqu’à la fin du procédé. L’Oubliette absorbe le sang versé et le rend invisible aux sens des Damnés. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> 1 semaine par point de Puissance de sang Une fois l’Oubliette installée, vous pouvez utiliser Toucher de l’ombre, Manteau de nuit et Étranger familier sur n’importe quel objet ou créature situé dans votre havre, et ce à n’importe quelle distance. Vous pouvez affecter plusieurs cibles (individus ou objets) par une seule activation du pouvoir, par exemple pour faire disparaître une issue avec Manteau de nuit ou pour donner à votre goule l’apparence de celui que vos victimes veulent voir avec Étranger familier. Utiliser Toucher de l’ombre dans l’Oubliette ne nécessite qu’un jet de dés, et Manteau de nuit et Étranger familier ne coûtent pas de Vitae supplémentaire. Vous pouvez affecter séparément des aspects spécifiques de la zone (pour donner à des fusils l’aspect de serpents ou pour faire disparaître une porte, par exemple), ou opérer des changements radicaux avec une seule utilisation d’Étranger familier (en transformant un vieux bâtiment en manoir avec toute la décoration adéquate, tandis que vous-même paraîtrez sous les traits d’un vénérable gentleman âgé). Quiconque interagit avec les éléments d’une Oubliette peut voir leur vraie nature, mais seulement pendant quelques secondes. Comme elle recouvre une vaste zone et peut changer en un clin d’œil, la plupart des victimes prennent les changements mineurs pour des illusions d’optique. Une Oubliette dure une semaine par point de Puissance de sang, mais vous pouvez en renouveler les effets avant cette échéance.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 126</em></p></div>",
+      "cost": "3-9 Vitae et 1 Volonté",
+      "discipline": "Obfuscate",
+      "level": 5,
+      "action": "instantanée",
+      "duration": "1 semaine par point de Puissance de sang",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-occultation-oubliette",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 126,
+        "disciplineFr": "Occultation",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Occultation"
+      }
+    }
+  },
+  {
+    "name": "Tombe invisible",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Il vous suffit d’un ordre muet pour que la terre elle-même s’entrouvre et vous accueille. Vous vous fondez dans le sol et devenez presque invulnérable. Vous pouvez demeurer indéfiniment dans un cocon de terre jusqu’à ce que l’heure vienne pour vous d’émerger à la surface. Pas besoin de chercher de la terre ou du roc, même le béton fait l’affaire, à condition que vous disposiez de serviteurs prêts à vous nourrir pendant votre repos. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> variable ; 0 pour de la terre, sinon un nombre de Vitae égal à la Solidité du matériau <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Condition :</strong> votre cachette doit être au moins de la même Taille que vous <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> indéfinie Vous vous enfoncez dans la terre pour une durée qui ne dépend que de vous. Une fois inhumé, vous êtes presque insensible au monde extérieur, mais vous pouvez demeurer conscient si vous le souhaitez. Vous sentez ce qui se passe à la surface : si quelqu’un tente de bétonner votre refuge, vous en êtes conscient. Vos sens de Damné fonctionnent toujours, et vous restez capable de détecter une aura prédatrice. De plus, dans cet état, celle d’un autre Vampire ne peut pas vous forcer à riposter ou à fuir. Si quelqu’un répand du sang ou de la Vitae sur le sol, vous pouvez l’absorber. Le sol dilue suffisamment la Vitae pour éviter que ne se forment des liens de sang, mais si vous êtes accro à la Vitae, son goût peut attiser en vous l’envie irrésistible d’en obtenir davantage et suffire à vous attirer hors de votre cachette. Le seul moyen de vous blesser consiste à endommager ou à détruire le sol où vous vous cachez. Vous subissez 1 point de dégât contondant pour chaque point de Structure que perd votre refuge. Quand vous commencez à subir des dégâts létaux, vous émergez du sol, incapable de tenir plus longtemps.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 139</em></p></div>",
+      "cost": "variable ; 0 pour de la terre, sinon un nombre de Vitae égal à la Solidité du matériau",
+      "discipline": "Protean",
+      "level": 1,
+      "action": "instantanée",
+      "duration": "indéfinie",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-proteisme-tombe-invisible",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 139,
+        "disciplineFr": "Protéisme",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Protéisme"
+      }
+    }
+  },
+  {
+    "name": "Aspect du prédateur",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Relâchez un tant soit peu votre contrôle et la Bête transcende votre enveloppe charnelle pour lui donner une forme monstrueuse. La Bête de chaque Gangrel est différente, mais sa manifestation s’inspire généralement d’un prédateur ou d’un charognard. Certains modifient leur corps pour courir à quatre pattes comme des loups, tandis que d’autres adoptent la peau rugueuse et les sens étranges des requins. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 1 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> réflexe <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> scène En dépensant 1 point de Vitae, vous pouvez manifester un certain nombre de caractéristiques bestiales. Quand vous apprenez Aspect du prédateur, choisissez trois mutations issues de la liste ci-dessous. Vous pouvez désormais dépenser 1 point de Vitae pour manifester tout ou partie de ces mutations jusqu’à la fin de la scène. Si aucune de ces mutations ne convient pour votre personnage, vous pouvez, avec l’aval du Conteur, en créer de nouvelles en vous servant de ces exemples :</p><ul class=\"cofd-fr-bullets\"><li><strong>Aquatique :</strong> en adoptant des mains palmées ou des écailles, vous pouvez nager à la même Vitesse que vous courez.</li><li><strong>Escalade :</strong> des centaines de minuscules appendices (pattes d’insecte, griffes ou poils barbelés) vous poussent sur le corps et vous permettent de vous déplacer sur les murs et aux plafonds sans effectuer de jet de Sports.</li><li><strong>Griffes :</strong> des griffes poussent au bout de vos doigts. Il s’agit d’armes infligeant +1 dégât létal, et qui s’utilisent avec Bagarre.</li><li><strong>Patagia :</strong> en développant des ailes membraneuses entre vos bras et votre torse, vous pouvez planer. Tant que vous tombez d’au moins 10 mètres, vous pouvez parcourir 30 m à l’horizontale, sans subir de dégâts dus à la chute.</li><li><strong>Quadrupède :</strong> en raccourcissant vos jambes et en allongeant vos bras, vous pouvez courir à quatre pattes comme un guépard ou un loup. Vous ajoutez alors +4 à votre Vitesse et toutes vos distances de saut sont doublées.</li><li><strong>Queue préhensile :</strong> une longue queue préhensile vous pousse. Vous pouvez l’utiliser pour saisir des objets comme s’il s’agissait d’un bras supplémentaire, bien qu’elle ne soit pas pourvue de main et se révèle inutile pour les tâches de précision, comme ouvrir une porte ou tirer au pistolet.</li><li><strong>Sens animal :</strong> en vous servant de la vue d’un faucon ou des sens d’un chien, vous pouvez entendre un cœur battre ainsi que voir ou sentir le sang comme si vous aviez 2 points de plus en Puissance de sang.</li><li><strong>Sens supplémentaire :</strong> des organes sensoriels supplémentaires vous poussent. Vous acquérez la capacité de percevoir les vibrations, les ondes ou d’autres stimuli, vous permettant de « voir » sans vos yeux. Vous disposez par ailleurs d’une vision à 360°.</li></ul><p class=\"cofd-fr-after-list\">Vous pouvez changer de mutations en passant une journée dans votre Tombe invisible et en dépensant 1 Vitae pour chaque mutation à remplacer. Vous devez vous efforcer de coller à un thème correspondant à un prédateur spécifique, mais vous pouvez en changer lorsque vous choisissez de nouvelles mutations.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 139</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Protean",
+      "level": 2,
+      "action": "réflexe",
+      "duration": "scène",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-proteisme-aspect-du-predateur",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 139,
+        "disciplineFr": "Protéisme",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Protéisme"
+      }
+    }
+  },
+  {
+    "name": "Peau de bête",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">La Bête peut déformer votre peau pour vous refaçonner à l’image d’un animal que vous avez consommé. Votre corps se métamorphose en développant de nouveaux muscles et en se repliant sur lui-même jusqu’à ce que vous ressembliez à l’animal en question. La Bête ne vous donnera toutefois jamais la forme d’un herbivore : votre nouvelle apparence doit rester en accord avec votre nature prédatrice. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 2 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> indéfinie Votre peau ondule, se déforme, et vous prenez l’apparence d’un animal. Vous devez l’avoir consommé auparavant, c’est-à-dire l’avoir tué en buvant son sang. Vous ne pouvez adopter que des formes de prédateurs, de charognards, de vecteurs d’épidémie et de parasites d’une Taille entre 1 et 7. Vous pouvez disposer d’un nombre de formes égal à vos points de Protéisme. Pour en ajouter ou en remplacer une, vous devez consommer l’animal correspondant, puis dormir un jour et une nuit dans votre Tombe invisible. Sous forme animale, vous utilisez les Attributs et Compétences Physiques de la bête, ainsi que sa Taille, sa Vitesse et sa Santé. Vous disposez des mêmes sens, modes de déplacement et attaques qu’elle : un requin sait nager, mordre et sentir le sang ; un rat trottine et mord ; un corbeau peut voler. Le Conteur peut décider de vous interdire l’usage de certains de vos Atouts Physiques. Vous pouvez rester sous cette forme indéfiniment, mais vous restez assoiffé de sang et le soleil vous affecte toujours. Sous forme animale, vous pouvez toujours utiliser vos Disciplines.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 140</em></p></div>",
+      "cost": "2 Vitae",
+      "discipline": "Protean",
+      "level": 3,
+      "action": "instantanée",
+      "duration": "indéfinie",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-proteisme-peau-de-bete",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 140,
+        "disciplineFr": "Protéisme",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Protéisme"
+      }
+    }
+  },
+  {
+    "name": "Aspect surnaturel",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">L’énergie de la Bête bouillonne en vous, et votre pathétique enveloppe humaine ou animale ne suffit plus à la contenir. Votre chair se déforme, se distend et se déchire sous la pression. Vous développez des mutations horribles. Même si elles sont inspirées du royaume animal, elles restent issues de la Bête, plutôt que des ombres pâles qu’elle projette dans le monde. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 1 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> aucune <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> scène Quand vous faites appel à l’Aspect du prédateur, vous pouvez dépenser 1 point supplémentaire de Vitae pour développer une quatrième caractéristique, véritable manifestation de votre Bête. Choisissez une mutation de la liste suivante, ou discutez avec le</p><p>Conteur pour en créer une nouvelle si aucune ne vous convient.</p><ul class=\"cofd-fr-bullets\"><li><strong>Ailes :</strong> vous déployez de grandes ailes composées d’os pointus et de cuir. Vous pouvez voler à votre Vitesse habituelle.</li><li><strong>Mains barbelées :</strong> en faisant pousser des barbillons sur vos mains et vos bras, vous pouvez saisir vos adversaires avec une férocité inouïe. Ajoutez vos points de Protéisme à tous les groupements de dés de lutte. Quand vous choisissez la manœuvre Blesser lors d’une lutte, vous infligez des dégâts létaux. Ces barbillons vous permettent également de vous nourrir de façon sanglante au beau milieu d’un combat en écorchant la victime tandis que vous la mordez.</li><li><strong>Mains crochues :</strong> vos mains se transforment en grandes griffes crochues ou en d’autres appendices qui vous permettent de creuser le sol et la roche à la moitié de votre Vitesse.</li><li><strong>Peau caoutchouteuse :</strong> votre peau se transforme en substance caoutchouteuse et vos os en cartilage flexible. Vous pouvez désormais effectuer des contorsions ahurissantes et vous faufiler par n’importe quel interstice d’au moins 2,5 centimètres de large. Si la contorsion nécessite un jet de dés (par exemple pour vous faufiler dans une bouche d’évacuation des eaux pluviales tandis qu’on vous tire dessus), ajoutez vos points de Protéisme à votre groupement de dés.</li><li><strong>Serres cruelles :</strong> en développant des crocs géants ou des serres dentelées, vous pouvez infliger des dégâts effroyables. Ces armes confèrent un modificateur de +2 dégâts létaux à toutes les attaques de Bagarre, ainsi que l’attribut Perforant 2. Les dégâts sont létaux même contre des Vampires.</li></ul><p class=\"cofd-fr-after-list\">Vous pouvez remplacer votre Aspect surnaturel par un autre en dormant un jour et une nuit dans votre Tombe invisible et en dépensant 2 points de Vitae.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 140</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Protean",
+      "level": 4,
+      "action": "aucune",
+      "duration": "scène",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-proteisme-aspect-surnaturel",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 140,
+        "disciplineFr": "Protéisme",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Protéisme"
+      }
+    }
+  },
+  {
+    "name": "Miasme primal",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">La Bête jaillit de votre corps qu’elle dissout dans un nuage de fumée vorace. Vos victimes y distinguent parfois des éclairs jaunes, comme deux yeux luisants. Seule une cloison parfaitement hermétique peut vous empêcher de passer, et rien de physique ne peut vous blesser. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 3 Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> instantanée En vous transformant en fumée, vous bénéficiez de plusieurs avantages. Vous pouvez vous condenser à votre Taille humaine ou vous dilater sous forme d’un nuage d’une Taille maximale de (Protéisme + Puissance de sang) mètres de diamètre. Vous pouvez traverser tout ce qui n’est pas étanche et vous déplacer à la moitié de votre Vitesse normale. Vous percevez tout ce qui se trouve à l’intérieur du nuage comme avec vos sens humains, mais le monde au-dehors est flou et les sons sont étouffés. Vos sens de Damné continuent de fonctionner normalement. Sous votre forme de fumée, vous êtes immunisé contre tous les dégâts qui ne proviennent ni du feu, ni du soleil, ni d’éventuels fléaux infligeant des dommages. Si vous êtes entièrement exposé au soleil, vous reprenez automatiquement forme humaine. Rien d’autre ne peut vous y forcer toutefois : tant que vous évitez le soleil, vous pouvez même dormir sous forme de Miasme primal. Cette forme présente les mêmes avantages que la Tombe invisible et vous permet de modifier vos mutations et vos formes animales. Les autres êtres traversent la fumée. Si une victime a des plaies ouvertes, il suffit qu’elle entre dans votre forme de fumée pour que vous puissiez boire son sang : celui-ci s’échappe des blessures et s’évapore dans des éclairs de fumée grise et jaune. Si vous devez vous nourrir et que personne ne saigne dans les environs, vous pouvez introduire de force des filaments de fumée à demi tangible dans les poumons d’une victime et voler son énergie vitale en même temps que son souffle (vous la saisissez et vous la « mordez » en utilisant vos Attributs Physiques ordinaires).</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 140</em></p></div>",
+      "cost": "3 Vitae",
+      "discipline": "Protean",
+      "level": 5,
+      "action": "instantanée",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-proteisme-miasme-primal",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 140,
+        "disciplineFr": "Protéisme",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Protéisme"
+      }
+    }
+  },
+  {
+    "name": "Puissance",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Tous les Damnés sont capables de brèves prouesses de force, mais Puissance leur permet de frapper avec l’impact d’une locomotive ou de déchirer de l’acier à mains nues. La Bête optimise chaque os, chaque tendon et chaque fibre musculaire, permettant au plus redoutable prédateur nocturne d’arpenter la jungle de son choix sans craindre les créatures inférieures. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> aucun ou 1 Vitae par effet actif <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> aucune (pour les effets persistants) ou réflexe (pour les effets actifs) <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> permanente (pour les effets persistants) ou 1 tour (pour les effets actifs) Comme les autres Disciplines physiques, Puissance a deux sortes d’effets : persistants et actifs. Les effets persistants sont toujours en action et ne coûtent rien. Les effets actifs sont des actions réflexes et coûtent 1 Vitae par effet. Persistant : ajoutez vos points de Puissance à votre Force, ce qui permet de lui faire dépasser le seuil imposé par votre Puissance de sang. De plus, un jet de Force + Sports vous permet de sauter d’un nombre de mètres égal à (Puissance +1) x nombre de succès. Actif : en dépensant de la Vitae, vous pouvez alimenter vos muscles morts pour leur conférer brièvement une force surhumaine. Pour chaque point de Vitae dépensé, choisissez un effet dans la liste ci-dessous. Vous pouvez dépenser plusieurs points pour bénéficier simultanément d’effets différents, mais aucun d’entre eux ne peut être utilisé plus d’une fois par tour.</p><ul class=\"cofd-fr-bullets\"><li>Pour un tour, ajoutez vos points de Puissance en tant que bonus d’arme à toute attaque utilisant Sports, Bagarre ou Armes blanches. Les armes utilisées risquent d’en souffrir, en particulier si elles ne sont pas conçues pour porter des coups violents. Les armes improvisées subissent 1 point de dégât pour chaque point de Puissance dépassant leur Solidité, chaque fois que vous vous en servez de la sorte.</li><li>Vous pouvez soulever et projeter des objets normalement trop peu maniables pour servir d’arme, comme des rochers, des voitures et des individus. Tout objet que vous pouvez soulever, et dont la Taille n’excède pas votre Force, peut être utilisé en tant qu’arme de corps à corps ou de jet improvisée. Les armes improvisées ont un bonus d’arme égal à la plus petite des valeurs entre leur Taille et leur Solidité. Les objets infligent des dégâts létaux aux mortels si leur Taille est supérieure à 5, et même aux Vampires si leur Taille est supérieure à 9.</li></ul><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 125</em></p></div>",
+      "cost": "aucun ou 1 Vitae par effet actif",
+      "discipline": "Vigor",
+      "level": 1,
+      "action": "aucune (pour les effets persistants) ou réflexe (pour les effets actifs)",
+      "duration": "permanente (effets persistants) ou 1 tour (effets actifs)",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-puissance-puissance",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 125,
+        "disciplineFr": "Puissance",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Puissance"
+      }
+    }
+  },
+  {
+    "name": "Résilience",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles</h3><p class=\"cofd-fr-rules\">Les Damnés sont des cadavres ambulants, affranchis des faiblesses de l’enveloppe des humains. Déjà doués d’une grande endurance, ils sont capables de prouesses impossibles lorsqu’ils tirent profit de la Bête via Résilience. Cette Discipline permet à un Vampire d’agir même lorsque son corps est réduit à un amas d’os et de tendons. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> aucun ou 1 Vitae par effet actif <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> aucun <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> aucune (pour les effets persistants) ou réflexe (pour les effets actifs) <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> permanente (pour les effets persistants) ou 1 tour (pour les effets actifs) Comme les autres Disciplines physiques, Résilience a deux sortes d’effets : persistants et actifs. Les effets persistants sont toujours en action et ne coûtent rien. Les effets actifs sont des actions réflexes et coûtent 1 Vitae par effet. Persistant : ajoutez vos points de Résilience à votre Vigueur, ce qui peut l’amener au-dessus du seuil imposé par votre Puissance de sang. Dès que vous subissez des dégâts aggravés, transformez-en 1 point en dégât létal par point de Résilience que vous possédez. Cet effet s’applique au feu et à tout fléau éventuel, mais pas au soleil. Résilience n’offre aucun sursis face à l’œil ardent de l’astre du jour. Actif : en dépensant de la Vitae, vous pouvez ignorer des blessures graves, même issues de vos fléaux. Pour chaque point de Vitae dépensé, choisissez un effet dans la liste cidessous. Vous pouvez dépenser plusieurs points pour bénéficier simultanément d’effets différents, mais aucun d’entre eux ne peut être utilisé plus d’une fois par tour.</p><ul class=\"cofd-fr-bullets\"><li>Soustrayez (Résilience + 1) des dégâts occasionnés par quelque source de dégâts que ce soit, hormis vos fléaux. Cet effet fonctionne comme une armure, mais n’amoindrit pas les signes visuels et superficiels des blessures. Vous en arborez les marques, mais elles ne vous inhibent en aucune manière, même si elles risquent de créer quelques problèmes dans un contexte social. Toutes les blessures superficielles peuvent être entièrement guéries au prix d’1 Vitae la prochaine fois que vous dormez. Si une blessure retire un membre, un œil ou une autre partie de ce genre, vous subissez toutefois bel et bien les handicaps associés. Cette capacité complique la tâche de ceux qui utilisent des pieux contre les Vampires.</li><li>Soustrayez vos points de Résilience de tous les dégâts occasionnés par le feu ou les fléaux acquis. Le pouvoir de Résilience ne peut toutefois rien contre le soleil. Toute marque superficielle des blessures demeure : même si vous ne perdez aucun point de Santé en traversant un incendie, vous émergez sous la forme d’un cadavre calciné. Dans ce cas, toutefois, les dégâts visibles sont ceux qu’aurait subis un mortel dans la même situation.</li></ul><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 141</em></p></div>",
+      "cost": "aucun ou 1 Vitae par effet actif",
+      "discipline": "Resilience",
+      "level": 1,
+      "action": "aucune (pour les effets persistants) ou réflexe (pour les effets actifs)",
+      "duration": "permanente (effets persistants) ou 1 tour (effets actifs)",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-discipline-resilience-resilience",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 141,
+        "disciplineFr": "Résilience",
+        "category": "discipline",
+        "contentVersion": "0.6.0",
+        "folderPath": "Résilience"
+      }
+    }
+  }
+]

@@ -1,0 +1,580 @@
+[
+  {
+    "name": "Bane-Salve",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam can empower a werewolf or spirit that it touches, transferring 1 point of tainted Essence to the recipient. As long as the recipient retains that point of Essence in her pool, she reduces all damage that she suffers from her bane by one point.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 220</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-bane-salve",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 220,
+        "originalName": "Bane-Salve",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Call Void Spirit",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam can call to the stars and the void beyond Luna’s boundary, summoning alien spirits to the world. This process takes one hour and costs 5 Essence, at the end of which the Storyteller rolls Power + Finesse. If it is successful, the idigam must then wait a further week for a small meteor or other fragment of material to come crashing down within one mile of where it was called. Clinging to the meteor are void spirits of total cumulative Rank equal to the successes that the idigam rolled. These spirits are willing allies of the Moon-Banished. A void spirit follows the usual rules for a spirit with the following exceptions:</p><p>• Void spirits gain a +3 bonus on all dice pools to contest the Facets and supernatural powers of creatures of this world.</p><p>• Void spirits are entirely unaffected by existing rites; entirely new ones will need to be discovered to banish or bind them.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 220</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-call-void-spirit",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 220,
+        "originalName": "Call Void Spirit",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Colossus",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam is immense of form, a towering spirit-monstrosity that can simply shrug off lesser attacks. The idigam increases its Corpus by its Size, and gains general Armor equal to its Resistance. This armor is completely ignored by attacks made with the idigam’s bane. Against creatures and objects of smaller Size than the idigam, its attacks benefit from the 8-Again rule.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 220</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-colossus",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 220,
+        "originalName": "Colossus",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Devourer",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>To this idigam, everything is just raw material to be shoveled into its hungry maw. Whenever the idigam inflicts damage in a grapple, it regains 1 point of Essence per point of damage inflicted and heals one point of Corpus. The idigam can consume any material without suffering harm, no matter how corrosive or poisonous, and can devour up to its Power in Structure of objects per turn, ignoring the object’s Durability.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 220–221</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-devourer",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 220,
+        "originalName": "Devourer",
+        "contentVersion": "0.10.0",
+        "folderPath": "",
+        "sourceEndPage": 221
+      }
+    }
+  },
+  {
+    "name": "Divine Clay",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Flesh is as clay to the touch of the idigam. It can mold and sculpt meat, sinew, and bone with ease if it has an incapacitated or unresisting living victim. When working on a living creature of the Flesh, the idigam can move one Attribute dot each minute that it works, or turn an Attribute dot into one of:</p><p>• A point of Armor</p><p>• 1L of natural weaponry rating</p><p>• A sense that the victim does not normally possess (such as echolocation, infrared vision, or similar)</p><p>• A Dread Power that suits the change in question</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 221</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-divine-clay",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 221,
+        "originalName": "Divine Clay",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Elemental Fury",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam gains Influence (Fire, Storms, Earthquakes, Floods, Gales, or Drought) 5. When using this Influence, it can affect an area as large as its Rank in diameter in miles.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 221</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-elemental-fury",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 221,
+        "originalName": "Elemental Fury",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Crazed Evolution",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam is a spiritual font of rampant mutation, its very presence causing riotous change and flesh-warping. Each week generates a number of bizarre warped creatures in the local area equal to the idigam’s Rank, which can rapidly overwhelm a region with mad spawn. The idigam has no direct control over the bounty of mutation that occurs, although it is likely to reflect the idigam’s nature. A warped creature suffers the following changes:</p><p>• All of its Attributes are increased or reduced by one.</p><p>• It gains one of: a +1 increase to the damage rating of its natural weaponry, a point of Armor, a new sense, or a new form of locomotion (such as wings, burrowing, climbing etc).</p><p>• It gains a Dread Power.</p><p>• All attempts to use a skill based on Animal Ken to interact with a warped creature suffer a penalty equal to the idigam’s Rank.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 221</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-crazed-evolution",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 221,
+        "originalName": "Crazed Evolution",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Furious Madness",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam’s presence tears at the mind with maddening talons. When an Uratha in the presence of the idigam enters Death Rage, the idigam’s Rank is added to the Uratha’s Primal Urge for the purposes of calculating the duration.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 221–222</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-furious-madness",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 221,
+        "originalName": "Furious Madness",
+        "contentVersion": "0.10.0",
+        "folderPath": "",
+        "sourceEndPage": 222
+      }
+    }
+  },
+  {
+    "name": "Mad Fecundity",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam’s mere presence causes the natural world to rise up in revolt. Plants erupt into growth and overwhelm buildings in mere hours, while animals become ferocious and aggressive. Creatures of all kinds become incredibly fecund and fertile, often accompanied by murderous levels of territoriality and competitiveness. Each hour that the idigam is present in an area of radius equal to its Rank in miles, all stationary mechanical objects and artificial structures suffer one point of Structure damage as vines wrap them, mold blooms amidst their workings, and concrete shatters from rising roots. Animals are aggressive to all human beings, Uratha, and supernatural beings. Any attempts to influence them — including supernatural powers — suffer a penalty equal to the idigam’s Rank.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 222</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-mad-fecundity",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 222,
+        "originalName": "Mad Fecundity",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Nightmare Plague",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam is a font of nightmares, its presence a heavy weight in the world of dreams. Each night, anyone attempting to sleep within the idigam’s Rank in miles must succeed at a Resolve + Composure roll or suffer debilitating nightmares, regaining no Willpower from rest and gaining the Paranoia Condition.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 222</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-nightmare-plague",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 222,
+        "originalName": "Nightmare Plague",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Purification",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam’s caress mends wounds and purifies flesh, cleansing the body. By spending 5 Essence and succeeding at a successful Power + Finesse roll, the idigam can heal all damage that a target has suffered, neutralize venoms and poisons, and cure all diseases that the target is suffering. However, anyone who receives the idigam’s benediction suffers a penalty equal to the idigam’s Rank to resist any of its other Dread Powers or Essence Shaping abilities in the next month.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 222</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-purification",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 222,
+        "originalName": "Purification",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Soul Furnace",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>By destroying a captive soul that it possesses as a reflexive action, the idigam may add its Rank to a single dice pool for a Dread Power, Numen, or Essence Shaping power.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 222</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-soul-furnace",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 222,
+        "originalName": "Soul Furnace",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Soul Slave",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam can use captive souls as servants, enslaving them to its whims. These tormented souls go forth to steal bodies or attack Twilight spirits. Although it is not actually a spirit, a soul slave follows the same rules for spirits with the following exceptions:</p><p>• It does not have a ban, bane, or Influences.</p><p>• It is always Rank 2.</p><p>• Its natural state is Twilight, and it cannot enter the Shadow. A soul slave in Twilight can, however, interact with both ghosts and spirits.</p><p>• It gains a +3 bonus to the dice pool for the Possess Manifestation as long as it is targeting a normal human.</p><p>• It cannot be negotiated with or bound. It is unaffected by wards or protections against either spirits or ghosts.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 222</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-soul-slave",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 222,
+        "originalName": "Soul Slave",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Shifting",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The idigam can reform its shape in accordance to its needs. Once per turn, as a reflexive action, the idigam may change itself in a significant manner. The possibilities are endless, but include:</p><p>• Developing Armor equal to its Rank.</p><p>• Growing limbs or means of locomotion that add +10 to its Speed (and possibly allow it to fly, swim, climb, or tunnel with ease).</p><p>• Changing appearance to perfectly copy a person or animal.</p><p>• Break apart into a swarm, suffering only half damage from most attacks but double damage from area of effect attacks.</p><p>• Dissolve into a liquid or gas, allowing it to escape a grapple and move through tiny gaps, grilles and channels.</p><p>• Shift dots from one trait to another on a one-for-one basis, up to its Rank in dots per round. It can change Attributes and Influences in this way.</p><p>• Exchange one Numen for another.</p><p>Some idigam possess limited forms of shifting — some can only turn into water, for example, or can only mimic human beings. Such idigam gain a +5 bonus to dice pools where their new form should benefit them, such as disguise and deception for an idigam mimic attempting to pass as a human.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 222</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-shifting",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 222,
+        "originalName": "Shifting",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Spirit Dominion",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>With an instant action, the idigam can sense all spirits within its Rank x 100 yards. By spending 1 Essence, it can immerse its senses into any one of the spirits it can perceive, letting the idigam see what the spirit sees and hear what it hears. Doing so does not inflict any penalties on the idigam’s usual perception, but it can only view through one spirit in this way at a time.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 222</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-spirit-dominion",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 222,
+        "originalName": "Spirit Dominion",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Spirit Interrogation",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>With a successful Power + Finesse roll opposed by a spirit’s Resistance, the idigam can strip the will away from a spirit that it touches and force it to yield up its secrets. If successful, the spirit is forced to answer any question the idigam puts to it with the absolute truth as the spirit understands it.</p><hr><p class=\"cofd-fr-source\"><em>Werewolf: The Forsaken 2e, p. 222</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-idigam-spirit-interrogation",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 222,
+        "originalName": "Spirit Interrogation",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Babel",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>By spending 1 Essence and succeeding in a Power + Finesse - Resolve roll, the Maeltinet makes it impossible for the victim to communicate coherently. No matter what method she tries, the victim is unintelligible. Her words are random syllables, her writing or drawing meaningless scribble, and her mimes confusing flailing of limbs. This lasts for the rest of the scene.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 85</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-numina-babel",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 85,
+        "originalName": "Babel",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Corrupted Vessel",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>If a victim suffers Integrity loss within the Maeltinet’s view, the spirit can attempt to possess her as if it used the Possess Manifestation, regardless of whether it normally has that ability. This possession can last longer than a single scene, but ends when the sun next rises or sets. This power has no effect on creatures that follow a Morality other than Integrity.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 85</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-numina-corrupted-vessel",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 85,
+        "originalName": "Corrupted Vessel",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Dark Power",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The Maeltinet can offer additional power to any victim within sight, as per the Bale Hound ability of the same name (p. XX).</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 85</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-numina-dark-power",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 85,
+        "originalName": "Dark Power",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Glimpse Of Hell",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The Maeltinet channels nightmares from the collective human psyche to craft a grotesque and horrifying form that imposes a reaction much like Lunacy. Humans exposed to this form must roll Wits + Composure - spirit’s Rank. Roll Results</p><p>Dramatic Failure: The victim suffers -4 on all actions for the remainder of the scene and gains the Atavism, Delusion, or Reception Conditions. The victim is likely to blindly flee or break down before the spirit.</p><p>Failure: The victim suffers -2 on all actions for the remainder of the scene and gains the Guilty, Shaken, or Spooked Condition.</p><p>Success: The victim suffers -2 on all actions for the re mainder of the scene.</p><p>Exceptional Success: The victim suffers no ill effects and may act normally.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 85</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-numina-glimpse-of-hell",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 85,
+        "originalName": "Glimpse Of Hell",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Perfect Lie",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The Maeltinet can convince its victim of any untruth no matter how fanciful, as long as it isn’t directly contradicted by evidence immediately before the victim, or the victim’s own true knowledge. A victim could be convinced that he accidentally shot his wife if he fired a gun into a random crowd without knowing who was present, but not if his wife was standing before him unharmed, or if he hadn’t fired a gun since the last time he had seen his wife. The Maeltinet spends 1 Essence and rolls Power + Finesse - victim’s Composure; success forces the victim to believe the spirit’s untruths for the remainder of the scene.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 85</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-numina-perfect-lie",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 85,
+        "originalName": "Perfect Lie",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  }
+]

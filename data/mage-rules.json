@@ -1,0 +1,95 @@
+[
+  {
+    "name": "Pierres d’âme et domaines",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Une pierre d’âme permet à l’Éveillé d’ancrer un domaine. Les règles distinguent la création de la pierre, la possession de l’objet et la création du domaine. Les règles de domaines et leurs implications sont détaillées aux p. 98–99.</p><hr><p class=\"cofd-fr-source\"><em>Mage: The Awakening Second Edition, p. 98–99</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mage-rules-pierres-dame-et-domaines",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 98,
+        "originalName": "Pierres d’âme et domaines",
+        "contentVersion": "0.10.0",
+        "folderPath": "Objets et lieux magiques",
+        "sourceEndPage": 99
+      }
+    }
+  },
+  {
+    "name": "Créer une Rote ou un Grimoire",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Créer une Rote est un Accomplissement de Maître. Le sort Scribe Grimoire (Prime 1, p. 166) permet d’inscrire une Rote dans un Grimoire. Résolvez l’inscription et l’apprentissage avec les règles de ces deux sections.</p><hr><p class=\"cofd-fr-source\"><em>Mage: The Awakening Second Edition, p. 196</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mage-rules-creer-une-rote-ou-un-grimoire",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 196,
+        "originalName": "Créer une Rote ou un Grimoire",
+        "contentVersion": "0.10.0",
+        "folderPath": "Objets et lieux magiques"
+      }
+    }
+  }
+]

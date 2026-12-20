@@ -1,0 +1,2099 @@
+[
+  {
+    "name": "Adeptes solvables",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Ordo Dracul) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> l’Ordo Dracul existe au sein d’une des sociétés secrètes les plus discrètes, mais nombre de ses membres appartiennent à d’autres organisations occultes des sphères mortelles (et autres). Les membres de ces dernières sont attirés vers le Dragon comme des papillons vers une flamme. Quand vous acquérez des points en Statut ou en Initiation dans un culte à mystères (voir p. 121) liés à d’autres organisations que celles de la Famille, vous acquérez un nombre de points de Troupeau égal à ceux de l’Atout correspondant.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 109</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-adeptes-solvables",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 109,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Affinité surnaturelle",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Effet :</strong> vous pouvez vous sustenter du sang de certaines créatures étranges du Monde des Ténèbres. Chaque point affecté à cet Atout vous permet de vous nourrir d’un type de créature : loups-garous, fantômes, momies, zombies ou êtres encore plus étranges. Le sang que vous en tirez est considéré comme de la Vitae de Damné pour ce qui est des restrictions alimentaires. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> cet avantage ne signifie pas que votre personnage a des facilités pour se nourrir du sujet choisi. Par exemple, les fantômes, éthérés, n’ont pas de sang matériel. Il est bien connu qu’il est assez ardu de se nourrir de loups-garous, pour des raisons pratiques débouchant souvent sur la Mort Ultime. Si vous prenez cet Atout, réfléchissez avec le Conteur à la façon dont vous parvenez à vous nourrir de ces monstres.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 109</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-affinite-surnaturelle",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 109,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Aguicheur",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> ne pas posséder les Atouts Horrifique ou Coupe-gorge. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> votre Bête séductrice suinte littéralement d’assurance. Ses regards langoureux enflamment l’imagination. Le moindre geste de ses mains est plein de promesses. Tous les jets destinés à invoquer la Bête séductrice gagnent la qualité 8-relance. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> vos jets de dés destinés à invoquer ou à résister aux Bêtes dominante et monstrueuse ne bénéficient pas de la qualité 10-relance.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 109</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-aguicheur",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 109,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Amis haut placés",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Invictus) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> les Invictus touchent un peu à tout… mais ils ne peuvent pas être partout à la fois. Les Vampires du Premier État ne se contentent donc pas de faire pression sur leurs contacts personnels ; ils se servent de ceux de leurs homologues. Tout membre de l’Invictus s’y connaît en petits arrangements. Chaque mois, vous pouvez automatiquement ouvrir un nombre de Portes égal à vos points en Statut. L’individu que vous persuadez doit agir au nom d’une organisation. Vous pouvez convaincre le chef des pompiers de ne pas enquêter sur les incendies criminels qui ont frappé les havres de votre rival, mais pas de vous octroyer un prêt à titre personnel. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> l’influence dont vous avez profité vient bien sûr d’un autre membre de l’Invictus… auquel vous êtes désormais redevable.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 109</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-amis-haut-places",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 109,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Attaché",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Invictus) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> normalement, les Serviteurs peuvent remplir deux fonctions représentées par des groupements de dés et ne vous autorisent pas à accéder à d’autres avantages symbolisés par les Atouts Sociaux. Les Vampires de l’Invictus dotés de cet Atout disposent de Serviteurs plus loyaux. Chacun d’eux gagne n’importe quelle combinaison d’Atouts dont le total de points équivaut à votre Statut dans l’Invictus, et à choisir parmi Contacts, Refuge et Ressources. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> l’accès à ces Atouts se fait par des intermédiaires. Il faut un peu de temps ou de paperasserie pour en disposer, ou au moins passer quelques coups de fil gênants.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 110</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-attache",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 110,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Autel",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Cercle de la Guenaude) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> vous êtes en harmonie avec un autel sanglant et mystique, fabriqué par vous ou par un co-Acolyte. En présence de l’autel, les Acolytes peuvent utiliser les règles de travail d’équipe (voir p. 173) pour les rituels de Crúac. Le temps nécessaire pour effectuer le jet double cependant, et l’on détermine le temps nécessaire par jet de dés en prenant la plus faible valeur de Crúac du groupe. Ceci permet aux Vampires non initiés aux secrets de cette magie de participer aux rituels. Les personnages n’ayant aucun point en Crúac peuvent participer au rituel s’ils disposent de cet Atout, mais la présence d’au moins l’un d’entre eux double l’intervalle de temps entre les jets de dés. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> contrairement à la plupart des Atouts, celui-ci doit être acheté par au moins trois personnages pour fonctionner. Chacun contribue à son coût à hauteur d’un point d’Atout. D’autres personnages peuvent acquérir des points d’Atout liés à l’Autel, mais pour bénéficier des avantages du travail d’équipe, ils doivent également contribuer au rituel.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 110</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-autel",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 110,
+        "category": "Atouts généraux",
+        "ratingMin": 3,
+        "ratingMax": 3,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Baiser de succube",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> être un Daeva <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> la morsure de tous les Damnés suscite des réactions sensuelles et passionnées. Celle des Daeva provoque une véritable addiction. Votre Baiser inflige l’État Accro (p. 301) en plus de l’État En pâmoison (p. 304). <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> ce don est à double tranchant. Il attire certes les poupées de sang… mais vous donne du mal à vous en débarrasser.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 110</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-baiser-de-succube",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 110,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Bonne chère",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Peut-être souffrez-vous d’un problème de santé qui accroît votre production de sang, ou d’un épaississement du sang causé par un excès de globules rouges. Ou peut-être qu’il s’agit de quelque chose d’entièrement mystique qu’un microscope ne pourra jamais révéler. Quelle que soit la source de cette anomalie, vous produisez plus de Vitae lorsqu’un Vampire se nourrit de vous.</p><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Prérequis :</strong> Humain <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> Lorsque la Famille se nourrit sur votre personnage, chaque point de dégât létal infligé fait récupérer deux points de Vitae.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 298</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-bonne-chere",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 298,
+        "category": "Goules et mortels",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "contentVersion": "0.6.0",
+        "folderPath": "Goules et mortels",
+        "meritCategory": "Physiques"
+      }
+    }
+  },
+  {
+    "name": "Bénéfice du doute",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Mouvement carthien) ••• <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> les Carthiens n’enfreignent pas les lois, ils les bravent. Les plus influents en font fi, puis dédramatisent en contestant la définition même du simple verbe « être ». Toute utilisation d’une Discipline ou d’un pouvoir surnaturel visant à prouver que vous êtes coupable d’avoir enfreint une loi de la ville ou la Tradition échoue automatiquement. Aucune méthode ne peut vous forcer à avouer, et les tentatives visant à juger de votre honnêteté par des moyens ordinaires subissent un malus égal à votre Statut (Mouvement carthien). En cas de diablerie, votre aura reste immaculée. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> nier est une chose, mais nier devant un témoin de première main en est une autre. Vous ne pouvez pas utiliser vos points de Statut (ville) et de Statut (Mouvement carthien) contre toute personne qui sait que vous êtes coupable et se met directement en travers de votre chemin.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 115</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-benefice-du-doute",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 115,
+        "category": "Loi carthienne",
+        "ratingMin": 4,
+        "ratingMax": 4,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Loi carthienne",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Cacophoniste",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (ville) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> vous sentez le pouls de la vie clandestine des Damnés. Vous maîtrisez les codes et le jargon qui permettent à la culture des Vampires de prospérer malgré la Mascarade. Les effets de chaque niveau de Cacophoniste s’ajoutent au précédent. Cet Atout suppose que le personnage peut lire et transmettre des messages par la Cacophonie. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> on ne pratique pas la Cacophonie en spectateur. Il ne s’agit pas simplement de consommer, il faut créer. Si vous ne transmettez pas régulièrement des nouvelles et des potins, vous perdez le contact avec la Cacophonie. Pour renouer ce lien, il faut alors apporter une contribution de valeur. Bon œil (•) : vous êtes capable de déchiffrer le message des signes que vous repérez au moyen d’un jet d’Intelligence + Expérience de la rue. Il vous est possible d’identifier d’autres détails, tels que le clan du messager, sa ligue, son troupeau favori et sa ville d’origine en subissant un malus de -1 dé pour chaque élément que vous souhaitez discerner (le Conteur peut en ajouter d’autres). Si la zone examinée fait partie du Terrain de chasse de quelqu’un, vous pouvez ajouter sa valeur en points à votre jet de dés et détecter des éléments que le propriétaire n’avait pas l’intention de communiquer. Par exemple, des junkies particulièrement pâles dans le quartier laissent entendre que le propriétaire se nourrit de drogués. Bourlingueur (••) : vous êtes au courant de toutes les petites annonces, de tous les magazines codés, tracts et sites de tags où l’on trouve les dernières nouvelles de la Famille. Chaque fois qu’un nouveau Vampire entre en ville, il vous suffit d’une semaine pour connaître ses terrains de chasse et ses noms d’emprunt. Associés à Bon œil, les ragots vous permettent d’obtenir d’autres infos personnelles. Boss (•••) : s’il existe une forme d’honneur parmi les malandrins, vous en êtes l’incarnation. Compte tenu du respect que vous inspirez au sein de la Cacophonie, rien ne se passe sans que vous le sachiez. Toute la culture locale passe par vous, et vous devenez par extension la première ligne de défense contre les chasseurs de Vampires. Une fois par chapitre, faites un jet d’Astuce + Politique. Chaque succès vous permet de poser une des questions suivantes au Conteur concernant la situation en cours : • Qui est en train de gagner du galon ? • Qui est en train de devenir has-been ? • En quel lieu de la ville la Mascarade est-elle la plus fragile ? • Quel mortel est sur le point de démasquer un membre de la Famille ? • Où se nourrit-on le mieux dans la ville ? Lorsque vous agissez en fonction des informations reçues, il vous suffit de 3 succès au lieu de 5 pour obtenir un succès exceptionnel à n’importe quel jet.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 110</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-cacophoniste",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 110,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 3,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Chef de meute",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> être un Gangrel <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> vous êtes mû par l’esprit de meute. Vous pouvez faire d’une coterie de Damnés et de goules votre meute, d’une façon qui est spécifique à chaque Gangrel : certains oignent leurs compagnons de sang, d’autres procèdent à des rituels qui ressemblent à du bizutage. Quand la meute effectue un travail d’équipe, les assistants bénéficient du 8-relance sur leurs jets. Le meneur n’a pas cet avantage, mais en accord avec les règles de travail d’équipe, il reçoit un nombre de dés égal aux succès des autres. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> quand un membre de votre meute vous défie, vous devez en faire un exemple ou perdre 1 point de Volonté.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 110</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-chef-de-meute",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 110,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Chevaucher la vague",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Conditions :</strong> Calme •••, Résolution ••• <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> vous savez vous abandonner à votre Bête et en tirer profit. chevaucher la vague est devenu une sorte d’art primitif pour vous, et vous ne pouvez utiliser ces manœuvres que dans cet état. Vous ne pouvez jamais y recourir lors d’une frénésie normale, ou hors frénésie. Ravage (•) : le lien que vous entretenez avec votre Bête a transformé vos canines en armes terrifiantes. Leur aspect ne change pas, mais la Bête sait s’en servir avec une efficacité optimale. Lorsque vous chevauchez la vague, elles deviennent des armes infligeant +1 dégât létal si vous vous en servez pour mordre. Force primitive (••) : votre Bête se déchaîne par à-coups pour accomplir de brèves prouesses physiques. Quand vous soulevez, détruisez ou sautez par-dessus des objets au moyen d’une action instantanée, le bonus de Force octroyé par la frénésie est doublé. Au top (•••) : même lorsque vous vous efforcez de maîtriser la Bête tout en Chevauchant la vague, vous êtes au mieux de votre efficacité. Vous devez toujours dépenser 1 point de Volonté pour jeter les dés afin de Chevaucher la vague, mais chaque point dépensé vous octroie un bonus de +3 dés à toute action entreprise lors du tour. Irréductible (••••) : vous chevauchez la vague en adepte consommé, ce qui rend cette pratique moins épuisante mentalement. Au terme d’une scène où vous avez chevauché la vague avec succès, vous récupérez toute la Volonté dépensée pour déclencher cet état. Grâce animale (•••••) : vous esquivez et frappez avec la souplesse, l’assurance et la vigilance d’une bête sauvage. Quand vous dépensez de la Volonté pour attaquer ou vous défendre, vous recevez les deux avantages : un bonus de +2 dés en Défense et un bonus de +3 dés au jet d’attaque.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 117</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-chevaucher-la-vague",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 117,
+        "category": "Combat vampirique",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "isStyle": true,
+        "contentVersion": "0.6.0",
+        "folderPath": "Combat vampirique",
+        "meritCategory": "Physiques"
+      }
+    }
+  },
+  {
+    "name": "Chien de garde",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Pour les vagabonds qui mènent une existence nomade aux côtés de leur dominant, savoir rester éveillé et alerte durant de longues journées et vivre séparé de son dominant la majeure partie de la nuit peut nécessiter des aptitudes surnaturelles. L’impératif de survie mutuelle avec lequel un Vampire et sa goule jonglent amène un tel don à se manifester.</p><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Prérequis :</strong> Goule, Dominant doté d’Auspex <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> En journée, le dominant de votre personnage peut se priver de sa capacité à utiliser la Discipline Auspex. Votre personnage peut alors s’en servir comme s’il la possédait au même niveau.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 298</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-chien-de-garde",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 298,
+        "category": "Goules et mortels",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "contentVersion": "0.6.0",
+        "folderPath": "Goules et mortels",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Chirurgie vampirique",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Mouvement carthien) •• <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> les Carthiens ont associé quelques techniques de chirurgie moderne à des manipulations physiologiques peu ragoûtantes pour aboutir à des méthodes de reconstruction morbide qui permettent de faciliter la guérison des Damnés. La Chirurgie vampirique aide à ressouder les os et à restaurer les chairs. Au terme d’une heure de traitement, faites un jet d’Intelligence + Médecine. Chaque succès convertit 1 point de dégât létal en dégât contondant. Vous pouvez aussi utiliser 3 succès pour convertir 1 point de dégât aggravé en dégât létal. En cas d’échec, la blessure demeure. Un échec critique convertit 3 dégâts contondants en dégâts létaux, ou 2 dégâts létaux en dégâts aggravés. Le Conteur peut permettre une utilisation prolongée de cet Atout associée à une dépense de Volonté au fil du temps pour modifier l’apparence d’un visage. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> ceux qui maîtrisent la Chirurgie vampirique endossent de grandes responsabilités. Si votre identité est connue, le Mouvement fera fréquemment appel à vos services. Par conséquent, la plupart des Chirurgiens vampiriques usent de pseudonymes (généralement une seule lettre : docteur H) et opèrent masqués. Vous ne pouvez pas utiliser la Chirurgie sur vous-même. Vous ne pouvez tenter qu’une seule fois de traiter chaque blessure.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 111</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-chirurgie-vampirique",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 111,
+        "category": "Atouts généraux",
+        "ratingMin": 3,
+        "ratingMax": 3,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Mentaux"
+      }
+    }
+  },
+  {
+    "name": "Chéri",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Peu importe la façon dont il les exprime, le Vampire dont vous êtes la Conscience éprouve de puissants sentiments à votre égard ; si puissants que face à vous, la Bête s’apaise. Vous êtes une présence tranquillisante qui pourrait bien un jour sauver son âme.</p><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Prérequis :</strong> Goule ou humain, Conscience <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> Tout Vampire pour lequel votre personnage est une Conscience bénéficie d’un bonus de +2 dés pour résister à la frénésie en votre présence. De plus, lorsque votre personnage essaie de le calmer lorsqu’il est en frénésie, considérez la Puissance de sang du Vampire comme étant diminuée de 2 (jusqu’à un minimum de 1).</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 298</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-cheri",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 298,
+        "category": "Goules et mortels",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "contentVersion": "0.6.0",
+        "folderPath": "Goules et mortels",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Conscience",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Effet :</strong> vous avez plusieurs Consciences. Chaque point investi dans cet Atout vous en octroie une supplémentaire. Consultez la table des Consciences pour savoir à quel point d’Humanité chaque nouvelle</p><p>Conscience s’attache. Pour en savoir plus sur les Consciences, voir p. 87. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> perdre des Consciences accélère la perte d’Humanité. En outre, si votre dernière Conscience meurt ou disparaît, vous ressentirez l’appel de la torpeur.</p><p>Consciences multiples Atout Conscience</p><p>Humanité associée</p><p>0 point</p><p>•</p><p>••</p><p>•••</p><p>••••</p><p>•••••</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 111</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-conscience",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 111,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Coupe-gorge",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> ne pas avoir les Atouts Aguicheur ou Horrifique <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> votre Bête dominante imprègne le moindre de vos gestes. Sa suffisance entraîne un besoin de dominer, de soumettre. Tous les jets destinés à invoquer la Bête dominante gagnent la qualité 8-relance. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> vos jets de dés destinés à invoquer ou résister aux Bêtes séductrice et monstrueuse ne bénéficient pas de la qualité 10-relance.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 109</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-coupe-gorge",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 109,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Physiques"
+      }
+    }
+  },
+  {
+    "name": "Droit au retour",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Conditions :</strong> Statut (Mouvement carthien) ••, Statut (ville) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> cet Atout relativement rare vous permet de travailler avec une autre ligue sans crainte d’être ostracisé par le Mouvement carthien. Après tout, les Carthiens privilégient les solutions humaines, et rien n’est plus humain que de s’adapter et de se faire des contacts. Grâce à cet Atout, votre Statut (Mouvement carthien) ne compte pas dans la limite de vos Atouts de Statut de ligue. Vous pouvez avoir jusqu’à 5 points d’Atout Statut (ligue), sans tenir compte de votre Statut (Mouvement carthien). Certains personnages verront peut-être d’un mauvais œil vos pratiques cosmopolites, mais vous êtes passé maître dans l’art de les défendre. Lors de toute Manœuvre sociale impliquant des membres d’une ligue où vous disposez d’un Statut, vos impressions sont considérées comme étant d’un cran supérieures (voir p. 173 pour les Manœuvres Sociales). <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> les Damnés ne peuvent s’empêcher d’être paranoïaques, surtout en présence d’un Carthien. Le moindre de vos faits et gestes est surveillé. Vos jets de dés visant à dissimuler un comportement suspect aux yeux des membres de vos autres ligues ne bénéficient pas de la qualité 10-relance.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 116</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-droit-au-retour",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 116,
+        "category": "Loi carthienne",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Loi carthienne",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Escrime vampirique",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Conditions :</strong> Calme •••, Armes blanches •• <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> vous savez vous battre, mais aussi exploiter les faiblesses spécifiques à la Famille lors d’un combat. L’Escrime vampirique nécessite une arme tranchante. Les humains pourraient théoriquement apprendre certaines de ces manœuvres, mais l’expérience pratique requise pourrait se révéler fatale. Notez que les capacités d’Escrime vampirique ne sont pas utilisables simultanément : si vous utilisez Mutilation, vous ne pouvez pas bénéficier en même temps de Charcutage.</p><p>Mutilation (•) : en portant un coup bien placé au tendon, vous pouvez brièvement empêcher un Vampire d’accroître ses capacités physiques avec de la Vitae. En visant un membre (avec le malus correspondant), vous pouvez le priver, en cas de succès, des bénéfices du Renforcement physique (voir p. 91) pendant un tour. Cela n’affecte cependant que le membre touché. Aiguillon (••) : vous connaissez bien la Bête et vous savez comment la provoquer par une succession de petites estafilades. Avant de lancer les dés, retirez de votre groupement un nombre de dés inférieur ou égal à vos points d’Armes blanches. Si l’attaque est réussie, la cible doit effectuer un jet de résistance à la frénésie avec un malus égal au nombre de dés retirés. Charcutage (•••) : vous frappez en incurvant brusquement la lame pour déchiqueter l’adversaire et l’empêcher de guérir dans le feu de l’action. Lors d’un Charcutage, votre arme inflige à un Damné des dégâts létaux et non contondants. Estocade (••••) : si vous réussissez votre attaque, vous frappez en profondeur et laissez votre arme logée dans le corps de l’adversaire. Ce dernier ne peut pas soigner la blessure avec de la Vitae. Vous pouvez retirer l’arme au moyen d’une action réflexe. Si quelqu’un</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 117</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-escrime-vampirique",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 117,
+        "category": "Combat vampirique",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "isStyle": true,
+        "contentVersion": "0.6.0",
+        "folderPath": "Combat vampirique",
+        "meritCategory": "Physiques"
+      }
+    }
+  },
+  {
+    "name": "Fidèle",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Ordo Dracul) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> non seulement vous êtes membre de l’Ordo Dracul, mais vous avez juré de servir une de ses branches. En prenant cet Atout, choisissez votre faction (parmi la Hache, la Lumière mourante et les Mystères, généralement). Vous gagnez un nombre de points égal à votre Statut à répartir entre les Atouts Mentor et Serviteur, pour représenter les maîtres et les agents de la faction. L’attribution de ces points peut changer de chapitre en chapitre, selon la responsabilité qui vous a été confiée. Les Fidèles de la Hache doivent défendre les secrets de l’Ordre. Ce sont les soldats et les assassins chargés de mettre un terme définitif à toute fuite. Quand un Dragon divulgue des informations sur les Anneaux, il peut s’attendre à leur visite. Les Fidèles de la Lumière mourante sont la branche « recherche et développement » de l’Ordo Dracul. Ils vouent leur existence à apprendre, à enseigner et à créer des Anneaux. Les Fidèles des Mystères sont la main qui dirige l’ensemble de l’Ordre. Ils prennent des décisions de grande envergure quant à l’avenir politique et social de l’organisation, et sont censés connaître la situation de tous les chapitres locaux. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> être un Fidèle n’est pas une sinécure. Les Fidèles sont inexorablement liés à la ligue et reçoivent des responsabilités contraignantes et chronophages. Vous ne pouvez jamais passer plus de deux nuits sans consacrer un peu de temps aux affaires de la ligue sous peine d’être puni.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 112</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-fidele",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 112,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Force de la détermination",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Mouvement carthien) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> un Carthien reste inébranlable face à tout ce qui le forcerait à enfreindre la loi. Ajoutez votre Statut (Mouvement carthien) à tout groupement de dés visant à résister à une Discipline ou à tout autre pouvoir surnaturel destiné à vous faire violer la loi de votre ville.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 116</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-force-de-la-determination",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 116,
+        "category": "Loi carthienne",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Loi carthienne",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Forme d’essaim",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Protéisme ••• <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> quand ils adoptent la Peau de Bête, certains Gangrel peuvent se transformer en nuée de petites créatures, de Taille 0 ou 1. Vous percevez le monde par les sens de n’importe laquelle d’entre elles, mais la nuée agit comme une seule entité. La nuée peut s’étendre sur 5 mètres par point de Puissance de sang. Les créatures qui dépassent cette limite meurent et se décomposent rapidement. L’essaim se déplace à votre Vitesse, modifiée par la Taille des créatures, dans n’importe quelle direction logique. La nuée limite la visibilité, étouffe les sons et provoque la panique. Quiconque se trouve dans la zone qu’elle occupe subit l’État Persistant Distrait (voir p. 303) jusqu’à réussir à y échapper. Le Conteur peut accorder d’autres caractéristiques à l’essaim en fonction des animaux qui le composent. Par exemple, des rats seront plus doués pour ronger des obstacles. La nuée résiste à la plupart des dégâts. Les jets d’attaque se font normalement contre elle, mais après avoir déduit la protection et les autres modificateurs, elle ne subit qu’1 point de dégât du type adéquat, ou 2 points en cas de succès exceptionnel. Le feu, le soleil, les explosions et autres menaces à grande échelle infligent des dégâts normaux à la nuée, et tout fléau qui affecte le Vampire l’affecte également. Pour attaquer des personnages pris dans votre nuée, faites un jet de Force + Bagarre sans tenir compte de la Défense. Répartissez les dégâts comme vous le souhaitez entre vos cibles. La protection des victimes s’applique comme d’habitude contre les dégâts, qui sont de nature létale (ou contondante pour la Famille). Vous pouvez également utiliser les succès acquis pour vous nourrir d’autant de Vitae sur une de vos victimes.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 112</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-forme-dessaim",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 112,
+        "category": "Atouts généraux",
+        "ratingMin": 3,
+        "ratingMax": 3,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Gardien du savoir",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Lancea et Sanctum) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> la Lance a pour mission d’acquérir et de préserver des secrets historiques et mystiques. La plupart de ses membres dévoués remplissent et entretiennent des bibliothèques. Comme la plupart de ces informations transitent par des mains mortelles, le Sanctum a tendance à attirer des esprits compatibles qui souhaitent s’entourer des secrets de jadis. Quand un membre de la Lancea et Sanctum doté de cet Atout acquiert des points dans l’Atout Bibliothèque (voir p. 120), il reçoit le même nombre de points à répartir à sa guise entre Serviteur et Troupeau. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> les Serviteurs et le Troupeau qu’octroie cet Atout sont attirés par les connaissances interdites. Pour conserver l’ascendant sur eux, vous devez leur confier quelques informations de temps à autre. Malheureusement, il arrive que les bibliothécaires mortels ne protègent pas leurs secrets avec autant de zèle…</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 112</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-gardien-du-savoir",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 112,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Mentaux"
+      }
+    }
+  },
+  {
+    "name": "Goût de la peur",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La peur sature votre sang. Vous n’êtes pas un cauchemar ambulant, mais vous charriez une parcelle de ténèbres que vous pouvez exprimer, que ce soit sous la forme d’une menace feutrée ou d’un secret vulgaire, afin de glacer le sang d’un quidam.</p><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Prérequis :</strong> Goule, Dominant Nosferatu <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 1 Volonté <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Manipulation + Intimidation contre Résolution + Puissance de sang <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Action :</strong> Instantanée <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Durée :</strong> Scène <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> Lorsque votre personnage révèle à sa victime un terrible secret le concernant, généralement sous forme d’un léger murmure, il peut glacer le sang même de ceux qui sont au-delà de la mort.</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> La victime est saisie de peur et s’empresse d’aller trouver l’autorité compétente la plus proche afin de tout lui dire sur le monstre qu’elle vient de rencontrer.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> La victime a peur. Toute tentative d’interaction sociale se fait avec un malus de -2, y compris toute autre tentative d’intimidation, étant donné qu’elle vous a déjà « à l’œil » et que votre personnage a perdu tout effet de surprise, du moins pour le moment.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> Votre personnage inflige à sa victime l’un des États suivants : Absences, Brisé ou Coupable. L’État infligé n’est pas persistant.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> La victime acquiert l’un des États suivants : Absences, Brisé ou Coupable. De plus, elle ne peut plus dépenser de Volonté à l’encontre de votre personnage pour le reste de la scène.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 298</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-gout-de-la-peur",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 298,
+        "category": "Goules et mortels",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "contentVersion": "0.6.0",
+        "folderPath": "Goules et mortels",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Goût de l’Ombre",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\">Il y a une voix dans votre tête, une ombre qui vous murmure des secrets du Sang. Elle connaît bien des choses sur les Disciplines, les lignées et même des arcanes oubliées. Elle pense que vous devriez aussi les connaître, et se réjouit lorsque ces secrets s’avèrent trop tentants pour que vous les ignoriez ou trop incroyables pour que vous les gardiez pour vous. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Prérequis :</strong> Goule, Dominant Mekhet <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Coût :</strong> 1 Volonté <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Groupement de dés :</strong> Astuce + Occultisme <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> Une fois par scène, vous pouvez momentanément laisser l’ombre s’exprimer dans l’esprit de votre personnage.</p><h3 class=\"cofd-fr-section\">Résultats possibles</h3><p class=\"cofd-fr-result\"><strong>Échec critique :</strong> L’ombre n’a rien à dire à votre personnage. Celuici est distrait par les murmures dans son esprit, ce qui se traduit par un malus de -2 dés à tout jet de Perception pour le reste de la scène.</p><p class=\"cofd-fr-result\"><strong>Échec :</strong> L’ombre murmure, mais votre personnage ne peut tirer quelque chose de cohérent de son babil.</p><p class=\"cofd-fr-result\"><strong>Succès :</strong> Vous pouvez poser l’une des questions ci-dessous.</p><p class=\"cofd-fr-result\"><strong>Succès exceptionnel :</strong> L’ombre répond aux trois questions ci-dessous.</p><p>Questions • Quelle est la famille dont le sang affecte la situation présente ? • Nommez un Vampire de la scène présente. Quelle propriété de leur sang ne connais-je pas déjà ? • Quel est l’un des péchés qui entachent telle lignée de la Famille ?</p><p>Le Conteur doit répondre à vos questions avec honnêteté et clarté. Les réponses fournies peuvent toutefois laisser floues les intentions de l’ombre... pour le moment.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 299</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-gout-de-lombre",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 299,
+        "category": "Goules et mortels",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "contentVersion": "0.6.0",
+        "folderPath": "Goules et mortels",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Goût de l’or",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\">Votre dominant vous a choisi parce que vous êtes la crème de la crème. Les autres goules ne vous arrivent pas à la cheville, sans parler des humains. Il n’y a qu’un être qui vous soit supérieur : lui. Pour l’heure, vous vous satisfaites de lui montrer votre caractère exceptionnel par une série sans fin de mises à l’épreuve visant à prouver votre valeur. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Prérequis :</strong> Goule, Dominant Ventrue <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> L’emporter sur quelqu’un d’autre fonctionne comme un second Vice pour votre personnage.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 299</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-gout-de-lor",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 299,
+        "category": "Goules et mortels",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "contentVersion": "0.6.0",
+        "folderPath": "Goules et mortels",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Goût du Sauvage",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\">La Vitae dans votre organisme a instauré un lien entre vous et les prédateurs que votre dominant connaît si bien. De bien des façons, vous êtes un animal de meute, et vous avez votre manière bien à vous de constituer votre meute. Vous pouvez utiliser vos précieuses réserves de Vitae pour créer des goules animales. Au bout de trois doses, ils se comportent comme s’ils vous étaient liés par le sang. Cette propriété est sans effet sur les humains et la Famille ; il s’agit d’une relation unique avec les animaux. (Il s’agit d’une exception à la restriction sur la transmission de Vitae par une goule.) <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Prérequis :</strong> Goule, Dominant Gangrel <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> En dépensant de la Vitae, votre personnage peut créer une goule animale, exactement comme un Vampire le ferait, ce qui lui ouvre la possibilité de jouir d’un serviteur lié par le sang. Toute goule créée de cette façon doit être reflétée par l’achat de l’Atout Serviteur, comme c’est le cas pour un joueur Vampire. Si votre personnage perd sa nature de goule, il en va de même pour ses animaux. Votre personnage récupère tout point d’Atout dépensé dans ce cadre, mais il peut être très épineux de se retrouver entouré d’une meute de loups perplexes et en colère qui ne considèrent plus votre personnage comme leur maître.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 299</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-gout-du-sauvage",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 299,
+        "category": "Goules et mortels",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "contentVersion": "0.6.0",
+        "folderPath": "Goules et mortels",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Goût du Serpent",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\">Le sang de votre dominant vous a changé. Vous êtes un vecteur d’assouvissement, une incarnation de la complaisance. Ça ne veut pas dire que vous êtes un sale type, mais ça veut dire qu’autrui devrait faire attention quand il vous demande votre avis. Non pas que ceux que vous fréquentez sont du genre à faire attention. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Prérequis :</strong> Goule, Dominant Daeva <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> Si votre personnage aide un humain à assouvir son Vice, l’humain acquiert l’État En pâmoison à l’égard de votre personnage.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 299</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-gout-du-serpent",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 299,
+        "category": "Goules et mortels",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "contentVersion": "0.6.0",
+        "folderPath": "Goules et mortels",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Griffes impies",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Protéisme •••• <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> les griffes des Gangrel sont redoutables et bestiales, mais les vôtres sont surnaturelles. Vous pouvez libérer la Bête de sa cage pour la laisser déchiqueter ceux qui l’entourent. Cet Atout s’active lorsque vous utilisez des griffes issues d’Aspect surnaturel en état de frénésie. Le modificateur des griffes passe à +0 aggravés. Elles ignorent toute protection qui n’est pas issue de Résilience. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> vous ne pouvez utiliser les Griffes impies qu’en frénésie ou en chevauchant la vague. Une fois acquise, cette modification n’est pas optionnelle : les Griffes impies apparaissent à chacune de vos frénésies.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 112</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-griffes-impies",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 112,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Havre",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Refuge • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> en plus d’être à l’abri du soleil, un bon havre est familier et confortable. Le nombre de points investis représente à la fois votre affinité avec ce lieu et sa capacité à vous protéger du soleil. Une valeur basse peut désigner un appartement peu fiable aux fenêtres barricadées, et une valeur élevée un manoir ancestral dépourvu de fenêtres et doté de vastes cryptes. Ajoutez vos points de Havre aux jets d’Humanité destinés à remarquer un danger pendant votre sommeil, à tout jet de Vigueur + Résolution pour rester éveillé, et à tous les jets de sens de Damné (voir p. 90), tant que vous êtes à l’intérieur. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> perdre un Havre constitue un point de rupture d’Humanité (8 - sa valeur en points). Un Havre doit être lié à un Atout Refuge (voir p. 123). Une coterie peut partager un Havre comme un Refuge. Chaque membre qui souhaite en bénéficier doit investir des points d’Atout à la fois dans le Refuge et dans le Havre.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 112</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-havre",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 112,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Horrifique",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> ne pas avoir les Atouts Aguicheur ou Coupe-gorge <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> la Bête monstrueuse domine votre personnalité. Ses menaces paraissent crédibles, son seul regard inspire la colère et la peur. Tout jet de dés destiné à invoquer la Bête monstrueuse bénéficie de la qualité 8-relance. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> vos jets de dés destinés à invoquer ou à résister aux</p><p>Bêtes séductrice et dominante ne bénéficient pas de la qualité 10-relance.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 109</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-horrifique",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 109,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Influence carthienne",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Mouvement carthien) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> les Carthiens connaissent du monde. Comme cette ligue est la plus proche de l’humanité, ils ont tendance à avoir le plus de contacts. Appartenir au Mouvement permet d’y recourir. Chaque mois, vous avez accès à un nombre de points dans les Atouts Alliés, Contacts, Havre et Troupeau égal à votre Statut (Mouvement carthien). <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> ces Atouts temporaires et superficiels ne vous appartiennent pas. Havre ne vous octroie pas une maison, mais juste un endroit où loger un ou deux jours. Chaque utilisation de l’Atout est une faveur que le Mouvement s’attend à ce que vous lui retourniez.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 113</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-influence-carthienne",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 113,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Je connais un gars",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Mouvement carthien) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> quand les Carthiens se font des Alliés (voir p. 118), leur ligue fait office de réseau de soutien pour en optimiser l’efficacité. Une fois par histoire, un Carthien peut accéder à un nombre de points temporaires de Serviteur égal à ses points d’Alliés. Ces Serviteurs agissent dans votre intérêt, en bons Serviteurs (Notez que, comme les Alliés obtenus avec Influence carthienne ne vous appartiennent pas vraiment, ils ne peuvent pas être utilisés avec Je connais un gars). <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> ces Serviteurs représentent le groupe d’Alliés en question et servent d’abord ses intérêts. Si vous voulez qu’ils agissent à l’encontre de ces derniers, il faudra les manipuler, les menacer ou mettre en péril votre relation avec lesdits Alliés d’une façon ou d’une autre.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 113</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-je-connais-un-gars",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 113,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Les petits secrets",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Invictus) •• <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> la Conspiration du Silence dissimule nombre de secrets… dont vous avez discrètement pris note. Un nombre de fois égal à votre Statut (Invictus) par histoire, vous pouvez poser une des questions suivantes au sujet d’un Vampire dont vous connaissez le nom et la ligue d’affiliation : • Où s’enfuirait ce Vampire en cas de problème ? • À quel calice ce Vampire s’abreuve-t-il le plus fréquemment ? • Quelle est la principale source de revenus de ce Vampire ? • Qui est le plus proche parent vivant de ce Vampire ? • Ce Vampire a-t-il dissimulé le meurtre d’un humain ? <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> exhumer ce genre de secrets attire l’attention. Au moins un autre membre de l’Invictus saura que vous avez enquêté sur ce Vampire.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 113</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-les-petits-secrets",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 113,
+        "category": "Atouts généraux",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Mentaux"
+      }
+    }
+  },
+  {
+    "name": "Lex terrae",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Conditions :</strong> Statut (Mouvement carthien) ••, Terrain de chasse • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> vous êtes lié au territoire. Votre terrain de chasse est sacro-saint. Tout sang braconné sur votre Terrain de chasse est souillé. Quand le braconnier s’endort, le fluide se dissout au lieu d’être digéré, et lorsqu’il se réveille, l’intrus est pris de violents vomissements et subit 1 dégât contondant par point de Vitae perdu de la sorte. Des rayures noires lui strient les lèvres et la bouche pendant une semaine, le désignant comme un braconnier. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> cet Atout nécessite de disposer d’un terrain de chasse bien défini et connu de tous.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 116</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-lex-terrae",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 116,
+        "category": "Loi carthienne",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Loi carthienne",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Lien faible",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Peut-être avez-vous une volonté de fer ou le cœur pur, ou peut-être que les gens changent de trottoir rien qu’en vous voyant. Quoi qu’il en soit, les liens de sang ont moins d’emprise sur vous. L’attachement s’instaure tout simplement plus difficilement que la normale.</p><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Prérequis :</strong> Goule ou humain <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> Lorsqu’il s’agit de déterminer les effets d’un lien de sang sur votre personnage, en ce qui concerne les dépenses de Volonté et les jets sociaux, le lien est considéré comme étant inférieur d’un niveau. Dans tout autre domaine, comme par exemple la sorcellerie sanguine, le lien fonctionne à son niveau normal. Pour faire simple, l’Atout s’applique à tout ce en quoi votre personnage réagit au lien, mais pas à ce en quoi le lien agit sur votre personnage.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 299</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-lien-faible",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 299,
+        "category": "Goules et mortels",
+        "ratingMin": 3,
+        "ratingMax": 3,
+        "contentVersion": "0.6.0",
+        "folderPath": "Goules et mortels",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Lien mère-fille",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Cercle de la Guenaude) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> c’est la rudesse de l’existence et les liens de mentor à disciple qui font vivre le Cercle. Sans ces liens, il n’aurait jamais survécu plus de quelques années. Quand un membre du Cercle doté de cet Atout acquiert l’Atout Mentor, ce dernier est protégé par l’Atout Ami fidèle (voir p. 118). Vous n’avez pas besoin d’acquérir Ami fidèle pour bénéficier de cet avantage. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> les liens puissants ne sont pas unilatéraux. Le mentor vous en demandera probablement plus que la plupart des maîtres, et vous devrez lui consacrer beaucoup de temps. Plus important, il exigera votre loyauté, voire une stricte monogamie.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 113</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-lien-mere-fille",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 113,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Liens familiaux",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Effet :</strong> la résonance sanguine vous touche plus que vos congénères. Ajoutez +1 à tous les bonus de résonance sanguine, et vos jets de résonance sanguine bénéficient de la qualité 8-relance. Toutes les relations sont considérées comme étant d’un cran plus proches dans le cadre des degrés de séparation de résonance. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> la résonance vous secoue. Chaque fois que vous réussissez un jet de résonance sanguine, vous êtes troublé et ne pouvez plus dépenser de Volonté pour obtenir des dés supplémentaires jusqu’à la fin de la scène.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 113</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-liens-familiaux",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 113,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Lignage",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (clan) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> vous n’êtes pas n’importe qui. Votre Sire est réputé et son influence imprègne vos rapports avec autrui. Une fois par chapitre, cet Atout peut représenter 1 point dans l’un des Atouts suivants : Alliés, Contacts, Mentor, Ressources ou Statut. L’Atout imité doit être un de ceux qu’aurait pu posséder votre Sire. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> exploiter la réputation de votre Sire entame son capital social. Il vous demandera peut-être une rétribution pour vous être servi de son nom.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 113</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-lignage",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 113,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Limier de Vitae",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\">Votre goût pour la Vitae vous permet de percevoir toute trace de sang avec une acuité comparable à celle de votre dominant. Il est possible que vous serviez de compagnon de chasse privilégié à votre dominant, voire que ce talent vous permette d’accéder à un petit poste au sein de la cité si vous vous débrouillez bien. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Prérequis :</strong> Goule <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> Votre personnage dispose de Sens de Damné (voir p. 90). Lorsqu’il se sert de son odorat pour pister, ajoutez à votre groupement de dés la moitié de la Puissance de sang de son dominant, arrondie au supérieur.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 300</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-limier-de-vitae",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 300,
+        "category": "Goules et mortels",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "contentVersion": "0.6.0",
+        "folderPath": "Goules et mortels",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Lucide",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\">Les tromperies de la Famille ne fonctionnent pas sur vous. Vous voyez à travers leurs mensonges. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Prérequis :</strong> Humain <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> Au prix d’un point de Volonté, vous pouvez vous immuniser à Occultation et à Cauchemar pour le reste de la scène. Toute illusion semblable créée par d’autres Disciplines ou pouvoirs surnaturels est également inopérante. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> Voir la vérité plus clairement que quiconque peut mener à des points de rupture. De plus, si votre personnage devient une goule ou un Vampire, il perd ce don. Cependant, vous récupérez les points d’Atout associés (voir Garantie des Atouts, p. 109).</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 300</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-lucide",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 300,
+        "category": "Goules et mortels",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "contentVersion": "0.6.0",
+        "folderPath": "Goules et mortels",
+        "meritCategory": "Mentaux"
+      }
+    }
+  },
+  {
+    "name": "Membre d’une dynastie",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Clan) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> vous appartenez à une longue dynastie de Damnés. Votre clan et votre ville sont au courant de ses exploits, et votre réputation vous précède souvent. Les effets de chaque niveau de cet Atout s’ajoutent à ceux du précédent. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> vous devez afficher vos couleurs pour tirer profit de cet Atout. Dans certains milieux, vous vanter de votre ascendance risque de vous attirer des ennuis. La dynastie doit compter au moins trois membres. Petit dernier (•) : votre place au sein de la dynastie est reconnue mais pas influente. Une fois par chapitre, vous pouvez ajouter le Statut (Clan) du plus ancien membre de la dynastie à un groupement de dés Social au lieu d’utiliser le vôtre. Modèle (••) : vous êtes influent dans votre dynastie et on vous témoigne le respect correspondant. Face à quiconque respecte ou craint votre dynastie, vous pouvez ignorer la première Porte lors de n’importe quelle manœuvre Sociale. Patriarche/Matriarche (•••) : vous êtes le chef reconnu de votre dynastie. Une fois par chapitre, vous pouvez exiger quelque chose d’un de ses membres, lequel reçoit l’État Investi. S’il accomplit cet objectif, gagnez un Battement. La tâche en question doit nécessiter une nuit d’efforts complets ou mettre le mandataire en danger.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 113</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-membre-dune-dynastie",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 113,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 3,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Menstruations d’outre-tombe",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Effet :</strong> au fil de l’histoire, de nombreuses cultures ont attribué une signification mystique au cycle menstruel, allant jusqu’à les stigmatiser à cause des craintes malsaines des hommes au pouvoir. Cet Atout vous permet de produire du sang menstruel, un fluide visqueux et sombre, une fois par nuit. Si vous vous en servez pour un rituel de Crúac, vous bénéficiez de la qualité 8-relance. Si vous touchez une personne avec avant d’utiliser une Discipline contre elle, elle subit un malus de Résistance égal à votre Puissance de sang. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> vous devez vous identifier comme étant de sexe féminin. Si vous puisez plusieurs fois dans vos Menstruations d’outre-tombe une même nuit, chaque utilisation après la première vous inflige un niveau de dégâts aggravés. En outre, toute tentative visant à vous identifier au moyen de votre sang menstruel bénéficie d’un bonus de +5 dés.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 114</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-menstruations-doutre-tombe",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 114,
+        "category": "Atouts généraux",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Murmures bestiaux",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\">Vous avez un don unique pour apaiser la Bête et communiquer avec un Vampire qui serait normalement dominé par la Bête durant une frénésie. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Prérequis :</strong> Goule ou humain <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> Votre personnage peut tenter de calmer un Vampire en frénésie, comme s’il était la Conscience du Vampire (voir p. 87). Toutefois, étant donné que le rapport de votre personnage avec le Vampire n’est pas forcément du calibre d’une Conscience, si les choses tournent mal, elles peuvent tourner très mal pour votre personnage, selon ce que la Bête veut.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 300</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-murmures-bestiaux",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 300,
+        "category": "Goules et mortels",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "contentVersion": "0.6.0",
+        "folderPath": "Goules et mortels",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Nez fin",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Astuce ••• <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> vous percevez les subtils éléments du sang en le sentant, comme si vous l’aviez goûté. Lorsque vous utilisez vos sens de Damné pour détecter du sang, pister une proie grâce à son sang ou analyser du sang, il vous suffit de le humer.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 114</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-nez-fin",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 114,
+        "category": "Atouts généraux",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Notaire",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Invictus) ••• <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> l’Invictus vous a nommé Notaire, garant des Serments, que vous officialisez. Votre poste d’arbitre du statu quo empêche les autres membres d’utiliser leur Statut (Invictus) lors des jets qu’ils effectuent contre vous. En outre, chaque mois, vous pouvez accéder à 1 point d’Alliés, de Contacts, de Troupeau, de Mentor ou de Ressources que vous fournit l’ensemble de la ligue. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> les membres de l’Invictus ne plaisantent pas du tout avec les Serments. Si l’on vous prend à instaurer sciemment un Serment contre le gré d’un participant ou à faire d’un étranger à l’Invictus un suzerain, la ligue vous expulsera de l’État. Une expulsion qui se manifeste d’ordinaire sous la forme de la Mort Ultime.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 116</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-notaire",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 116,
+        "category": "Serments de l’Invictus",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Serments de l’Invictus",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Oint",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Lancea et Sanctum) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> tous les Sanctifiés ne sont pas forcément membres du clergé, la plupart étant laïcs. Ceux qui ont été oints sous la grâce de la damnation de Longinus brandissent sa parole comme un flambeau. Une fois par chapitre, faites un jet de Présence + Expression pour prêcher devant des auditeurs (malus de -1 dé devant un petit effectif, -2 pour une petite assemblée et -3 pour une grande). En cas de succès, les membres du public subissent l’État Exalté (voir p. 304). <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> vous ne pouvez utiliser cet Atout sur vous-même.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 114</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-oint",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 114,
+        "category": "Atouts généraux",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Palais délicat",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Effet :</strong> vous distinguez les plus subtiles nuances de sang et de Vitae. Il vous suffit d’un seul succès pour obtenir un succès exceptionnel à n’importe quel jet de Goût du sang (voir p. 91). <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> en prenant cet Atout, choisissez un signe particulier qui ne se retrouve pas chez plus d’un dixième de la population : couleur de cheveux, groupe sanguin, voire présence d’une drogue particulière dans le sang. Quand vous vous nourrissez de toute autre source mortelle, le premier point de Vitae ingéré dans une scène est annulé, car rien ne rassasie votre personnage autant que son repas favori.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 114</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-palais-delicat",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 114,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Par la volonté du peuple",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Mouvement carthien) ••••• <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> les Carthiens manient le consensus comme les flics leur matraque. Soutenu par l’ensemble du Mouvement, un Carthien éminent peut faire appel aux siens pour saper les forces de l’opposition. Son discours et le mandat que l’assemblée lui confère lui permettent de saigner à blanc un ennemi des Damnés. Pour mettre en œuvre cette loi, vous devez prononcer une admonestation claire et directe visant un ennemi du Mouvement. Cochez un point permanent de Volonté sur votre fiche. Vous devez également rassembler d’autres membres du</p><p>Mouvement (des personnages d’autres joueurs ou du Conteur) pour un vote. S’ils votent en faveur de l’admonestation, faites le total des points de Statut (Mouvement carthien) des soutiens (y compris les 5 vôtres) ; chaque tranche de 5 points réduit la Puissance de sang de la victime de 1 point. Si elle tombe à zéro, la proie devient un revenant (voir les règles sur les revenants p. 94). <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> votre point permanent de Volonté et la Puissance de sang de la victime ne seront restaurés que si cette dernière fuit la ville ou subit la Mort Ultime. Si c’est vous qui subissez la Mort Ultime, la victime retrouvera sa Puissance de sang. Cet Atout ne peut affliger qu’un seul Vampire à la fois.</p><p>Serments de l’Invictus</p><p>Les Serments de l’Invictus sont les atouts que le Premier État conserve dans sa manche et qui lui permettent de mettre en place et de préserver une hiérarchie rigide et efficace. Un personnage doté de l’Atout Notaire peut officialiser n’importe quel serment du moment que les participants remplissent les conditions nécessaires pour acquérir l’Atout correspondant. Les membres reconnus et affranchis de l’Invictus doivent avoir au moins un Serment actif, ce qui signifie que la présence d’un Notaire est nécessaire lors de leur initiation. Chaque Serment est un accord bilatéral liant un suzerain et un vassal. C’est ce dernier qui doit acquérir l’Atout Serment pour recevoir ses avantages, pas son suzerain. Au-delà des effets directs d’un Serment, ceux qui en contractent un doivent en définir les termes. En général, ils se mettent d’accord sur une durée, généralement limitée à un an et un jour, mais doivent aussi penser aux éventuelles conditions de rupture du contrat, qui mettent immédiatement un terme au Serment (et à ses effets). Sauf indication contraire, le vassal n’est pas forcé d’appartenir à l’Invictus, et c’est rarement le cas. Parfois, des goules ou d’autres mortels peuvent prêter Serment, mais la plupart des Notaires refusent d’avaliser de tels accords. Les Serments sont généralement temporaires. À leur terme, vous récupérez les points d’Atout (voir Garantie des Atouts p. 109).</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 116</em></p></div>",
+      "rating": 5,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-par-la-volonte-du-peuple",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 116,
+        "category": "Loi carthienne",
+        "ratingMin": 5,
+        "ratingMax": 5,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Loi carthienne",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Porte-parole",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\">Vous êtes officiellement reconnu en tant que délégué de votre dominant. S’il n’est pas présent, vous avez légitimité à parler en son nom. Vous pouvez répondre aux questions de votre mieux et même prendre des décisions de peu d’importance au nom de votre dominant. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Prérequis :</strong> Goule <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> Lorsque votre personnage parle au nom de son dominant, vous pouvez considérer qu’il possède son niveau en Statut (ville). Lorsqu’il agit au nom de son dominant, votre personnage est traité comme un membre de la ville.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 300</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-porte-parole",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 300,
+        "category": "Goules et mortels",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "contentVersion": "0.6.0",
+        "folderPath": "Goules et mortels",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Protégé",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\">Un membre de la Famille qui a goûté votre sang a développé un fort attachement envers vous. Qui plus est, il veille à votre survie à long terme. Lorsque vous êtes en danger, il le sait, et peut intervenir aussi rapidement que possible. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Prérequis :</strong> Goule ou humain <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> Si votre personnage est en danger, son dominant le ressent et peut dépenser un point de Volonté pour arriver fortuitement au cours de la scène pour vous sauver.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 300</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-protege",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 300,
+        "category": "Goules et mortels",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "contentVersion": "0.6.0",
+        "folderPath": "Goules et mortels",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Regard insoutenable",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> être un Nosferatu <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> tous les Spectres sont troublants, certes, mais votre Bête suinte littéralement l’effroi. Quand vous invoquez la</p><p>Bête monstrueuse (voir p. 91-92), vous déstabilisez votre cible et la poussez à se remettre en question. Chaque fois que vous infligez l’État Bestial à une victime et que vous obtenez un succès exceptionnel, vous provoquez un point de rupture chez elle si son Humanité (ou son Intégrité) est supérieure à la vôtre. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> provoquer un point de rupture chez autrui en déclenche également un chez vous si votre Humanité est supérieure ou égale à 3.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 114</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-regard-insoutenable",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 114,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Retours sur investissements",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Invictus) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> « un prêté pour un rendu », c’est la règle dans l’Invictus. En offrant des faveurs et en vous faisant remarquer, vous avez prospéré. Divisez à votre guise un nombre de points égal à votre Statut (Invictus) entre les Atouts Troupeau, Mentor, Ressources et Serviteur. Vous pouvez même ajouter ces points à des Atouts existants, ou accroître les Atouts acquis avec. Si vous perdez des points de Statut, ceux octroyés par cet Atout disparaissent en égale proportion. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> ces avantages viennent de la ligue. Chacun est au courant et vous surveille. Des rivaux pourraient bien remettre en question votre droit à en disposer.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 114</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-retours-sur-investissements",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 114,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Sang de miel",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Effet :</strong> votre sang revigore en plus de créer des liens. Quand un Vampire goûte à votre Vitae, il regagne 1 point de Volonté. Si cela produit un nouveau lien de sang ou en renforce un existant, il gagne un Battement.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 114</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-sang-de-miel",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 114,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Sens aiguisés",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Effet :</strong> vous voyez, sentez et entendez deux fois plus loin et deux fois mieux qu’un mortel moyen et en pleine forme. Vos sens du toucher et du goût sont également deux fois plus efficaces. Vous voyez clair même dans le noir. Vous identifiez parfaitement tout stimulus auquel vous avez été exposé auparavant, par exemple l’odeur de la sueur d’un amant, la texture d’une étoffe rare ou le cri d’un individu particulier. Ajoutez votre Puissance de sang à tous les jets effectués pour utiliser les sens, y compris ceux destinés à vous rappeler ou à identifier des détails sensoriels. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> parfois, cette sensibilité vous submerge. Chaque fois que vous obtenez un succès exceptionnel à un jet lié aux sens, vous subissez l’État Obsession associé à ce stimulus, mais celui-ci dure un nombre de nuits égal aux succès au lieu d’être Persistant.</p><p>Statut vampirique</p><p>Il existe trois catégories de Statut au sein de la société vampirique : Statut de ville, de clan et de ligue. Chacun fonctionne comme l’Atout Statut p. 124, et dans le même cadre. Le Statut de ville octroie ses bénéfices dans les limites de la ville choisie, le Statut de clan au sein d’un clan et le Statut de ligue dans une ligue. Le Statut (ville) représente l’influence qu’exerce le Vampire dans sa ville, de façon officielle ou non. Les valeurs en points ne sont pas directement liées à des postes particuliers : un Prince peut avoir 3 points de Statut (ville) si cette dernière ne respecte pas autant son autorité que celle du shérif qui dispose de 5 points. Le Statut (clan) représente la notoriété et la considération dont vous disposez dans le clan. S’il est élevé, vous êtes sans doute un de ses membres emblématiques. Un personnage doté de 5 points de Statut (Ventrue) est l’archétype auquel les gens pensent dès qu’ils évoquent ce clan. Les Damnés reconnaîtront un personnage doté d’un Statut faible en tant que collaborateur avéré au sein de certains cercles du clan. Vous ne pouvez pas acquérir de Statut au sein d’un autre clan que le vôtre. Le Statut (ligue) est généralement lié à des postes précis et permet d’exercer une autorité directe au sein de sa structure. Avec 5 points, vous êtes le dirigeant régional de la ligue, tandis qu’1 point représente des responsabilités mineures dans l’organisation de votre choix. En outre, chaque ligue dispose d’Atouts dont l’effet varie en fonction du Statut (ligue). En théorie, vous pouvez obtenir du Statut dans plusieurs ligues, la plupart autorisant leurs membres à frayer avec d’autres organisations à condition de ne pas divulguer leurs secrets. L’Ordo Dracul, par exemple, n’interdit pas à ses membres de participer aux messes des Sanctifiés, mais s’ils partagent leurs informations concernant les Anneaux, leur Requiem connaîtra une fin abrupte. Le total de vos points dans chaque type de Statut (ville, clan ou ligue) ne peut dépasser 5, et ceux affectés à votre groupe d’affiliation doivent être inférieurs à ceux de votre groupe d’origine.</p><p>toutefois que vous receviez des visions ou des intuitions fugaces. Le jour, elles vous donnent un aperçu de l’avenir sous forme de symboles vagues. Une fois par nuit, quand vous rencontrez quelqu’un que vous ne connaissez pas ou visitez un endroit nouveau, faites un jet de Puissance de sang. En cas de succès, posez au Conteur ou au joueur incarnant le personnage une question à laquelle il pourra répondre par oui, non ou peut-être. La réponse représente le songe que vous avez fait aujourd’hui. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> cet Atout ne peut servir qu’une fois par personne (lors de la première rencontre uniquement) et une fois par nuit. Si vous rencontrez plusieurs étrangers, vous devez choisir lequel était concerné par votre vision.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 114</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-sens-aiguises",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 114,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Serment de féauté",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> Statut (Invictus) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> ce Serment élémentaire instaure les bases d’une confiance mutuelle au sein de l’Invictus. Le vassal peut puiser un nombre de points de Vitae égal à son Statut (Invictus) chez son suzerain chaque semaine. La Vitae est transférée à n’importe quelle distance par un lien mystique et alimente la réserve du vassal sans qu’il y ait risque de lien de sang ou d’addiction. Le suzerain sait toujours si son vassal lui ment, verbalement ou par écrit. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> un vassal ne peut prêter serment de féauté qu’à un seul suzerain.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 117</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-serment-de-feaute",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 117,
+        "category": "Serments de l’Invictus",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Serments de l’Invictus",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Serment de pénitence",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Effet :</strong> ce Serment permet à un vassal de présenter ses excuses à un suzerain offensé. Pendant la durée convenue, le suzerain reçoit un dixième de la Vitae ingérée par le vassal. La Vitae est transférée à n’importe quelle distance par un lien mystique, sans risque de lien de sang ou d’addiction, et compte comme du sang de Damné. Certains membres vénérables de l’Invictus se servent de ce serment pour étancher leur soif de sang Familial en établissant de vastes réseaux de vassaux « punis ». Pendant la même période, le vassal est immunisé contre les effets des Disciplines du suzerain. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> tant qu’un vassal fait pénitence, il ne peut recevoir les bénéfices de ses autres Serments, mais subit néanmoins leurs contrecoups.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 117</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-serment-de-penitence",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 117,
+        "category": "Serments de l’Invictus",
+        "ratingMin": 3,
+        "ratingMax": 3,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Serments de l’Invictus",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Serment de servage",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Effet :</strong> ce Serment est un contrat liant un propriétaire terrien et son locataire. Dans les domaines de l’Invictus, les Princes s’en servent souvent pour octroyer des territoires. Les jeunes membres surnomment cette pratique un « roque ». Les Serments de servage incluent généralement une « rente rouge », une quantité de sang que doit recevoir régulièrement le suzerain. Lorsqu’il se trouve sur la parcelle octroyée ou qu’il défend son suzerain, le vassal a accès à 1 point de Célérité, de Résilience ou de Puissance, selon ce qu’il a choisi en prêtant serment. Il doit en payer le coût d’activation. Par ailleurs, il sait d’instinct quand une autre créature dotée d’une aura prédatrice entre sur son territoire, et depuis quelle direction. S’il connaît l’intrus, il l’identifie. Le suzerain dispose d’un bonus égal aux points de Terrain de chasse de son vassal lors de tous les jets qu’il effectue contre ce dernier.</p><p>Il est également immunisé à tout lien de sang envers le vassal.</p><p>Atouts de combat vampirique</p><p>La Danse Macabre fournit des méthodes pour éviter la violence entre les membres de la Famille, mais même les villes Damnées les plus civilisées sont bien plus dangereuses que leurs homologues humains. Sous un vernis d’affabilité, la société des Vampires entretient nombre de traditions violentes. Du rituel de Monomacie de l’Invictus jusqu’au passage à tabac initiatique carthien, la violence est bien plus répandue que quiconque ne veut bien l’admettre. Ces Atouts représentent les méthodes développées par les Vampires pour s’entre-tuer.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 117</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-serment-de-servage",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 117,
+        "category": "Serments de l’Invictus",
+        "ratingMin": 2,
+        "ratingMax": 2,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Serments de l’Invictus",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Serment d’action",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Effet :</strong> en prêtant ce Serment, le vassal jure de rendre un service à son suzerain. Il doit s’agir d’une tâche difficile dont les conditions de réussite et d’échec sont bien définies. Au moment de prêter serment, les deux parties se mettent d’accord sur une</p><p>Discipline du suzerain, à laquelle le vassal a désormais accès. La Puissance de sang du suzerain augmente de 1. Cet Atout constitue une rare exception aux privilèges des lignées : un vassal peut temporairement accéder à une Discipline de lignée de son suzerain. Si le vassal s’acquitte de sa mission, le Serment s’achève et le suzerain subit un nombre de dégâts aggravés égal aux points de Disciplines octroyés. Si le vassal échoue ou si un mois s’écoule sans qu’il ait réussi, c’est lui qui les subit. Bien que cela arrive, il est mal vu qu’un suzerain intervienne dans l’exécution de la tâche. Le suzerain ne perd pas la Discipline conférée. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> un personnage ne peut être impliqué que dans un Serment d’action à la fois, que ce soit comme vassal ou comme suzerain.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 116</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-serment-daction",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 116,
+        "category": "Serments de l’Invictus",
+        "ratingMin": 4,
+        "ratingMax": 4,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Serments de l’Invictus",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Terrain de chasse",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>C’est grâce aux Atouts de la Loi carthienne que les Carthiens disposent de certains privilèges au sein de la Famille. Chacun de ces Atouts leur confère des avantages liés à la loi de la ville. Bien souvent, ladite loi n’est pas issue des Carthiens, ce qui ne signifie pas pour autant qu’ils ne peuvent pas l’exploiter. La Loi carthienne confère à celle de la Famille une sorte de poids métaphysique qui empêche les habitants de la ville d’enfreindre le protocole. Les Carthiens ont appris à en tirer profit, ce qui les rend précieux même dans les villes dépourvues de gouvernement carthien.</p><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Effet :</strong> vous disposez d’un terrain de chasse giboyeux, attribué officiellement ou non. Les points affectés à cet Atout facilitent la chasse sur ce territoire : ils s’ajoutent aux jets de chasse et aux jets de Vitae de départ (voir p. 95), ainsi qu’à tout conflit d’aura prédatrice sur votre terrain de chasse. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> un territoire ne s’entretient pas tout seul. Les intrus ne doivent pas y circuler comme dans un moulin si vous ne voulez pas que votre emprise sur la région s’étiole.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 110</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-terrain-de-chasse",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 110,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Troupeau",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Effet :</strong> votre personnage entretient une clique de mortels qui s’offrent volontiers à ses Baisers. Chaque semaine, vous pouvez en tirer un nombre de points de Vitae égal au double de la valeur de cet Atout, sans effectuer de jet de dés, au prix d’un simple interlude. Si vous voulez en obtenir plus, vous devez effectuer les jets de chasse normaux. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Revers :</strong> les accros ont besoin de leur dose. Parfois, ils exigent votre attention. Et en cas de négligence, ils vous glissent entre les doigts. Vous devez jouer au moins une interaction mineure avec votre Troupeau avant que ses membres ne vous donnent librement de leur sang.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 109</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-troupeau",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 109,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 5,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Visions oniriques",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Condition :</strong> être un Mekhet <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> votre esprit appréhende à peine le niveau d’harmonie universelle que manifeste votre sang de Mekhet. Il arrive</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 115</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-visions-oniriques",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 115,
+        "category": "Atouts généraux",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Voix des absents",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Conditions :</strong> Membre d’une dynastie •, Statut (Invictus) • <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> tous les Damnés peuvent appartenir à une dynastie, mais l’Invictus prend le lignage très au sérieux. Certains membres sont formés à communiquer avec l’esprit des membres en torpeur de leur dynastie. Cet Atout vous permet de servir de médium à la conscience d’un ancien en torpeur. Une fois possédé, vous êtes conscient de votre environnement, mais c’est l’ancien qui contrôle votre corps et parle par votre bouche. Il n’a accès à aucune de ses Disciplines. À tout moment, vous pouvez dépenser 1 point de Volonté pour éjecter son esprit de votre corps. L’ancien peut, quant à lui, interrompre la possession à sa guise.</p><p>Loi carthienne</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 115</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-voix-des-absents",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 115,
+        "category": "Atouts généraux",
+        "ratingMin": 3,
+        "ratingMax": 3,
+        "isStyle": false,
+        "contentVersion": "0.6.0",
+        "folderPath": "Atouts généraux",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Écho de résonance",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Vous ressentez les liens du sang de façon similaire à la Famille. Vous pouvez avoir une résonance sanguine avec votre dominant comme si vous étiez son cousin. Le rapport n’est pas aussi fort que si vous partagiez des liens généalogiques directs, mais cet attachement est plus profond que celui de la plupart des autres goules ne pourra jamais l’être vis à vis de leur maître.</p><h3 class=\"cofd-fr-section\">Règles de l’Atout</h3><p class=\"cofd-fr-rules\"><strong>Prérequis :</strong> Goule <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Effet :</strong> Votre personnage a une résonance sanguine avec son dominant, comme s’il lui était apparenté au troisième degré. Voir Résonance sanguine, p. 98.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 298</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-merit-echo-de-resonance",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 298,
+        "category": "Goules et mortels",
+        "ratingMin": 1,
+        "ratingMax": 1,
+        "contentVersion": "0.6.0",
+        "folderPath": "Goules et mortels",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  }
+]

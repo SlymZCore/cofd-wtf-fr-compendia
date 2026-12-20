@@ -1,0 +1,1157 @@
+[
+  {
+    "name": "Élémentaire d’air",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>En dépensant <strong>1 Essence</strong>, la créature peut devenir gazeuse : air pur, miasme brumeux ou nuage de feuilles soufflées. La forme dure une scène ou jusqu’à ce qu’elle la quitte ; elle peut voler à sa Vitesse de base, passer par des fissures et contourner les obstacles en s’écoulant autour d’eux.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 210 — AIR ELEMENTAL</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-air-elemental",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 210,
+        "originalName": "AIR ELEMENTAL",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Peau cuirassée",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La peau de la créature est lourdement cuirassée, couverte de carapace ou littéralement faite d’acier. Elle gagne une <strong>Armure égale au nombre de points</strong> dans ce Pouvoir d’effroi.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 210 — ARMORED HIDE (• TO •••)</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-armored-hide",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 210,
+        "originalName": "ARMORED HIDE (• TO •••)",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Maître des bêtes",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature domine les bêtes inférieures. En dépensant <strong>1 Essence</strong>, elle peut faire apparaître un essaim de vermine, de petits animaux, de poissons ou d’oiseaux adaptés à sa nature. Ils obéissent à ses ordres et elle peut communiquer clairement avec eux. Elle peut aussi utiliser ce pouvoir sur un seul animal plus grand : effectuez <strong>Présence + Animaux</strong> contre la <strong>Résolution</strong> de la cible. En cas de succès, l’animal obéit pendant une heure.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 210 — BEAST MASTER</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-beast-master",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 210,
+        "originalName": "BEAST MASTER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Projection aveuglante",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature projette une bile irritante, du venin ou une encre épaisse dans les yeux d’un adversaire. Il s’agit d’une attaque à distance de <strong>Dextérité + Athlétisme −3</strong> pour viser les yeux ; chaque point dans Projection aveuglante ajoute <strong>+1</strong> à ce jet. La Défense de la victime s’applique, sauf si elle est en lutte avec la créature. En cas de succès, un œil subit le Tilt <strong>Aveuglé</strong> ; un succès exceptionnel aveugle les deux yeux.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 210 — BLINDING SPRAY (• TO •••)</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-blinding-spray",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 210,
+        "originalName": "BLINDING SPRAY (• TO •••)",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Fouisseur",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature creuse facilement la terre et la roche. Elle peut progresser dans ces matériaux à une vitesse égale à ses points de <strong>Force en yards par tour</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 210 — BURROW</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-burrow",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 210,
+        "originalName": "BURROW",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Horreur caméléon",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature se fond dans son environnement, imitant couleurs, textures et caractéristiques de ce qui l’entoure. Tous les jets visant à la percevoir subissent <strong>−3</strong>, porté à <strong>−6</strong> si elle reste immobile.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 210 — CHAMELEON HORROR</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-chameleon-horror",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 210,
+        "originalName": "CHAMELEON HORROR",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Discorporation",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Hôtes uniquement.</strong> Tous les shartha possèdent ce pouvoir. Si un Hôte subit des dégâts qui devraient le tuer, son corps se dessèche tandis que des rats ou des araignées en jaillissent et fuient dans toutes les directions. Si un seul s’échappe, l’esprit de l’Hôte survit.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 210 — DISCORPORATE (HOSTS ONLY)</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-discorporate",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 210,
+        "originalName": "DISCORPORATE (HOSTS ONLY)",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Élémentaire de terre",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature peut transformer sa chair en pierre, ou possède naturellement un corps de terre très résistant. Lorsqu’elle est attaquée, elle peut dépenser réflexivement <strong>1 Essence</strong> pour convertir en dégâts contondants jusqu’à un nombre de dégâts létaux égal à sa <strong>Vigueur</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 210 — EARTH ELEMENTAL</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-earth-elemental",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 210,
+        "originalName": "EARTH ELEMENTAL",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Œil espion",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature dispose d’une forme précise de vision à distance : caméras reliées à un réseau, yeux d’un corbeau touché, œil arraché et laissé sur place, etc. Utiliser cette capacité coûte <strong>1 Essence par heure</strong>. La créature reste consciente de son environnement pendant qu’elle surveille à distance.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 210 — EYE SPY</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-eye-spy",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 210,
+        "originalName": "EYE SPY",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Élémentaire de feu",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature dépense <strong>1 Essence</strong> pour transformer son corps en feu ou enflammer sa chair pendant la scène. Toute personne située à moins d’un yard subit <strong>3 dégâts létaux par tour</strong>. La créature réduit tous les dégâts de feu qu’elle subit de <strong>Vigueur + Résolution</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 210 — FIRE ELEMENTAL</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-fire-elemental",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 210,
+        "originalName": "FIRE ELEMENTAL",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Cape du Voile",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>En dépensant <strong>2 Essence</strong> en action instantanée, la créature saisit le Voile et le rabat autour d’elle, se cachant juste parallèlement au monde physique. Elle devient pratiquement invisible ; dès qu’elle entreprend une action, elle redevient visible. Si elle entre en combat depuis cette cape en attaquant, elle gagne <strong>+3</strong> à son jet de <strong>Dextérité + Furtivité</strong> pour effectuer une attaque surprise.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 210 — GAUNTLET CLOAK</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-gauntlet-cloak",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 210,
+        "originalName": "GAUNTLET CLOAK",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Toiles du Voile",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Azlu uniquement.</strong> Pour chaque heure de travail continu et <strong>1 Essence</strong> dépensée, l’Azlu tisse des toiles éthérées dans le Voile, augmentant de <strong>+1</strong> à la fois sa Force et la pénalité pour le traverser ou percevoir au travers, sur une zone de <strong>10 yards carrés</strong>. L’effet peut être répété jusqu’à cinq fois au même endroit. Les toiles sont visibles dans le Hisil et peuvent être déchirées physiquement : un yard carré possède <strong>Structure 3</strong> et aucune Solidité.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 210 — GAUNTLET WEBS (AZLU ONLY)</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-gauntlet-webs",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 210,
+        "originalName": "GAUNTLET WEBS (AZLU ONLY)",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Ronger le Voile",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Beshilu uniquement.</strong> Pour chaque heure de travail continu et <strong>1 Essence</strong> dépensée, le Beshilu ronge le Voile et réduit de <strong>1</strong> à la fois sa Force et la pénalité pour le traverser ou percevoir au travers, sur une zone de <strong>10 yards carrés</strong>. Le Beshilu peut répéter cet effet autant de fois qu’il le souhaite au même endroit, jusqu’à ce qu’il ne reste pratiquement plus de Voile.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 210 — GNAW GAUNTLET (BESHILU ONLY)</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-gnaw-gauntlet",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 210,
+        "originalName": "GNAW GAUNTLET (BESHILU ONLY)",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Terrain familier",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature possède un type précis de terrain familier : bâtiment, bosquet, sang d’une proie fraîchement tuée, cendres d’une maison brûlée, etc. Sur ce terrain, elle ajoute <strong>+3 à toutes ses réserves Physiques et à ses jets d’Influence</strong>, réduit les dégâts qu’elle subit de <strong>3</strong> et gagne <strong>+3</strong> aux jets pour résister aux effets surnaturels.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 210 — HOME GROUND</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-home-ground",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 210,
+        "originalName": "HOME GROUND",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Sens du chasseur",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature possède des sens extraordinairement aiguisés pour un type de proie précis — Uratha, humains, Azlu, esprits de feu ou autre catégorie appropriée. Contre cette proie, elle gagne <strong>+4 à tous les jets de Perception</strong> et bénéficie de <strong>9-again</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 210 — HUNTER&#x27;S SENSES</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-hunters-senses",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 210,
+        "originalName": "HUNTER'S SENSES",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Regard hypnotique",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le regard de la créature charme et ensorcelle. En croisant le regard d’une cible, elle peut dépenser <strong>1 Essence</strong> et effectuer <strong>Présence + Persuasion</strong>, contesté par <strong>Sang-froid + Instinct primal</strong> de la cible. En cas de succès, la créature bénéficie d’une <strong>Impression parfaite</strong> envers cette cible pour les manœuvres sociales jusqu’à la fin de la scène.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — HYPNOTIC GAZE</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-hypnotic-gaze",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "HYPNOTIC GAZE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Interface",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature interagit facilement avec les objets technologiques et systèmes informatiques. Elle peut utiliser ses Compétences avec eux par simple contact. En dépensant <strong>1 Essence</strong>, il lui suffit de les regarder pour obtenir ce même accès.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — INTERFACE</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-interface",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "INTERFACE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Juggernaut",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Briques, béton ou acier arrêtent difficilement la créature. Lorsqu’elle frappe un objet ou une structure, elle ajoute sa <strong>Force en points de dégâts automatiques</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — JUGGERNAUT</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-juggernaut",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "JUGGERNAUT",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Bond",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature peut effectuer de grands bonds. En dépensant <strong>1 Essence</strong>, elle <strong>triple sa distance et sa hauteur de saut</strong> pour le reste de la scène.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — LEAP</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-leap",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "LEAP",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Labyrinthe",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>En dépensant <strong>3 Essence</strong> et en touchant un bâtiment, la créature transforme pendant une heure ses pièces et couloirs en un dédale impossible qui se replie sur lui-même. Toute autre personne tentant de quitter la zone ou d’atteindre un endroit précis doit réussir <strong>Astuce + Sang-froid − Résolution de la créature</strong> à chaque tentative ; en cas d’échec, elle ne progresse pas et se perd davantage.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — MAZE</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-maze",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "MAZE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Résilience monstrueuse",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature est incroyablement robuste. Lorsqu’elle subit un Tilt physique, elle peut dépenser réflexivement <strong>1 Essence</strong> pour mettre immédiatement fin à ce Tilt.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — MONSTROUS RESILIENCE</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-monstrous-resilience",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "MONSTROUS RESILIENCE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Armes naturelles",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature possède des armes naturelles redoutables : mâchoires, serres, éperons osseux ou lames métalliques. Leur <strong>modificateur d’arme</strong> et leur <strong>perforation d’armure</strong> sont tous deux égaux au nombre de points dans ce Pouvoir d’effroi.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — NATURAL WEAPONS (• TO •••)</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-natural-weapons",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "NATURAL WEAPONS (• TO •••)",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Percer l’esprit",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature voit les esprits comme des lanternes allumées et peut observer ce qu’elles éclairent — ou les éteindre. En dépensant <strong>1 Essence</strong> et en réussissant <strong>Présence + Résolution</strong>, contesté par <strong>Résolution + Instinct primal</strong> de la proie, elle peut choisir l’un des effets suivants : lire les pensées actuelles pour le reste de la scène ; fouiller les souvenirs pendant un nombre de tours égal aux succès obtenus ; ou infliger un nombre de dégâts contondants égal aux succès.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — PIERCE MIND</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-pierce-mind",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "PIERCE MIND",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Saccade de réalité",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La présence de la créature fait saccader la réalité et lui permet de clignoter entre des adversaires désorientés. Lorsqu’elle se déplace, elle peut dépenser réflexivement <strong>1 Essence</strong> pour se transloquer vers n’importe quel endroit visible jusqu’à sa Vitesse. Aux yeux des témoins, elle disparaît et réapparaît par soubresauts. Elle gagne <strong>+2 Défense</strong> pour le tour.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — REALITY STUTTER</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-reality-stutter",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "REALITY STUTTER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Régénération",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature possède une régénération extraordinaire. Une fois par tour, en action réflexive, elle peut dépenser jusqu’à <strong>1 Essence par point</strong> dans ce Pouvoir d’effroi. Chaque Essence dépensée soigne <strong>1 dégât létal</strong> ou <strong>2 dégâts contondants</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — REGENERATE (• TO •••••)</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-regenerate",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "REGENERATE (• TO •••••)",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Entrave",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature crée une entrave — toiles collantes, racines agrippantes, câbles fouettants, etc. En dépensant <strong>1 Essence</strong>, elle désigne une zone allant jusqu’à <strong>10 yards carrés</strong> et peut tenter d’agripper toutes les victimes qui s’y trouvent en utilisant ses propres Attributs et Compétences avec <strong>+3 dés</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — SNARE</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-snare",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "SNARE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Voleur de peau",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature peut voler le visage et la peau d’une autre personne. Elle doit d’abord tuer la victime, puis dépenser <strong>2 Essence</strong> et fusionner les traits du cadavre avec les siens. Le changement est permanent : elle ne peut pas revenir à un visage ou une apparence antérieurs.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — SKIN-TAKER</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-skin-taker",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "SKIN-TAKER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Fulgurant",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature est rapide comme l’éclair. Elle applique sa <strong>Défense contre les attaques à distance</strong> et peut dépenser réflexivement <strong>1 Essence</strong> pour <strong>doubler sa Vitesse pendant un tour</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — SWIFT</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-swift",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "SWIFT",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Morsure toxique",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature possède une morsure empoisonnée ou infectieuse. À <strong>•</strong>, lorsqu’elle inflige des dégâts avec une morsure, la cible subit la version <strong>modérée</strong> du Tilt Empoisonné. À <strong>••</strong>, elle subit la version <strong>grave</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — TOXIC BITE (• OR ••)</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-toxic-bite",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "TOXIC BITE (• OR ••)",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Ichor venimeux",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le sang et la chair de la créature sont toxiques. Toute personne qui la mord subit la version <strong>modérée</strong> du Tilt Empoisonné. Son sang peut contaminer nourriture, boisson ou surfaces : consommer une substance contaminée inflige la version <strong>grave</strong> ; toucher une surface enduite depuis moins d’une heure inflige la version <strong>modérée</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — VENOMOUS ICHOR</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-venomous-ichor",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "VENOMOUS ICHOR",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Marche aux murs",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature peut marcher sur les murs et même s’accrocher au plafond, tout en se déplaçant à sa Vitesse complète.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — WALL CLIMB</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-wall-climb",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "WALL CLIMB",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Altérer un éclat",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Beshilu uniquement.</strong> Le Beshilu peut consommer un autre éclat et dépenser <strong>3 Essence</strong> pour le transmuter pendant une journée entière. À la fin, il vomit de nouveau l’éclat. Le Beshilu choisit un Pouvoir d’effroi précis que cet éclat altéré manifestera s’il évolue en hybride. Le Beshilu n’a pas besoin de posséder lui-même le Pouvoir qu’il implante.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 211 — WARP SHARD (BESHILU ONLY)</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-warp-shard",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 211,
+        "originalName": "WARP SHARD (BESHILU ONLY)",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Élémentaire d’eau",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>En dépensant <strong>1 Essence</strong>, la créature peut liquéfier son corps jusqu’à la fin de la scène. Pendant ce temps, elle peut s’écouler dans les canalisations, passer sous les portes ou se mêler à une autre masse liquide et y nager à <strong>deux fois sa Vitesse normale</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 212 — WATER ELEMENTAL</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-dread-water-elemental",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 212,
+        "originalName": "WATER ELEMENTAL",
+        "contentVersion": "0.4.1"
+      }
+    }
+  }
+]

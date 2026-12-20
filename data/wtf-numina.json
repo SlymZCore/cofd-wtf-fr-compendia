@@ -1,0 +1,842 @@
+[
+  {
+    "name": "Mème agressif",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit parle à une personne — il doit être dans une Condition lui permettant de le faire — et implante une idée dans son esprit. Lorsque cette personne raconte l’idée à quelqu’un, elle s’implante aussi dans l’esprit de ce dernier, qui à son tour veut la transmettre. Les personnes affectées ne sont pas contraintes d’agir selon l’idée, mais celle-ci leur reste obstinément en tête et revient dès que leur esprit est inoccupé, pendant un nombre de jours égal à leur Volonté. Le Numen coûte <strong>7 Essence</strong> et est contesté par <strong>Résolution + Sang-froid + Instinct primal</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 191 — AGGRESSIVE MEME</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-aggressive-meme",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 191,
+        "originalName": "AGGRESSIVE MEME",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Effroi",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit provoque la terreur chez tous ceux qui peuvent le voir. Le Numen coûte <strong>3 Essence</strong> et son activation est contestée individuellement par <strong>Présence + Sang-froid + Instinct primal</strong> pour chaque observateur. Toute personne obtenant moins de succès que l’esprit est incapable de bouger ou parler pendant un tour. Sur un succès exceptionnel de l’esprit, l’effet dure trois tours.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 191 — AWE</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-awe",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 191,
+        "originalName": "AWE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Décharge",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit peut blesser ses adversaires à distance. Sa portée est de <strong>10 yards par point de Puissance</strong> et il ne subit aucune pénalité de portée. Si le jet d’activation réussit, la Décharge blesse comme une arme à feu <strong>+0L</strong>. L’esprit peut augmenter sa létalité en dépensant de l’Essence : chaque <strong>2 Essence</strong> dépensés augmentent le bonus de l’« arme » de <strong>+1L</strong>. Le bonus maximal est égal au Rang de l’esprit.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 191 — BLAST</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-blast",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 191,
+        "originalName": "BLAST",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Démence",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit torture l’esprit de sa victime par une attaque psychique. Le Numen coûte <strong>1 Essence</strong>. Le jet d’activation est contesté par <strong>Intelligence + Instinct primal</strong> de la victime. Si l’esprit l’emporte, la victime subit la Condition <strong>Folie</strong> pour le reste de la scène.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 191 — DEMENT</em></p></div>",
+      "reaching": true,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-dement",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 191,
+        "originalName": "DEMENT",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Ponction",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit peut voler de l’Essence ou de la Volonté — choisie lors de l’activation — à un être matériel. Le jet d’activation est contesté par <strong>Vigueur + Résolution + Instinct primal</strong>. Celui qui obtient le plus de succès, esprit ou cible, reçoit un nombre de points de Volonté ou d’Essence égal aux succès obtenus ; l’autre en perd autant.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 191 — DRAIN</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-drain",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 191,
+        "originalName": "DRAIN",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Aura émotionnelle",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit émet une vague d’émotion puissante et distrayante. Ce Numen coûte <strong>1 Essence</strong> et dure une scène, ou jusqu’à ce que l’esprit utilise un autre Numen. Le jet d’activation est effectué une fois, mais toute personne s’approchant à moins de cinq yards doit effectuer <strong>Résolution + Sang-froid + Instinct primal</strong>. Si le jet d’activation a plus de succès, la victime subit <strong>−2 à toutes ses actions</strong> tant que l’aura demeure. Si la victime obtient davantage de succès, elle est immunisée contre l’aura jusqu’à ce que l’esprit utilise de nouveau ce Numen.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 192 — EMOTIONAL AURA</em></p></div>",
+      "reaching": true,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-emotional-aura",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 192,
+        "originalName": "EMOTIONAL AURA",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Déclin entropique",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit accélère les processus naturels de décomposition d’une cible. Ce Numen coûte <strong>3 Essence</strong>. Le jet d’activation est résisté selon la cible : les créatures vivantes imposent leur <strong>Vigueur</strong>, les esprits leur <strong>Résistance</strong>, et les objets inanimés leur <strong>Solidité</strong>. Chaque succès au jet d’activation inflige <strong>1 dégât létal</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 192 — ENTROPIC DECAY</em></p></div>",
+      "reaching": true,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-entropic-decay",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 192,
+        "originalName": "ENTROPIC DECAY",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Allume-feu",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit provoque la combustion de matériaux inflammables. Ce Numen coûte <strong>1 Essence</strong> et crée un petit feu par succès d’activation dans un rayon égal à sa Puissance en yards.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 192 — FIRESTARTER</em></p></div>",
+      "reaching": true,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-firestarter",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 192,
+        "originalName": "FIRESTARTER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Mangeur de fantômes",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit peut percevoir les fantômes dans le Crépuscule et consommer leur Essence comme s’ils étaient des esprits. Ce Numen est rare et se rencontre généralement chez les esprits de mort ou de deuil.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 192 — GHOST EATER</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-ghost-eater",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 192,
+        "originalName": "GHOST EATER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Hallucination",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit peut créer une illusion vécue par une seule cible : une image, un son, ou même une personne imaginaire capable de tenir une conversation. Le Numen coûte <strong>1 Essence</strong> et est contesté par <strong>Astuce + Sang-froid + Instinct primal</strong> de la victime.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 192 — HALLUCINATION</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-hallucination",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 192,
+        "originalName": "HALLUCINATION",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Saut d’hôte",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit peut sauter d’un hôte à un autre lorsqu’il utilise les Manifestations Possess ou Claim. L’hôte actuel doit toucher l’hôte visé pendant que l’esprit dépense <strong>3 Essence</strong>, et le nouvel hôte doit être soumis à toutes les Conditions prérequises. Si les deux conditions sont remplies, l’esprit transfère immédiatement la Condition Possessed ou Claimed au nouvel hôte ; une cible Claimed doit recommencer le processus de Claim. L’esprit ne repaie pas le coût de la Manifestation. Les victimes vivantes libérées d’un Claim subissent toujours les séquelles décrites sous Claimed.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 192 — HOST JUMP</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-host-jump",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 192,
+        "originalName": "HOST JUMP",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Implanter une mission",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Ce Numen accorde à un mortel la vision d’une tâche que l’esprit souhaite lui voir accomplir ainsi qu’une détermination mystique à la mener à bien. L’esprit dépense <strong>2 Essence</strong> et effectue <strong>Puissance + Finesse</strong>. En cas de succès, la cible reçoit une courte vision de la mission et subit la Condition <strong>Obsédé</strong> envers son accomplissement.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 192 — IMPLANT MISSION</em></p></div>",
+      "reaching": true,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-implant-mission",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 192,
+        "originalName": "IMPLANT MISSION",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Anodin",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit est extrêmement facile à ignorer. Les jets de Perception visant à le remarquer subissent <strong>−2</strong>. Ce Numen ne nécessite aucun jet et ne coûte rien.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 192 — INNOCUOUS</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-innocuous",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 192,
+        "originalName": "INNOCUOUS",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Grain de sable",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit se place au-dessus d’un appareil, le touchant s’il est Manifesté ou superposant sa forme de Crépuscule à l’objet. Une fois en position, il dépense <strong>1 Essence</strong> pour désactiver l’appareil. Celui-ci doit être un objet fabriqué par l’homme comportant au moins trois pièces mobiles. Si le jet d’activation réussit, l’appareil dysfonctionne pendant un nombre de tours égal aux succès. En combat, l’esprit doit agripper l’objet et en prendre le contrôle ; il ne peut donc pas l’utiliser ainsi depuis le Crépuscule si la cible n’y est pas aussi.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 192 — LEFT-HANDED SPANNER</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-left-handed-spanner",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 192,
+        "originalName": "LEFT-HANDED SPANNER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Masque mortel",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Ce Numen déguise un esprit Matérialisé en humain et peut être utilisé en même temps que la Manifestation Materialize. Il coûte <strong>1 Essence</strong> et l’apparence humaine dure un nombre d’heures égal aux succès d’activation. Le « costume » est imparfait : les témoins peuvent effectuer <strong>Astuce + Sang-froid − Finesse</strong> pour comprendre que quelque chose ne va pas. Les personnages capables de percevoir l’esprit dans le Crépuscule ne subissent pas cette pénalité.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 192 — MORTAL MASK</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-mortal-mask",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 192,
+        "originalName": "MORTAL MASK",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Transe augurale",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Une fois toutes les 24 heures, l’esprit peut entrer en transe pour entrevoir l’avenir. Le Numen coûte <strong>1 Essence</strong> s’il cherche un présage pour lui-même, ou <strong>3 Essence</strong> pour quelqu’un d’autre. Si le jet d’activation réussit, il voit un événement susceptible de se produire dans la semaine suivante, avec une préférence pour les avertissements de danger.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 192 — OMEN TRANCE</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-omen-trance",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 192,
+        "originalName": "OMEN TRANCE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Guide",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Ce Numen permet à l’esprit de connaître l’itinéraire le plus rapide vers une destination. Le chemin le plus rapide n’est pas forcément le plus sûr : le Numen n’indique pas les dangers, seulement la route. Si la destination est protégée par l’Atout <strong>Lieu sûr</strong>, le jet d’activation est contesté par la plus faible valeur de <strong>Résolution + Instinct primal</strong> parmi les propriétaires. Le Numen coûte <strong>1 Essence</strong> et dure une scène. Si la destination est trop éloignée pour être atteinte pendant cette durée, l’esprit doit l’utiliser de nouveau.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 192 — PATHFINDER</em></p></div>",
+      "reaching": true,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-pathfinder",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 192,
+        "originalName": "PATHFINDER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Extase",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit force les centres du plaisir du cerveau d’un être vivant à réagir, provoquant visions extatiques, sentiment de communion avec l’univers et sensations de félicité. Le Numen coûte <strong>2 Essence</strong>. En cas de succès, la victime subit le Tilt <strong>Étourdi</strong>. Si elle échoue à <strong>Résolution + Instinct primal</strong>, elle acquiert pendant un nombre de jours égal à la Puissance de l’esprit une Condition temporaire qui la lie davantage aux désirs de l’esprit. Les Uratha n’ajoutent pas leur Instinct primal à ce jet de résistance lorsque le Numen est utilisé par une Lune.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 192 — RAPTURE</em></p></div>",
+      "reaching": true,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-rapture",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 192,
+        "originalName": "RAPTURE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Régénération",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit peut utiliser son Essence pour guérir les dégâts contondants et létaux de son Corpus. Ce Numen ne nécessite aucun jet, coûte <strong>1 Essence</strong> et soigne <strong>1 point de dégâts contondants ou létaux</strong>. L’esprit doit le réactiver à chaque tour pour continuer à guérir. Les dégâts contondants sont guéris avant les létaux.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 192 — REGENERATE</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-regenerate",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 192,
+        "originalName": "REGENERATE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Recherche",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit peut détecter à distance la présence de Conditions qui lui conviennent. La portée de base est de <strong>deux miles par Rang</strong> ; il peut dépenser <strong>1 Essence</strong> pour la multiplier par 10. Sur un jet réussi de <strong>Finesse</strong>, il apprend la direction et la distance de la Condition <strong>Résonant</strong> appropriée la plus proche.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 193 — SEEK</em></p></div>",
+      "reaching": true,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-seek",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 193,
+        "originalName": "SEEK",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Vitesse",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit accélère jusqu’à devenir un flou de mouvement. Lors de l’activation, il choisit de dépenser <strong>2 ou 4 Essence</strong>. Avec 2 Essence, sa Vitesse est doublée pour le reste de la scène ; avec 4 Essence, elle est triplée.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 193 — SPEED</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-speed",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 193,
+        "originalName": "SPEED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Signe",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit crée des messages ou des images dans n’importe quel média : écriture dans la condensation d’une vitre froide, images sur des écrans d’ordinateur ou messages audibles transmis par les lignes téléphoniques. Le Numen coûte <strong>1 Essence</strong> et, en cas de succès, crée un seul message.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 193 — SIGN</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-sign",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 193,
+        "originalName": "SIGN",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Inébranlable",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit paraît cuirassé et utilise sa <strong>Résistance</strong> comme valeur de Défense au lieu de la plus faible entre Puissance et Finesse.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 193 — STALWART</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-stalwart",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 193,
+        "originalName": "STALWART",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Télékinésie",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit peut manipuler des objets sans utiliser de Manifestation. Ce Numen coûte <strong>1 Essence</strong>. Les succès du jet d’activation deviennent sa « <strong>Force</strong> » pour soulever ou lancer un objet. Ce pouvoir ne permet aucun contrôle moteur fin.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 193 — TELEKINESIS</em></p></div>",
+      "reaching": true,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-numen-telekinesis",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 193,
+        "originalName": "TELEKINESIS",
+        "contentVersion": "0.4.1"
+      }
+    }
+  }
+]

@@ -1,0 +1,4594 @@
+[
+  {
+    "name": "Outils automobiles — basiques",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Les outils automobiles sont indispensables pour toutes les réparations automobiles, à l’exception des plus simples. Même dans ce cas, un garage entièrement équipé de matériel lourd est nécessaire pour les travaux plus importants, comme le remplacement d’un moteur ou d’une transmission.</p><p>Si le temps n’est pas un facteur, tout personnage formé possédant une Spécialité <strong>Artisanat (Automobile)</strong> peut réparer les problèmes ordinaires d’un véhicule sans effectuer de jet. Les modifications et améliorations complexes, ainsi que les dégâts considérables, exigent toujours un effort plus important : une action étendue d’<strong>Intelligence + Artisanat</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 270 — Automotive Tools, Basic</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-automotive-tools-basic",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 270,
+        "originalName": "Automotive Tools, Basic",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Atelier automobile — avancé",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Les outils automobiles sont indispensables pour toutes les réparations automobiles, à l’exception des plus simples. Même dans ce cas, un garage entièrement équipé de matériel lourd est nécessaire pour les travaux plus importants, comme le remplacement d’un moteur ou d’une transmission.</p><p>Si le temps n’est pas un facteur, tout personnage formé possédant une Spécialité <strong>Artisanat (Automobile)</strong> peut réparer les problèmes ordinaires d’un véhicule sans effectuer de jet. Les modifications et améliorations complexes, ainsi que les dégâts considérables, exigent toujours un effort plus important : une action étendue d’<strong>Intelligence + Artisanat</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 270 — Automotive Tools, Advanced</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 3,
+      "structure": {
+        "value": 8,
+        "max": 8
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 7,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-automotive-tools-advanced",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 270,
+        "originalName": "Automotive Tools, Advanced",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Cache",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Une cache est un endroit caché et défendable destiné à dissimuler des objets, généralement des armes. Elle protège les objets importants des regards indiscrets. Une cache ne peut jamais dépasser la moitié de la Taille de l’objet qui la contient. Par exemple, une voiture de Taille 6 ne peut contenir qu’une cache de Taille 3 au maximum.</p><p>Une cache peut contenir <strong>deux objets de sa propre Taille</strong>, ainsi qu’un nombre raisonnable d’objets plus petits. Sa Disponibilité détermine son bonus de dés ; celui-ci s’ajoute aux jets visant à dissimuler la cache et se retranche des jets visant à trouver les objets qu’elle contient.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 270 — Cache</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 5,
+        "max": 5
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-cache",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 270,
+        "originalName": "Cache",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Casque de communication",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Les casques de communication permettent aux personnages de rester en contact permanent. Les différents modèles fonctionnent à des distances différentes, mais la plupart des modèles commerciaux portent à environ <strong>60 mètres</strong>.</p><p>Une alternative courante consiste à utiliser une conférence téléphonique entre téléphones portables et oreillettes Bluetooth. Si les utilisateurs se sont entraînés à utiliser leurs casques ensemble, ils gagnent le bonus de dés lors de leurs efforts coordonnés. Dans le cas d’une action en équipe, le bonus ne s’applique qu’au jet final. Si les utilisateurs ne sont pas entraînés, le bonus tombe à <strong>+1</strong> et les participants doivent réussir des jets réflexes d’<strong>Astuce + Sang-froid</strong> pour participer correctement.</p><p>Les objets massifs peuvent gêner le signal. Tout obstacle d’une Solidité supérieure à 3 oblige les auditeurs à effectuer un jet d’<strong>Astuce + Sang-froid</strong> pour comprendre les messages partagés. Appliquez un malus de <strong>−1 par point de Solidité au-delà de 4</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 271 — Communications Headset</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-communications-headset",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 271,
+        "originalName": "Communications Headset",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Kit de scène de crime",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Un kit de scène de crime, ou kit CSI, est une boîte à outils remplie d’accessoires d’investigation : loupes, poudre à empreintes, appareils photo, ruban, produits chimiques de test et sachets pour prélèvements.</p><p>Le kit accorde son bonus de dés aux jets d’<strong>Investigation</strong>, mais son avantage le plus important est de permettre de déplacer les preuves et de les examiner ailleurs. Correctement utilisé, il permet aux enquêteurs d’effectuer l’essentiel de leur travail hors des lieux et à leur propre rythme.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 271 — Crime Scene Kit</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-crime-scene-kit",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 271,
+        "originalName": "Crime Scene Kit",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Kit de chiffrement",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Un kit de chiffrement est un ensemble d’outils conçu pour créer et interpréter un code destiné à un public précis. Un exemple courant est le chiffre par livre, dans lequel une page, un paragraphe et un mot d’un ouvrage déterminé servent de base au chiffrement. Cela empêche les personnes non informées de comprendre le message.</p><p>Dans le cas d’un chiffre par livre, on choisit souvent un ouvrage auquel tous les destinataires peuvent accéder facilement ; la clé du code n’a ainsi jamais besoin de voyager avec le message. Un chiffrement correctement conçu est difficile à briser : le bonus de dés du kit devient un <strong>malus aux jets visant à casser le code sans la clé de référence nécessaire</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 271 — Code Kit</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 5,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-code-kit",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 271,
+        "originalName": "Code Kit",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Logiciel de piratage",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Les mauvais logiciels sont faciles à trouver. Un bon logiciel de piratage fiable l’est beaucoup moins. Avec un programme solide, un pirate peut forcer des mots de passe, franchir des pare-feu et, de manière générale, semer le trouble dans des systèmes informatiques.</p><p>Au-delà de son bonus de dés, ce logiciel constitue une sorte de tampon entre le pirate et la sécurité. Toute tentative visant à remonter jusqu’au pirate nécessite <strong>deux étapes</strong> : d’abord identifier le logiciel, puis remonter de celui-ci jusqu’à sa source. En termes de jeu, le personnel de sécurité doit effectuer deux jets, ce qui donne au pirate une occasion de se retirer avant d’être détecté.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 271 — Cracking Software</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-cracking-software",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 271,
+        "originalName": "Cracking Software",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Enregistreur numérique — basique",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Au cours de la dernière décennie, les enregistreurs audio numériques sont devenus plus petits, plus efficaces et moins chers. Aujourd’hui, n’importe quel étudiant peut transporter un appareil de la taille d’une pièce qui aurait fait pâlir les services de renseignement des années 1980.</p><p>Le modèle bon marché accorde son bonus de <strong>+1</strong> aux jets visant à capter des paroles ou des sons ; ce bonus s’applique également aux jets de dissimulation. Le modèle plus coûteux accorde <strong>+2</strong>. Avec un jet d’<strong>Intelligence + Informatique</strong>, auquel s’ajoute le bonus de l’appareil, un personnage peut contester les jets visant à rendre une conversation incompréhensible ou à masquer des bruits.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 271 — Digital Recorder, Basic</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-digital-recorder-basic",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 271,
+        "originalName": "Digital Recorder, Basic",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Enregistreur numérique — avancé",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Au cours de la dernière décennie, les enregistreurs audio numériques sont devenus plus petits, plus efficaces et moins chers. Aujourd’hui, n’importe quel étudiant peut transporter un appareil de la taille d’une pièce qui aurait fait pâlir les services de renseignement des années 1980.</p><p>Le modèle bon marché accorde son bonus de <strong>+1</strong> aux jets visant à capter des paroles ou des sons ; ce bonus s’applique également aux jets de dissimulation. Le modèle plus coûteux accorde <strong>+2</strong>. Avec un jet d’<strong>Intelligence + Informatique</strong>, auquel s’ajoute le bonus de l’appareil, un personnage peut contester les jets visant à rendre une conversation incompréhensible ou à masquer des bruits.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 271 — Digital Recorder, Advanced</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-digital-recorder-advanced",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 271,
+        "originalName": "Digital Recorder, Advanced",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Ruban adhésif renforcé",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Le ruban adhésif renforcé a autant d’utilisations que l’on peut en imaginer, et probablement autant auxquelles on ne penserait jamais. Il peut consolider une barricade, stabiliser le manche d’une arme, ligoter un prisonnier, réparer une canalisation cassée et bien davantage.</p><p>Dans la plupart des cas, il accorde <strong>+1</strong> aux jets liés à l’Artisanat. Il peut à la place ajouter <strong>1 point de Solidité</strong> à presque n’importe quoi. Utilisé comme lien, les jets pour s’en libérer subissent un <strong>malus de −3</strong> et doivent vaincre la Structure du ruban.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 272 — Duct Tape</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-duct-tape",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 272,
+        "originalName": "Duct Tape",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Trousse de premiers secours — •",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Une trousse de premiers secours contient tout le matériel nécessaire pour <strong>stabiliser une blessure</strong> et empêcher les plaies de s’aggraver jusqu’à ce que la victime puisse recevoir des soins appropriés.</p><p>La version à <strong>un point</strong> n’accorde aucun bonus de dés ; elle permet simplement d’effectuer les soins. La version à <strong>deux points</strong> accorde un <strong>bonus de +1 aux jets de soins</strong> grâce à du matériel de meilleure qualité.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 272 — First-Aid Kit, Basic</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-first-aid-kit-basic",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 272,
+        "originalName": "First-Aid Kit, Basic",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Trousse de premiers secours — ••",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Une trousse de premiers secours contient tout le matériel nécessaire pour <strong>stabiliser une blessure</strong> et empêcher les plaies de s’aggraver jusqu’à ce que la victime puisse recevoir des soins appropriés.</p><p>La version à <strong>un point</strong> n’accorde aucun bonus de dés ; elle permet simplement d’effectuer les soins. La version à <strong>deux points</strong> accorde un <strong>bonus de +1 aux jets de soins</strong> grâce à du matériel de meilleure qualité.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 272 — First-Aid Kit, Advanced</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-first-aid-kit-advanced",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 272,
+        "originalName": "First-Aid Kit, Advanced",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Lampe torche",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Dans un monde obscur, une lampe torche peut être la meilleure amie d’un personnage. Elle fait généralement exactement ce qu’on attend d’elle : elle permet d’ouvrir un chemin dans l’inconnu. Son bonus de dés réduit les malus dus à l’obscurité et s’ajoute aux jets visant à chercher quelque chose dans le noir.</p><p>Une bonne lampe peut également servir de gourdin en cas de besoin. Elle peut aussi aveugler une cible malchanceuse. Effectuez un jet de <strong>Dextérité + Athlétisme</strong>, en retranchant la Défense d’un adversaire conscient de la tentative, pour placer le faisceau au bon endroit. La victime peut opposer un jet de <strong>Vigueur</strong>. Si votre personnage obtient davantage de succès, la victime est <strong>aveuglée pendant un tour</strong>. Les victimes dotées de sens particulièrement aiguisés le sont pendant <strong>deux tours</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 272 — Flashlight</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-flashlight",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 272,
+        "originalName": "Flashlight",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Bâton lumineux",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Les bâtons lumineux utilisent un mélange chimique pour produire suffisamment de lumière afin de voir dans une petite zone. La plupart des modèles commerciaux durent quelques heures ; les modèles destinés à la police et aux professionnels peuvent durer jusqu’à douze heures.</p><p>Comme il s’agit de petits contenants étanches, ils ont l’avantage supplémentaire d’être utilisables sous l’eau ou sous la pluie. En termes de jeu, ils fonctionnent comme une lampe torche. Ils ne peuvent toutefois pas aveugler une cible, leur douce lueur étant bien moins agressive qu’un faisceau de lampe. Ils sont également faciles à porter, ce qui peut avoir une utilité tactique pour un groupe opérant dans de faibles conditions d’éclairage : un membre ne disparaîtra pas sans être remarqué tant qu’une barre lumineuse fluorescente pend à sa ceinture.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 272 — Glowstick</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-glowstick",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 272,
+        "originalName": "Glowstick",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Traceur GPS",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Avec l’apparition du téléphone portable moderne, la plupart des gens possèdent à tout moment sur eux un appareil équipé d’un GPS. Avec quelques connaissances et l’accès au téléphone de quelqu’un, votre personnage peut suivre chacun de ses déplacements, tant qu’il ne se trouve pas dans des grottes, des tunnels ou des égouts.</p><p>Certains personnages échangent volontairement leurs données GPS au cas où l’un d’eux se perdrait, ou lorsqu’ils doivent suivre quelqu’un discrètement. Placer un téléphone sur une cible qui ne s’en doute pas constitue un moyen de pistage particulièrement efficace.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 272 — GPS Tracker</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-gps-tracker",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 272,
+        "originalName": "GPS Tracker",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Logiciel keylogger",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Un logiciel keylogger ne fait qu’une seule chose : il enregistre les frappes effectuées sur un ordinateur. On l’utilise généralement pour récupérer des données compromettantes ou des mots de passe. Il est souvent associé à un programme qui transmet les informations après leur capture.</p><p>La difficulté pour l’intrus consiste à installer le logiciel. Les escroqueries par courriel ne sont pas fiables pour viser une machine précise, mais peuvent tromper l’un des membres d’une grande organisation. Une clé USB est très efficace, mais exige un accès physique direct à l’ordinateur visé. Le bonus de dés du logiciel s’applique aux jets visant à <strong>pénétrer un réseau ou trouver des données importantes</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 272 — Keylogging Software</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-keylogging-software",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 272,
+        "originalName": "Keylogging Software",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Luminol",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Le luminol est un produit chimique qui réagit à certains métaux présents dans le sang humain et d’autres fluides corporels. Cette réaction produit pendant environ trente secondes une faible lueur fluorescente visible dans l’obscurité.</p><p>Présenté en aérosol, il révèle de faibles traces de fluides corporels même après un nettoyage minutieux. En plus d’indiquer l’emplacement exact d’actes violents, le luminol peut aider à suivre des personnes ou des animaux blessés. Son bonus de dés s’applique aux jets visant à <strong>pister grâce aux traces de fluides</strong> ou à <strong>reconstituer les détails d’une scène de crime</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 272 — Luminol</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-luminol",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 272,
+        "originalName": "Luminol",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Ordinateur personnel — basique",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Dans les pays développés, presque tous les foyers ont accès à un ordinateur personnel. Leur taille, leurs fonctions et leur prix varient énormément, depuis des machines vieilles de dix ans qui peinent à naviguer sur Internet jusqu’aux systèmes haut de gamme capables de traiter des gigaoctets de données par seconde.</p><p>Dans le monde contemporain, la vie de nombreuses personnes tourne autour des ordinateurs. Pour certaines, leur carrière entière et leur vie privée existent dans l’espace numérique. La <strong>Disponibilité de l’ordinateur détermine son bonus de dés</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 273 — Personal Computer, Basic</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-personal-computer-basic",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 273,
+        "originalName": "Personal Computer, Basic",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Ordinateur personnel — professionnel",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Dans les pays développés, presque tous les foyers ont accès à un ordinateur personnel. Leur taille, leurs fonctions et leur prix varient énormément, depuis des machines vieilles de dix ans qui peinent à naviguer sur Internet jusqu’aux systèmes haut de gamme capables de traiter des gigaoctets de données par seconde.</p><p>Dans le monde contemporain, la vie de nombreuses personnes tourne autour des ordinateurs. Pour certaines, leur carrière entière et leur vie privée existent dans l’espace numérique. La <strong>Disponibilité de l’ordinateur détermine son bonus de dés</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 273 — Personal Computer, Professional</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-personal-computer-professional",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 273,
+        "originalName": "Personal Computer, Professional",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Ordinateur personnel — haut de gamme",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Dans les pays développés, presque tous les foyers ont accès à un ordinateur personnel. Leur taille, leurs fonctions et leur prix varient énormément, depuis des machines vieilles de dix ans qui peinent à naviguer sur Internet jusqu’aux systèmes haut de gamme capables de traiter des gigaoctets de données par seconde.</p><p>Dans le monde contemporain, la vie de nombreuses personnes tourne autour des ordinateurs. Pour certaines, leur carrière entière et leur vie privée existent dans l’espace numérique. La <strong>Disponibilité de l’ordinateur détermine son bonus de dés</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 273 — Personal Computer, High-End</em></p>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-personal-computer-high-end",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 273,
+        "originalName": "Personal Computer, High-End",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Ordinateur personnel — spécialisé",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Dans les pays développés, presque tous les foyers ont accès à un ordinateur personnel. Leur taille, leurs fonctions et leur prix varient énormément, depuis des machines vieilles de dix ans qui peinent à naviguer sur Internet jusqu’aux systèmes haut de gamme capables de traiter des gigaoctets de données par seconde.</p><p>Dans le monde contemporain, la vie de nombreuses personnes tourne autour des ordinateurs. Pour certaines, leur carrière entière et leur vie privée existent dans l’espace numérique. La <strong>Disponibilité de l’ordinateur détermine son bonus de dés</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 273 — Personal Computer, Specialized</em></p>",
+      "availability": 4,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 4,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-personal-computer-specialized",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 273,
+        "originalName": "Personal Computer, Specialized",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Smartphone — basique",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> À eux seuls, les smartphones peuvent passer des appels, envoyer des SMS et des courriels, prendre des photographies, tenir un agenda et effectuer des recherches sur Internet. Avec quelques logiciels, le smartphone devient le multi-outil de l’ère électronique. Il ne possède pas la puissance brute d’un ordinateur personnel complet, mais les modèles haut de gamme accomplissent facilement presque toutes les mêmes tâches.</p><p>La plupart des gadgets importants ont été reproduits sous forme d’applications : le balayage GPS et le pistage sont des outils classiques de l’enquêteur amateur ; les logiciels de reconnaissance faciale peuvent retrouver un visage dans une foule avec une précision raisonnable ; l’appareil peut photographier et transcrire un texte, puis traduire d’anciens ouvrages ; il peut conserver l’équivalent d’une bibliothèque et effectuer des recherches automatiques ; il fournit des itinéraires assistés par photographie. Même la valeur d’un jeu vidéo stupide pendant une longue surveillance est souvent sous-estimée.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 273 — Smartphone, Basic</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-smartphone-basic",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 273,
+        "originalName": "Smartphone, Basic",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Smartphone — avancé",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> À eux seuls, les smartphones peuvent passer des appels, envoyer des SMS et des courriels, prendre des photographies, tenir un agenda et effectuer des recherches sur Internet. Avec quelques logiciels, le smartphone devient le multi-outil de l’ère électronique. Il ne possède pas la puissance brute d’un ordinateur personnel complet, mais les modèles haut de gamme accomplissent facilement presque toutes les mêmes tâches.</p><p>La plupart des gadgets importants ont été reproduits sous forme d’applications : le balayage GPS et le pistage sont des outils classiques de l’enquêteur amateur ; les logiciels de reconnaissance faciale peuvent retrouver un visage dans une foule avec une précision raisonnable ; l’appareil peut photographier et transcrire un texte, puis traduire d’anciens ouvrages ; il peut conserver l’équivalent d’une bibliothèque et effectuer des recherches automatiques ; il fournit des itinéraires assistés par photographie. Même la valeur d’un jeu vidéo stupide pendant une longue surveillance est souvent sous-estimée.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 273 — Smartphone, Advanced</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-smartphone-advanced",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 273,
+        "originalName": "Smartphone, Advanced",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Effets spéciaux",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> « Effets spéciaux » est un terme générique pour les trucs et artifices utilisés par les parcs d’attractions et les magiciens de scène afin de tromper les témoins. Un personnage peut s’en servir comme distraction ou comme défense.</p><p>Par exemple, l’illusion du <em>fantôme de Pepper</em> est relativement facile à mettre en place avec le bon matériel : un grand miroir, une plaque de verre, une maquette et une source lumineuse. Le dispositif projette une illusion du reflet de la maquette et fait voir un « fantôme » aux témoins.</p><p>En plus de son bonus de dés, un effet spécial trompe généralement son public au premier abord. Un témoin y croit à moins d’avoir une bonne raison d’être méfiant. Cela peut lui faire perdre un temps précieux ou le conduire droit dans un piège.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 273 — Special Effects</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 5,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-special-effects",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 273,
+        "originalName": "Special Effects",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Matériel de surveillance",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Le matériel de surveillance standard comprend généralement des détecteurs de mouvement, des caméras et des moniteurs. Les versions haut de gamme peuvent inclure des capteurs thermiques infrarouges, des scanners barométriques ou des appareils encore plus complexes. Dans tous les cas, son objectif est d’observer, détecter et suivre les personnes qui entrent dans un lieu ou en sortent. Cela implique souvent de verrouiller les zones où une intrusion a été détectée.</p><p>À moins qu’une personne sache que le dispositif existe et cherche activement à l’éviter, sa présence est <strong>détectée et enregistrée</strong>. Si elle tente de l’éviter, opposez sa <strong>Dextérité + Furtivité</strong> à l’<strong>Intelligence + Informatique</strong> ou <strong>Intelligence + Artisanat</strong> du technicien qui a installé le système, respectivement pour un système numérique ou analogique. Le technicien ajoute le bonus de dés du matériel. Si l’intrus obtient davantage de succès, il passe inaperçu ; sinon, son passage est enregistré.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 273 — Surveillance Equipment</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-surveillance-equipment",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 273,
+        "originalName": "Surveillance Equipment",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Équipement de survie — basique",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> « Équipement de survie » est un terme générique pour les différents ensembles de matériel nécessaires pour survivre dans des environnements hostiles : tentes, nourriture en conserve, vêtements de pluie, sacs de couchage, eau potable et toutes sortes d’objets permettant de survivre hors du confort d’un foyer.</p><p>Il existe en deux niveaux. La version <strong>basique</strong> accorde <strong>+1</strong> et réduit de <strong>1</strong> le niveau effectif de l’environnement (voir Environnements extrêmes, p. 97). La version <strong>avancée</strong> accorde <strong>+2</strong> et réduit ce niveau de <strong>2</strong>. Cela n’apporte aucune aide contre un environnement de niveau 4.</p><p>Un personnage ingénieux peut bricoler ou récupérer les fournitures d’un équipement de survie basique, mais un ensemble avancé exige du matériel très spécialisé. Le matériel basique peut servir dans presque n’importe quel environnement ; le matériel avancé doit être conçu pour <strong>un type précis d’environnement</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 273 — Survival Gear, Basic</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-survival-gear-basic",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 273,
+        "originalName": "Survival Gear, Basic",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Équipement de survie — avancé",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> « Équipement de survie » est un terme générique pour les différents ensembles de matériel nécessaires pour survivre dans des environnements hostiles : tentes, nourriture en conserve, vêtements de pluie, sacs de couchage, eau potable et toutes sortes d’objets permettant de survivre hors du confort d’un foyer.</p><p>Il existe en deux niveaux. La version <strong>basique</strong> accorde <strong>+1</strong> et réduit de <strong>1</strong> le niveau effectif de l’environnement (voir Environnements extrêmes, p. 97). La version <strong>avancée</strong> accorde <strong>+2</strong> et réduit ce niveau de <strong>2</strong>. Cela n’apporte aucune aide contre un environnement de niveau 4.</p><p>Un personnage ingénieux peut bricoler ou récupérer les fournitures d’un équipement de survie basique, mais un ensemble avancé exige du matériel très spécialisé. Le matériel basique peut servir dans presque n’importe quel environnement ; le matériel avancé doit être conçu pour <strong>un type précis d’environnement</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 273 — Survival Gear, Advanced</em></p>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-survival-gear-advanced",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 273,
+        "originalName": "Survival Gear, Advanced",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Talc",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Le talc peut éviter les irritations d’un bébé, mais il peut aussi révéler la présence de l’invisible ou laisser la preuve d’une intrusion lorsqu’il est répandu à un point d’entrée.</p><p>Si une zone est couverte de talc, un personnage doit obtenir <strong>5 succès sur un jet de Dextérité + Furtivité</strong> pour la traverser sans laisser de trace. Un nombre inférieur de succès ne fait qu’effacer certains détails des empreintes de ses mains et de ses pieds.</p><p>Certains enquêteurs du paranormal utilisent également le talc pour fournir aux fantômes et à d’autres entités invisibles un moyen de communiquer.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 273 — Talcum Powder</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-talcum-powder",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 273,
+        "originalName": "Talcum Powder",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Encre ultraviolette",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> L’encre ultraviolette, couramment appelée encre invisible, est un excellent moyen de transmettre des messages à la vue de tous. Comme l’œil nu ne peut pas la percevoir sans lumière ultraviolette, un personnage peut écrire des messages destinés à ceux qui savent comment les lire.</p><p>Elle permet aussi de faire circuler des informations secrètes par des moyens tout à fait ordinaires. Si quelqu’un est surveillé par des forces malveillantes, un message ultraviolet griffonné dans un magazine jetable entrera bien plus facilement chez lui sans être intercepté qu’une lettre suspecte glissée sous sa porte. Pour baliser le chemin vers une cachette secrète, il est également difficile de trouver des marques plus discrètes.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 273 — Ultraviolet Ink</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-ultraviolet-ink",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 273,
+        "originalName": "Ultraviolet Ink",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Bélier",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Un bélier sert à abattre les portes et autres barricades par une force directe et concentrée. Son utilisation prend la forme d’une <strong>action en équipe</strong> pouvant réunir jusqu’à quatre participants. L’acteur principal ajoute le bonus de dés du bélier à son jet. Un bélier <strong>ignore 2 points de Solidité</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 274 — Battering Ram</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 3,
+      "structure": {
+        "value": 8,
+        "max": 8
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 4,
+      "size": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-battering-ram",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 274,
+        "originalName": "Battering Ram",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Piège à ours",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Un piège à ours est un grand mécanisme métallique ressemblant à une paire de mâchoires mortelles, d’où son autre nom courant de piège à mâchoires. Lorsqu’un humain ou un gros animal marche dedans, le piège se referme sur sa jambe. Ses bords dentelés peuvent provoquer des hémorragies importantes ou même briser des os.</p><p>Le piège inflige <strong>3 dégâts létaux</strong> et ignore <strong>2 points d’armure ou de Solidité</strong>. Un personnage pris dans les mâchoires peut tenter de s’en libérer en action instantanée avec <strong>Force + Vigueur</strong>, en appliquant le bonus de dés du piège comme malus en raison de la douleur et de la puissance des mâchoires. Un échec inflige <strong>1 dégât létal supplémentaire</strong> lorsque le piège s’enfonce davantage. Les créatures sans pouce opposable ne peuvent s’en libérer ainsi et doivent s’arracher au piège.</p><p>Les jets visant à dissimuler un piège à ours subissent son bonus de dés comme malus : sa forme encombrante et son poids le rendent difficile à cacher.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 274 — Bear Trap</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 3,
+      "structure": {
+        "value": 5,
+        "max": 5
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-bear-trap",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 274,
+        "originalName": "Bear Trap",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Chausse-trappes",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Les chausse-trappes sont de petites pièces de métal pointues conçues pour qu’une pointe soit toujours dirigée vers le haut. Traverser une zone couverte de chausse-trappes, à pied ou en véhicule, devient donc douloureux et dangereux. Les caractéristiques indiquées supposent qu’il y en a assez pour couvrir une porte ou un passage étroit.</p><p>Traverser les chausse-trappes inflige <strong>1 dégât létal</strong> et ignore <strong>1 point d’armure ou de Solidité</strong>. Pour les traverser sans danger, il faut réussir un jet de <strong>Dextérité + Athlétisme</strong> auquel le bonus de dés des chausse-trappes s’applique comme malus. Le personnage ne peut avancer qu’à <strong>la moitié de sa Vitesse</strong>, arrondie à l’inférieur, pendant qu’il les traverse prudemment.</p><p>Il est possible de les dissimuler, mais difficilement : cela exige <strong>Astuce + Larcin −3</strong>. Leur bonus de dés ne s’applique pas à ce jet.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 274 — Caltrops</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-caltrops",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 274,
+        "originalName": "Caltrops",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Tenue de camouflage",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Une tenue de camouflage permet à celui qui la porte de se fondre suffisamment dans son environnement pour que l’œil non entraîné passe complètement sur elle. Un camouflage efficace doit être adapté au milieu : verts et bruns dans les bois, nuances de gris en zone urbaine. Un camouflage approprié ajoute son bonus aux jets visant à <strong>passer inaperçu</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 275 — Camouflage Clothing</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-camouflage-clothing",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 275,
+        "originalName": "Camouflage Clothing",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Matériel d’escalade",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Le matériel d’escalade comprend cordes, poulies, poignées, mousquetons, crochets et autres outils destinés à gravir des surfaces.</p><p>Il remplit deux fonctions. Premièrement, il ajoute son bonus de dés aux jets normaux de <strong>Force + Athlétisme</strong> pour grimper. Deuxièmement, correctement installé avec un jet d’<strong>Astuce + Athlétisme</strong>, il empêche un personnage de chuter de plus de <strong>3 mètres</strong> à la fois.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 275 — Climbing Gear</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 3,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-climbing-gear",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 275,
+        "originalName": "Climbing Gear",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Pied-de-biche — outil",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Un pied-de-biche est une barre d’acier incurvée utilisée pour ouvrir des palettes de transport, des portes coincées et d’autres choses qu’une personne ordinaire serait incapable de forcer à mains nues. Il ajoute son bonus à tous les jets où l’effet de levier est pertinent.</p><p>Lorsqu’il sert à forcer une ouverture, il permet au personnage d’<strong>ignorer 2 points de Solidité</strong> de la serrure ou de la barricade. Il peut également servir d’arme (voir p. 268).</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 275 — Crowbar (Tool)</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 3,
+      "structure": {
+        "value": 4,
+        "max": 4
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-crowbar-tool",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 275,
+        "originalName": "Crowbar (Tool)",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Silencieux d’arme à feu",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Un réducteur de son pour arme à feu est couramment, mais à tort, appelé « silencieux » au cinéma et dans les autres médias. Il s’agit d’un cylindre fixé au bout du canon qui modifie et atténue le bruit du tir. Il procure plusieurs avantages mineurs, dont deux sont particulièrement notables : la précision à courte portée et la dissimulation.</p><p><strong>Précision accrue :</strong> Avec un réducteur, la balle traverse un canon plus long et la bouche régularise l’expulsion des gaz chauds qui peuvent légèrement perturber la trajectoire. En termes de jeu, réduisez de <strong>1</strong> les Dégâts de l’arme en raison du vol subsonique de la balle, mais ajoutez <strong>+2 dés</strong> à la réserve d’attaque à courte portée.</p><p><strong>Dissimulation de la position :</strong> Le son change tellement que beaucoup de gens ne reconnaissent pas un coup de feu et ont du mal à déterminer d’où provient la tonalité plus basse. La lueur de bouche est également fortement réduite. Identifier un tir ainsi atténué exige un jet d’<strong>Astuce + Armes à feu −2</strong>. Toute personne cherchant le tireur grâce aux indices laissés par le tir subit un <strong>malus de −2</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 275 — Firearm Suppressor</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-firearm-suppressor",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 275,
+        "originalName": "Firearm Suppressor",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Masque à gaz",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Un masque à gaz est un appareil filtrant porté sur le visage qui protège contre les produits chimiques nocifs présents dans l’air. Avec un masque en état de marche, un personnage peut supporter indéfiniment des toxines mineures alors que d’autres subiraient des dégâts avec le temps ou devraient effectuer des jets pour rester conscients.</p><p>Les toxines puissantes peuvent tout de même imposer des jets. Le masque à gaz ajoute <strong>+5 dés</strong> à ces jets.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 275 — Gas Mask</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 5,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-gas-mask",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 275,
+        "originalName": "Gas Mask",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Menottes",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Une solide paire de menottes en acier est conçue pour retenir même une personne remarquablement forte. Poser des menottes à un combattant récalcitrant constitue une option supplémentaire lors d’une lutte. Effectuez <strong>Force + Bagarre − Force de l’adversaire</strong>. Un succès signifie que les menottes sont correctement placées.</p><p>Briser des menottes correctement posées exige <strong>Force + Vigueur −4</strong>. Chaque succès réduit leur Structure de 1 ; à 0, elles s’ouvrent. Chaque tentative d’évasion inflige <strong>1 dégât contondant</strong>.</p><p>Un personnage peut aussi tenter de faire glisser ses mains hors des menottes avec <strong>Dextérité + Athlétisme −4</strong>. Un succès permet de s’échapper et inflige 1 dégât contondant ; un échec inflige <strong>1 dégât létal</strong> lorsque le pouce se déboîte.</p><p>Toute action exigeant de la dextérité manuelle subit <strong>−4</strong> lorsque les mains sont attachées, ou <strong>−2</strong> si elles le sont devant. Les témoins réagissent rarement favorablement à quelqu’un de menotté : les jets Sociaux contre des inconnus subissent <strong>−3</strong>.</p><p>De nombreux services de police et sociétés de sécurité préfèrent désormais de solides liens de serrage en plastique. Ils sont légèrement moins résistants (Solidité 3), mais imposent un malus de <strong>−5</strong> si les mains sont liées derrière ou <strong>−3</strong> devant, car ils peuvent être beaucoup plus serrés. Ils peuvent également être coupés.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 275 — Handcuffs</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 4,
+      "structure": {
+        "value": 4,
+        "max": 4
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-handcuffs",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 275,
+        "originalName": "Handcuffs",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Kit de crochetage",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Un kit de crochetage comprend crochets, outils et tiges permettant de manipuler les goupilles et d’ouvrir les serrures. Un bon kit contient un large assortiment d’outils adaptés à de nombreux types de serrures.</p><p>Avec un tel kit et au moins <strong>un point de Larcin</strong>, un personnage peut crocheter une serrure sans jet si le temps n’est pas un problème. Si le temps compte, le bonus de dés s’ajoute aux jets de <strong>Dextérité + Larcin</strong>.</p><p>À Disponibilité •, un personnage peut obtenir un nécessaire portable : Taille 1, Structure 1, bonus +1. Il est beaucoup plus facile à cacher, mais ne permet pas de crocheter sans jet, car il peut ne pas contenir l’outil adapté à la serrure.</p><p>Un kit classique ne fonctionne que sur les <strong>serrures mécaniques</strong>. Les serrures numériques demandent du piratage et de la prédiction de codes. À Disponibilité •••, on peut obtenir un outil de crochetage numérique, mais il ne fonctionne généralement que sur un type de serrure précis, comme les serrures à carte d’hôtel. Ces outils sont de Taille 2, ou de Taille 1 s’ils sont conçus comme extension d’un ordinateur portable ou d’un smartphone.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 275 — Lockpicking Kit</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-lockpicking-kit",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 275,
+        "originalName": "Lockpicking Kit",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Lunettes de vision nocturne",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Les lunettes de vision nocturne amplifient les faibles niveaux de lumière et permettent de voir dans des conditions où cela serait autrement impossible. Un personnage qui en porte ne subit pas les malus liés au fait d’agir en aveugle.</p><p>Une lumière vive peut toutefois aveugler temporairement le porteur, comme si on lui braquait une lampe torche dans les yeux.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 276 — Night Vision Goggles</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-night-vision-goggles",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 276,
+        "originalName": "Night Vision Goggles",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Spray au poivre",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Le spray au poivre est un mélange de produits chimiques, principalement de capsaïcine — la substance qui rend les piments brûlants — contenu dans un petit aérosol et conçu pour neutraliser une menace. Les civils l’utilisent pour se défendre et la police pour maîtriser des criminels récalcitrants.</p><p>Son utilisation exige un jet de <strong>Dextérité + Athlétisme</strong> ou <strong>Dextérité + Armes à feu</strong>. Chaque mètre constitue une catégorie de portée : un mètre est la courte portée, deux la moyenne, trois la longue. La Défense de l’adversaire s’applique, mais dans des conditions de vent normales le bonus de dés du spray s’ajoute au jet.</p><p>À la première attaque réussie, la victime subit la Tilt <strong>Étourdi</strong> (voir p. 286) et un <strong>malus de −5 à toutes ses actions</strong>. Ce malus diminue de 1 pour chaque tour passé à rincer les yeux à l’eau. Des produits commerciaux conçus pour nettoyer les yeux le suppriment entièrement après un tour.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 276 — Pepper Spray</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-pepper-spray",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 276,
+        "originalName": "Pepper Spray",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Corde",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> La corde est l’un des outils les plus anciens connus de l’humanité et n’a jamais cessé d’être largement utilisée grâce à sa simplicité et son efficacité. Une bonne corde ajoute son bonus de dés aux jets d’Artisanat appropriés et à toute autre action qu’elle peut raisonnablement faciliter.</p><p>Utilisée pour ligoter, elle résiste à la rupture avec une <strong>Solidité — ou une Force effective — égale au score d’Artisanat de son utilisateur</strong>, grâce à l’effet multiplicateur de bons nœuds. Une Spécialité applicable ajoute 1 au score d’Artisanat pour ce calcul. Certains interrogateurs, amateurs de shibari et scouts se spécialisent dans des nœuds remarquables, capables de rendre une cible totalement immobile.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 276 — Rope</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-rope",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 276,
+        "originalName": "Rope",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Pistolet électrique — faible",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Un pistolet électrique est conçu pour délivrer à un assaillant une quantité écrasante d’électricité, bloquant ses muscles et l’envoyant au sol. Comme outil défensif, il donne à une victime potentielle le temps de fuir ou d’appeler à l’aide ; comme outil offensif, il laisse la cible prête à être immobilisée ou pire.</p><p>Ces appareils existent en deux variantes, <strong>de contact</strong> et <strong>à distance</strong>, et en trois intensités de 1 à 3 correspondant à leur Disponibilité. Le modèle de contact possède des électrodes actives au bout d’une poignée et peut être utilisé jusqu’à environ 50 fois avec une charge. Le modèle à distance tire de petites fléchettes reliées par des fils jusqu’à environ <strong>4,5 mètres</strong> ; sa batterie possède une autonomie similaire, mais sa cartouche d’air comprimé doit être remplacée après chaque tir.</p><p>Le modèle de contact exige <strong>Dextérité + Armes</strong>, pénalisé par la Défense de la victime. Le modèle à distance utilise <strong>Dextérité + Armes à feu</strong>, également pénalisé par la Défense. Sur une touche, la victime subit <strong>1 dégât létal</strong>. Les succès obtenus sont retranchés de la prochaine réserve de dés de la victime.</p><p>Avec le modèle à distance, les fléchettes restent plantées et ajoutent automatiquement <strong>3 succès par tour</strong>. Elles peuvent être retirées avec <strong>Force + Vigueur</strong>, pénalisé par les succès initiaux. Avec le modèle de contact, l’attaquant peut maintenir la décharge avec <strong>Force + Armes</strong>, pénalisé par la plus élevée de la Force ou de la Défense de l’adversaire. Dès que les succès accumulés dépassent la Taille de la victime, celle-ci s’effondre, frappée d’incapacité neuromusculaire. Lorsque la décharge cesse, cet état dure <strong>10 − Vigueur de la victime</strong> tours.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Stun Gun, Light</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-stun-gun-light",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Stun Gun, Light",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Pistolet électrique — standard",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Un pistolet électrique est conçu pour délivrer à un assaillant une quantité écrasante d’électricité, bloquant ses muscles et l’envoyant au sol. Comme outil défensif, il donne à une victime potentielle le temps de fuir ou d’appeler à l’aide ; comme outil offensif, il laisse la cible prête à être immobilisée ou pire.</p><p>Ces appareils existent en deux variantes, <strong>de contact</strong> et <strong>à distance</strong>, et en trois intensités de 1 à 3 correspondant à leur Disponibilité. Le modèle de contact possède des électrodes actives au bout d’une poignée et peut être utilisé jusqu’à environ 50 fois avec une charge. Le modèle à distance tire de petites fléchettes reliées par des fils jusqu’à environ <strong>4,5 mètres</strong> ; sa batterie possède une autonomie similaire, mais sa cartouche d’air comprimé doit être remplacée après chaque tir.</p><p>Le modèle de contact exige <strong>Dextérité + Armes</strong>, pénalisé par la Défense de la victime. Le modèle à distance utilise <strong>Dextérité + Armes à feu</strong>, également pénalisé par la Défense. Sur une touche, la victime subit <strong>1 dégât létal</strong>. Les succès obtenus sont retranchés de la prochaine réserve de dés de la victime.</p><p>Avec le modèle à distance, les fléchettes restent plantées et ajoutent automatiquement <strong>3 succès par tour</strong>. Elles peuvent être retirées avec <strong>Force + Vigueur</strong>, pénalisé par les succès initiaux. Avec le modèle de contact, l’attaquant peut maintenir la décharge avec <strong>Force + Armes</strong>, pénalisé par la plus élevée de la Force ou de la Défense de l’adversaire. Dès que les succès accumulés dépassent la Taille de la victime, celle-ci s’effondre, frappée d’incapacité neuromusculaire. Lorsque la décharge cesse, cet état dure <strong>10 − Vigueur de la victime</strong> tours.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Stun Gun, Standard</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-stun-gun-standard",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Stun Gun, Standard",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Pistolet électrique — puissant",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Un pistolet électrique est conçu pour délivrer à un assaillant une quantité écrasante d’électricité, bloquant ses muscles et l’envoyant au sol. Comme outil défensif, il donne à une victime potentielle le temps de fuir ou d’appeler à l’aide ; comme outil offensif, il laisse la cible prête à être immobilisée ou pire.</p><p>Ces appareils existent en deux variantes, <strong>de contact</strong> et <strong>à distance</strong>, et en trois intensités de 1 à 3 correspondant à leur Disponibilité. Le modèle de contact possède des électrodes actives au bout d’une poignée et peut être utilisé jusqu’à environ 50 fois avec une charge. Le modèle à distance tire de petites fléchettes reliées par des fils jusqu’à environ <strong>4,5 mètres</strong> ; sa batterie possède une autonomie similaire, mais sa cartouche d’air comprimé doit être remplacée après chaque tir.</p><p>Le modèle de contact exige <strong>Dextérité + Armes</strong>, pénalisé par la Défense de la victime. Le modèle à distance utilise <strong>Dextérité + Armes à feu</strong>, également pénalisé par la Défense. Sur une touche, la victime subit <strong>1 dégât létal</strong>. Les succès obtenus sont retranchés de la prochaine réserve de dés de la victime.</p><p>Avec le modèle à distance, les fléchettes restent plantées et ajoutent automatiquement <strong>3 succès par tour</strong>. Elles peuvent être retirées avec <strong>Force + Vigueur</strong>, pénalisé par les succès initiaux. Avec le modèle de contact, l’attaquant peut maintenir la décharge avec <strong>Force + Armes</strong>, pénalisé par la plus élevée de la Force ou de la Défense de l’adversaire. Dès que les succès accumulés dépassent la Taille de la victime, celle-ci s’effondre, frappée d’incapacité neuromusculaire. Lorsque la décharge cesse, cet état dure <strong>10 − Vigueur de la victime</strong> tours.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Stun Gun, Heavy</em></p>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-stun-gun-heavy",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Stun Gun, Heavy",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Espèces •",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Cet objet représente une liasse de billets, une mallette d’argent, le numéro d’un compte bancaire offshore ou une autre somme disponible d’un seul bloc. Elle ne peut pas être représentée par l’Atout Ressources, puisqu’il ne s’agit pas d’un revenu régulier.</p><p>La somme peut être dépensée pour accorder un <strong>bonus égal à sa Disponibilité</strong> à tout jet Social pour lequel un pot-de-vin serait utile. Elle peut également être dépensée pour acheter <strong>un objet de Disponibilité égale</strong>. Pour des usages plus complexes, considérez-la comme l’équivalent d’un mois de revenus avec le même niveau de Ressources.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Cash •</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-especes-1",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Cash •",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Espèces ••",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Cet objet représente une liasse de billets, une mallette d’argent, le numéro d’un compte bancaire offshore ou une autre somme disponible d’un seul bloc. Elle ne peut pas être représentée par l’Atout Ressources, puisqu’il ne s’agit pas d’un revenu régulier.</p><p>La somme peut être dépensée pour accorder un <strong>bonus égal à sa Disponibilité</strong> à tout jet Social pour lequel un pot-de-vin serait utile. Elle peut également être dépensée pour acheter <strong>un objet de Disponibilité égale</strong>. Pour des usages plus complexes, considérez-la comme l’équivalent d’un mois de revenus avec le même niveau de Ressources.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Cash ••</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-especes-2",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Cash ••",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Espèces •••",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Cet objet représente une liasse de billets, une mallette d’argent, le numéro d’un compte bancaire offshore ou une autre somme disponible d’un seul bloc. Elle ne peut pas être représentée par l’Atout Ressources, puisqu’il ne s’agit pas d’un revenu régulier.</p><p>La somme peut être dépensée pour accorder un <strong>bonus égal à sa Disponibilité</strong> à tout jet Social pour lequel un pot-de-vin serait utile. Elle peut également être dépensée pour acheter <strong>un objet de Disponibilité égale</strong>. Pour des usages plus complexes, considérez-la comme l’équivalent d’un mois de revenus avec le même niveau de Ressources.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Cash •••</em></p>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-especes-3",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Cash •••",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Espèces ••••",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Cet objet représente une liasse de billets, une mallette d’argent, le numéro d’un compte bancaire offshore ou une autre somme disponible d’un seul bloc. Elle ne peut pas être représentée par l’Atout Ressources, puisqu’il ne s’agit pas d’un revenu régulier.</p><p>La somme peut être dépensée pour accorder un <strong>bonus égal à sa Disponibilité</strong> à tout jet Social pour lequel un pot-de-vin serait utile. Elle peut également être dépensée pour acheter <strong>un objet de Disponibilité égale</strong>. Pour des usages plus complexes, considérez-la comme l’équivalent d’un mois de revenus avec le même niveau de Ressources.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Cash ••••</em></p>",
+      "availability": 4,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 4,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-especes-4",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Cash ••••",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Espèces •••••",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Cet objet représente une liasse de billets, une mallette d’argent, le numéro d’un compte bancaire offshore ou une autre somme disponible d’un seul bloc. Elle ne peut pas être représentée par l’Atout Ressources, puisqu’il ne s’agit pas d’un revenu régulier.</p><p>La somme peut être dépensée pour accorder un <strong>bonus égal à sa Disponibilité</strong> à tout jet Social pour lequel un pot-de-vin serait utile. Elle peut également être dépensée pour acheter <strong>un objet de Disponibilité égale</strong>. Pour des usages plus complexes, considérez-la comme l’équivalent d’un mois de revenus avec le même niveau de Ressources.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Cash •••••</em></p>",
+      "availability": 5,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 5,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-especes-5",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Cash •••••",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Déguisement •",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Un bon déguisement aide énormément à se fondre dans un groupe étranger ou à passer inaperçu dans une foule où l’on n’a rien à faire. Correctement costumé pour la situation, un personnage n’a besoin d’aucun jet pour se mêler à la foule. Les jets visant activement à repérer l’intrus subissent un <strong>malus égal au bonus de dés du déguisement</strong>, et le personnage déguisé ajoute également ce bonus à ses propres jets pour rester caché.</p><p>Avec un déguisement, un personnage peut imiter le <strong>premier point d’un seul Atout Social</strong> cohérent avec la scène. Cela ne fait pas apparaître de l’argent, mais peut par exemple permettre de commander des boissons sur une note inexistante, simulant Ressources •. Face à quelqu’un qui connaît la vérité, cela exige <strong>Sang-froid + Subterfuge</strong>, opposé à <strong>Astuce + Subterfuge</strong>. Le bonus du déguisement s’applique au menteur, mais pas au témoin.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Disguise •</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-deguisement-1",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Disguise •",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Déguisement ••",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Un bon déguisement aide énormément à se fondre dans un groupe étranger ou à passer inaperçu dans une foule où l’on n’a rien à faire. Correctement costumé pour la situation, un personnage n’a besoin d’aucun jet pour se mêler à la foule. Les jets visant activement à repérer l’intrus subissent un <strong>malus égal au bonus de dés du déguisement</strong>, et le personnage déguisé ajoute également ce bonus à ses propres jets pour rester caché.</p><p>Avec un déguisement, un personnage peut imiter le <strong>premier point d’un seul Atout Social</strong> cohérent avec la scène. Cela ne fait pas apparaître de l’argent, mais peut par exemple permettre de commander des boissons sur une note inexistante, simulant Ressources •. Face à quelqu’un qui connaît la vérité, cela exige <strong>Sang-froid + Subterfuge</strong>, opposé à <strong>Astuce + Subterfuge</strong>. Le bonus du déguisement s’applique au menteur, mais pas au témoin.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Disguise ••</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-deguisement-2",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Disguise ••",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Déguisement •••",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Un bon déguisement aide énormément à se fondre dans un groupe étranger ou à passer inaperçu dans une foule où l’on n’a rien à faire. Correctement costumé pour la situation, un personnage n’a besoin d’aucun jet pour se mêler à la foule. Les jets visant activement à repérer l’intrus subissent un <strong>malus égal au bonus de dés du déguisement</strong>, et le personnage déguisé ajoute également ce bonus à ses propres jets pour rester caché.</p><p>Avec un déguisement, un personnage peut imiter le <strong>premier point d’un seul Atout Social</strong> cohérent avec la scène. Cela ne fait pas apparaître de l’argent, mais peut par exemple permettre de commander des boissons sur une note inexistante, simulant Ressources •. Face à quelqu’un qui connaît la vérité, cela exige <strong>Sang-froid + Subterfuge</strong>, opposé à <strong>Astuce + Subterfuge</strong>. Le bonus du déguisement s’applique au menteur, mais pas au témoin.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Disguise •••</em></p>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-deguisement-3",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Disguise •••",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Tenue remarquable •",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Ne sous-estimez jamais la valeur de la haute couture. Comme un déguisement, des vêtements à la mode permettent à un personnage de s’intégrer. Mais contrairement au déguisement, le but est ici d’attirer l’attention, pas de disparaître dans la foule : la mode sert à être remarqué.</p><p>Les vêtements choisis doivent être appropriés au contexte. Un style punk chic ne fonctionnera pas lors d’une collecte de fonds organisée par un sénateur. Lorsqu’un personnage est habillé de manière inappropriée, le bonus de dés de la tenue devient un <strong>malus à tous ses jets de Compétences Sociales</strong>.</p><p>Le bonus de dés de la tenue est égal à <strong>la moitié de sa Disponibilité, arrondie au supérieur</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Fashion •</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-tenue-remarquable-1",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Fashion •",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Tenue remarquable ••",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Ne sous-estimez jamais la valeur de la haute couture. Comme un déguisement, des vêtements à la mode permettent à un personnage de s’intégrer. Mais contrairement au déguisement, le but est ici d’attirer l’attention, pas de disparaître dans la foule : la mode sert à être remarqué.</p><p>Les vêtements choisis doivent être appropriés au contexte. Un style punk chic ne fonctionnera pas lors d’une collecte de fonds organisée par un sénateur. Lorsqu’un personnage est habillé de manière inappropriée, le bonus de dés de la tenue devient un <strong>malus à tous ses jets de Compétences Sociales</strong>.</p><p>Le bonus de dés de la tenue est égal à <strong>la moitié de sa Disponibilité, arrondie au supérieur</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Fashion ••</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-tenue-remarquable-2",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Fashion ••",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Tenue remarquable •••",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Ne sous-estimez jamais la valeur de la haute couture. Comme un déguisement, des vêtements à la mode permettent à un personnage de s’intégrer. Mais contrairement au déguisement, le but est ici d’attirer l’attention, pas de disparaître dans la foule : la mode sert à être remarqué.</p><p>Les vêtements choisis doivent être appropriés au contexte. Un style punk chic ne fonctionnera pas lors d’une collecte de fonds organisée par un sénateur. Lorsqu’un personnage est habillé de manière inappropriée, le bonus de dés de la tenue devient un <strong>malus à tous ses jets de Compétences Sociales</strong>.</p><p>Le bonus de dés de la tenue est égal à <strong>la moitié de sa Disponibilité, arrondie au supérieur</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Fashion •••</em></p>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-tenue-remarquable-3",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Fashion •••",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Tenue remarquable ••••",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Ne sous-estimez jamais la valeur de la haute couture. Comme un déguisement, des vêtements à la mode permettent à un personnage de s’intégrer. Mais contrairement au déguisement, le but est ici d’attirer l’attention, pas de disparaître dans la foule : la mode sert à être remarqué.</p><p>Les vêtements choisis doivent être appropriés au contexte. Un style punk chic ne fonctionnera pas lors d’une collecte de fonds organisée par un sénateur. Lorsqu’un personnage est habillé de manière inappropriée, le bonus de dés de la tenue devient un <strong>malus à tous ses jets de Compétences Sociales</strong>.</p><p>Le bonus de dés de la tenue est égal à <strong>la moitié de sa Disponibilité, arrondie au supérieur</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Fashion ••••</em></p>",
+      "availability": 4,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 2,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-tenue-remarquable-4",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Fashion ••••",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Tenue remarquable •••••",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Ne sous-estimez jamais la valeur de la haute couture. Comme un déguisement, des vêtements à la mode permettent à un personnage de s’intégrer. Mais contrairement au déguisement, le but est ici d’attirer l’attention, pas de disparaître dans la foule : la mode sert à être remarqué.</p><p>Les vêtements choisis doivent être appropriés au contexte. Un style punk chic ne fonctionnera pas lors d’une collecte de fonds organisée par un sénateur. Lorsqu’un personnage est habillé de manière inappropriée, le bonus de dés de la tenue devient un <strong>malus à tous ses jets de Compétences Sociales</strong>.</p><p>Le bonus de dés de la tenue est égal à <strong>la moitié de sa Disponibilité, arrondie au supérieur</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 277 — Fashion •••••</em></p>",
+      "availability": 5,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 3,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-tenue-remarquable-5",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 277,
+        "originalName": "Fashion •••••",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Revolver léger",
+    "type": "firearm",
+    "img": "icons/svg/target.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes à feu infligent des dégâts létaux aux personnes ordinaires ; le type de dégâts peut varier contre certaines créatures surnaturelles.</p><p>Les trois portées indiquées correspondent aux portées <strong>courte / moyenne / longue</strong>. Une attaque à moyenne portée subit <strong>−1</strong> et une attaque à longue portée <strong>−2</strong>. La Capacité indique le nombre de cartouches que l’arme peut contenir ; « +1 » signifie qu’une cartouche peut être chambrée et prête à tirer. Si la Force du tireur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 268 — Light Revolver</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 2,
+      "traits": [],
+      "damage": 1,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal",
+      "ranges": {
+        "short": 20,
+        "medium": 40,
+        "long": 80
+      },
+      "capacity": 6,
+      "magazine": null,
+      "cartridge": ".38"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "firearm-light-revolver",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 268,
+        "originalName": "Light Revolver",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Revolver lourd",
+    "type": "firearm",
+    "img": "icons/svg/target.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes à feu infligent des dégâts létaux aux personnes ordinaires ; le type de dégâts peut varier contre certaines créatures surnaturelles.</p><p>Les trois portées indiquées correspondent aux portées <strong>courte / moyenne / longue</strong>. Une attaque à moyenne portée subit <strong>−1</strong> et une attaque à longue portée <strong>−2</strong>. La Capacité indique le nombre de cartouches que l’arme peut contenir ; « +1 » signifie qu’une cartouche peut être chambrée et prête à tirer. Si la Force du tireur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 268 — Heavy Revolver</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 3,
+      "traits": [],
+      "damage": 2,
+      "initiativeMod": -2,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal",
+      "ranges": {
+        "short": 35,
+        "medium": 70,
+        "long": 140
+      },
+      "capacity": 6,
+      "magazine": null,
+      "cartridge": ".44"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "firearm-heavy-revolver",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 268,
+        "originalName": "Heavy Revolver",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Pistolet léger",
+    "type": "firearm",
+    "img": "icons/svg/target.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes à feu infligent des dégâts létaux aux personnes ordinaires ; le type de dégâts peut varier contre certaines créatures surnaturelles.</p><p>Les trois portées indiquées correspondent aux portées <strong>courte / moyenne / longue</strong>. Une attaque à moyenne portée subit <strong>−1</strong> et une attaque à longue portée <strong>−2</strong>. La Capacité indique le nombre de cartouches que l’arme peut contenir ; « +1 » signifie qu’une cartouche peut être chambrée et prête à tirer. Si la Force du tireur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 268 — Light Pistol</em></p>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 2,
+      "traits": [],
+      "damage": 1,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal",
+      "ranges": {
+        "short": 20,
+        "medium": 40,
+        "long": 80
+      },
+      "capacity": 18,
+      "magazine": null,
+      "cartridge": "9mm"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "firearm-light-pistol",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 268,
+        "originalName": "Light Pistol",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Pistolet lourd",
+    "type": "firearm",
+    "img": "icons/svg/target.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes à feu infligent des dégâts létaux aux personnes ordinaires ; le type de dégâts peut varier contre certaines créatures surnaturelles.</p><p>Les trois portées indiquées correspondent aux portées <strong>courte / moyenne / longue</strong>. Une attaque à moyenne portée subit <strong>−1</strong> et une attaque à longue portée <strong>−2</strong>. La Capacité indique le nombre de cartouches que l’arme peut contenir ; « +1 » signifie qu’une cartouche peut être chambrée et prête à tirer. Si la Force du tireur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 268 — Heavy Pistol</em></p>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 3,
+      "traits": [],
+      "damage": 2,
+      "initiativeMod": -2,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal",
+      "ranges": {
+        "short": 30,
+        "medium": 60,
+        "long": 120
+      },
+      "capacity": 8,
+      "magazine": null,
+      "cartridge": ".45 ACP"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "firearm-heavy-pistol",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 268,
+        "originalName": "Heavy Pistol",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Pistolet-mitrailleur compact",
+    "type": "firearm",
+    "img": "icons/svg/target.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes à feu infligent des dégâts létaux aux personnes ordinaires ; le type de dégâts peut varier contre certaines créatures surnaturelles.</p><p>Les trois portées indiquées correspondent aux portées <strong>courte / moyenne / longue</strong>. Une attaque à moyenne portée subit <strong>−1</strong> et une attaque à longue portée <strong>−2</strong>. La Capacité indique le nombre de cartouches que l’arme peut contenir ; « +1 » signifie qu’une cartouche peut être chambrée et prête à tirer. Si la Force du tireur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>.</p><p><strong>Spécial :</strong> Cette arme peut effectuer des tirs automatiques, y compris des rafales courtes, moyennes et longues.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 268 — Small SMG</em></p>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 2,
+      "traits": [
+        "Autofire"
+      ],
+      "damage": 1,
+      "initiativeMod": -2,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal",
+      "ranges": {
+        "short": 25,
+        "medium": 50,
+        "long": 100
+      },
+      "capacity": 31,
+      "magazine": null,
+      "cartridge": "9mm"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "firearm-small-smg",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 268,
+        "originalName": "Small SMG",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Pistolet-mitrailleur",
+    "type": "firearm",
+    "img": "icons/svg/target.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes à feu infligent des dégâts létaux aux personnes ordinaires ; le type de dégâts peut varier contre certaines créatures surnaturelles.</p><p>Les trois portées indiquées correspondent aux portées <strong>courte / moyenne / longue</strong>. Une attaque à moyenne portée subit <strong>−1</strong> et une attaque à longue portée <strong>−2</strong>. La Capacité indique le nombre de cartouches que l’arme peut contenir ; « +1 » signifie qu’une cartouche peut être chambrée et prête à tirer. Si la Force du tireur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>.</p><p><strong>Spécial :</strong> Cette arme peut effectuer des tirs automatiques, y compris des rafales courtes, moyennes et longues.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 268 — Large SMG</em></p>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 4,
+        "max": 4
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 3,
+      "traits": [
+        "Autofire"
+      ],
+      "damage": 2,
+      "initiativeMod": -3,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal",
+      "ranges": {
+        "short": 50,
+        "medium": 100,
+        "long": 200
+      },
+      "capacity": 31,
+      "magazine": null,
+      "cartridge": "9mm"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "firearm-large-smg",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 268,
+        "originalName": "Large SMG",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Fusil",
+    "type": "firearm",
+    "img": "icons/svg/target.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes à feu infligent des dégâts létaux aux personnes ordinaires ; le type de dégâts peut varier contre certaines créatures surnaturelles.</p><p>Les trois portées indiquées correspondent aux portées <strong>courte / moyenne / longue</strong>. Une attaque à moyenne portée subit <strong>−1</strong> et une attaque à longue portée <strong>−2</strong>. La Capacité indique le nombre de cartouches que l’arme peut contenir ; « +1 » signifie qu’une cartouche peut être chambrée et prête à tirer. Si la Force du tireur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 268 — Rifle</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 5,
+        "max": 5
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 2,
+      "traits": [],
+      "damage": 4,
+      "initiativeMod": -5,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal",
+      "ranges": {
+        "short": 200,
+        "medium": 400,
+        "long": 800
+      },
+      "capacity": 6,
+      "magazine": null,
+      "cartridge": ".30-06"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "firearm-rifle",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 268,
+        "originalName": "Rifle",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Fusil d’assaut",
+    "type": "firearm",
+    "img": "icons/svg/target.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes à feu infligent des dégâts létaux aux personnes ordinaires ; le type de dégâts peut varier contre certaines créatures surnaturelles.</p><p>Les trois portées indiquées correspondent aux portées <strong>courte / moyenne / longue</strong>. Une attaque à moyenne portée subit <strong>−1</strong> et une attaque à longue portée <strong>−2</strong>. La Capacité indique le nombre de cartouches que l’arme peut contenir ; « +1 » signifie qu’une cartouche peut être chambrée et prête à tirer. Si la Force du tireur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>.</p><p><strong>Spécial :</strong> Cette arme peut effectuer des tirs automatiques, y compris des rafales courtes, moyennes et longues.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 268 — Assault Rifle</em></p>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 5,
+        "max": 5
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 3,
+      "traits": [
+        "Autofire"
+      ],
+      "damage": 3,
+      "initiativeMod": -3,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal",
+      "ranges": {
+        "short": 150,
+        "medium": 300,
+        "long": 600
+      },
+      "capacity": 43,
+      "magazine": null,
+      "cartridge": "5.56mm"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "firearm-assault-rifle",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 268,
+        "originalName": "Assault Rifle",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Fusil à pompe",
+    "type": "firearm",
+    "img": "icons/svg/target.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes à feu infligent des dégâts létaux aux personnes ordinaires ; le type de dégâts peut varier contre certaines créatures surnaturelles.</p><p>Les trois portées indiquées correspondent aux portées <strong>courte / moyenne / longue</strong>. Une attaque à moyenne portée subit <strong>−1</strong> et une attaque à longue portée <strong>−2</strong>. La Capacité indique le nombre de cartouches que l’arme peut contenir ; « +1 » signifie qu’une cartouche peut être chambrée et prête à tirer. Si la Force du tireur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>.</p><p><strong>Spécial :</strong> Les jets d’attaque bénéficient de la qualité <strong>9-again</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 268 — Shotgun</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 4,
+        "max": 4
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 3,
+      "traits": [
+        "9-again"
+      ],
+      "damage": 3,
+      "initiativeMod": -4,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal",
+      "ranges": {
+        "short": 20,
+        "medium": 40,
+        "long": 80
+      },
+      "capacity": 6,
+      "magazine": null,
+      "cartridge": "calibre 12"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "firearm-shotgun",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 268,
+        "originalName": "Shotgun",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Arbalète",
+    "type": "firearm",
+    "img": "icons/svg/target.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes à feu infligent des dégâts létaux aux personnes ordinaires ; le type de dégâts peut varier contre certaines créatures surnaturelles.</p><p>Les trois portées indiquées correspondent aux portées <strong>courte / moyenne / longue</strong>. Une attaque à moyenne portée subit <strong>−1</strong> et une attaque à longue portée <strong>−2</strong>. La Capacité indique le nombre de cartouches que l’arme peut contenir ; « +1 » signifie qu’une cartouche peut être chambrée et prête à tirer. Si la Force du tireur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>.</p><p><strong>Spécial :</strong> Une arbalète demande <strong>3 tours</strong> pour être rechargée entre deux tirs. Elle peut servir à planter un pieu dans le cœur : <strong>−3 au jet d’attaque</strong> et l’attaque doit infliger au moins <strong>5 dégâts</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 268 — Crossbow</em></p>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 5,
+        "max": 5
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 3,
+      "traits": [
+        "Rechargement 3 tours"
+      ],
+      "damage": 2,
+      "initiativeMod": -5,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal",
+      "ranges": {
+        "short": 40,
+        "medium": 80,
+        "long": 160
+      },
+      "capacity": 1,
+      "magazine": null,
+      "cartridge": "carreau"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "firearm-crossbow",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 268,
+        "originalName": "Crossbow",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Matraque souple",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><p><strong>Étourdissement :</strong> Doublez le bonus d’arme pour déterminer les effets de la Tilt Étourdi.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Sap</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 1,
+      "traits": [
+        "Stun"
+      ],
+      "damage": 0,
+      "initiativeMod": -1,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-sap",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Sap",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Poing américain",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><p><strong>Spécial :</strong> Les attaques s’effectuent avec <strong>Bagarre</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Brass Knuckles</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 1,
+      "traits": [
+        "Utilise Bagarre"
+      ],
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-brass-knuckles",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Brass Knuckles",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Bâton",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Baton</em></p>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 4,
+        "max": 4
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 2,
+      "traits": [],
+      "damage": 1,
+      "initiativeMod": -1,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-baton",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Baton",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Pied-de-biche",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Crowbar</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 4,
+        "max": 4
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 2,
+      "traits": [],
+      "damage": 2,
+      "initiativeMod": -2,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-crowbar",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Crowbar",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Démonte-pneu",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><p><strong>Spécial :</strong> Cette arme accorde <strong>+1 Défense</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Tire Iron</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 4,
+        "max": 4
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 2,
+      "traits": [
+        "+1 Défense"
+      ],
+      "damage": 1,
+      "initiativeMod": -3,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-tire-iron",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Tire Iron",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Chaîne",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><p><strong>Lutte :</strong> Ajoutez le bonus d’arme de la chaîne à la réserve de dés lorsque vous luttez.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Chain</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 4,
+        "max": 4
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 2,
+      "traits": [
+        "Grapple"
+      ],
+      "damage": 1,
+      "initiativeMod": -3,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-chain",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Chain",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Petit bouclier",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><p><strong>Dissimulation :</strong> Un personnage qui manie le bouclier sans attaquer avec lui peut ajouter sa Taille à sa Défense et utilise sa Taille comme modificateur de couverture contre les attaques à distance.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Small Shield</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 4,
+        "max": 4
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 2,
+      "traits": [
+        "Concealed"
+      ],
+      "damage": 0,
+      "initiativeMod": -2,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-small-shield",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Small Shield",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Grand bouclier",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><p><strong>Dissimulation :</strong> Un personnage qui manie le bouclier sans attaquer avec lui peut ajouter sa Taille à sa Défense et utilise sa Taille comme modificateur de couverture contre les attaques à distance.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Large Shield</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 5,
+        "max": 5
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 3,
+      "traits": [
+        "Concealed"
+      ],
+      "damage": 2,
+      "initiativeMod": -4,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-large-shield",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Large Shield",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Couteau",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Knife</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 1,
+      "traits": [],
+      "damage": 0,
+      "initiativeMod": -1,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-knife",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Knife",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Rapière",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><p><strong>Spécial :</strong> Perforation d’armure 1.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Rapier</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 4,
+        "max": 4
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 1,
+      "traits": [
+        "Armor piercing 1"
+      ],
+      "damage": 1,
+      "initiativeMod": -2,
+      "penetration": 1,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-rapier",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Rapier",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Machette",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Machete</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 4,
+        "max": 4
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 2,
+      "traits": [],
+      "damage": 2,
+      "initiativeMod": -2,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-machete",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Machete",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Hachette",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Hatchet</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 1,
+      "traits": [],
+      "damage": 1,
+      "initiativeMod": -2,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-hatchet",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Hatchet",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Hache d’incendie",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><p><strong>Spécial :</strong> 9-again. <strong>À deux mains :</strong> cette arme nécessite normalement deux mains. Elle peut être utilisée à une seule main, mais cela augmente de <strong>1</strong> sa condition de Force minimale.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Fire Axe</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 5,
+        "max": 5
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 3,
+      "traits": [
+        "9-again",
+        "À deux mains"
+      ],
+      "damage": 3,
+      "initiativeMod": -4,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-fire-axe",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Fire Axe",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Tronçonneuse",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><p><strong>Spécial :</strong> 9-again. <strong>À deux mains :</strong> cette arme nécessite normalement deux mains. Elle peut être utilisée à une seule main, mais cela augmente de <strong>1</strong> sa condition de Force minimale.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Chainsaw</em></p>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 5,
+        "max": 5
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 4,
+      "traits": [
+        "9-again",
+        "À deux mains"
+      ],
+      "damage": 5,
+      "initiativeMod": -6,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-chainsaw",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Chainsaw",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Pieu",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><p><strong>Spécial :</strong> Un pieu doit viser le cœur (<strong>−3 au jet d’attaque</strong>) et infliger au moins <strong>5 dégâts en une seule attaque</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Stake</em></p>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 1,
+      "traits": [
+        "Pieu au cœur"
+      ],
+      "damage": 0,
+      "initiativeMod": -4,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-stake",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Stake",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Lance",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><p><strong>Spécial :</strong> La portée d’une lance accorde <strong>+1 Défense</strong> contre les adversaires désarmés ou utilisant des armes de Taille 1. <strong>À deux mains :</strong> elle nécessite normalement deux mains ; utilisée à une seule main, sa condition de Force augmente de 1.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Spear</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 6,
+        "max": 6
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 2,
+      "traits": [
+        "+1 Défense",
+        "À deux mains"
+      ],
+      "damage": 2,
+      "initiativeMod": -2,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-spear",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Spear",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Pistolet électrique — mêlée",
+    "type": "melee",
+    "img": "icons/svg/sword.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> Les Dégâts indiquent le nombre de succès bonus ajoutés à une attaque réussie. Les armes infligent toujours des dégâts létaux. Si la Force du porteur est inférieure au minimum indiqué, ses jets d’attaque subissent <strong>−1</strong>. Taille 1 : dissimulable dans une main ; Taille 2 : dissimulable sous un manteau ; Taille 3 ou plus : impossible à dissimuler.</p><p><strong>Étourdissement :</strong> Doublez le bonus d’arme pour déterminer les effets de la Tilt Étourdi. Les succès bonus ne s’ajoutent pas au modificateur de dégâts.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 269 — Stun Gun (Melee)</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 3,
+        "max": 3
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "strengthReq": 1,
+      "traits": [
+        "Stun"
+      ],
+      "damage": 1,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": true,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "melee-stun-gun-melee",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 269,
+        "originalName": "Stun Gun (Melee)",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Vêtements renforcés",
+    "type": "armor",
+    "img": "icons/svg/shield.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> La première valeur d’Armure protège contre les attaques ordinaires ; la seconde est la protection balistique contre les armes à feu. Si la Force du personnage est inférieure au minimum requis, réduisez de <strong>1</strong> ses réserves de Bagarre et d’Armes. Les modificateurs de Défense et de Vitesse indiqués s’appliquent tant que l’armure est portée.</p><p>La protection s’applique à toutes les zones couvertes, sauf si un attaquant vise spécifiquement une zone non protégée. Porter un casque étend la couverture à la tête.</p><p><strong>Dissimulée :</strong> Cette armure est cachée, soit parce qu’elle ressemble à des vêtements ordinaires, soit parce qu’elle est portée sous une veste ou un vêtement ample. Un attaquant ignore qu’elle est présente avant d’avoir réussi à toucher le personnage.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 270 — Reinforced Clothing</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "strengthReq": 1,
+      "traits": [
+        "Dissimulé"
+      ],
+      "rating": 1,
+      "ballistic": 0,
+      "defenseMod": 0,
+      "speedMod": 0,
+      "coverage": {
+        "torso": true,
+        "arms": true,
+        "legs": true,
+        "head": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      }
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "armor-reinforced-clothing",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 270,
+        "originalName": "Reinforced Clothing",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Gilet en kevlar",
+    "type": "armor",
+    "img": "icons/svg/shield.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> La première valeur d’Armure protège contre les attaques ordinaires ; la seconde est la protection balistique contre les armes à feu. Si la Force du personnage est inférieure au minimum requis, réduisez de <strong>1</strong> ses réserves de Bagarre et d’Armes. Les modificateurs de Défense et de Vitesse indiqués s’appliquent tant que l’armure est portée.</p><p>La protection s’applique à toutes les zones couvertes, sauf si un attaquant vise spécifiquement une zone non protégée. Porter un casque étend la couverture à la tête.</p><p><strong>Dissimulée :</strong> Cette armure est cachée, soit parce qu’elle ressemble à des vêtements ordinaires, soit parce qu’elle est portée sous une veste ou un vêtement ample. Un attaquant ignore qu’elle est présente avant d’avoir réussi à toucher le personnage.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 270 — Kevlar Vest</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "strengthReq": 1,
+      "traits": [
+        "Dissimulé"
+      ],
+      "rating": 1,
+      "ballistic": 3,
+      "defenseMod": 0,
+      "speedMod": 0,
+      "coverage": {
+        "torso": true,
+        "arms": false,
+        "legs": false,
+        "head": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      }
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "armor-kevlar-vest",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 270,
+        "originalName": "Kevlar Vest",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Gilet pare-éclats",
+    "type": "armor",
+    "img": "icons/svg/shield.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> La première valeur d’Armure protège contre les attaques ordinaires ; la seconde est la protection balistique contre les armes à feu. Si la Force du personnage est inférieure au minimum requis, réduisez de <strong>1</strong> ses réserves de Bagarre et d’Armes. Les modificateurs de Défense et de Vitesse indiqués s’appliquent tant que l’armure est portée.</p><p>La protection s’applique à toutes les zones couvertes, sauf si un attaquant vise spécifiquement une zone non protégée. Porter un casque étend la couverture à la tête.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 270 — Flak Jacket</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "strengthReq": 1,
+      "traits": [],
+      "rating": 2,
+      "ballistic": 4,
+      "defenseMod": -1,
+      "speedMod": 0,
+      "coverage": {
+        "torso": true,
+        "arms": true,
+        "legs": false,
+        "head": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      }
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "armor-flak-jacket",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 270,
+        "originalName": "Flak Jacket",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Armure antiémeute complète",
+    "type": "armor",
+    "img": "icons/svg/shield.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> La première valeur d’Armure protège contre les attaques ordinaires ; la seconde est la protection balistique contre les armes à feu. Si la Force du personnage est inférieure au minimum requis, réduisez de <strong>1</strong> ses réserves de Bagarre et d’Armes. Les modificateurs de Défense et de Vitesse indiqués s’appliquent tant que l’armure est portée.</p><p>La protection s’applique à toutes les zones couvertes, sauf si un attaquant vise spécifiquement une zone non protégée. Porter un casque étend la couverture à la tête.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 270 — Full Riot Gear</em></p>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "strengthReq": 2,
+      "traits": [],
+      "rating": 3,
+      "ballistic": 5,
+      "defenseMod": -2,
+      "speedMod": -1,
+      "coverage": {
+        "torso": true,
+        "arms": true,
+        "legs": true,
+        "head": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      }
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "armor-full-riot-gear",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 270,
+        "originalName": "Full Riot Gear",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Cuir dur",
+    "type": "armor",
+    "img": "icons/svg/shield.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> La première valeur d’Armure protège contre les attaques ordinaires ; la seconde est la protection balistique contre les armes à feu. Si la Force du personnage est inférieure au minimum requis, réduisez de <strong>1</strong> ses réserves de Bagarre et d’Armes. Les modificateurs de Défense et de Vitesse indiqués s’appliquent tant que l’armure est portée.</p><p>La protection s’applique à toutes les zones couvertes, sauf si un attaquant vise spécifiquement une zone non protégée. Porter un casque étend la couverture à la tête.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 270 — Hard Leather</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "strengthReq": 2,
+      "traits": [],
+      "rating": 2,
+      "ballistic": 0,
+      "defenseMod": -1,
+      "speedMod": 0,
+      "coverage": {
+        "torso": true,
+        "arms": true,
+        "legs": false,
+        "head": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      }
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "armor-hard-leather",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 270,
+        "originalName": "Hard Leather",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Cotte de mailles",
+    "type": "armor",
+    "img": "icons/svg/shield.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> La première valeur d’Armure protège contre les attaques ordinaires ; la seconde est la protection balistique contre les armes à feu. Si la Force du personnage est inférieure au minimum requis, réduisez de <strong>1</strong> ses réserves de Bagarre et d’Armes. Les modificateurs de Défense et de Vitesse indiqués s’appliquent tant que l’armure est portée.</p><p>La protection s’applique à toutes les zones couvertes, sauf si un attaquant vise spécifiquement une zone non protégée. Porter un casque étend la couverture à la tête.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 270 — Chainmail</em></p>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "strengthReq": 3,
+      "traits": [],
+      "rating": 3,
+      "ballistic": 1,
+      "defenseMod": -2,
+      "speedMod": -2,
+      "coverage": {
+        "torso": true,
+        "arms": true,
+        "legs": false,
+        "head": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      }
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "armor-chainmail",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 270,
+        "originalName": "Chainmail",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Armure de plates",
+    "type": "armor",
+    "img": "icons/svg/shield.svg",
+    "system": {
+      "description": "<p><strong>Règles :</strong> La première valeur d’Armure protège contre les attaques ordinaires ; la seconde est la protection balistique contre les armes à feu. Si la Force du personnage est inférieure au minimum requis, réduisez de <strong>1</strong> ses réserves de Bagarre et d’Armes. Les modificateurs de Défense et de Vitesse indiqués s’appliquent tant que l’armure est portée.</p><p>La protection s’applique à toutes les zones couvertes, sauf si un attaquant vise spécifiquement une zone non protégée. Porter un casque étend la couverture à la tête.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 270 — Plate</em></p>",
+      "availability": 4,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 2,
+        "max": 2
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "strengthReq": 3,
+      "traits": [],
+      "rating": 4,
+      "ballistic": 2,
+      "defenseMod": -2,
+      "speedMod": -3,
+      "coverage": {
+        "torso": true,
+        "arms": true,
+        "legs": true,
+        "head": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      }
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "armor-plate",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 270,
+        "originalName": "Plate",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Multi-outil",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Parfois, le besoin de mobilité empêche votre personnage d’emporter une boîte à outils complète. Dans ce cas, un multi-outil peut lui sauver la vie. Scier, dénuder des fils, ouvrir des bouteilles ou limer des numéros de série : il peut accomplir le travail en dépannage.</p><p>Le multi-outil n’accorde qu’un faible bonus de dés à de nombreuses tâches d’Artisanat et à diverses autres actions, mais surtout il <strong>permet d’effectuer certains jets qui seraient normalement impossibles faute de matériel approprié</strong>.</p><p>Il n’est pas conçu comme une arme, mais peut en servir : il inflige <strong>0 dégât létal</strong> et les attaques effectuées avec lui subissent un <strong>malus de −1</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 272 — Multi-Tool</em></p>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 3,
+      "structure": {
+        "value": 4,
+        "max": 4
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 1,
+      "size": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-multi-tool",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 272,
+        "originalName": "Multi-Tool",
+        "contentVersion": "0.4.1"
+      }
+    }
+  }
+]

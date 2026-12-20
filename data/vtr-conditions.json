@@ -1,0 +1,901 @@
+[
+  {
+    "name": "Accro",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Votre personnage est accro à quelque chose, qu’il s’agisse d’une drogue, de jeux de hasard ou de toute autre habitude néfaste. Certaines addictions sont plus dangereuses que d’autres, mais par essence, une addiction vous empêche de mener une vie normale, l’envahissant progressivement. Si vous êtes accro, vous devez régulièrement satisfaire votre addiction pour la maintenir sous contrôle. Vous devez définir à quoi vous êtes accro lorsque vous acquérez cet État. Un même personnage peut être accro à plusieurs choses. Si vous ne parvenez pas à satisfaire votre addiction, cela peut entraîner l’acquisition de l’État En manque (voir plus loin dans ce chapitre). <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> Alcoolisme, consommation excessive d’une substance, addiction à la Vitae. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Récupérez un point d’Intégrité, perdez un point supplémentaire d’Intégrité ou obtenez un succès exceptionnel lors d’un point de rupture. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> Votre personnage choisit d’obtenir sa dose plutôt que de faire ce qu’il a à faire.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 301</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-accro",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 301,
+        "originalFrenchHeading": "ACCRO (PERSISTANT)",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Anémié",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Votre personnage a perdu trop de sang et souffre d’anémie. Il it un malus de -2 dés à toute action physique ainsi qu’à tout visant à ce que son état se stabilise ou à ce qu’il survive à des ssures. De plus, au terme de toute scène où il s’est dépensé siquement, il doit réussir un jet de Vigueur ou tomber onscient pendant une heure ou plus. Ce jet de Vigueur est mpté du malus d’Anémié, mais pas d’un éventuel malus de ssure. Dans le cadre de cet État, encaisser des dégâts, se faire ndre du sang ou dépenser de la Volonté pour un jet physique pte comme une dépense physique. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> Un Vampire s’est nourri sur vous. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Récupérez normalement tous les dégâts létaux aissés. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> S/O Annexe 2 : États            301</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 301</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-anemie",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 301,
+        "originalFrenchHeading": "ANÉMIÉ",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Bestial",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Le comportement de votre personnage est dicté par des pulsi physiques et primitives. Pris de peur, il fuit. Face à des men il répond par la colère et la violence. Tout jet pour résister frénésie ou à une pulsion physique se fait avec un malus de -2 Défense de votre personnage subit également un malus de -2 du de son impulsivité. Tout jet pour pousser votre personnage à a de façon impulsive ou agressive ou bien à s’enfuir n’a besoin de 3 succès au lieu de 5 pour être un succès exceptionnel. Sel contexte, cela peut vous rendre particulièrement vulnérable à Disciplines telles que Cauchemar ou Domination. Cet État se dissipe automatiquement au bout d’un nombre de nuits équivalent à la Puissance de sang du Vampire qui l’a déclenché. Dans le cas d’une aura prédatrice, il s’agit du Vam qui a remporté le conflit. Dans le cas d’un jet de détachement il s’agit de la propre Puissance de sang du Vampire. Une fois que Bestial a été résolu, votre personnage ne peut plus subir cet État pour le mois à venir. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> Conflit avec une aura prédatrice monstrueuse, point de rupture. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Réduisez quelqu’un à deux cases de Santé ou mo <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> S/O</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 302</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-bestial",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 302,
+        "originalFrenchHeading": "BESTIAL",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Charmé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Vous avez été conquis par le magnétisme surnaturel d’un Vampire. Vous ne voulez pas croire que tout ce qu’il dit est un mensonge, et vous êtes aveugle à ses véritables intentions. Les points du Vampire en Majesté s’ajoutent à tous ses jets de Manipulation à votre encontre, et tout jet d’Empathie ou de Subterfuge de votre part pour percevoir ses mensonges ou repér ses motivations réelles subit un malus équivalent à ses points Majesté. Toute utilisation de moyens surnaturels pour détecter ses mensonges se résout par une Confrontation mentale. 302    Vampire : le Requiem</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 302</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-charme",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 302,
+        "originalFrenchHeading": "CHARMÉ (PERSISTANT)",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Diminué",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Votre personnage a atteint le second stade de la perte d’âme. Ses efforts instinctifs visant à renforcer sa Volonté en cédant à ses pulsions ont échoué, son Intégrité est perdue, et sa Volonté est en train de suivre. En plus des effets de Sans âme, il ne peut plus récupérer de Volonté par le biais de sa Vertu, seulement par son Vice. Y céder n’est que reculer pour mieux sauter : à chaque fois que cela se produit, sa Volonté permanente diminue d’un point avant que ses points de Volonté ne reviennent à leur maximum. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> Perte d’âme. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Récupérez votre âme. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> Perdez un point de Volonté permanent.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 303</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-diminue",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 303,
+        "originalFrenchHeading": "DIMINUÉ (PERSISTANT)",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Dissolu",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Le personnage désire uniquement par amour du désir. Les tentations, les excès et la nonchalance le guettent. Tout jet de Calme ou de Résolution pour résister à la tentation subit un malus de -2. De plus, le personnage qui a provoqué cet État obtient un succès exceptionnel sur 3 succès au lieu de 5 lors de jets visant à tenter votre personnage. Cela vaut pour les jets de Majesté aussi bien que pour les jets Sociaux ordinaires. Cet État se dissipe automatiquement au terme d’un nombre de nuits équivalent à la Puissance de sang du Vampire qui en est responsable. Dans le cas d’une aura prédatrice, il s’agit du Vampire qui a remporté le conflit. Dans le cas d’un jet de détachement, il s’agit de la propre Puissance de sang du Vampire. Une fois que Dissolu a été résolu, votre personnage ne peut plus subir cet État pour le mois à venir. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> Conflit avec une aura prédatrice séductrice, point de rupture. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Cédez à une tentation qui constitue un point de rupture. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> S/O</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 303</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-dissolu",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 303,
+        "originalFrenchHeading": "DISSOLU",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Dominé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Un Vampire a donné à votre personnage un ordre spécifique auquel il ne peut s’opposer. Peu importe que vous vouliez suivre cet ordre ou non ; votre libre arbitre ne vous appartient plus. Si l’intitulé de votre tâche présente une fin, comme dans le cas de « Suis cet homme jusqu’à ce qu’il rentre dans un appartement, puis appelle-moi pour me donner l’adresse », l’État se résout lorsque vous avez accompli votre mission. Autrement, il prend fin au lever du soleil. Une fois cet État résolu, vous ne gardez que des souvenirs flous de ce qui s’est passé pendant que votre esprit était soumis à la volonté du Vampire. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> La Discipline Domination. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Encaissez un nombre de dégâts contondants ou létaux supérieur à votre Vigueur. Atteignez un point de rupture dans le cadre de votre mission et réussissez le jet de Résolution + Calme qui s’ensuit. Accomplissez l’ordre du Vampire. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> S/O Annexe 2 : États             303</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 303</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-domine",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 303,
+        "originalFrenchHeading": "DOMINÉ",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Dépendant",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Votre personnage est obsédé par un mortel. Cette obsession a pour objet autant l’attention de ce mortel que son sang. Votre personnage subit les effets d’un lien de sang au second stade (voir p. 100), comme s’il était lié au mortel par un Vinculum. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> Fléau du clan Daeva. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Décès du mortel. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> Vous subissez un revers du fait d’avoir satisfait votre dépendance plutôt que de vous concentrer sur vos responsabilités.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 302</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-dependant",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 302,
+        "originalFrenchHeading": "DÉPENDANT (PERSISTANT)",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Désensibilisé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Votre personnage perd tout intérêt pour le monde des vivants. Il s’éloigne de la société mortelle et ne se préoccupe que de son progrès personnel, ce qui permet à la Bête d’influencer plus directement ses actes. Tout jet pour résister à la frénésie est limité par son Humanité, et il ne peut dépenser de Volonté pour se retenir d’entrer en frénésie. Il peut toujours Chevaucher la vague. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> Échec à un jet de détachement. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Interaction constructive avec une Conscience. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> S/O</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 302</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-desensibilise",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 302,
+        "originalFrenchHeading": "DÉSENSIBILISÉ",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Dévoué",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Vous êtes fanatiquement loyal à un Vampire et êtes prêt à tout po lui. Vous ne seriez que trop heureux de lui rendre service, au mépri de votre propre sécurité, qu’il s’agisse d’emboutir un camion à plei vitesse, de vous interposer entre lui et un fou dangereux armé ou de lui donner votre femme et vos enfants pour qu’il s’amuse avec. Cette compulsion dure une nuit par point de Puissance de sang du Vampire. Vous devez dépenser un point de Volonté pour ne serait-ce que contredire les ordres de votre maître. De plus, cela équivaut immédiatement à un point de rupture à 1 en Humanité. Si vous échouez, vous vous débinez au dernier moment ; il faut que vous réussissiez le jet pour vous pousser à faire quelque chose qui va à l’encontre des désirs du Vampire. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> La Discipline Majesté. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Vous vous blessez gravement (à hauteur d’un nombre de dégâts létaux supérieur à votre Vigueur) en protégeant le Vampire, ou vous réussissez un jet lié à un point de rupture dans le cadre de cet État. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> Vous vous mettez en danger pour protéger le Vampire.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 303</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-devoue",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 303,
+        "originalFrenchHeading": "DÉVOUÉ (PERSISTANT)",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Exalté",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Votre personnage est empli de la gloire de l’admonestation de Dieu, de la grâce de sa damnation. Le feu des paroles de Longinus éveille en lui une harmonie troublante avec sa Bête. Il n’a pas besoin de dépenser de Volonté pour Chevaucher la vague, et n’a besoin que de 3 succès au lieu de 5 pour y parvenir. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> L’Atout Oint. a          <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Cédez à la frénésie ou Chevauchez la vague. rer.       <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> S/O s ;</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 304</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-exalte",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 304,
+        "originalFrenchHeading": "EXALTÉ",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Excavé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Votre personnage a pleinement perdu son âme. Il ne peut plus dépenser de Volonté pour quelque raison que ce soit, ne peut plus utiliser sa Défense en combat, ne peut plus dépenser d’Expériences, et subit de surcroît les effets de l’État Brisé (p. 302). Un joueur dont le personnage est dans cet État ne devrait continuer à le jouer que s’il existe une possibilité qu’il récupère son âme. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> Perte d’âme. z          <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Récupérez votre âme. être       <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> Le personnage est persécuté du fait de son État. où il</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 304</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-excave",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 304,
+        "originalFrenchHeading": "EXCAVÉ (PERSISTANT)",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Extatique",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">et ndis l         La faim de votre Bête a été temporairement assouvie par le biais de la sorcellerie sanguine. Tant que la Bête reste apaisée, un      votre personnage peut se nourrir comme si sa Puissance de sang était inférieure de 3 points (jusqu’à un minimum de 1), et bénéficie d’un bonus de +2 dés à tout jet pour éviter une frénésie. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> Un succès exceptionnel à un rituel de Crúac. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Nourrissez-vous, dormez ou résistez à une frénésie. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> S/O</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 304</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-extatique",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 304,
+        "originalFrenchHeading": "EXTATIQUE",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Faux souvenirs",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Vous avez des souvenirs différents de la réalité, tels qu’un fils qui n’a jamais existé, un père alcoolique et abusif alors que vous êtes orphelin, ou l’oubli total de votre mariage. En toutes circonstances, vous vous fiez à ces souvenirs ; même une preuve solide du contraire a du mal à vous faire douter. Faire face à une</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 304</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-faux-souvenirs",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 304,
+        "originalFrenchHeading": "FAUX SOUVENIRS (PERSISTANT)",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Hargneux",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Votre personnage doit asseoir sa domination et sa supériorité. S’il ne se donne pas à fond, il s’écroule. Dès lors qu’il est en opposition directe avec un autre personnage, il subit un malus de -2 dés à tout jet pour lequel il ne dépense pas de Volonté, y compris les jets en opposition ou étendus. De plus, tout jet visant à le pousser ou le forcer à se mesurer à quelqu’un n’a besoin que de 3 succès au lieu de 5 pour être un succès exceptionnel. Cet État se dissipe automatiquement au bout d’un nombre de nuits équivalent à la Puissance de sang du Vampire qui l’a déclenché. Dans le cas d’une aura prédatrice, il s’agit du Vampire qui a remporté le conflit. Dans le cas d’un jet de détachement, il s’agit de la propre Puissance de sang du Vampire. Une fois que Hargneux a été résolu, votre personnage ne peut plus subir cet État pour le mois à venir. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> Conflit avec une aura prédatrice dominante, point de rupture. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Gagnez ou perdez dans le cadre d’une opposition où l’un des participants atteint un point de rupture. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> S/O</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 305</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-hargneux",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 305,
+        "originalFrenchHeading": "HARGNEUX",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Humilié",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Votre personnage a ressenti l’influence du divin et en a tremblé. Il se sent indigne et misérable. Tant qu’il est sous l’effe de cet État, tous ses jets de Résolution subissent un malus de -2 dés, et il ne peut regagner de la Volonté grâce à son Requiem. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> Échec critique lors d’un rituel de Sorcellerie thébaine. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Regagnez de la Volonté en utilisant votre Masque. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> S/O</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 305</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-humilie",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 305,
+        "originalFrenchHeading": "HUMILIÉ",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Hypnotisé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La volonté de votre personnage est inféodée à celle d’un Vampire. Vous n’êtes pas visiblement sous hypnose ; juste un peu laconique et réservé par rapport à d’habitude, sans plus. Lorsque le Vampire qui vous a mis dans cet État vous donne un ordre, vous ne pouvez résister. S’il s’agit de quelque chose que vous ne feriez d’ordinaire pas, il se peut que vous ayez l’air d’avo été hypnotisé ou de faire du somnambulisme, mais en soi, votre apparence et votre façon d’agir ne sortent pas de l’ordinaire. Lorsque vous résolvez cet État, vous bénéficiez d’un bonus de</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 305</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-hypnotise",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 305,
+        "originalFrenchHeading": "HYPNOTISÉ",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Illusionné",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Vous croyez quelque chose qui n’a aucun fondement : quelqu’un empoisonne votre nourriture, votre fille a été remplacée par un sosie, quelque chose vit dans les ombres de votre appartement, etc. Cette illusion n’est pas renforcée par des hallucinations ; vous pouvez croire que vous êtes couvert d’araignées, mais il vous suffit de vous regarder pour vous assurer du contraire. Les microbes, en revanche... Vous ne pouvez pas réellement ignorer votre délire, mais en dépensant un point de Volonté, vous pouvez vous inventer une raison (qui paraîtra, certes, complètement insensée à n’importe qui d’autre) qui expliquera pourquoi votre illusion ne s’applique pas dans la situation présente. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> La Discipline Cauchemar. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Vous vous défaites de votre illusion pour de bon, ou détruisez le Vampire à la source de votre paranoïa. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> Vous vous accrochez à votre croyance paranoïaque en dépit du bon sens.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 305</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-illusionne",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 305,
+        "originalFrenchHeading": "ILLUSIONNÉ (PERSISTANT)",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Investi",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Votre personnage a été investi d’un devoir par son clan, sa ligue ou sa famille, et cette responsabilité n’est pas à prendre à la légère. Tout jet en rapport avec sa mission bénéficie du 8-relance. Tout autre jet perd le 10-relance. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> L’Atout Membre d’une dynastie. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Accomplissez votre mission, échouez votre mission. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> S/O Annexe 2 : États            305</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 305</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-investi",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 305,
+        "originalFrenchHeading": "INVESTI",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Ivre",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Votre personnage est sous l’emprise de l’alcool, d’une drogu ou de toute autre substance intoxicante. Il n’est probablement pas affecté au point d’halluciner, mais ses inhibitions et ses réflexes sont dangereusement amoindris. Tout jet de dés impliquant la Dextérité ou l’Astuce se fait avec un malus de - dés. Si un autre personnage tente une Manœuvre sociale contre lui, le nombre de Portes à ouvrir est diminué de 2. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> Consommation excessive d’alcool ou de drogue. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Prenez quelques heures de sommeil, atteignez un point de rupture. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> S/O</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 306</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-ivre",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 306,
+        "originalFrenchHeading": "IVRE",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Languide",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Votre personnage sent la torpeur approcher. Il devient de p en plus engourdi chaque nuit, pour finir par céder au Sommeil des âges. Chaque nuit qui passe entraîne un malus cumulatif de -1 dé à toutes ses actions. De plus, se réveiller de son somme diurne lui coûte l’équivalent de sa Puissance de sang en Vitae <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> Perte d’une Conscience. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Tombez en torpeur. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> S/O</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 306</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-languide",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 306,
+        "originalFrenchHeading": "LANGUIDE",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Perte de contrôle",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Votre personnage a commis un dérapage lors d’un rituel de sorcellerie sanguine. Tout jet consécutif dans le cadre de l’action étendue subit un malus de -3 dés. Résoudre cet État ne rapporte aucun Battement. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> Échec critique lors d’un rituel de sorcellerie sanguine. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Mettez fin au rituel. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> S/O</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 306</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-perte-de-controle",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 306,
+        "originalFrenchHeading": "PERTE DE CONTROLE",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Repu",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Votre personnage a fourni un défouloir à sa Bête, la retenant ainsi de le pousser à la frénésie. Tant qu’il est dans cet État, il bénéficie d’un bonus de +1 dé pour résister à la frénésie. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> La Discipline Animalisme. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Vous cédez à la frénésie ou êtes exposé à un fort risque de frénésie (c’est-à-dire toute situation avec un malus d’au moins -3 pour y résister). <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> S/O</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 306</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-repu",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 306,
+        "originalFrenchHeading": "REPU",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Sans âme",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>à Votre personnage a atteint le premier stade de la perte d’âme. Sans son âme, il ne peut plus tenter d’abjurer les esprits, de les conjurer ou de les enfermer (voir le Manuel des Chroniques des Ténèbres ou The God-Machine Chronicle). Il est aussi plus on.   vulnérable à la possession : tout jet de dés pour résister à une telle tentative de la part d’une autre entité subit un malus de -2 dés. Les effets sur son Intégrité et sa Volonté sont cependant</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 306</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-sans-ame",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 306,
+        "originalFrenchHeading": "SANS AME (PERSISTANT)",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Servile",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><h3 class=\"cofd-fr-section\">Résolution de l’État</h3><p class=\"cofd-fr-rules\">Un Vampire a écrasé votre libre arbitre, et vous avez du mal à vous opposer à ce qu’il exige de vous, même lorsqu’il n’utilise pas ses pouvoirs surnaturels pour cela. Il peut vous donner des ordres comme si vous étiez Hypnotisé, même si vous n’êtes pas dans cet État. Vous pouvez dépenser un point de Volonté pour résister à ses ordres, mais il peut se contenter de vous mettre en état d’Hypnose pour vous mener à la baguette. Altérer votre mémoire nécessite toujours l’usage de Domination. Cet État se dissipe automatiquement au bout d’une semaine, mais le Vampire peut le renouveler durant cette période <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Sources potentielles :</strong> La Discipline Domination. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Résolution :</strong> Encaissez un nombre de dégâts létaux supérieur à votre Vigueur dans le cadre d’un ordre donné par le Vampire. Atteignez un point de rupture dans le cadre de votre mission et réussissez le jet qui s’ensuit. <br class=\"cofd-fr-break\"/><strong class=\"cofd-fr-label\">Battement :</strong> Le Vampire vous pousse à commettre quelque chose auquel vous vous refuseriez d’ordinaire.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 307</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-servile",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 307,
+        "originalFrenchHeading": "SERVILE (PERSISTANT)",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Souillé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage a commis une diablerie et en conserve des traces de l’âme de sa victime. Une fois par chapitre, la victime</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 307</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-souille",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 307,
+        "originalFrenchHeading": "SOUILLÉ",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Terrifié",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>uelque chose vous a fait peur au point de vous faire perdre e pensée cohérente, comme de contempler le vide d’une eur de cent étages ou de voir une tarentule de la taille de votre g grimper le long de votre jambe. Quoi qu’il en soit, vous devez en soustraire immédiatement. Votre unique priorité est de barrer loin de ce qui vous a effrayé, et au diable vos affaires, amis et vos alliés. Si quelqu’un essaie de vous empêcher de vous ir, vous n’hésiterez pas à utiliser la force. Vous ne pouvez vous ocher de la source de votre peur ou lui faire quoi que ce soit. e seul moyen de vous en sortir implique de vous rapprocher a source de votre peur, vous vous écroulez dans un accès de eur. Toute créature surnaturelle encline à une perte de contrôle, mpris un Vampire, doit faire un jet pour résister à la frénésie. État dure jusqu’à la fin de la scène, et ses effets peuvent être rés pour une durée d’un tour au prix d’un point de Volonté. ources potentielles : La Discipline Cauchemar, se retrouver à face avec une phobie. ésolution : Échappez à la source de votre peur. attement : S/O Annexe 2 : États            307</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 307</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-terrifie",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 307,
+        "originalFrenchHeading": "TERRIFIÉ",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "À fleur de peau",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>otre personnage a failli perdre le contrôle. Sa Bête l’a ailli et il l’a rejetée, mais elle reste proche. Tant que cet État pas été résolu, tout jet pour résister à la frénésie subit un us cumulatif de -1 dé. Par exemple, au bout de trois fois où re personnage a résisté, notez « À fleur de peau -3 » sur votre ille de personnage. ources potentielles : Résister à une frénésie. ésolution : Tuez. Cédez à une frénésie. Ayez une interaction structive avec votre Conscience. attement : S/O</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 301</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-a-fleur-de-peau",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 301,
+        "originalFrenchHeading": "À FLEUR DE PEAU",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  },
+  {
+    "name": "Étourdi",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage n’arrive pas à réfléchir convenablement, 304    Vampire : le Requiem</p><hr/><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 304</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-etourdi",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 304,
+        "originalFrenchHeading": "ÉTOURDI",
+        "category": "vampire-condition",
+        "contentVersion": "0.6.0"
+      }
+    }
+  }
+]

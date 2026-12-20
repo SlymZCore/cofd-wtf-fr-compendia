@@ -1,0 +1,785 @@
+[
+  {
+    "name": "Chair de loup",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Sang-de-Loup est vulnérable à l’argent. Elle subit des dégâts aggravés causés par l’argent exactement comme un loup-garou. L’argent bloque également toute régénération comme il le ferait chez un loup-garou. De plus, un contact physique avec l’argent provoque sur sa peau des rougeurs irritantes et prurigineuses.</p><p><strong>Avantage :</strong> La chair de la Sang-de-Loup est différente, plus proche de celle de ses cousins plus puissants. Elle régénère comme un loup-garou doté d’<strong>Instinct primal 1</strong>. La Sang-de-Loup peut dépenser <strong>1 point de Volonté</strong> pour guérir des dégâts létaux.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 300 — A WOLF’S MEAT</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-a-wolfs-meat",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 300,
+        "originalName": "A WOLF’S MEAT",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Problèmes de colère",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Beaucoup de Sang-de-Loup ont mauvais caractère. Pour celle-ci, ce tempérament n’est pas seulement un problème : il peut devenir mortel. Cette Sang-de-Loup possède un déclencheur de Kuruth spécifique. Elle peut rester en <strong>Wasu-Im pendant 15 minutes</strong>, mais passe la même durée en <strong>Basu-Im</strong>.</p><p><strong>Avantage :</strong> La Sang-de-Loup prend la forme <strong>Dalu</strong> pendant les deux phases du Kuruth et bénéficie de tous les avantages de cette forme, notamment ses traits améliorés et sa régénération.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 300 — ANGER ISSUES</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-anger-issues",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 300,
+        "originalName": "ANGER ISSUES",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Morsure",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Sang-de-Loup possède une mâchoire épaisse. On la décrit volontiers comme « carrée », « taillée comme une brique » ou « solide », même si elle n’est pas particulièrement bagarreuse. Elle donne l’impression de pouvoir encaisser. Ses dents sont remarquablement blanches, solides et acérées.</p><p>Toute tentative pour paraître inoffensive ou se faire sous-estimer subit une pénalité : la Sang-de-Loup souffre de <strong>−3</strong> à ces jets.</p><p><strong>Avantage :</strong> Ses dents ne sont pas seulement acérées, elles sont dangereusement tranchantes. Grâce à cette biologie inhabituelle, elle peut distendre sa mâchoire et mordre violemment tout ce qui peut y entrer. Elle peut effectuer une attaque de morsure <strong>sans avoir d’abord à agripper</strong> sa cible et inflige <strong>+1 dégât létal</strong> lorsqu’elle réussit.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 300 — BITE</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-bite",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 300,
+        "originalName": "BITE",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Mordu",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Que ce soit la cause ou la conséquence de sa nature de Sang-de-Loup, un loup-garou a mordu le personnage. Les circonstances ont pu être très diverses, mais la morsure a laissé une cicatrice terrible et surnaturelle qui ne s’est jamais complètement refermée. Les loups-garous et autres créatures capables de suivre une piste à l’odeur bénéficient de <strong>+3</strong> pour la suivre.</p><p><strong>Avantage :</strong> Le sang qui suinte lentement de la morsure provoque des visions chez quiconque le goûte. La vision indique où se trouve le corps de la victime la plus proche et la plus récente d’une attaque de loup-garou dans la région. Si personne n’y est mort, elle révèle à la place des victimes encore vivantes d’une telle attaque.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 300 — BITTEN</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-bitten",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 300,
+        "originalName": "BITTEN",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Doigts habiles",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les mains de la Sang-de-Loup ont quelque chose d’étrange. Ses doigts peuvent être trop longs, son index plus long que son majeur, tous de la même longueur ou dotés d’articulations inhabituelles. Quelle que soit la manifestation, ses mains tressaillent et se déplacent bizarrement. Ses doigts papillonnent lorsqu’elle parle et se replient selon des angles étranges lorsqu’elle parvient à les tenir immobiles.</p><p><strong>Avantage :</strong> La manière dont ses doigts bougent, ainsi que les postures et mouvements propres à ces Sang-de-Loup, la rendent naturellement utile lors d’un rituel. Elle peut réaliser spontanément des mudras. Les rituels se déroulent simplement mieux en sa présence. Lorsqu’elle participe à un rituel, qu’elle le dirige ou qu’elle aide quelqu’un d’autre, elle utilise la mécanique d’<strong>Action avancée</strong> (p. 162).</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 301 — CLEVER FINGERS</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-clever-fingers",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 301,
+        "originalName": "CLEVER FINGERS",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Le diable intérieur",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Sang-de-Loup dégage quelque chose de mauvais. Elle n’est pas intrinsèquement démoniaque, satanique ni même malfaisante, mais les autres la perçoivent ainsi. Elle peut porter d’étranges taches de naissance, avoir les sourcils joints ou présenter d’autres signes traditionnellement associés au démoniaque ; en réalité, elle n’est qu’une Sang-de-Loup.</p><p><strong>Avantage :</strong> De même que les Sang-de-Loup ont influencé les mythes sur les loups-garous, ces mythes ont parfois fini par influencer leurs Tells. Dans ce cas précis, être confrontée de manière insistante à une iconographie religieuse manifeste provoque sa transformation en <strong>Dalu</strong>. Elle reste en Dalu jusqu’à ce qu’elle quitte la scène et bénéficie des avantages physiques de cette forme. Brandir une croix, ou même lui tendre ostensiblement un tract religieux, suffit.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 301 — DEVIL INSIDE</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-devil-inside",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 301,
+        "originalName": "DEVIL INSIDE",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Mauvais œil",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’un des yeux de la Sang-de-Loup est différent : rouge, blanc ou bleu très pâle, il paraît manifestement anormal dans son visage. Elle peut essayer de le dissimuler, mais cacher un œil reste toujours maladroit.</p><p><strong>Avantage :</strong> Comme dans les légendes, le Mauvais œil peut produire une sorte de malédiction lorsque la Sang-de-Loup fixe quelqu’un. Choisissez une action précise, dépensez <strong>1 Volonté</strong> et effectuez <strong>Manipulation + Occultisme</strong>. La victime résiste avec <strong>Résolution + Instinct primal</strong>. En cas de succès, la prochaine fois que la victime accomplit cette action, le résultat est automatiquement un <strong>échec critique</strong>, bien qu’elle gagne un Beat. Les utilisations successives du Mauvais œil sur le même personnage subissent un <strong>−1 cumulatif</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 301 — EVIL EYE</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-evil-eye",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 301,
+        "originalName": "EVIL EYE",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Exaltant",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Lorsqu’il transpire, le Sang-de-Loup dégage une odeur vivifiante aussi irrésistible qu’addictive. Le personnage est souvent physiquement attirant, mais les deux phénomènes ne vont pas nécessairement de pair.</p><p><strong>Avantage :</strong> Une fois par scène, participer avec le Sang-de-Loup à une activité physiquement épuisante — à condition qu’il y ait un contact peau contre peau entre lui et l’autre personnage — prend une qualité euphorique pour tous les deux. Il peut s’agir aussi bien d’un rapport sexuel consenti que d’une partie de basket particulièrement rude. Dès que leur sueur se mêle, les deux personnages récupèrent <strong>1 point de Volonté</strong>.</p><p>Cependant, l’odeur et la sensation créent une dépendance. À la prochaine occasion de renouveler l’expérience avec le Sang-de-Loup, l’autre personnage doit le faire, même si le moment est très inopportun ; sinon, il perd <strong>1 point de Volonté</strong> jusqu’à ce que le Sang-de-Loup accepte de nouveau de partager volontairement cette activité.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 301 — EXCITING</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-exciting",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 301,
+        "originalName": "EXCITING",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Familier",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Sang-de-Loup ne reste jamais seule bien longtemps. Qu’il s’agisse d’un esprit ou d’un animal, elle est constamment suivie par une créature familière qu’elle n’a jamais invitée dans sa vie. Chaque fois que le familier est blessé, la Sang-de-Loup subit le premier point de dégâts à sa place.</p><p><strong>Avantage :</strong> Le familier est un spécimen particulièrement intelligent de son espèce, sans toutefois manifester une intelligence surnaturelle. Il est loyal envers la Sang-de-Loup. S’il s’agit d’un esprit, le familier est un <strong>Hursih</strong> (p. 183). S’il s’agit d’un animal, il peut être de n’importe quelle espèce dont la Taille ne dépasse pas celle d’un petit chien. Il n’est pas hostile envers la Sang-de-Loup, mais ne l’aide pas nécessairement toujours. Lorsque la Sang-de-Loup subit des dégâts, <strong>le premier point est infligé au familier à sa place</strong>, sauf si cela devait tuer la créature.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 301 — FAMILIAR</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-familiar",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 301,
+        "originalName": "FAMILIAR",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Putain de moche",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les bras de la Sang-de-Loup sont trop longs. Elle est velue, même si son poil peut être bien entretenu, doux, sain et soyeux. Elle est voûtée et prognathe. Ses sourcils se rejoignent. Elle a des crocs plutôt que des dents. Au final, elle n’a rien d’attirant ni d’agréable et rebute souvent ceux qui ne la connaissent que superficiellement. Aucun jet de première impression effectué par le personnage ne bénéficie du <strong>10-again</strong>.</p><p><strong>Avantage :</strong> Il y a quelque chose de tragique dans l’état de la Sang-de-Loup, et la sympathie que cela suscite peut beaucoup l’aider dès que quelqu’un regarde au-delà des apparences. Après la première rencontre, elle peut dépenser <strong>1 Volonté</strong> pour ajouter le score d’<strong>Empathie</strong> d’un personnage à n’importe quelle action sociale effectuée contre ce personnage.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 301 — FUCK UGLY</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-fuck-ugly",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 301,
+        "originalName": "FUCK UGLY",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Monture",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Sang-de-Loup entend souvent les murmures des esprits et peut les inviter à parler à travers elle. Lorsqu’elle le fait, elle subit l’interdit de l’esprit soit du crépuscule jusqu’à l’aube, soit de l’aube jusqu’au crépuscule.</p><p><strong>Avantage :</strong> La Sang-de-Loup peut inviter des esprits présents dans le Crépuscule à parler à travers elle. Cela ne constitue pas une possession et ne donne pas à l’esprit l’occasion de se Fetter à elle. Elle peut aussi devenir <strong>Résonante</strong> ou <strong>Open</strong> pour un esprit particulier. Aucun jet n’est nécessaire : il faut seulement que la Sang-de-Loup soit volontaire et que l’esprit soit intéressé.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 301 — HORSE</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-horse",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 301,
+        "originalName": "HORSE",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Mal des Hôtes",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Par moments, la Sang-de-Loup est simplement prise de douleurs : migraine, ventre qui lance, crampes, saignements de nez ou menstruations spontanées. Rien de tout cela n’est aléatoire : ces douleurs sont directement liées à la présence d’Hôtes. Pour une raison inconnue, la Sang-de-Loup est exceptionnellement sensible à l’existence des shartha, et la douleur s’intensifie à mesure qu’elle se rapproche de cette présence étrangère.</p><p><strong>Avantage :</strong> Aucun jet n’est nécessaire pour détecter des Hôtes. Si un Hôte se trouve dans un rayon de <strong>10 miles</strong>, la douleur commence et peut imposer <strong>−2 aux jets de Sang-froid</strong>. Il est possible d’utiliser la douleur pour « pister » l’Hôte, mais cela demande des jets de <strong>Vigueur + Survie</strong> à la place des jets de pistage habituels. Le joueur peut transformer un échec en échec critique ; dans ce cas, la Sang-de-Loup subit de véritables dégâts proportionnels à la puissance de l’Hôte qu’elle suit.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 301 — HOST-ACHE</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-host-ache",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 301,
+        "originalName": "HOST-ACHE",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Peau du menteur",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Entailler la peau du Sang-de-Loup ne révèle ni chair ni os, mais une épaisse fourrure. Il saigne malgré tout, mais le sang coule sur un pelage de loup emmêlé qui sent fortement les bois et la viande fraîche. Quiconque voit la fourrure sous la peau subit la <strong>Lunacie</strong> comme s’il observait la forme <strong>Urshul</strong> d’un loup-garou.</p><p><strong>Avantage :</strong> Cette couche supplémentaire de chair accorde en permanence au Sang-de-Loup une <strong>armure 1/1</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 302 — LIAR’S SKIN</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-liars-skin",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 302,
+        "originalName": "LIAR’S SKIN",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Marqueur",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les sécrétions du Sang-de-Loup possèdent quelque chose d’unique. Il laisse littéralement sa marque par sa sueur, ses larmes, son sang ou d’autres fluides corporels. Une simple empreinte de main moite peut laisser une impression perceptible même aux sens humains ; des sécrétions plus marquées produisent une impression plus forte.</p><p><strong>Avantage :</strong> La Sang-de-Loup peut « marquer » toute zone à laquelle elle a accès grâce à l’Atout <strong>Lieu sûr</strong>. Quiconque pénètre dans cette zone peut effectuer, par une action réflexive, <strong>Résolution + Sang-froid</strong>. En cas de succès, la personne comprend que cet endroit « appartient » à la Sang-de-Loup ; en cas d’échec, elle subit la Condition <strong>Démoralisé</strong>. De plus, si le propriétaire d’un Atout Lieu sûr dans la zone ne conteste pas la marque pendant un mois, il perd temporairement <strong>1 point</strong> de Lieu sûr.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 302 — MARKER</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-marker",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 302,
+        "originalName": "MARKER",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Marqué par la Lune",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le Sang-de-Loup porte quelque part sur le corps une marque de naissance semblable à un tatouage, visible uniquement lorsqu’une phase lunaire déterminée est présente dans le ciel. Elle se trouve généralement à un endroit difficile à cacher ; sinon, le personnage ressent un profond malaise à la couvrir et doit dépenser <strong>1 Volonté</strong> pour la dissimuler lorsque la phase correspondante est dans le ciel.</p><p><strong>Avantage :</strong> Lorsque la marque est visible parce que la phase lunaire correspondante est dans le ciel, le Sang-de-Loup peut infliger à une victime l’<strong>Aspect du Chasseur</strong> associé à cet auspice.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 302 — MOON MARKED</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-moon-marked",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 302,
+        "originalName": "MOON MARKED",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Meute fantôme",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Sang-de-Loup appartient à une meute qui n’existe que pour elle. Des loups fantomatiques, peut-être des esprits ou des fantômes, rôdent constamment à la périphérie de sa perception. Ils n’envahissent pas les espaces humains et n’apparaissent donc ni en cours ni sur son lieu de travail, mais même lorsqu’elle est à l’intérieur ils signalent leur présence par des hurlements ou des yeux luisant derrière une fenêtre.</p><p><strong>Avantage :</strong> Une Sang-de-Loup dotée d’une Meute fantôme n’est jamais vraiment seule. Elle bénéficie de <strong>+2 à tous les jets pour résister à la peur</strong> et peut acheter l’Atout <strong>Dynamique de meute</strong> (p. 107) sans en subir les inconvénients.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 303 — PHANTOM PACK</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-phantom-pack",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 303,
+        "originalName": "PHANTOM PACK",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Yeux perçants",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les yeux du personnage percent littéralement le Crépuscule. Ils sont d’une couleur inhabituelle, exceptionnellement vive, et accrochent la lumière comme ceux d’un loup dans la nuit. Il est difficile de les cacher, et leur éclat demeure même derrière des lentilles de contact. Elle voit des choses que les gens ordinaires pensent inexistantes, sans pouvoir cesser de les voir.</p><p><strong>Avantage :</strong> Ses yeux voient de l’autre côté. Elle perçoit toutes sortes de créatures du <strong>Crépuscule</strong>. Fantômes, esprits et anges lui apparaissent aussi clairement que les êtres humains aux yeux de tout le monde. Elle ne peut pas désactiver cette capacité.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 303 — PIERCING EYES</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-piercing-eyes",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 303,
+        "originalName": "PIERCING EYES",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Seconde peau",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Sang-de-Loup est née avec une peau de loup. Elle n’était pas attachée à elle : cette peau vivante est sortie du ventre de sa mère au même moment qu’elle. Elle respire à sa manière, possède une sorte de battement de cœur et est manifestement vivante. Elle ne pense pas réellement, mais elle ressent, et la Sang-de-Loup perçoit instinctivement ses émotions. Toutes deux sont liées à un niveau profond. La Sang-de-Loup prend soin de cette peau, la nourrit et la protège. Une fois par semaine, elle doit la laisser courir. Tant qu’elle la porte au moins une fois par semaine, tout va bien.</p><p>Si sept jours se sont écoulés sans qu’elle ait couru avec sa peau, elle doit effectuer un jet de <strong>Résolution + Sang-froid</strong> lorsqu’elle se trouve dans une situation stressante. Ce jet subit un malus cumulatif de <strong>−1 par semaine supplémentaire</strong> écoulée. En cas d’échec, elle doit fuir la scène et retourner auprès de sa peau afin de pouvoir la laisser se déchaîner.</p><p><strong>Avantage :</strong> Lorsque la Sang-de-Loup revêt la peau de son « frère » ou de sa « sœur » directement sur sa peau nue, elle se transforme en <strong>Urhan</strong>. Elle bénéficie de tous les avantages de cette forme, notamment de ses traits améliorés et de sa régénération comme un loup-garou. Tant qu’elle possède sa peau, elle peut se transformer à volonté.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 303 — SECOND SKIN</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-second-skin",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 303,
+        "originalName": "SECOND SKIN",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Métamorphosé",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La pleine lune contrôle le corps de la Sang-de-Loup comme dans les vieux mythes. Pendant la nuit précédant la pleine lune, la nuit de la pleine lune elle-même et la nuit suivante, la Sang-de-Loup subit au crépuscule une transformation douloureuse et prend la forme <strong>Urshul</strong>. Elle ne peut pas résister : la transformation se produit simplement au crépuscule et prend fin à l’aube.</p><p><strong>Avantage :</strong> Sous forme Urshul, la Sang-de-Loup bénéficie de tous les avantages de cette forme, y compris ses traits améliorés et sa régénération ; elle provoque également la <strong>Lunacie</strong> comme un loup-garou.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 303 — SHAPE-SHIFTED</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-shape-shifted",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 303,
+        "originalName": "SHAPE-SHIFTED",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Jumeau d’Ombre",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Vous auriez dû avoir un jumeau, mais il n’a pas survécu jusqu’à la naissance. À la place, il est passé dans l’Ombre et y a grandi. Un lien profond vous unit.</p><p><strong>Avantage :</strong> À un locus, vous pouvez échanger vos places, ce qui vous permet de <strong>Reach</strong>.</p><p>Bien entendu, votre jumeau possède sa propre volonté et son propre esprit. Il préfère sa vie dans l’Ombre et n’est pas toujours heureux de cet échange.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 303 — SHADOW TWIN</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-shadow-twin",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 303,
+        "originalName": "SHADOW TWIN",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Écorcheur",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La peau du Sang-de-Loup est anormalement fine, rose et constamment luisante. On dirait presque que les couches supérieures de son derme ne se sont jamais formées, ou qu’il a été écorché. Sa peau suinte même lorsqu’elle est recouverte de maquillage ou de vêtements.</p><p><strong>Avantage :</strong> La peau du Sang-de-Loup accepte facilement celle des autres. S’il possède la peau d’un autre être humain d’une taille et d’un poids approximativement similaires, il peut la fixer sur son propre corps et prendre l’apparence de la personne à laquelle elle appartenait. Cette fausse peau n’accorde aucune capacité surnaturelle permettant d’imiter l’ancien propriétaire. Elle dure aussi longtemps que le Sang-de-Loup la porte, mais tombe en morceaux dès qu’il l’enlève.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 303 — SKINNER</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-skinner",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 303,
+        "originalName": "SKINNER",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Double spirituel",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Sous le coup du stress ou de la frustration — et parfois sans raison apparente — la Sang-de-Loup ne dort pas réellement. Son esprit quitte son corps et part provoquer désordre et violence, comme si son Ça avait pris le contrôle. Son esprit se déchaîne chaque fois qu’elle s’endort alors qu’il lui reste au plus la moitié de sa Volonté totale. Le matin, elle se réveille endolorie mais souvent satisfaite, avec seulement des souvenirs flous de ce qu’elle a fait pendant la nuit.</p><p><strong>Avantage :</strong> Tant qu’elle est désincarnée, le personnage est guidé par son Vice. Elle peut interagir avec le monde comme une personne normale, mais reste en réalité dépourvue de corps. Les dégâts physiques ne la blessent pas : ils <strong>discorporent</strong> simplement son esprit, qui retourne immédiatement dans son corps endormi. Dans cet état, satisfaire son Vice lui rend <strong>2 points de Volonté</strong> au lieu d’un, tandis que satisfaire sa Vertu ne lui rapporte rien.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 303 — SPIRIT DOUBLE</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-spirit-double",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 303,
+        "originalName": "SPIRIT DOUBLE",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Odeur forte",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Sang-de-Loup possède une odeur particulièrement perceptible. Elle est immédiatement reconnaissable et n’appartient qu’à elle. Ce n’est pas une mauvaise odeur, simplement une odeur si forte que même un nez humain peut l’identifier uniquement à l’odorat.</p><p><strong>Avantage :</strong> Son odeur saine ne fait pas de la Sang-de-Loup le centre de l’attention, mais les gens ont conscience de sa présence. Toute tentative pour remarquer quoi que ce soit à son sujet <em>autre</em> que son odeur et le simple fait qu’elle est présente dans la scène subit un <strong>−2</strong>. Elle peut mentir, voler ou tricher : personne ne prête attention à cela.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 303 — STRONG SCENT</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-strong-scent",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 303,
+        "originalName": "STRONG SCENT",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Troisième mamelon",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Au Moyen Âge, on aurait peut-être parlé d’un « téton de sorcière » ; la médecine moderne le qualifierait simplement de vestigial. Le Sang-de-Loup possède un troisième mamelon quelque part sur la poitrine. Il arrive qu’il laisse couler du lait ou du sang. Comme les sorcières des anciens récits, le Sang-de-Loup peut utiliser ce mamelon supplémentaire pour nourrir les esprits — ce qui a peut-être contribué autrefois à l’image du familier.</p><p><strong>Avantage :</strong> En dépensant <strong>1 Volonté</strong> et en subissant <strong>1 dégât contondant</strong>, il peut laisser s’écouler <strong>1 point d’Essence</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 303 — THIRD NIPPLE</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-third-nipple",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 303,
+        "originalName": "THIRD NIPPLE",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Langues",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Il arrive que des mots étranges, profanes et étrangers s’échappent de la bouche de la Sang-de-Loup à la place de la langue qu’elle essaie de parler. Chaque fois qu’un personnage échoue à un jet impliquant de parler ou de chanter, il peut transformer cet échec en <strong>échec critique</strong>. Il gagne alors un Beat et subit les conséquences de marmonnements trébuchants prononcés accidentellement dans la langue de l’Ombre. Pour les humains, ces sons sont horribles et impossibles ; pour les loups-garous et les esprits, il semble impossible qu’une bouche humaine ait pu former ces mots.</p><p><strong>Avantage :</strong> La Sang-de-Loup peut se forcer à parler en langues. En dépensant <strong>1 Volonté</strong>, elle peut parler la <strong>Première Langue</strong> pendant le reste de la scène.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 304 — TONGUES</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-tongues",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 304,
+        "originalName": "TONGUES",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Pierre de passage",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Sang-de-Loup est une sorte de vortex où la frontière entre la Chair et l’Esprit est affaiblie. Les esprits, ainsi que les créatures de chair qui cherchent à atteindre le Crépuscule, ont tendance à être inconsciemment attirés vers elle.</p><p><strong>Avantage :</strong> La Sang-de-Loup compte comme un <strong>locus à un point</strong> pour les esprits et autres entités qui tentent de <strong>Reach</strong> vers le côté opposé. Elle peut refermer la brèche créée par sa simple existence, mais cela exige de la concentration et la rend vulnérable à la possession en lui imposant la <strong>Condition Open</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 304 — WAYSTONE</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-waystone",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 304,
+        "originalName": "WAYSTONE",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  },
+  {
+    "name": "Signe du loup",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tell.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le Sang-de-Loup n’y est pour rien, mais chaque fois qu’il séjourne trop longtemps dans un endroit, des signes de loups et d’activité lupine apparaissent progressivement. Traces de pattes, excréments, feuilles remuées et lapins morts surgissent partout où il reste plus de quelques heures. Un naturaliste examinant son appartement croirait qu’il y héberge une meute de loups, aussi impossible que cela puisse paraître.</p><p><strong>Avantage :</strong> En dehors du fait qu’il doit apprendre à nettoyer beaucoup de boue sur les tapis, le Sang-de-Loup est <strong>impossible à pister à l’odeur</strong>. Les loups — qui n’existent pas — n’ont aucune odeur cohérente, mais tout ce qu’ils laissent derrière eux suffit à brouiller la piste olfactive de quiconque cherche spécifiquement le Sang-de-Loup.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 304 — WOLF SIGN</em></p></div>",
+      "rating": 0
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-tell-wolf-sign",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 304,
+        "originalName": "WOLF SIGN",
+        "contentVersion": "0.4.1",
+        "subtype": "tell"
+      }
+    }
+  }
+]

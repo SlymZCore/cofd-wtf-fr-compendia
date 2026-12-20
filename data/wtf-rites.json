@@ -1,0 +1,692 @@
+[
+  {
+    "name": "Enchaîner la rage",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Ce pacte conclu avec les esprits de rage retarde la fureur, mais seulement pour un temps. À la fin, la bête enchaînée doit être libérée.</p><p><strong>Symboles :</strong> Rage, calme, entraves, aube.</p><p><strong>Exemple de rite :</strong> Certaines meutes du nord de la Scandinavie se poussent jusqu’à une fureur écumante sous la lumière du soleil naissant, hurlent leur colère dans des jarres gravées et lacèrent leur propre chair jusqu’à l’épuisement. Elles se jettent ensuite dans des eaux glacées. <strong>Vigueur + Survie</strong>.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet par minute.</p><p><strong>Durée :</strong> 1 mois.</p><p><strong>Succès :</strong> Le rite affecte tous les Uratha participants. Il lie à chacun un récipient ou un objet-focus, comme une bouteille ou un morceau de chaîne. Tant que l’Uratha garde ce focus sur lui, obtenir au total <strong>cinq tours de lucidité</strong> au cours d’une période de Wasu-Im — pas nécessairement consécutifs — met immédiatement fin à la rage. À la fin du mois, ou si le focus est brisé ou retiré à son porteur, l’Uratha entre immédiatement en Wasu-Im.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 139 — CHAIN RAGE</em></p></div>",
+      "level": 1,
+      "riteType": "Wolf Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-chain-rage",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 139,
+        "originalName": "CHAIN RAGE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Messager",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Don de Luna aux enfants de la Lune, ce rite est un moyen de communication courant parmi les Tribus de la Lune. Les Purs refusent de l’utiliser.</p><p><strong>Symboles :</strong> La lune, le vent ou le souffle, la musique, les liens.</p><p><strong>Exemple de rite :</strong> Les participants montent au sommet d’une montagne ou d’un haut bâtiment sous le ciel nocturne, reliés par des chaînes garnies de clochettes. Ils tirent les uns sur les autres comme des vents hurlants ; le ritemaster force les autres à genoux dans cette lutte de chaînes, puis chante vers le ciel. <strong>Force + Bagarre</strong>.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet toutes les 5 minutes.</p><p><strong>Succès :</strong> Le ritemaster envoie un message qui ne doit pas demander plus de cinq respirations pour être prononcé. Des Lunes le transmettent au loup-garou nommé pendant le rite ; le destinataire l’entend dans son oreille comme une récitation douce et mélodieuse en Première Langue, dépourvue de l’accent et des intonations originales du ritemaster. Le rite n’a aucune limite de portée : il peut atteindre un loup-garou n’importe où dans le monde, arrive presque instantanément avec une précision parfaite et ne peut être ni détecté ni intercepté.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 140 — MESSENGER</em></p></div>",
+      "level": 1,
+      "riteType": "Wolf Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-messenger",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 140,
+        "originalName": "MESSENGER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Esprit en bouteille",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Louve de la Mort enseigna de nombreux secrets occultes à ses disciples ; ce rite constitue une étrange application des lois de l’entrave, une faille que les initiés savent exploiter.</p><p><strong>Ce rite n’est enseigné qu’aux Ombres d’Os.</strong></p><p><strong>Symboles :</strong> Bouteilles, stase, air, mort.</p><p><strong>Exemple de rite :</strong> Le rite est généralement accompli au milieu de carillons d’os, tandis que des fumées capiteuses s’élèvent de braseros où brûlent des morceaux d’ambre — de préférence contenant des insectes emprisonnés ; certains ritemasters utilisent plutôt de la glace. Une bouteille gravée sert de foyer aux incantations. <strong>Intelligence + Occultisme</strong>.</p><p><strong>Action :</strong> Étendue — <strong>5 succès par Rang d’esprit</strong> que la bouteille pourra contenir, un jet toutes les 10 minutes.</p><p><strong>Succès :</strong> Le rite transforme une bouteille en récipient capable d’aspirer un esprit lorsqu’elle est ouverte. Seul l’esprit le plus proche est affecté, et le Rang maximal pouvant être absorbé dépend de la puissance obtenue par le rite. L’esprit ne peut pas résister à l’attraction de la bouteille, mais dispose d’<strong>un tour par Rang</strong> pour fuir la zone, tuer le porteur de la bouteille ou détruire le récipient ; une fois ce délai écoulé, il est enfermé à l’intérieur.</p><p>L’esprit reste conscient et peut communiquer avec le détenteur de la bouteille. Si celle-ci est brisée ou ouverte, il est immédiatement libéré. Après une journée complète dans la bouteille, ses entraves se relâchent et il peut s’échapper s’il le souhaite. Tant qu’il est enfermé dans le monde matériel, il n’a cependant pas à dépenser d’Essence chaque heure pour s’y maintenir. Le ritemaster ne peut posséder qu’une seule bouteille ainsi investie à la fois ; en en créant une nouvelle, l’ancienne se fissure.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 140 — BOTTLE SPIRIT</em></p></div>",
+      "level": 2,
+      "riteType": "Wolf Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-bottle-spirit",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 140,
+        "originalName": "BOTTLE SPIRIT",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Chasse sacrée",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Chasse sacrée, le <strong>Siskur-Dah</strong>, est le plus saint de tous les rites. Beaucoup de loups-garous pensent qu’il puise dans les lois mêmes de la chasse que la Mère-Louve incarnait.</p><p><strong>Symboles :</strong> La chasse, la proie, les griffes ou les armes, le sang.</p><p><strong>Exemple de rite :</strong> Les ritemasters Griffes de Sang emploient souvent une danse circulaire des participants, les griffes des Uratha marquées de sang ou de cendre. Le ritemaster porte un masque représentant la proie visée ; une chasse simulée commence alors autour du cercle de danse tandis qu’il cherche à s’en échapper. <strong>Dextérité + Athlétisme</strong>.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet par minute.</p><p><strong>Succès :</strong> Le rite lie chasseurs et proie dans le Siskur-Dah. Tous les loups-garous présents deviennent les chasseurs. Le ritemaster doit désigner la proie visée pendant le rite ; il peut s’agir d’un individu ou d’un groupe, sans qu’il soit nécessaire de fournir des noms ou des détails précis.</p><p>Le rite produit trois effets :</p><ul><li>Tous les loups-garous participants gagnent la <strong>Condition Siskur-Dah</strong>.</li><li>Si les Uratha abattent un esprit qui est la proie de ce rite, ils peuvent se répartir comme ils le souhaitent toute l’Essence qui lui reste. Ils peuvent ainsi détruire définitivement un esprit en épuisant toute son Essence puis en le discorporant, mais agir ainsi constitue généralement un point de rupture vers l’Esprit et est considéré comme irrespectueux sans motif valable.</li><li>Si les Uratha rattrapent une proie spirituelle qui connaît les symboles d’un rite ou sait graver le secret d’un Don, tout chasseur Uratha présent peut dépenser les Expériences nécessaires pour recevoir la marque du Don ou apprendre le rite auprès de l’esprit. S’ils le font, ils ne reçoivent aucune Essence s’ils abattent ensuite l’esprit, et l’abattre constitue un point de rupture vers l’Esprit.</li></ul><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 140 — SACRED HUNT</em></p></div>",
+      "level": 2,
+      "riteType": "Wolf Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-sacred-hunt",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 140,
+        "originalName": "SACRED HUNT",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Attiser la fureur",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Ce rite invoque l’ancien pacte entre Fenris-Ur et les Griffes de Sang, accordant aux Suthar Anzuth une part de la puissance de leur patron.</p><p><strong>Ce rite n’est enseigné qu’aux Griffes de Sang.</strong></p><p><strong>Symboles :</strong> Rage, sang, feu ou ignition, consommation.</p><p><strong>Exemple de rite :</strong> Les Griffes de Sang de Bristol se rassemblent dans une cave en ruine où elles boivent, festoient et se battent entre elles. Le ritemaster pousse chacun à raconter une histoire de fureur inassouvie, jusqu’à créer une atmosphère de violence à peine contenue ; à l’apogée du rite, elle mélange sang et alcool dans un bol et verse le tout sur un feu. <strong>Présence + Expression</strong>.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet toutes les 10 minutes.</p><p><strong>Durée :</strong> 1 mois.</p><p><strong>Succès :</strong> Tous les Uratha présents gagnent l’archétype de Sang <strong>Destructeur</strong> en plus de leur Sang habituel. Ceux qui possèdent déjà l’archétype Destructeur doublent le gain de Volonté lorsqu’ils s’y abandonnent.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 140 — KINDLE FURY</em></p></div>",
+      "level": 3,
+      "riteType": "Wolf Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-kindle-fury",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 140,
+        "originalName": "KINDLE FURY",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Entrave de l’Ombre",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Par ce rite, le ritemaster cherche à emprisonner un esprit dans un réseau de lois anciennes qu’il ne peut aisément percer.</p><p><strong>Symboles :</strong> Cage, entraves, clé, type de l’esprit.</p><p><strong>Exemple de rite :</strong> Dans les villes industrielles, les Maîtres de Fer enferment souvent des esprits d’électricité et d’information. Les anciennes méthodes utilisent des cercles de fil métallique d’où pendent des clés de cuivre couvertes de sigils, telle la promesse de la liberté. Les Farsil Luhal modernes renforcent désormais leurs rites avec des émetteurs radio qui crissent et hululent sur des fréquences occultes, formant autour de l’esprit un mur sonore répulsif. <strong>Intelligence + Science</strong>.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet par minute ; l’esprit peut potentiellement contester avec sa <strong>Résistance</strong>.</p><p><strong>Succès :</strong> Le rite vise un seul esprit présent du même côté du Voile. Les participants doivent définir un espace d’entrave dans lequel l’esprit se trouve actuellement. Si le rite atteint son nombre de succès requis avant l’esprit, celui-ci ne peut plus quitter l’espace, ne peut pas franchir le Voile et ne peut utiliser aucun de ses Numina contre des cibles situées à l’extérieur. Il ne peut se libérer que si le ritemaster le relâche verbalement, si une force extérieure brise la limite de l’espace d’entrave, ou si quelqu’un situé à l’extérieur accomplit une condition précise annoncée par le ritemaster. Dans l’heure qui suit le rituel, le ritemaster doit expliquer à au moins deux autres personnes comment rompre l’entrave ; sinon, le pouvoir se dissipe et l’esprit est libéré.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 141 — SHADOWBIND</em></p></div>",
+      "level": 3,
+      "riteType": "Wolf Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-shadowbind",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 141,
+        "originalName": "SHADOWBIND",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Fétiche",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Ce rite lie un esprit à un réceptacle sacré : un <strong>fétiche</strong>. Il repose sur un pacte très ancien, né du symbolisme des premiers artifices humains, et de nombreux esprits le détestent.</p><p><strong>Symboles :</strong> Artisanat, fonction, chaînes, sang, type de l’esprit.</p><p><strong>Exemple de rite :</strong> Une cérémonie courante pour fabriquer une arme emploie une ancienne forge et un fourneau auxquels le ritemaster enchaîne le futur fétiche ; l’esprit est lié au-dessus des flammes par la magie rituelle. Tandis que le forgeron-ritualiste martèle, travaille le métal et récite des mantras sacrés, il répand son sang sur le métal brûlant. <strong>Force + Artisanats</strong>.</p><p><strong>Coût :</strong> <strong>1 Essence par point</strong> du fétiche à créer.</p><p><strong>Action :</strong> Étendue — <strong>20 succès</strong>, un jet par minute.</p><p><strong>Succès :</strong> L’esprit est lié au réceptacle, créant le fétiche désiré. Voir les règles des Fétiches, p. 146.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 141 — FETISH</em></p></div>",
+      "level": 4,
+      "riteType": "Wolf Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-fetish",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 141,
+        "originalName": "FETISH",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Purge du Crépuscule",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>En invoquant les lois de l’Ombre relatives au passage et à la domination, ce rite balaie le Crépuscule et arrache ceux qui s’y trouvent.</p><p><strong>Symboles :</strong> Vue, miroirs, corrosion ou acide, soleil.</p><p><strong>Exemple de rite :</strong> Le ritemaster s’assied les jambes croisées, le visage et les bras couverts de marques éclatantes représentant des yeux ouverts. Elle place devant elle un éclat de miroir dentelé de façon qu’il capte la lumière du soleil. Dans un petit récipient, elle verse avec précaution des produits chimiques et des acides âcres qui fument pendant qu’elle les mélange. Lorsque la préparation est prête, elle trace avec elle des sigils sur le miroir, puis le saisit et le brise. <strong>Astuce + Science</strong>.</p><p><strong>Coût :</strong> <strong>3 Essence</strong>.</p><p><strong>Action :</strong> Étendue — <strong>5 succès</strong>, un jet par minute.</p><p><strong>Succès :</strong> Le rite affecte une zone pouvant atteindre <strong>100 yards</strong> autour du ritemaster, bien qu’elle puisse choisir une zone plus petite ou même une créature précise du Crépuscule qu’elle peut percevoir. Toutes les créatures présentes dans le Crépuscule dans cette zone en sont immédiatement arrachées : elles subissent le Tilt <strong>Étourdi</strong> et sont forcées de se <strong>Matérialiser</strong> sans coût, même si elles ne possèdent pas la Manifestation Materialize. Elles ne peuvent plus entrer dans le Crépuscule pendant <strong>une heure entière</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 141 — TWILIGHT PURGE</em></p></div>",
+      "level": 4,
+      "riteType": "Wolf Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-twilight-purge",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 141,
+        "originalName": "TWILIGHT PURGE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Forger une alliance",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>En appelant les Premiers-Nés, ce rite reproduit un ancien pacte conclu entre ces esprits-loups primordiaux et en impose le poids aux Uratha.</p><p><strong>Symboles :</strong> Meutes, alliance, objectif commun, sang.</p><p><strong>Exemple de rite :</strong> La plupart des ritemasters gardent les alliances simples mais publiques : les représentants qui s’unissent doivent convaincre non seulement l’assistance, mais les Premiers-Nés eux-mêmes, de leur sincérité et de leur but commun. Il est courant de mêler les sangs et d’échanger des cadeaux. <strong>Présence + Persuasion</strong>.</p><p><strong>Coût :</strong> <strong>1 Essence par meute</strong> intégrée à l’alliance.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet par minute.</p><p><strong>Durée :</strong> 1 mois.</p><p><strong>Succès :</strong> À l’achèvement du rite, toute meute dont au moins un membre est présent rejoint l’alliance. Pendant le mois suivant, l’alliance entière est considérée comme <strong>une seule meute</strong> pour les Dons — mais pas pour les rites —, les déclencheurs de Rage meurtrière et les autres effets surnaturels ; les avantages de totem ne sont cependant pas partagés. Le ritemaster peut désigner une proie précise pendant le rite : dans ce cas, l’alliance se dissout dès que cette proie est abattue, mais tous les membres des meutes alliées gagnent une Aspiration supplémentaire consistant à la chasser.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 142 — FORGE ALLIANCE</em></p></div>",
+      "level": 5,
+      "riteType": "Wolf Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-forge-alliance",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 142,
+        "originalName": "FORGE ALLIANCE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Fléau d’Urfarah",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La mort de Père Loup aux mains de sa descendance fut un événement aux conséquences immenses, l’instant qui sépara les mondes. Ce rite n’est qu’un écho de cet instant.</p><p><strong>Symboles :</strong> Trahison, mort de Père Loup, brisure, échos.</p><p><strong>Exemple de rite :</strong> La championne choisie se tient à l’écart de sa meute tandis que le ritemaster peint sur ses joues des larmes pour la mort du Grand Loup. Les ritualistes invoquent la perte et la rupture des liens, puis puisent dans le propre chagrin de la championne tandis qu’elle sent se défaire ses liens avec la meute et le totem. <strong>Astuce + Empathie</strong>.</p><p><strong>Coût :</strong> <strong>5 Essence</strong>.</p><p><strong>Action :</strong> Étendue — <strong>15 succès</strong>, un jet toutes les 10 minutes.</p><p><strong>Durée :</strong> Jusqu’au lever du soleil.</p><p><strong>Succès :</strong> Le rite vise un seul Uratha présent et renforce ses armes naturelles. Pendant toute sa durée, ses griffes et ses morsures infligent des <strong>dégâts aggravés aux autres loups-garous</strong>. À la fin du rite, l’Uratha renforcé subit lui-même <strong>1 dégât aggravé</strong> et gagne la Condition <strong>Coupable</strong>. De plus, tant que le rite agit, il est coupé de tous ses liens de meute : il n’est pas considéré comme un membre de la meute pour bénéficier des Dons, des rites ou des avantages du totem.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 142 — URFARAH’S BANE</em></p></div>",
+      "level": 5,
+      "riteType": "Wolf Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-urfarahs-bane",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 142,
+        "originalName": "URFARAH’S BANE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Voile",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Ce rite est né de nouvelles lois spirituelles apparues lorsque les symboles de la technologie ont commencé à infester l’Ombre des centres urbains.</p><p><strong>Ce rite n’est enseigné qu’aux Maîtres de Fer.</strong></p><p><strong>Symboles :</strong> Aveuglement, effacement, technologie, ombre ou voiles.</p><p><strong>Exemple de rite :</strong> En Irak, une ancienne Ithaeur des Maîtres de Fer se jette dans une transe frénétique pendant le rite, traînant derrière elle des voiles sombres et des étoffes gonflées alors qu’elle griffe ses propres yeux bandés. Ses apprentis recueillent son sang, récitent des mantras de code et de données puis étalent le sang sur des photographies et des écrans d’ordinateur. <strong>Présence + Occultisme</strong>.</p><p><strong>Coût :</strong> <strong>5 Essence</strong>.</p><p><strong>Action :</strong> Étendue — <strong>20 succès</strong>, un jet toutes les 10 minutes.</p><p><strong>Succès :</strong> Voile vise un seul événement surnaturel enregistré, d’une durée maximale de <strong>30 minutes</strong>, survenu au cours du dernier mois lunaire — par exemple la Manifestation d’un esprit ou le déchaînement d’un Uratha. Une nuée d’esprits mineurs de technologie, de destruction et d’information retrouve tous les enregistrements de l’événement et les élimine. Les images disparaissent des smartphones ; une équipe de tournage découvre des séquences brouillées ; un rapport de police manuscrit devient une tache d’encre illisible ; les réseaux de surveillance n’affichent que des parasites pendant toute la période où ils filmaient l’événement. Le rite n’altère en rien les souvenirs humains : il ne fait que supprimer les preuves.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 142 — VEIL</em></p></div>",
+      "level": 5,
+      "riteType": "Wolf Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-veil",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 142,
+        "originalName": "VEIL",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Bannissement",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Ce rite invoque l’autorité de la meute en tant que gardienne des deux mondes afin d’expulser les intrus des royaumes auxquels ils n’appartiennent pas.</p><p><strong>Symboles :</strong> Avertissement, les deux mondes, le dernier hurlement du Loup, amertume.</p><p><strong>Exemple de rite :</strong> Une pratique de plus en plus répandue parmi les Uratha nord-américains consiste en une invocation subtile : le ritemaster avertit l’intrus puis le défie par des exigences paradoxales. Pendant le rite, il mâche une pâte de baies amères qu’il recrache pour tracer des sigils de protection et des deux mondes. Quelle que soit la réponse de l’esprit, elle est fausse par nature, et le hurlement moqueur du ritemaster le chasse à travers le Voile. <strong>Manipulation + Subterfuge</strong>.</p><p><strong>Action :</strong> Étendue — <strong>5 succès</strong>, un jet par minute. Les esprits peuvent contester avec leur <strong>Résistance</strong> ; les autres créatures ne peuvent pas résister.</p><p><strong>Succès :</strong> Le rite bannit un esprit ciblé du monde matériel vers l’Ombre, ou expulse vers la Chair une créature présente dans l’Ombre qui n’est ni un esprit ni un loup-garou. La créature bannie apparaît au point correspondant dans son royaume approprié. Des récits affirment que le rite fonctionne aussi contre les serviteurs spirituels des terribles Maeljin contaminés par les Blessures lorsqu’il est accompli dans la Blessure concernée, les repoussant hors de l’Ombre vers un ailleurs inconnu des Uratha.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 142 — BANISH</em></p></div>",
+      "level": 1,
+      "riteType": "Pack Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-banish",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 142,
+        "originalName": "BANISH",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Exploiter le cycle",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le cycle des saisons possède un immense pouvoir. Ce rite contraint les esprits saisonniers à céder une dîme de l’Essence foisonnante dont ils se gorgent lorsque le monde change.</p><p><strong>Symboles :</strong> La saison, consommation, sang, terre ou ciel.</p><p><strong>Exemple de rite :</strong> C’est un rite courant dans le monde entier. À la récolte et à l’équinoxe d’automne, la meute se rassemble pour célébrer l’abondance. Elle festoie de viande fraîchement tuée, se marque avec la terre fertile et hurle vers le ciel tandis que le feu brûle tard dans la nuit. Les membres partagent les richesses de la saison et se peignent du sang de la mise à mort pour afficher leur prospérité. <strong>Présence + Entregent</strong>.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet toutes les demi-heures.</p><p><strong>Succès :</strong> Dans les régions tempérées, le rite ne peut être accompli qu’aux équinoxes et solstices. Tous les Uratha participants gagnent une quantité d’Essence égale à <strong>la moitié de leur réserve maximale</strong>. Les humains et Sang-de-Loup récupèrent toute leur Volonté dépensée et guérissent à <strong>deux fois la vitesse normale pendant un mois entier</strong>.</p><p>Dans les régions tropicales, le rite est accompli les deux jours qui marquent le passage entre saison humide et saison sèche. Les Uratha reçoivent assez d’Essence pour remplir complètement leur réserve. Les humains et Sang-de-Loup obtiennent les mêmes avantages que ci-dessus et gagnent en plus, pendant un mois, <strong>1 point d’Alliés, Contacts ou Ressources</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 143 — HARNESS THE CYCLE</em></p></div>",
+      "level": 1,
+      "riteType": "Pack Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-harness-the-cycle",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 143,
+        "originalName": "HARNESS THE CYCLE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Investiture totémique",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>En puisant profondément dans la puissance du lien de meute, ce rite transforme un membre de la meute en réceptacle pour le totem.</p><p><strong>Symboles :</strong> Le totem, la meute, le sang, la force.</p><p><strong>Exemple de rite :</strong> Le totem des Renards de Sang est une créature de douleur, et le rite destiné à accueillir sa puissance est tout aussi douloureux. Le sujet transperce sa propre chair avec de longues épines qu’il enfonce avec délectation ; le ritemaster utilise le sang qui coule pour peindre des renards grondants. Il faut embrasser la douleur, connaître les endroits précis où provoquer le maximum d’agonie et tout supporter sans broncher ; le totem entre alors avec la sensation. <strong>Vigueur + Médecine</strong>.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet par minute.</p><p><strong>Durée :</strong> Jusqu’au prochain lever du soleil.</p><p><strong>Succès :</strong> Le rite produit quelque chose de proche d’un Claim temporaire et volontaire par le totem. Le totem doit être présent du même côté du Voile que le rite ; il chevauche ensuite la cible jusqu’à la fin de la durée.</p><p>Le membre investi gagne l’<strong>interdit et le fléau du totem</strong>, <strong>+1 Force, +1 Dextérité, +1 Vigueur</strong> et <strong>+2 aux jets de Perception</strong>. Il perçoit clairement les esprits dans le Crépuscule. Sa réserve maximale d’Essence augmente de 5 ; s’il ne possède normalement aucune réserve d’Essence, il reçoit temporairement une réserve de <strong>5 points provenant de l’Essence du totem</strong>. Il gagne également les <strong>Influences et Numina du totem</strong>.</p><p>Un humain devient immunisé à la Lunacie pendant l’investiture. Si la cible est un Uratha et tombe en Basu-Im, le totem prend le contrôle de son corps. Il doit brûler <strong>1 Essence par heure</strong> de contrôle, mais peut agir comme il l’entend ; l’Uratha ne garde aucun souvenir de cette période lorsque la « rage » prend fin.</p><p>Recevoir cette investiture constitue un <strong>point de rupture vers l’Esprit</strong> pour un Uratha et un <strong>point de rupture d’Intégrité</strong> pour un humain ou un Sang-de-Loup.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 143 — TOTEMIC EMPOWERMENT</em></p></div>",
+      "level": 1,
+      "riteType": "Pack Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-totemic-empowerment",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 143,
+        "originalName": "TOTEMIC EMPOWERMENT",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Territoire de chasse",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Ce rite invoque les anciens droits de Père Loup afin de sanctifier une revendication territoriale et la possession de terres. Même aujourd’hui, l’Ombre doit s’incliner devant Urfarah.</p><p><strong>Symboles :</strong> Territoire, totem de la meute, la meute, frontières.</p><p><strong>Exemple de rite :</strong> De nombreuses meutes britanniques suivent la tradition de battre les limites. Elles parcourent à pied la frontière du territoire en frappant les bornes avec des bâtons portant les marques de leur meute et de leur totem. De profondes entailles sur les pierres d’angle et les vieux troncs indiquent clairement les territoires anciens. <strong>Force + Occultisme</strong>.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet toutes les demi-heures.</p><p><strong>Durée :</strong> 1 saison.</p><p><strong>Succès :</strong> La zone est sanctifiée comme territoire de la meute. Certains Dons et rites tiennent compte du territoire. Tous les membres de la meute bénéficient de <strong>+2 aux poursuites à pied et au pistage</strong> lorsqu’ils sont sur leur territoire, qu’ils poursuivent ou fuient. Ils bénéficient également de <strong>+2 aux jets d’Animaux, Empathie et Politique</strong> effectués sur les habitants du territoire — humains, esprits ou autres.</p><p>Si la meute ne mène pas à terme <strong>au moins une chasse par mois</strong>, qu’il s’agisse d’une chasse normale ou d’un Siskur-Dah, le rite prend immédiatement fin.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 143 — HUNTING GROUND</em></p></div>",
+      "level": 2,
+      "riteType": "Pack Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-hunting-ground",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 143,
+        "originalName": "HUNTING GROUND",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Amour fou de la Lune",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Ce rite puissant et dangereux puise dans un pacte avec Luna elle-même afin d’insuffler une part de sa présence dans une âme humaine. Les Purs le rejettent généralement.</p><p><strong>Symboles :</strong> Argent, auspices, amour, changement.</p><p><strong>Exemple de rite :</strong> À travers le Maghreb, les Ombres d’Os organisent traditionnellement une mascarade au clair de lune sur la tombe d’un Uratha sage et révéré. Les participants portent des masques d’auspice tandis que les humains suppliants sont entraînés dans un débat rituel sinueux sur le changement et l’amour. Lorsque le ritemaster estime qu’ils ont montré leur compréhension, il leur remet un symbole d’argent. <strong>Présence + Érudition</strong>.</p><p><strong>Action :</strong> Étendue — <strong>15 succès</strong>, un jet par minute.</p><p><strong>Durée :</strong> 1 mois.</p><p><strong>Succès :</strong> Le rite ne peut être accompli que la nuit. Les humains présents lors de son achèvement ne subissent pas la Lunacie provoquée par les loups-garous de leur meute et peuvent se souvenir de ce qui se passe même lorsqu’une autre source leur inflige la Lunacie. La première fois qu’un humain affecté voit la pleine lune pendant la durée du rite, il gagne la Condition <strong>Inspiré</strong>. À la fin du mois, chaque humain doit réussir <strong>Résolution + Sang-froid</strong> ou gagner la Condition <strong>Folie</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 144 — MOON’S MAD LOVE</em></p></div>",
+      "level": 2,
+      "riteType": "Pack Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-moons-mad-love",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 144,
+        "originalName": "MOON’S MAD LOVE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Source jaillissante",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Ce rite invoque un pacte entre une meute et les umia spirituels reflétant la résonance d’un locus. En retour, le locus devient une source qui inonde l’Ombre de puissance.</p><p><strong>Symboles :</strong> Fontaines ou ignition, purification, énergie, type de résonance.</p><p><strong>Exemple de rite :</strong> Au Canada, des Griffes d’Ivoire utilisent des loci de plantes et de nature afin d’inonder lentement les zones urbanisées d’une résonance conflictuelle. Leurs danses vigoureuses se déroulent vêtues uniquement de tiges et de végétation emmêlées ; les épines percent la chair et mêlent sang et sève. Le ritemaster recueille ce liquide dans un bol et toute la meute s’y lave et s’en enduit dans une « purification » frénétique. <strong>Dextérité + Occultisme</strong>.</p><p><strong>Action :</strong> Étendue — <strong>20 succès</strong>, un jet toutes les 10 minutes.</p><p><strong>Durée :</strong> 1 mois.</p><p><strong>Succès :</strong> Le rite doit être accompli sur un locus, qu’il amplifie. Les esprits et Uratha situés dans un rayon de <strong>100 yards par point du locus</strong>, ou n’importe où dans le territoire si celui-ci est plus vaste, ajoutent le score du locus à tous les jets d’Influence correspondant à sa Résonance. Tout membre de la meute se trouvant dans la zone d’effet du locus peut manier une Influence sur cette Résonance avec un score égal à celui du locus. Il peut utiliser l’Essence du locus pour alimenter l’Influence s’il n’en possède pas lui-même et emploie <strong>Présence + Astuce</strong> à la place de Puissance + Finesse.</p><p>La Résonance devient omniprésente et applique la Condition <strong>Résonant</strong>. Un locus de douleur, par exemple, répandrait de faibles symptômes dans toute la zone, aggravant les douleurs mineures et intensifiant celles dues aux blessures. Ces effets finissent par modifier à long terme l’Ombre et le monde matériel.</p><p>Toute la meute gagne une <strong>Condition Interdit persistante</strong> reflétant la Résonance du locus. La douleur pourrait exiger que chaque membre porte au moins un dégât létal à chaque aube ; la mort pourrait imposer le port permanent d’une bourse contenant les os d’un proche. Si l’interdit est violé, le rite prend immédiatement fin et le locus ne peut plus subir Wellspring pendant <strong>un an et un jour</strong>. La Condition disparaît lorsque le rite se termine.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 144 — WELLSPRING</em></p></div>",
+      "level": 2,
+      "riteType": "Pack Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-wellspring",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 144,
+        "originalName": "WELLSPRING",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Parure de la tempête",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les esprits de tempête et de pluie répondent à l’appel de ce rite et renforcent ceux qui marchent dans leur étreinte.</p><p><strong>Ce rite n’est enseigné qu’aux Seigneurs des Tempêtes.</strong></p><p><strong>Symboles :</strong> Pluie, foudre, sang, ciel.</p><p><strong>Exemple de rite :</strong> Lorsque les cieux s’ouvrent, la meute se rassemble dans une cour, se déshabille et laisse la pluie la détremper. Les lampes électriques crachotent et étincellent, un serpent de foudre se tord au milieu d’eux et le totem danse follement tandis que chaque Uratha et humain s’entaille une main pour mêler son sang à celui des autres. Le secret consiste à observer la colère de la tempête se refléter dans le totem : cette étincelle transmet le pouvoir au ritemaster. <strong>Astuce + Occultisme</strong>.</p><p><strong>Action :</strong> Étendue — <strong>15 succès</strong>, un jet par minute.</p><p><strong>Durée :</strong> Jusqu’à la fin de la tempête.</p><p><strong>Succès :</strong> Le rite ne peut être accompli que pendant une tempête ayant produit de la foudre ou du tonnerre. Tant qu’ils restent dehors sous la pluie, tous les participants bénéficient de <strong>+2 aux réserves contestées contre les attaques et effets surnaturels</strong>, gagnent <strong>2 points d’armure générale</strong> et ne subissent aucun dégât dû à l’électricité ou à la foudre. Ils gagnent aussi la Condition <strong>Interdit</strong> : ils ne peuvent dormir, se reposer ni se détendre avant la fin de la tempête.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 145 — RAIMENT OF THE STORM</em></p></div>",
+      "level": 3,
+      "riteType": "Pack Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-raiment-of-the-storm",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 145,
+        "originalName": "RAIMENT OF THE STORM",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Appel de l’Ombre",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Ce rite invoque un esprit au moyen de lois anciennes qui le forcent à entendre l’appel.</p><p><strong>Symboles :</strong> Cercles, appel, lumières, type de l’esprit.</p><p><strong>Exemple de rite :</strong> Un manuel inquiétant circule sur Internet. Il décrit les circuits complexes, l’enchaînement précis de flashes lumineux désorientants et le code informatique occulte nécessaires pour bâtir un « serveur-passerelle », un dispositif technologique capable d’appeler dans le monde d’étranges esprits de technologie. Entre les mains d’un humain, ce n’est qu’une creepypasta bizarre ; les Farsil Luhal craignent toutefois qu’un Sang-de-Loup ignorant finisse par le trouver et l’essayer, avec des conséquences désastreuses. Personne ne sait d’où vient ce manuel. <strong>Intelligence + Informatique</strong>.</p><p><strong>Action :</strong> Étendue — <strong>20 succès</strong>, un jet par minute ; peut être contesté par la <strong>Résistance</strong> de l’esprit.</p><p><strong>Succès :</strong> Le rite vise soit un esprit connu et nommé, soit l’esprit le plus proche d’un type choisi. Dès le début du rite, l’esprit en est immédiatement conscient ; il peut tenter de résister ou répondre volontairement à l’appel. Si le rite réussit, il apparaît immédiatement dans un espace d’invocation délimité contenant une gathra appropriée. Contrairement à la plupart des rites, la force locale du Voile affecte la réserve de dés de Shadowcall lorsque l’esprit appelé se trouve de l’autre côté du Voile au commencement du rite.</p><p>Si l’invocation se déroule dans le monde matériel, l’espace délimité gagne la Condition <strong>Open</strong> et l’esprit apparaît dans le <strong>Crépuscule</strong>. S’il possède la Manifestation <strong>Materialize</strong>, il peut l’utiliser sans coût lorsqu’il apparaît.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 145 — SHADOWCALL</em></p></div>",
+      "level": 3,
+      "riteType": "Pack Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-shadowcall",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 145,
+        "originalName": "SHADOWCALL",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Supplication",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Ce rite invoque l’équilibre : du respect est offert en échange d’une faveur. Certains Forsaken y voient une forme de servilité envers les habitants de l’Ombre ; beaucoup comprennent cependant la sagesse qu’il y a à apaiser certains umia du Hisil.</p><p><strong>Symboles :</strong> Territoire, fumée, équilibre, type d’esprits.</p><p><strong>Exemple de rite :</strong> Une ritemaster Chasseuse des Ténèbres tresse de petits objets de paille sèche et d’os, qu’elle peint de sigils de sang destinés aux esprits de mort. Elle parcourt les frontières de son territoire avec un brûle-encens qui laisse une traînée de fumée derrière elle, suspend les petites figurines sous les avant-toits et annonce chacune d’elles d’un hurlement lancé dans la nuit. <strong>Présence + Artisanats</strong>.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet toutes les demi-heures.</p><p><strong>Durée :</strong> 1 saison.</p><p><strong>Succès :</strong> Le rite doit comporter des ancrages physiques : des offrandes reflétant la nature d’un type précis d’esprit, comme les esprits de feu ou de nature. Pendant la cérémonie, le ritemaster et les autres participants les disposent autour du territoire. Une fois le rite achevé, tous les esprits du type approprié progressent d’<strong>un niveau sur l’échelle des impressions</strong> envers les membres de la meute. Si au moins la moitié des ancrages sont endommagés ou retirés, la supplication prend immédiatement fin.</p><p>Le ritemaster gagne également la <strong>Condition Interdit persistante</strong>, adoptant un interdit correspondant au type d’esprit auquel la meute a adressé sa supplication. La Condition est résolue lorsque la durée du rite prend fin.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 145 — SUPPLICATION</em></p></div>",
+      "level": 3,
+      "riteType": "Pack Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-supplication",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 145,
+        "originalName": "SUPPLICATION",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Chemin caché",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>En appelant les esprits des loups et des lieux à respecter leur part d’un pacte ancien, ce rite ouvre aux chasseurs un chemin rapide vers leur proie — ou vers la sécurité.</p><p><strong>Ce rite n’est enseigné qu’aux Chasseurs des Ténèbres.</strong></p><p><strong>Symboles :</strong> Chemins, ombre, portes, destination.</p><p><strong>Exemple de rite :</strong> Un réseau de meutes Meninna à travers l’Europe a partagé ce rite. Elles le pratiquent dans un bâtiment abandonné rempli d’embrasures béantes. La meute y joue une chasse simulée au milieu des couloirs poussiéreux et des pièces vides qui résonnent, tandis que le ritemaster peint autour de la sortie qu’ils emprunteront des symboles représentant leur destination. <strong>Astuce + Survie</strong>.</p><p><strong>Action :</strong> Étendue — <strong>15 succès</strong>, un jet toutes les 10 minutes.</p><p><strong>Succès :</strong> Le ritemaster désigne une destination précise. Tous les participants peuvent suivre un chemin caché qui serpente entre Chair et Ombre et les entraîne par des routes secrètes et des rues désertes. Tant que la meute suit ce chemin, elle ne met que <strong>un dixième du temps normal</strong> pour atteindre la destination à pied et évite les barrières ordinaires ainsi que les tentatives d’interception. La destination doit être accessible uniquement par voie terrestre : le chemin ne traverse ni la mer ni les grandes étendues d’eau. Si un seul participant quitte le chemin, les effets du rite prennent fin.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 145 — HIDDEN PATH</em></p></div>",
+      "level": 4,
+      "riteType": "Pack Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-hidden-path",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 145,
+        "originalName": "HIDDEN PATH",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Expulsion",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Ce rite revendique spirituellement une personne ou un objet au nom du lien de meute, expulsant de force l’esprit qui le possède.</p><p><strong>Symboles :</strong> Possession, domination, brisure, flagellation.</p><p><strong>Exemple de rite :</strong> La ritemaster Iminir hurle de rage et frappe l’homme au visage. Tandis qu’il recule, le reste de la meute se jette sur lui et l’enveloppe de chaînes cliquetantes. Alors qu’il se débat et crie, elle le frappe de nouveau et lui lacère les joues de ses griffes. Ignorant crachats, insultes et pleurs, elle emploie le sang versé pour tracer sur lui les sigils de possession de sa meute, lui assène un dernier coup et lui ordonne de la fermer. La meute arrache alors les liens autour de son corps ; lorsque les chaînes se brisent, l’emprise de l’esprit se brise avec elles. <strong>Présence + Intimidation</strong>.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet par minute ; contesté par la <strong>Résistance</strong> de l’esprit.</p><p><strong>Succès :</strong> Le rite vise un esprit qui possède un humain ou un objet. Si le rite atteint son nombre de succès requis avant l’esprit, il brise de force son Fetter ou sa possession. Si l’esprit possédait une créature vivante, celle-ci est considérée, comme effet secondaire, comme un <strong>membre de la meute pendant l’heure suivante</strong>. Expulsion n’a aucun effet sur les <strong>Claimed</strong> : la fusion de l’esprit a pénétré trop profondément dans la chair.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 146 — EXPEL</em></p></div>",
+      "level": 4,
+      "riteType": "Pack Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-expel",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 146,
+        "originalName": "EXPEL",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Grande chasse",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Parmi les plus puissants Rites de meute, la Grande chasse appelle les Premiers-Nés à renforcer les chasseurs inférieurs afin qu’ils puissent égaler les Uratha.</p><p><strong>Symboles :</strong> Sang, transformation, loups, argent.</p><p><strong>Exemple de rite :</strong> Peu de meutes savent accomplir ce rite, mais des rumeurs persistantes parlent d’une meute Meninna quelque part sur la côte Pacifique à la tête d’un culte humain de « change-peaux ». Les humains revêtent des peaux de loup et absorbent des drogues altérant l’esprit au cours de cérémonies chamaniques, tandis que les Uratha rôdent parmi eux en distribuant morsures et pièces d’argent. <strong>Présence + Occultisme</strong>.</p><p><strong>Action :</strong> Étendue — <strong>20 succès</strong>, un jet par minute.</p><p><strong>Durée :</strong> Jusqu’au prochain lever du soleil.</p><p><strong>Succès :</strong> À l’achèvement du rite, tous les membres <strong>humains et Sang-de-Loup</strong> de la meute prennent immédiatement la forme <strong>Urhan</strong>. Ils gagnent tous les bonus de cette forme, les sens d’un loup-garou et une régénération comme s’ils possédaient <strong>Instinct primal 1</strong>. Ils gagnent également la Condition <strong>Interdit</strong> jusqu’au lever du soleil : ils sont contraints de chasser la proie de la meute. Participer à la Grande chasse constitue un <strong>point de rupture d’Intégrité pour les humains</strong>, mais pas pour les Sang-de-Loup.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 146 — GREAT HUNT</em></p></div>",
+      "level": 5,
+      "riteType": "Pack Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-rite-great-hunt",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 146,
+        "originalName": "GREAT HUNT",
+        "contentVersion": "0.4.1"
+      }
+    }
+  }
+]

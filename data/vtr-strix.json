@@ -1,0 +1,1304 @@
+[
+  {
+    "name": "Cri de ralliement",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les Némésis préfèrent la solitude, mais en des circonstances exceptionnelles, les Stryges peuvent appeler leurs semblables pour les sortir du pétrin ou pour comploter avec elles. Au prix de 1 point de Volonté, elles émettent un cri strident, audible par leurs congénères, ainsi que par certains animaux, jeunes humains, Damnés dotés de sens surdéveloppés et autres créatures à l’ouïe exceptionnellement fine, sur (Résistance + Puissance d’ombre) kilomètres.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 204</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-cri-de-ralliement",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 204,
+        "originalName": "Cri de ralliement",
+        "contentVersion": "0.10.0",
+        "folderPath": "Pouvoirs communs"
+      }
+    }
+  },
+  {
+    "name": "Yeux de hibou",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les Stryges ont plus d’affinités avec l’obscurité que les Damnés et sont nyctalopes. Un Hibou ne subit aucun malus de dés dû à une mauvaise visibilité, même dans le noir le plus total. S’il dispose d’une source lumineuse suffisante pour qu’un humain puisse y voir (clair de lune, lampadaires, etc.), il bénéficie d’un bonus de +3 dés à tous les jets impliquant la perception et la vue.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 204</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-yeux-de-hibou",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 204,
+        "originalName": "Yeux de hibou",
+        "contentVersion": "0.10.0",
+        "folderPath": "Pouvoirs communs"
+      }
+    }
+  },
+  {
+    "name": "Relent de la vie",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les Stryges partagent la capacité des Damnés à sentir et à traquer une proie, sauf qu’elles ne sont pas attirées par le sang mais par la vie, y compris celle volée dans la Vitae. Elles peuvent détecter les êtres vivants et la Vitae (contenue dans une goule, un Vampire, un reliquaire de Vitae ou tout réceptacle plus inhabituel) sur (Puissance d’ombre x 2) mètres. Comme les hiboux auxquels elles ressemblent, les Stryges sont d’excellentes traqueuses. Ajoutez leur Finesse + Puissance d’ombre à tous les groupements de dés rassemblés pour traquer ou chasser une victime dont le Hibou a déjà bu la Vitae.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 204</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-relent-de-la-vie",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 204,
+        "originalName": "Relent de la vie",
+        "contentVersion": "0.10.0",
+        "folderPath": "Pouvoirs communs"
+      }
+    }
+  },
+  {
+    "name": "Instinct de calamité",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les Stryges peuvent détecter les catastrophes imminentes et les coups du sort. Elles se rassemblent souvent lors d’événements majeurs, surtout ceux qui causeront des souffrances et des morts à grande échelle, pour mieux s’en nourrir. Sans Pouvoir impie pour affûter ce sens, la Stryge ne peut prédire une catastrophe que sur un nombre de mois égal à sa Puissance d’ombre. Cependant, certains pouvoirs surnaturels influencent de façon prononcée les probabilités à plus court terme, et les Stryges les discernent avec clarté : elles détectent toujours les pouvoirs et Atouts altérant la bonne fortune, le destin et la chance affectant des individus en leur présence.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 204</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-instinct-de-calamite",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 204,
+        "originalName": "Instinct de calamité",
+        "contentVersion": "0.10.0",
+        "folderPath": "Pouvoirs communs"
+      }
+    }
+  },
+  {
+    "name": "Forme d’ombre",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>À moins de posséder un corps ou d’utiliser l’une des incarnations possibles pour une Stryge de Puissance supérieure, un Oiseau de Dis vit sous sa forme originale de hibou d’ombre, utilise ses propres Attributs pour les groupements de dés, subit des dégâts à son Corpus et se nourrit en buvant le souffle.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 204</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-forme-dombre",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 204,
+        "originalName": "Forme d’ombre",
+        "contentVersion": "0.10.0",
+        "folderPath": "Incarnations"
+      }
+    }
+  },
+  {
+    "name": "Posséder un cadavre",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Une fois que la Stryge a développé sa puissance d’Ombre en vieillissant ou par la diablerie, elle peut posséder des cadavres en s’insinuant dans les voies respiratoires. Même si les cadavres fraîchement décédés durent plus longtemps, seuls sont inutilisables les cadavres en fin de décomposition, quand il ne reste plus qu’un squelette sans peau ni cheveux. Posséder un cadavre coûte 1 point de Volonté et prend un tour, mais ne nécessite pas de jet. La Stryge incarnée utilise les Attributs Physiques de son hôte pour les groupements de dés, mais ses propres Attributs simplifiés pour les actions Mentales et Sociales. Les blessures affectent la Santé du corps (Vigueur + Taille) plutôt que le Corpus de la Stryge. Les hôtes cadavériques ne subissent que des dégâts contondants, quelle que soit l’arme utilisée, à moins que celle-ci ne cause des blessures plus sévères parce qu’elle est liée à un fléau. Des dégâts en excès ne peuvent faire sombrer une Stryge dans l’inconscience ; elle demeure active jusqu’à ce que toutes les cases de Santé soient remplies de blessures aggravées. Comme il est impossible de glaner des informations à partir d’un cerveau mort, la Stryge ne peut pas absorber de connaissances, de langues ou de Compétences du cadavre qu’elle possède. Elle peut utiliser pour ses jets de dés toutes les Compétences qu’elle connaît déjà. Cependant, les Stryges dotées du pouvoir d’Auspex « Toucher de l’esprit » peuvent lire les souvenirs de l’hôte comme s’il s’agissait d’un revenant (voir ci-dessous). L’incarnation permet à une Stryge de se nourrir d’une manière physique, mais sale : consommer de la chair vivante requiert soit une lutte et des morsures en nombre suffisant pour causer des dégâts létaux, soit une victime déjà inconsciente ou neutralisée, et procure 1 Vitae tous les 2 points de dégât létal infligés. Si la Stryge incarnée boit du sang de Vampire, elle reçoit de la Vitae comme une goule, mais demeure immunisée à l’addiction du sang et au Vinculum. La présence de la Stryge accélère la décomposition du cadavre : l’hôte perd 1 point de chaque Attribut Physique par semaine. Lorsque la Force tombe à 0, la Stryge ne peut plus soulever d’objets ni infliger de dégâts en se servant de Bagarre ou d’Armes blanches. Lorsque la Dextérité tombe à 0, elle ne peut plus bouger. Quand la Vigueur tombe à 0, le reste de la Santé procurée par la Taille se détériore au rythme d’1 point par semaine. Quand la Santé tombe à 0, le corps s’effondre en une masse informe et la Stryge est éjectée. Certains cadavres peuvent avoir entamé leur décomposition lorsqu’ils sont possédés, dans une mesure déterminée par le Conteur. Si le corps est détruit non par la pourriture, mais par des dégâts, la Stryge est en danger. Si les dégâts infligés lors du dernier tour sont inférieurs à sa Puissance d’ombre, elle est éjectée saine et sauve. Sinon, les dégâts se répercutent sur le Corpus de la Stryge aussi bien que sur la Santé du corps. Une Stryge peut décider de mettre fin à cette possession à n’importe quel moment. Cette séparation ne requiert pas de jet, mais prend un tour entier.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 204–205</em></p></div>",
+      "rating": 2,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-posseder-un-cadavre",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 204,
+        "originalName": "Posséder un cadavre",
+        "contentVersion": "0.10.0",
+        "folderPath": "Incarnations",
+        "sourceEndPage": 205
+      }
+    }
+  },
+  {
+    "name": "Posséder un revenant",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Une Stryge ayant atteint ce stade de développement peut s’incarner dans un revenant pendant son sommeil. L’esprit de la victime tombe en sommeil tandis que son corps permet à la Stryge de consommer de grandes quantités de Vitae. La Stryge dépense 1 point de Volonté et effectue un jet de Finesse + Pouvoir + Puissance d’ombre opposé à la Résolution + Calme + Puissance de sang de sa victime. Cette tentative prend un tour et le Hibou doit se trouver à moins de trente centimètres de sa proie.</p><p>Échec critique : non seulement la Stryge échoue à investir la victime, mais elle se blesse et subit la Puissance de sang de la victime en dégâts létaux.</p><p>Échec : la Stryge est repoussée.</p><p>Succès : la Stryge possède l’hôte.</p><p>Succès exceptionnel : la Stryge possède l’hôte et ne subit aucun malus de dés en utilisant les Compétences et Disciplines de ce dernier. Les victimes possédées sombrent dans la torpeur et les rêves qui en découlent tant que la Stryge est en possession de leur corps. Les fléaux de la victime sont remplacés par ceux du Hibou. Ce dernier utilise les Attributs Physiques du corps pour les groupements de dés, mais ses propres Attributs simplifiés pour les actions Mentales et Sociales. Il remplace la Puissance de sang de la victime par sa Puissance d’ombre, qui détermine également son maximum de Vitae et la quantité qu’il peut dépenser par tour. Les blessures affectent la Santé du corps plutôt que le Corpus de la Stryge, et les dégâts sont subis de la même manière que par les Vampires. Comme l’entité possédée utilise les fléaux de la Stryge et que la victime se trouve déjà en torpeur, l’Empalement n’a aucun effet hormis les dégâts physiques infligés, et la Stryge ne sombre pas en torpeur lorsque la Santé du corps est remplie de dégâts létaux : il faut qu’elle soit totalement détruite par des dégâts aggravés pour mettre un terme à l’incarnation. La première nuit de la possession, l’entité peut lire l’esprit de son hôte grâce à un jet de Finesse avec un malus de -4 dés, et utiliser ses Compétences Physiques avec un malus de -3 dés ainsi que ses Disciplines et Compétences Sociales et Mentales avec un malus de -4 dés. Ces malus sont réduits de 1 dé par nuit. Les corps de Vampires et de revenants ne se décomposent pas Décomposition La décomposition des cadavres et des hôtes vivants se manifeste de multiples manières, en fonction de la Stryge et des dégâts subis. Certains affi chent des séquelles physiques comme des yeux embrumés (voire jaunes luisants) ou des lambeaux de peau qui se détachent. D’autres émettent une odeur de putréfaction ou deviennent émaciés comme des junkies.</p><p>comme les cadavres, et la Stryge peut y demeurer indéfiniment. Si le corps de l’hôte est détruit par des blessures, la Stryge a une chance de s’échapper : si les dégâts infligés lors du dernier tour ont été inférieurs à la Puissance d’ombre de la Stryge, elle est éjectée saine et sauve et reprend sa forme d’ombre. Sinon, les dégâts se répercutent sur le Corpus de la Stryge aussi bien que sur la Santé du corps. Incarnée dans un corps vampirique, la Stryge peut consommer et utiliser le sang en tant que Vitae selon les mêmes règles qu’un revenant ou un Vampire. Elle est en revanche immunisée contre l’addiction et le lien au sang. Lorsqu’elles se nourrissent, les Stryges ne subissent pas les restrictions imposées aux Damnés dotés d’une Puissance de sang élevée. Elles peuvent utiliser les crocs du revenant et profiter des avantages du Baiser. Quand elles possèdent un Vampire ou un revenant pour la première fois, elles conservent la Vitae de l’hôte jusqu’au maximum dérivé de sa Puissance d’ombre. Tout le reste est perdu. Les corps des revenants ne perdent pas toute leur Vitae à la fin de la nuit quand ils sont possédés par une Stryge. La Stryge peut commettre la diablerie en étant incarnée, ce qui augmente sa Puissance d’ombre comme indiqué page 201. Si l’hôte survit à la possession, il acquiert immédiatement les bienfaits (et subit la perte d’Humanité) de toutes les diableries commises par la Stryge. Les autres points de rupture ne s’appliquent qu’à la discrétion du Conteur : si l’esprit du Vampire était en torpeur quand la Stryge a commis ses points de rupture, la découverte des atrocités qui se sont déroulées pendant cette absence de contrôle peut constituer un point de rupture une fois la possession terminée. À moins d’être éjectée par une blessure, la Stryge peut quitter le corps à n’importe quel moment en se concentrant pendant un tour. Effectuez un jet de Puissance de sang de l’hôte minoré de la Résistance de la Stryge ; le Hibou perd autant de points de Vitae que de succès lorsqu’il évacue le corps, et l’hôte les récupère. Ce dernier est alors considéré comme un Vampire sortant de torpeur : sa Puissance de sang est réduite de 1 tous les vingt-cinq ans de possession jusqu’à un minimum de 1, et il doit dépenser 1 point de Vitae pour reprendre conscience s’il en a la possibilité. Étant donné que la Stryge a déjà converti le sang absorbé en Vitae, l’origine de celui-ci n’a aucune importance pour l’hôte fraîchement libéré.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 205</em></p></div>",
+      "rating": 3,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-posseder-un-revenant",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 205,
+        "originalName": "Posséder un revenant",
+        "contentVersion": "0.10.0",
+        "folderPath": "Incarnations"
+      }
+    }
+  },
+  {
+    "name": "Posséder la Famille",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>En gagnant de la puissance, une Stryge peut étendre à la Famille sa capacité à posséder les revenants. Les règles sont les mêmes que dans le précédent cas, à deux exceptions près : Le Damné doit être en torpeur, pas juste endormi. Les Stryges ne peuvent pas utiliser la sorcellerie sanguine de leur hôte et ne tirent aucun bénéfice des Anneaux, de la Loi carthienne ou des Serments des Invictus. Le bénéficiaire d’un Serment des Invictus perd les avantages de ce dernier tant que la victime est possédée. Une Stryge incarnée en Vampire peut tenter d’Étreindre, mais faute d’Humanité à dépenser, elle produira presque toujours des revenants.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 205–206</em></p></div>",
+      "rating": 4,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-posseder-la-famille",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 205,
+        "originalName": "Posséder la Famille",
+        "contentVersion": "0.10.0",
+        "folderPath": "Incarnations",
+        "sourceEndPage": 206
+      }
+    }
+  },
+  {
+    "name": "Posséder les vivants",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les Stryges sont des créatures de mort et de désastre imminent. Elles ont plus de facilité à s’insinuer dans les corps des morts et des mortsvivants, mais les plus puissantes parviennent à s’incarner dans un être vivant. Être possédé par un hibou suceur de vie est extrêmement traumatisant pour ces victimes, et rares sont celles qui y survivent. Comme pour toute autre forme de possession, s’insinuer dans un être vivant est une action instantanée et coûte 1 point de Volonté. La Stryge effectue un jet de Pouvoir + Finesse + Puissance d’ombre contre celui de Résolution + Calme + n’importe quelle caractéristique de Tolérance surnaturelle de la victime.</p><p>Échec critique : non seulement la Stryge échoue à investir la victime, mais elle se blesse et subit 1 point de dégâts létaux, plus 1 par point de Tolérance surnaturelle de la victime.</p><p>Échec : la Stryge est repoussée.</p><p>Succès : la Stryge possède l’hôte. Les succès de son jet de possession infligent autant de dégâts létaux à l’hôte et confèrent autant de Vitae à la Stryge. Si cela ne suffit pas à tuer l’hôte, la possession se poursuit selon les règles de la section Posséder un cadavre, ci-dessus, à la différence que les Attributs se dégradent au rythme de 1 point par mois.</p><p>Succès exceptionnel : la Stryge possède l’hôte et ne subit aucun malus de dés en utilisant les Compétences de ce dernier. Elle peut décider de ne pas blesser sa victime en pénétrant son corps, mais dans ce cas, elle n’acquiert pas de Vitae. Si la victime survit, la Stryge incarne un corps vivant : l’esprit et l’âme de sa proie sont plongés en sommeil et ne se réveilleront que si le corps est toujours vivant au terme de la possession. La Stryge incarnée utilise les Attributs Physique du corps de son hôte pour les groupements de dés, mais ses propres Attributs simplifiés pour les actions Mentales et Sociales. Les blessures affectent la Santé du corps plutôt que le Corpus de la Stryge, mais elle ne sombre pas dans l’inconscience lorsque la Santé du corps est remplie de dégâts contondants. La première nuit de la possession, l’entité peut lire l’esprit de son hôte grâce à un jet de Finesse avec un malus de -4 dés, et utiliser ses Compétences Physiques avec un malus de -3 dés ainsi que ses Disciplines et Compétences Sociales et Mentales avec un malus de -4 dés. Ces malus sont tous réduits d’1 dé par nuit. Les corps vivants nécessitent plus que la puissance de la Stryge pour rester en bonne santé, et les Hiboux ont tendance à négliger leurs jouets. Le corps mourra de faim s’il oublie de le nourrir et de l’hydrater, et mourra si toutes les cases de Santé sont remplies de dégâts létaux. Si le corps n’est pas totalement détruit (toutes les cases de Santé étant remplies de dégâts aggravés), la possession se transforme aussitôt en « Posséder un cadavre », comme décrit ci-dessus. Autrement, le Corpus de la Stryge subit des dégâts si les blessures infligées lors du tour Autres hôtes surnaturels Pourquoi les Vampires seraient-ils les seuls à s’amuser ? Les Stryges peuvent tenter de posséder d’autres créatures surnaturelles avec autant de facilité que les revenants et les Damnés. Posséder des Mange-péchés, des Momies et des Prométhéens requiert « Posséder la Famille », alors que posséder des Loups-garous, des Mages, des Changelins et des Démons nécessite « Posséder les vivants ». Les Stryges incarnées dans des hôtes surnaturels n’ont pas accès aux pouvoirs détenus par l’âme (elles ne peuvent utiliser les pouvoirs d’un mage ; une momie possédée meurt sur-le-champ pour se transformer en cadavre ; un loup-garou possédé ne peut se servir de ses Dons), mais les pouvoirs purement physiques tels que la métamorphose d’un loup-garou leur sont encore accessibles, à la discrétion du Conteur. Les Avantages tels que la Mana, le Glamour et l’Essence ne se convertissent pas en Vitae, mais la Stryge peut toujours puiser dans la santé des êtres vivants tels que décrit dans la section Posséder les vivants. Les choses prennent un tour vraiment étrange quand la Stryge tente d’utiliser Synthèse sur un hôte surnaturel, ce qui génère des monstres et des pouvoirs aberrants.</p><p>dépassent sa Puissance d’ombre. Tant que son hôte demeure vivant, elle peut dépenser de la Vitae pour le soigner comme dans le cas d’une goule, et le corps se régénère naturellement à son rythme habituel. Lorsqu’une Stryge possède un être vivant, se nourrir s’avère plus compliqué, mais plus satisfaisant à long terme. Elle peut instinctivement puiser dans la Vitae de son hôte en lui infligeant 1 point de dégât létal par point de Vitae gagné, et ce jusqu’à la mort de l’hôte. Elle peut également boire du sang de Vampire comme une goule, sans toutefois bénéficier des avantages d’être une goule. Si elle fait preuve de patience, elle peut « entretenir » l’essence vitale de son hôte en permettant au corps de se régénérer entre deux absorptions de Vitae.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 206</em></p></div>",
+      "rating": 5,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-posseder-les-vivants",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 206,
+        "originalName": "Posséder les vivants",
+        "contentVersion": "0.10.0",
+        "folderPath": "Incarnations"
+      }
+    }
+  },
+  {
+    "name": "Synthèse",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Une Stryge puissante peut fusionner avec le corps d’un hôte et saturer sa victime d’ombre vorace à tout jamais. Cela ne fonctionne qu’avec une victime dans laquelle elle est incarnée. Pour ce faire, elle dépense 1 point de Volonté et entame une action étendue dont le groupement de dés et le nombre maximal de jets sont tous deux limités par sa Puissance d’ombre, au rythme d’un jet par nuit. Le nombre de succès requis est déterminé par la nature de l’hôte :</p><p>En cas de succès, la Stryge effectue un jet de Pouvoir + Finesse et perd autant de points de Puissance d’ombre qu’elle a obtenu de succès. Si cette dernière tombe à 0, la Stryge est détruite, sinon, elle est éjectée sous Forme d’ombre.</p><p>• Les cadavres possédés sont immédiatement transformés en Damnés, avec une Puissance de sang de 1. Ils perdent autant d’Humanité que de Puissance d’ombre perdue.</p><p>• Les Revenants sont élevés au niveau de Damnés, mais perdent autant de points d’Humanité que de Puissance d’ombre perdue à cause de la Synthèse.</p><p>• Les Damnés gagnent autant de points de Puissance de sang que de Puissance d’ombre perdue, mais perdent la même quantité d’Humanité.</p><p>• Les hôtes vivants subissent autant de dégâts que de Puissance d’ombre perdue. S’ils sont tués, ils ressuscitent la nuit suivante en tant que Damnés, dotés d’une Puissance de sang de 1.</p><p>Le Clan d’un nouveau Vampire ainsi créé est celui du dernier Vampire dont la Stryge incarnée a bu la Vitae, le clan de celui qui a créé le revenant, ou un clan déterminé au hasard si l’hôte n’a pas de liens existants avec la Famille.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 206–207</em></p></div>",
+      "rating": 6,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-synthese",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 206,
+        "originalName": "Synthèse",
+        "contentVersion": "0.10.0",
+        "folderPath": "Incarnations",
+        "sourceEndPage": 207
+      }
+    }
+  },
+  {
+    "name": "Matérialisation",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Une Stryge très puissante peut se servir de la Vitae contenue dans son ombre pour se matérialiser et conférer un tranchant redoutable à ses serres fantomatiques. La Stryge dépense 1 point de Volonté et devient matérielle pour le reste de la scène. Elle utilise encore ses Attributs simplifiés, mais peut livrer bataille. Ses serres infligent +3 dégâts létaux, et son bec +2 dégâts létaux. Une fois matérialisée, une Stryge se nourrit en dévorant de la chair ou en buvant du sang de Vampire, comme un Hibou incarné dans un cadavre. Les blessures sont infligées au Corpus de la Stryge, mais les sources autres que les fléaux ne provoquent que des dégâts contondants. Sous sa forme physique, elle peut dépenser de la Vitae pour guérir des blessures selon le même barème qu’un Vampire, mais aussi de la Volonté pour se soigner normalement. En revanche, elle ne peut utiliser qu’une de ces méthodes par tour.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 207</em></p></div>",
+      "rating": 7,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-materialisation",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 207,
+        "originalName": "Matérialisation",
+        "contentVersion": "0.10.0",
+        "folderPath": "Incarnations"
+      }
+    }
+  },
+  {
+    "name": "Forme crépusculaire",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Après avoir dépassé le stade de la Matérialisation, les Stryges peuvent transformer leur forme d’ombre en Forme crépusculaire pour chasser et dévorer fantômes et esprits. La Stryge dépense 1 point de Volonté pour disparaître totalement en pénétrant dans le Crépuscule. Sous cet état, elle est intangible : elle peut passer à travers les objets sans être repérée, et les dégâts infligés par les fléaux sont réduits d’un cran (ils s’annulent s’ils sont contondants). Elle peut percevoir et interagir avec les fantômes et les esprits, les attaquer comme si elle était Matérialisée, et même se nourrir de leur Corpus en dévorant leur « chair », ce qui lui confère 1 point de Vitae tous les 3 points de Corpus consommés. Cependant, retourner dans l’ombre a un prix. La Forme crépusculaire est permanente jusqu’au moment où la Stryge décide de faire un effort pour reformer son corps. Pour cela, elle doit réussir un jet de Pouvoir + Résistance, et perd 1 point de Puissance d’ombre en se reconstituant.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 207</em></p></div>",
+      "rating": 8,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-forme-crepusculaire",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 207,
+        "originalName": "Forme crépusculaire",
+        "contentVersion": "0.10.0",
+        "folderPath": "Incarnations"
+      }
+    }
+  },
+  {
+    "name": "Saut d’ombre",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>À ce stade, la Stryge a développé une telle affinité avec les ombres que lorsqu’elle se retrouve acculée, elle peut pénétrer dans une et ressortir par une autre en un éclair, pour s’échapper, attaquer d’une direction inattendue ou parcourir rapidement de grandes distances. La Stryge plonge dans une ombre et effectue un jet de Puissance d’ombre en tant qu’action instantanée. En cas de réussite, elle émerge de n’importe quelle ombre située à moins de (Puissance d’ombre) x 1,5 kilomètre. Cette méthode nécessite que la Stryge forme un tout nouveau corps, ce qui ne la laisse pas intacte : elle subit 1 point de dégât létal tous les 1,5 kilomètres parcourus, plus 1. Au prix d’un effort, elle peut même effectuer un saut tout en étant incarnée, en subissant un malus de -3 dés au jet de Puissance d’ombre. En plus des dégâts (que subira l’hôte et non la Stryge), elle perd la même quantité en Vitae.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 208</em></p></div>",
+      "rating": 9,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-saut-dombre",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 208,
+        "originalName": "Saut d’ombre",
+        "contentVersion": "0.10.0",
+        "folderPath": "Incarnations"
+      }
+    }
+  },
+  {
+    "name": "Endroits sombres",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les plus puissantes Stryges sont passées de la Matérialisation à l’exploitation de leur affinité avec les ombres, afin de retrouver les facultés</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 208</em></p></div>",
+      "rating": 10,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-endroits-sombres",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 208,
+        "originalName": "Endroits sombres",
+        "contentVersion": "0.10.0",
+        "folderPath": "Incarnations"
+      }
+    }
+  },
+  {
+    "name": "Voir les failles",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 1 La Stryge méprise l’Humanité, mais même les humains ont un côté sombre que les Hiboux apprécient. Ce pouvoir lui permet de déceler le pire aspect de la nature d’un humain.</p><p>Action : instantanée</p><p>Coût : 1 Vitae des premiers Hiboux qui ont pénétré dans ce monde. Elles peuvent intensifier l’obscurité déjà totale pour qu’il ne s’agisse plus d’une simple absence de lumière, mais d’un passage vers l’endroit d’où elles sont issues. Créer ce passage requiert une absence totale de clarté dans une zone d’au moins un mètre cube. La Stryge se perche en son centre et s’infuse dedans comme s’il s’agissait d’un hôte. Elle dépense 1 point de Volonté et effectue un jet de Puissance d’ombre. En cas de réussite, la zone devient partie intégrante du néant obscur dont la Stryge est originaire tout en demeurant dans le monde. Tous ceux qui partagent la corruption des Stryges (Stryges, Vampires et goules, par exemple) peuvent accéder à son monde en dépensant 1 point de Volonté. Cependant, le passage ne reste ouvert que l’espace d’une scène, et tout individu à la recherche des Stryges primordiales doit retraverser à temps sous peine de disparaître à jamais. Tant que le passage reste ouvert, de nouvelles Stryges en émergent parfois et s’échappent dans le monde. Certaines utilisent cette Incarnation pour invoquer des alliées, tandis que d’autres restent de l’autre côté au terme de la scène pour communier avec les ombres séculaires.</p><p>Groupement de dés : Finesse + Résistance – Calme de la victime En cas de réussite, la Stryge détecte le Vice, le niveau d’Intégrité et la présence d’États liés à l’Intégrité chez sa victime. Face à un Vampire, elle connaît son Humanité, tous ses États liés à l’Humanité, et ses fléaux.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 208</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-voir-les-failles",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 208,
+        "originalName": "Voir les failles",
+        "contentVersion": "0.10.0",
+        "folderPath": "Calamité"
+      }
+    }
+  },
+  {
+    "name": "Source de l’ambition",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 1 Tout le monde veut quelque chose. Tous les êtres cherchent la meilleure issue possible à travers le dédale de perspectives. Une Stryge peut sentir ces forces et offrir à sa victime ce qu’elle attend, ou entraver chacune de ses tentatives visant à l’atteindre.</p><p>Action : instantanée</p><p>Coût : 1 Vitae</p><p>Groupement de dés : Finesse + Résistance – Calme de la victime En cas de succès, la Stryge apprend une des Aspirations de la victime par succès, en partant de celles à plus long terme pour aller vers les buts à court terme.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 208</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-source-de-lambition",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 208,
+        "originalName": "Source de l’ambition",
+        "contentVersion": "0.10.0",
+        "folderPath": "Calamité"
+      }
+    }
+  },
+  {
+    "name": "Bout de la langue",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 2 La Stryge pressent l’avenir et peut anticiper les paroles d’un individu avant même qu’il ne les prononce, ce qui lui permet de contrôler une conversation, de feindre d’être d’accord avec sa victime et de manipuler des interactions sociales.</p><p>Action : instantanée</p><p>Coût : 1 Vitae</p><p>Groupement de dés : Finesse + Résistance – Calme de la victime En cas de réussite, la Stryge ajoute sa Puissance d’ombre à sa Finesse pour tous les groupements de dés associés à la Manipulation à l’encontre de sa victime. Ce pouvoir dure une scène.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 208</em></p></div>",
+      "rating": 2,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-bout-de-la-langue",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 208,
+        "originalName": "Bout de la langue",
+        "contentVersion": "0.10.0",
+        "folderPath": "Calamité"
+      }
+    }
+  },
+  {
+    "name": "Toile du destin",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 3 La Stryge sent les avenirs possibles comme les fils d’une toile d’araignée, et tire dessus pour provoquer des catastrophes. Elle peut favoriser le succès de ses propres entreprises ou saboter les efforts d’autrui.</p><p>Action : instantanée</p><p>Coût : 1 Vitae</p><p>Groupement de dés : Pouvoir + Finesse + Résistance (– Résolution de la victime si utilisée contre elle). En cas de réussite, la Stryge soumet les probabilités et les conséquences à sa volonté. Si elle utilise ce pouvoir pour son propre bénéfice, elle obtient la qualité 8-relance à un nombre de jets de dés égal à ses succès. Si elle tente de saper les efforts d’autrui, la victime subit un malus de dés égal à la Puissance d’ombre de la Stryge pour autant de jets de dés que les succès engendrés par la Stryge, et tous les échecs lors de ces actions deviennent des échecs critiques. La victime gagne un Battement pour le premier échec critique subi dans une scène suite à l’utilisation de ce pouvoir.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 209</em></p></div>",
+      "rating": 3,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-toile-du-destin",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 209,
+        "originalName": "Toile du destin",
+        "contentVersion": "0.10.0",
+        "folderPath": "Calamité"
+      }
+    }
+  },
+  {
+    "name": "Appel bestial",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 4 Les Stryges détestent leurs cousins et leur pitoyable simulacre d’Humanité. Grâce à ce pouvoir, un Hibou vindicatif peut retourner la faim d’un Vampire contre lui et l’arracher à sa vie mortelle.</p><p>Action : instantanée et opposée</p><p>Coût : 2 Vitae</p><p>Groupement de dés : Pouvoir + Finesse + Puissance d’ombre contre Résolution + Calme + Puissance de sang En cas de réussite, le Vampire visé subit des hallucinations auditives et visuelles qui le poussent à céder à ses vices et à la Bête pendant un nombre de nuits égal aux succès de la Stryge. La victime subit un malus aux jets Sociaux et Mentaux pour interagir avec les mortels, ainsi que pour tenter de résister à la frénésie, en fonction de son Humanité :</p><p>En outre, le Vampire perd le bénéfice de ses Consciences pendant la durée de ce pouvoir.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 209</em></p></div>",
+      "rating": 4,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-appel-bestial",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 209,
+        "originalName": "Appel bestial",
+        "contentVersion": "0.10.0",
+        "folderPath": "Calamité"
+      }
+    }
+  },
+  {
+    "name": "Faux ennemi",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 4 Dans certains domaines, les Damnés sont constamment à l’affût de Stryges incarnées et des signes de possession. Ce pouvoir permet à une Stryge d’infliger ces stigmates par un simple contact et de semer le doute parmi les chasseurs.</p><p>Action : instantanée</p><p>Coût : 2 Vitae</p><p>Groupement de dés : Pouvoir + Finesse contre Vigueur de la victime En cas de réussite, la victime (qui doit être touchée pendant l’action) prend l’apparence d’un être possédé : son teint devient cireux et cadavérique, et ses yeux désormais jaunes brillent à la lumière. Elle semble même invulnérable au soleil et au feu (bien qu’elle subisse des dégâts s’il s’agit d’un Vampire). Cette illusion dure un nombre de nuits égal à la Puissance d’ombre de la Stryge. Toute tentative visant à dissimuler cette malédiction au moyen d’une apparence illusoire, à l’aide d’Occultation par exemple, provoque une Confrontation mentale.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 209</em></p></div>",
+      "rating": 4,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-faux-ennemi",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 209,
+        "originalName": "Faux ennemi",
+        "contentVersion": "0.10.0",
+        "folderPath": "Calamité"
+      }
+    }
+  },
+  {
+    "name": "Manipulation de vice",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 5 À présent que la Stryge peut posséder des Damnés et des êtres vivants, elle a appris à distinguer les instincts les plus vils de ses hôtes. Grâce à ce pouvoir, elle peut soumettre ces pulsions à sa volonté.</p><p>Action : instantanée</p><p>Coût : 3 Vitae</p><p>Groupement de dés : Pouvoir + Finesse – Résolution de la victime En cas de réussite, la Stryge remplace le Vice, le Requiem ou un autre Avantage permettant à la victime de regagner de la</p><p>Pactiser avec le diable De nombreux Vampires et autres créatures surnaturelles racontent des histoires de pactes diaboliques conclus avec les Stryges, qui accorderaient de grands pouvoirs... non sans répercussions. Après tout, c’est ainsi que les Julii auraient créé la Bête des Damnés, ou du moins celle de leur clan. Les Stryges ne sont pas des démons ni des génies capables d’exaucer des vœux. Un pacte conclu avec un Hibou n’a rien de surnaturel. Parfois, il accorde une faveur en échange d’un prix. Si celui-ci est payé et que la Stryge se sent d’humeur à honorer l’accord, elle tente de fournir ce que souhaite son interlocuteur en utilisant ses capacités. Certains pouvoirs sont utiles pour remplir sa part du marché, mais la Stryge ne peut pas opérer de miracles. Pour une raison étrange, les phrases du style « Accordemoi un grand pouvoir » semblent invariablement se traduire par « Possède-moi », quand l’Oiseau décide d’exaucer ce souhait. Par conséquent, mieux vaut s’en tenir à demander des connaissances. Une Némésis peut avoir survécu pendant des siècles et appris les secrets de nombreux hôtes. Et si le prix lui convient, elle pourrait être prête à les partager. Volonté, contre un autre de son choix, et ce, pendant un mois lunaire complet.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 209–210</em></p></div>",
+      "rating": 5,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-manipulation-de-vice",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 209,
+        "originalName": "Manipulation de vice",
+        "contentVersion": "0.10.0",
+        "folderPath": "Calamité",
+        "sourceEndPage": 210
+      }
+    }
+  },
+  {
+    "name": "Mangeur de souffle",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 2 Permet à la Stryge de se nourrir en volant le souffle, même sous sa forme incarnée. Ce Pouvoir impie est le plus répandu parmi les Hiboux.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 210</em></p></div>",
+      "rating": 2,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-mangeur-de-souffle",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 210,
+        "originalName": "Mangeur de souffle",
+        "contentVersion": "0.10.0",
+        "folderPath": "Hôte"
+      }
+    }
+  },
+  {
+    "name": "Os creux",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 3 Les Stryges sont par nature aussi légères que de la fumée, et ce Pouvoir impie transfère cette qualité à leur hôte. Tant qu’elle demeure dans un corps possédé, la Stryge triple la distance de saut de son hôte et ne subit qu’un niveau de dégâts contondants tous les dix mètres s’il tombe, jusqu’à un maximum de (10 – Puissance d’ombre) niveaux. En dépensant 1 Vitae, le Hibou peut atterrir comme un chat, quelle que soit la longueur du saut.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 210</em></p></div>",
+      "rating": 3,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-os-creux",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 210,
+        "originalName": "Os creux",
+        "contentVersion": "0.10.0",
+        "folderPath": "Hôte"
+      }
+    }
+  },
+  {
+    "name": "Patte blanche",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 3 Les Stryges ne ménagent pas le corps de leur hôte, et les stigmates de ces mauvais traitements apparaissent rapidement, surtout chez les cadavres. Grâce à ce pouvoir, la nature changeante de la Puissance d’ombre de la Stryge recouvre également son enveloppe charnelle. Tant que la Stryge conserve de la Vitae au-dessus d’un certain seuil, son hôte ne montre aucun signe de dégradation physique (pas même les lentes modifications produites par le Pouvoir impie Préservation). Cette illusion peut être percée à jour par des capacités surnaturelles grâce à une Confrontation mentale. Si la Stryge dépense assez de Vitae pour tomber au-dessous de ce seuil, le véritable état de son hôte devient visible. Le seuil est égal à 2 points de Vitae plus 1 tous les 3 points d’Attributs ou de Santé que l’hôte a perdus à cause de la décomposition.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 210</em></p></div>",
+      "rating": 3,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-patte-blanche",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 210,
+        "originalName": "Patte blanche",
+        "contentVersion": "0.10.0",
+        "folderPath": "Hôte"
+      }
+    }
+  },
+  {
+    "name": "Préservation",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 5 Contrairement aux Damnés, les hôtes des Stryges vieillissent, et leur Vitae ne peut pas nourrir des goules, à moins de posséder un Vampire. La plupart des Stryges abandonnent leurs hôtes cadavériques quand leur état de décomposition est trop avancé, et presque aucune ne demeure dans un être vivant suffisamment longtemps pour que ce corps meure de vieillesse. Cependant, ce n’est pas le cas de toutes, et certaines apprennent à fusionner leur Vitae d’ombre avec leur hôte. Les Stryges possédant ce Pouvoir impie modifient leurs Incarnations Posséder un cadavre et Posséder les êtres vivants. Les cadavres ne se décomposent pas, mais ne subissent aucune autre modification. Les changements les plus évidents ont lieu chez les êtres vivants, qui deviennent étroitement liés à la Stryge : tant qu’ils demeurent possédés par une Stryge douée de ce pouvoir, ils demeurent vivants pendant des décennies voire des siècles. Certes, ils échappent à la décomposition, mais comme la Vitae de la Stryge ne possède pas la stase magique de celle des Damnés, ils se transforment peu à peu en Stryges : leurs ongles deviennent aussi longs que des griffes et leurs dents s’allongent d’une année à l’autre, ce qui leur permet d’infliger des dégâts létaux lors d’une lutte et de convertir le sang en Vitae comme un Vampire. Au bout de quelques décennies, l’hôte devient aussi émacié qu’un cadavre, un Vampire vivant avec des yeux jaunes et un rictus permanent. Malheureusement pour lui, la séparation est fatale si la possession dure plus d’un an : le corps s’est tellement déformé qu’il ne peut survivre sans la présence de la Stryge.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 210</em></p></div>",
+      "rating": 5,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-preservation",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 210,
+        "originalName": "Préservation",
+        "contentVersion": "0.10.0",
+        "folderPath": "Hôte"
+      }
+    }
+  },
+  {
+    "name": "Genèse contagieuse",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 6 Plutôt que de fusionner avec un hôte pour accomplir l’Étreinte, cette Stryge a appris à associer la nature insidieuse du sang de Vampire avec sa propre capacité à engendrer un nouvel Oiseau de Dis, ce qui lui permet de corrompre lentement toute une cour de Damnés. En dépensant 3 points de Vitae quand elle possède un Vampire, la Stryge peut effectuer un jet de Puissance d’ombre en tant que groupement de dés. En cas de réussite, elle crée un nouveau Hibou d’une Puissance d’ombre égale à ses succès, qui demeure en sommeil dans le sang de l’hôte. Cette engeance ne réduit pas la Puissance d’ombre de la Stryge, mais la Puissance de sang du Vampire de 1. Si la Stryge incarnée donne son sang à une victime que sa progéniture est capable de posséder, cette dernière se réveille et possède immédiatement la victime. Sinon, l’enfant-Stryge se réveille et est éjecté de l’hôte partagé au bout de (Puissance d’ombre de la Stryge génitrice) nuits.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 210</em></p></div>",
+      "rating": 6,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-genese-contagieuse",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 210,
+        "originalName": "Genèse contagieuse",
+        "contentVersion": "0.10.0",
+        "folderPath": "Hôte"
+      }
+    }
+  },
+  {
+    "name": "Serres furieuses",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 7 Certaines Stryges ne se limitent pas à de la fumée et à de l’ombre. Un Hibou Matérialisé et doté de ce Pouvoir impie utilise ses serres et son bec pour infliger des dégâts aggravés.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 210</em></p></div>",
+      "rating": 7,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-serres-furieuses",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 210,
+        "originalName": "Serres furieuses",
+        "contentVersion": "0.10.0",
+        "folderPath": "Hôte"
+      }
+    }
+  },
+  {
+    "name": "Surprise soudaine",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 1 Les hiboux chassent par embuscade, tout comme les Vampires, y compris les Stryges. Une Stryge dotée de ce Pouvoir impie ajoute sa Puissance d’ombre à un groupement de dés de Finesse + Furtivité + 3 pour tendre une embuscade.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 210–211</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-surprise-soudaine",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 210,
+        "originalName": "Surprise soudaine",
+        "contentVersion": "0.10.0",
+        "folderPath": "Ombre",
+        "sourceEndPage": 211
+      }
+    }
+  },
+  {
+    "name": "Hurlement",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 2 La Stryge émet un cri assourdissant qui empêche la victime de penser ou d’agir et facilite ainsi toute tentative visant à s’en nourrir.</p><p>Action : instantanée</p><p>Coût : 1 Vitae</p><p>Groupement de dés : Pouvoir + Finesse contre Vigueur + Calme En cas de succès, la victime est étourdie : elle perd sa prochaine action et ne dispose que de la moitié de sa Défense jusqu’à son action suivante. Si la Stryge obtient un succès exceptionnel ou utilise ce pouvoir avec succès à deux reprises sur la même victime lors d’une scène, cette dernière est immobilisée.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 211</em></p></div>",
+      "rating": 2,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-hurlement",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 211,
+        "originalName": "Hurlement",
+        "contentVersion": "0.10.0",
+        "folderPath": "Ombre"
+      }
+    }
+  },
+  {
+    "name": "Miroirs et fumée",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 3 Certaines Stryges apprennent à manipuler les ombres et la fumée pour les dissocier de leur corps et donner l’illusion qu’elles sont en plus grand nombre. Grâce à ce pouvoir impie, elles transforment la fumée ou les ombres en mirages afin de harceler leur victime.</p><p>Action : instantanée</p><p>Coût : 2 Vitae</p><p>Groupement de dés : Pouvoir + Finesse Pour une Stryge, l’illusion la plus simple à créer est sa propre apparence : la plupart utilisent ce pouvoir pour créer des doubles de leur propre Forme d’ombre, ce qui confère un bonus de +3 dés au groupement d’activation. Dupliquer le corps d’un hôte confère un bonus de +1 dé, tandis que des formes plus abstraites (tentacules, visages, serres crochues) subissent un malus de -1 à -5 dés en fonction de leur différence avec la forme originale de la Stryge. Il apparaît autant d’illusions que de succès obtenus au jet d’activation, et elles peuvent participer au combat en utilisant l’Initiative et les Attributs de la Stryge, mais ne servent que de distractions : elles ne peuvent ni subir ni infliger de dégâts. Pour discerner la véritable Stryge parmi ses créations, il faut effectuer un jet d’Astuce + Calme – la Puissance d’ombre de la Stryge. À partir d’une Puissance d’ombre de 7, la Stryge peut dépenser un deuxième emplacement de Pouvoir impie pour ce pouvoir et conférer à ses illusions une certaine réalité physique en dépensant 1 point de Vitae supplémentaire. Les Illusions obtiennent un Corpus égal à la Résistance du Hibou (et sont détruites quand des dégâts de n’importe quel niveau les font tomber à 0), et leurs attaques infligent +1 dégât létal.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 211</em></p></div>",
+      "rating": 3,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-miroirs-et-fumee",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 211,
+        "originalName": "Miroirs et fumée",
+        "contentVersion": "0.10.0",
+        "folderPath": "Ombre"
+      }
+    }
+  },
+  {
+    "name": "Labyrinthe",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 5 En observant les Damnés dans leurs havres, les Stryges ont compris l’avantage de jouer sur son propre terrain. Ce pouvoir annule ce bénéfice en retournant le domaine d’un Vampire contre lui ou en enfermant une proie dans un lieu choisi par les Stryges. Ces dernières s’incarnent partiellement dans un bâtiment dont elles scellent toutes les issues, hormis une au cas où elles auraient besoin de s’échapper.</p><p>Action : instantanée</p><p>Coût : 4 Vitae</p><p>Groupement de dés : Pouvoir + Finesse Le groupement de dés subit un malus égal au niveau d’un éventuel Atout Refuge investi dans le bâtiment, lequel peut atteindre la taille d’un immense manoir. En cas de réussite, toutes les issues sont condamnées : portes et fenêtres disparaissent, remplacées par des murs, et la Puissance d’ombre de la Stryge est ajoutée à la Solidité et à la Structure de tous les matériaux. Seul un point d’accès, choisi par la Stryge quand elle utilise ce pouvoir, demeure ouvert. Ce dernier peut être étroit au point de ne laisser passer que la Stryge sous Forme d’ombre, mais aussi plus large si elle pense devoir l’utiliser pour entrer et sortir du labyrinthe une fois incarnée dans un hôte. Le Labyrinthe demeure scellé pendant (Puissance d’ombre) nuits, mais l’Oiseau peut le faire disparaître plus tôt au prix d’1 point de Vitae.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 211</em></p></div>",
+      "rating": 5,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-labyrinthe",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 211,
+        "originalName": "Labyrinthe",
+        "contentVersion": "0.10.0",
+        "folderPath": "Ombre"
+      }
+    }
+  },
+  {
+    "name": "Indomptable",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 1 Pouvoir impie parmi les plus répandus, cette capacité (ou malédiction) est un vestige de la guerre des Stryges contre les Julii, mais reste d’actualité en raison de l’antagonisme avec les Vampires. Les Stryges sont immunisées contre les Disciplines mentales (Majesté, Cauchemar, Occultation et Domination), et si elles en sont la cible, elles effectuent un jet de Puissance d’ombre opposé à la Puissance de sang du Vampire. En cas de succès, elles retournent ce pouvoir contre leur adversaire : le Vampire subit un malus à tous les jets Mentaux et Sociaux égal aux succès de la Stryge pour le reste de la nuit.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 211</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-indomptable",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 211,
+        "originalName": "Indomptable",
+        "contentVersion": "0.10.0",
+        "folderPath": "Vitae"
+      }
+    }
+  },
+  {
+    "name": "Disciplines vampiriques",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 1 Les Stryges peuvent utiliser les Disciplines vampiriques lorsqu’elles sont incarnées dans des hôtes vampiriques, et certaines deviennent suffisamment douées dans l’art d’utiliser les pouvoirs de la Vitae pour conserver cette capacité même après avoir abandonné leur hôte. Chaque emplacement de Pouvoir impie dédié à Disciplines vampiriques fournit aux Stryges autant de points de Disciplines que leur Puissance d’ombre. Elles peuvent les répartir parmi toutes les Disciplines avec lesquelles elles se sont familiarisées. Elles peuvent même dépenser de ces points pour obtenir des Dévotions (l’équivalent de 3 Expériences par point). Les Stryges ne peuvent utiliser la Sorcellerie thébaine, mais peuvent se servir de ce Pouvoir impie pour apprendre le Crúac. Tout autre rite en sus de ceux obtenus par les points possédés dans cette Discipline coûte un point de « Discipline » pour 2 points de rites. Cependant, le Crúac requiert toujours du sang pour toute dépense de Vitae après le premier point de Vitae dépensé pour activer cette Discipline (voir page 151). Les Stryges ne peuvent l’utiliser que lorsqu’elles possèdent un revenant ou un Damné, ou en extirpant du sang de prisonniers goules ou Vampires. Ce pouvoir peut être pris à plusieurs reprises.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 211–212</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-disciplines-vampiriques",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 211,
+        "originalName": "Disciplines vampiriques",
+        "contentVersion": "0.10.0",
+        "folderPath": "Vitae",
+        "sourceEndPage": 212
+      }
+    }
+  },
+  {
+    "name": "Marionnettisme",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 4 Les Stryges ont l’habitude de soumettre leurs hôtes à leur volonté et certaines vont jusqu’à imiter la façon dont les Damnés déforment l’esprit de leurs jouets. Un serviteur Dominé est un investissement de pouvoir pour un Vampire. Pour les Stryges dotées de Marionnettisme, ce n’est qu’un simple pantin.</p><p>Action : instantanée</p><p>Coût : 1 Vitae</p><p>Groupement de dés : Pouvoir + Résistance – Résolution de la victime La volonté de la victime doit déjà avoir été annihilée, que ce soit par une Stryge ou par quelqu’un d’autre. Les Hiboux adorent voler les esclaves des autres. Voici quelques exemples de proies potentielles : Vinculum de troisième phase ; les États Absences, Brisé, Diminué, Ivre et Sans âme ; et celles ayant dépensé tous leurs points de Volonté. Pendant le reste de la nuit, la victime doit obéir aux instructions que lui donne la Stryge, même lorsqu’elles sont fatales. Elle ne peut pas dépenser de Volonté pour résister aux Pouvoirs impies ou aux Incarnations des Stryges.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 212</em></p></div>",
+      "rating": 4,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-marionnettisme",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 212,
+        "originalName": "Marionnettisme",
+        "contentVersion": "0.10.0",
+        "folderPath": "Vitae"
+      }
+    }
+  },
+  {
+    "name": "Infection d’ombre",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 5 La Stryge émet une aura d’affaiblissement et de léthargie qui aspire l’énergie de tous ceux qui l’entourent.</p><p>Action : instantanée</p><p>Coût : 3 Vitae</p><p>Groupement de dés : Finesse + Résistance</p><p>En cas de réussite, tous les êtres vivants à moins de (Puissance d’ombre de la Stryge) mètres subissent un malus égal à sa Finesse à tout jet de dés. Chaque victime vivante affectée lui confère 1 Vitae et subit 1 dégât létal. Les Vampires n’abandonnent pas leur Vitae si facilement, mais ne peuvent plus la contrôler : tout Vampire ou goule affecté dans la zone est incapable d’en dépenser. Les effets s’estompent à la fin de la scène.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 212</em></p></div>",
+      "rating": 5,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-infection-dombre",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 212,
+        "originalName": "Infection d’ombre",
+        "contentVersion": "0.10.0",
+        "folderPath": "Vitae"
+      }
+    }
+  },
+  {
+    "name": "Bouchée d’âme",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Puissance d’ombre minimale 7 Une Stryge dotée de ce pouvoir ignoble a appris à détruire la fondation même des êtres vivants : leur âme.</p><p>Action : instantanée et opposée</p><p>Coût : 5 Vitae</p><p>Groupement de dés : Pouvoir + Finesse contre Calme + Résolution de la victime Contrairement aux autres méthodes d’alimentation de la Stryge, la victime doit être consciente. Il doit aussi s’agir d’un être vivant dépourvu de pouvoirs surnaturels : il faut que son âme soit active afin que le Hibou puisse y planter ses griffes et l’arracher, et les âmes des monstres sont trop étranges pour qu’il puisse s’y agripper. En cas de réussite, il ôte l’âme de sa victime. Cette dernière subit alors l’État Sans âme (voir page 306). En soi, les âmes vivantes ne sont pas d’une grande utilité aux Stryges : elles ne peuvent pas les dévorer comme elles consomment celles de leurs congénères à travers la diablerie. Cependant, même séparée, l’âme continue de produire de la Vitae. La Stryge peut l’attacher à un objet en réussissant un jet de Pouvoir + Finesse afin de créer un phylactère, un talisman abritant l’âme de la victime. Ce dernier produit 1 point de Vitae par nuit, que le Hibou peut absorber en le touchant quand il se trouve sous Forme d’ombre, ou en le manipulant quand il possède un corps. La Vitae non absorbée est perdue : le phylactère n’en contient qu’un point à la fois. Certaines Stryges disposent de variantes de ce Pouvoir impie qui lient la victime au phylactère contenant leur âme, comme une poupée vaudou que l’on perce et qui inflige à sa « jumelle » de réelles blessures.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 212</em></p></div>",
+      "rating": 7,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-strix-bouchee-dame",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 212,
+        "originalName": "Bouchée d’âme",
+        "contentVersion": "0.10.0",
+        "folderPath": "Vitae"
+      }
+    }
+  }
+]

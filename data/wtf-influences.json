@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Influence (modèle) • — Renforcer",
+    "type": "influence",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/influence.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Tous les esprits possèdent un degré d’<strong>Influence</strong> sur le monde, qu’ils utilisent pour contrôler et façonner ce qui fonde leur existence, agir sur leur environnement et encourager les phénomènes dont ils sont issus. Un esprit commence avec un nombre de points d’Influence égal à son Rang. Le Rang est également la valeur maximale d’une Influence, mais les points peuvent être répartis entre plusieurs Influences.</p><p>Pour utiliser une Influence, additionnez le niveau de l’effet voulu et le niveau de durée choisi. Ce total doit être inférieur ou égal à la valeur de l’Influence. L’esprit paie le coût en Essence indiqué et effectue <strong>Puissance + Finesse</strong>. Si l’Influence altère les pensées ou les émotions d’un être doué de raison, le jet est contesté par <strong>Résolution ou Sang-froid (le plus élevé) + Instinct primal</strong>.</p><p><strong>Durées :</strong> Niveau 0 : 1 minute par succès, sans Essence supplémentaire. • : 10 minutes par succès, sans Essence supplémentaire. •• : 1 heure par succès, +1 Essence. ••• : 1 jour par succès, +2 Essence. •••• : permanente, +2 Essence.</p><p><strong>Effet de niveau • :</strong> L’esprit peut renforcer sa sphère d’influence : augmenter la Défense d’un bénéficiaire, intensifier une émotion, rendre un animal ou une plante plus sain, ou rendre un objet plus robuste en lui accordant un nombre de points de Santé ou de Structure égal au Rang de l’esprit. Cette Influence peut faire passer la Condition <strong>Résonant</strong> à <strong>Open</strong> pour sa durée. <strong>Coût : 1 Essence.</strong></p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 186 — STRENGTHEN</em></p></div>",
+      "rating": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-influence-1",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 186,
+        "originalName": "STRENGTHEN",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Influence (modèle) •• — Manipuler",
+    "type": "influence",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/influence.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Tous les esprits possèdent un degré d’<strong>Influence</strong> sur le monde, qu’ils utilisent pour contrôler et façonner ce qui fonde leur existence, agir sur leur environnement et encourager les phénomènes dont ils sont issus. Un esprit commence avec un nombre de points d’Influence égal à son Rang. Le Rang est également la valeur maximale d’une Influence, mais les points peuvent être répartis entre plusieurs Influences.</p><p>Pour utiliser une Influence, additionnez le niveau de l’effet voulu et le niveau de durée choisi. Ce total doit être inférieur ou égal à la valeur de l’Influence. L’esprit paie le coût en Essence indiqué et effectue <strong>Puissance + Finesse</strong>. Si l’Influence altère les pensées ou les émotions d’un être doué de raison, le jet est contesté par <strong>Résolution ou Sang-froid (le plus élevé) + Instinct primal</strong>.</p><p><strong>Durées :</strong> Niveau 0 : 1 minute par succès, sans Essence supplémentaire. • : 10 minutes par succès, sans Essence supplémentaire. •• : 1 heure par succès, +1 Essence. ••• : 1 jour par succès, +2 Essence. •••• : permanente, +2 Essence.</p><p><strong>Effet de niveau •• :</strong> L’esprit peut apporter des changements mineurs dans sa sphère d’influence : modifier légèrement la nature ou la cible d’une émotion, infléchir modestement les actions d’un animal, la croissance d’une plante ou le fonctionnement d’un objet. <strong>Coût : 2 Essence.</strong></p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — MANIPULATE</em></p></div>",
+      "rating": 2
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-influence-2",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 187,
+        "originalName": "MANIPULATE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Influence (modèle) ••• — Contrôler",
+    "type": "influence",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/influence.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Tous les esprits possèdent un degré d’<strong>Influence</strong> sur le monde, qu’ils utilisent pour contrôler et façonner ce qui fonde leur existence, agir sur leur environnement et encourager les phénomènes dont ils sont issus. Un esprit commence avec un nombre de points d’Influence égal à son Rang. Le Rang est également la valeur maximale d’une Influence, mais les points peuvent être répartis entre plusieurs Influences.</p><p>Pour utiliser une Influence, additionnez le niveau de l’effet voulu et le niveau de durée choisi. Ce total doit être inférieur ou égal à la valeur de l’Influence. L’esprit paie le coût en Essence indiqué et effectue <strong>Puissance + Finesse</strong>. Si l’Influence altère les pensées ou les émotions d’un être doué de raison, le jet est contesté par <strong>Résolution ou Sang-froid (le plus élevé) + Instinct primal</strong>.</p><p><strong>Durées :</strong> Niveau 0 : 1 minute par succès, sans Essence supplémentaire. • : 10 minutes par succès, sans Essence supplémentaire. •• : 1 heure par succès, +1 Essence. ••• : 1 jour par succès, +2 Essence. •••• : permanente, +2 Essence.</p><p><strong>Effet de niveau ••• :</strong> L’esprit peut imposer des changements spectaculaires dans sa sphère d’influence : transformer complètement des émotions ou dicter les actions d’un animal, la croissance d’une plante ou le fonctionnement d’un objet. Cette Influence peut faire passer la Condition <strong>Open</strong> à <strong>Controlled</strong> pour sa durée. <strong>Coût : 3 Essence.</strong></p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — CONTROL</em></p></div>",
+      "rating": 3
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-influence-3",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 187,
+        "originalName": "CONTROL",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Influence (modèle) •••• — Créer",
+    "type": "influence",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/influence.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Tous les esprits possèdent un degré d’<strong>Influence</strong> sur le monde, qu’ils utilisent pour contrôler et façonner ce qui fonde leur existence, agir sur leur environnement et encourager les phénomènes dont ils sont issus. Un esprit commence avec un nombre de points d’Influence égal à son Rang. Le Rang est également la valeur maximale d’une Influence, mais les points peuvent être répartis entre plusieurs Influences.</p><p>Pour utiliser une Influence, additionnez le niveau de l’effet voulu et le niveau de durée choisi. Ce total doit être inférieur ou égal à la valeur de l’Influence. L’esprit paie le coût en Essence indiqué et effectue <strong>Puissance + Finesse</strong>. Si l’Influence altère les pensées ou les émotions d’un être doué de raison, le jet est contesté par <strong>Résolution ou Sang-froid (le plus élevé) + Instinct primal</strong>.</p><p><strong>Durées :</strong> Niveau 0 : 1 minute par succès, sans Essence supplémentaire. • : 10 minutes par succès, sans Essence supplémentaire. •• : 1 heure par succès, +1 Essence. ••• : 1 jour par succès, +2 Essence. •••• : permanente, +2 Essence.</p><p><strong>Effet de niveau •••• :</strong> L’esprit peut créer un nouvel exemple de sa sphère d’influence : susciter une émotion, faire naître un jeune arbre ou une jeune plante, créer un jeune animal ou un objet entièrement nouveau. Il peut imposer temporairement la Condition <strong>Résonant</strong> à un sujet pour la durée de l’Influence. <strong>Coût : 4 Essence.</strong></p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — CREATE</em></p></div>",
+      "rating": 4
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-influence-4",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 187,
+        "originalName": "CREATE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Influence (modèle) ••••• — Création de masse",
+    "type": "influence",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/influence.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Tous les esprits possèdent un degré d’<strong>Influence</strong> sur le monde, qu’ils utilisent pour contrôler et façonner ce qui fonde leur existence, agir sur leur environnement et encourager les phénomènes dont ils sont issus. Un esprit commence avec un nombre de points d’Influence égal à son Rang. Le Rang est également la valeur maximale d’une Influence, mais les points peuvent être répartis entre plusieurs Influences.</p><p>Pour utiliser une Influence, additionnez le niveau de l’effet voulu et le niveau de durée choisi. Ce total doit être inférieur ou égal à la valeur de l’Influence. L’esprit paie le coût en Essence indiqué et effectue <strong>Puissance + Finesse</strong>. Si l’Influence altère les pensées ou les émotions d’un être doué de raison, le jet est contesté par <strong>Résolution ou Sang-froid (le plus élevé) + Instinct primal</strong>.</p><p><strong>Durées :</strong> Niveau 0 : 1 minute par succès, sans Essence supplémentaire. • : 10 minutes par succès, sans Essence supplémentaire. •• : 1 heure par succès, +1 Essence. ••• : 1 jour par succès, +2 Essence. •••• : permanente, +2 Essence.</p><p><strong>Effet de niveau ••••• :</strong> L’esprit peut créer plusieurs exemples de sa sphère d’influence : déclencher des émotions chez plusieurs personnes, créer des bosquets, de petits groupes d’animaux ou plusieurs objets identiques. <strong>Coût : 5 Essence.</strong> Le nombre d’exemples créés est égal au Rang. À la place, il peut créer de façon permanente un seul exemple relevant de son Influence — y compris la Condition <strong>Résonant</strong> — sans payer d’Essence supplémentaire pour la durée. Une Influence ne peut pas altérer de manière permanente l’esprit d’un être doué de raison.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — MASS CREATE</em></p></div>",
+      "rating": 5
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-influence-5",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 187,
+        "originalName": "MASS CREATE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  }
+]

@@ -1,0 +1,233 @@
+[
+  {
+    "name": "Apprendre une Dévotion",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Une Dévotion combine une ou plusieurs Disciplines. Pour établir le coût d’une nouvelle Dévotion, divisez par deux le total des points requis et arrondissez à l’inférieur. Une Dévotion particulièrement polyvalente coûte une Expérience de plus.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 142</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-rules-apprendre-une-devotion",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 142,
+        "originalName": "Apprendre une Dévotion",
+        "contentVersion": "0.10.0",
+        "folderPath": "Dévotions"
+      }
+    }
+  },
+  {
+    "name": "Apprendre le Crúac",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le Crúac est la Discipline rituelle du Cercle de la Guenaude. Chaque degré ouvre l’accès aux rites jusqu’à ce niveau. La Discipline coûte 4 Expériences par degré et un rite coûte 2 Expériences. Voir p. 150–152 pour les restrictions, le sacrifice et les règles de lancement.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 150</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-rules-apprendre-le-cruac",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 150,
+        "originalName": "Apprendre le Crúac",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sorcellerie sanguine"
+      }
+    }
+  },
+  {
+    "name": "Apprendre la Sorcellerie thébaine",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La Sorcellerie thébaine est la Discipline rituelle de la Lancea et Sanctum. Chaque degré ouvre l’accès aux miracles jusqu’à ce niveau. La Discipline coûte 4 Expériences par degré et un miracle coûte 2 Expériences. Voir p. 150–152 pour l’apprentissage, la requête et les règles de lancement.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 150</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-rules-apprendre-la-sorcellerie-thebaine",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 150,
+        "originalName": "Apprendre la Sorcellerie thébaine",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sorcellerie sanguine"
+      }
+    }
+  },
+  {
+    "name": "Anneaux et Écailles du Dragon",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un Dragon choisit son Mystère à l’initiation. Les Anneaux d’un Mystère s’apprennent dans l’ordre. Les Écailles sont des expériences distinctes rattachées chacune à un Anneau précis. L’apprentissage et la mise au point d’une Écaille ont leurs propres règles, p. 155–156.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 155</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-rules-anneaux-et-ecailles-du-dragon",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 155,
+        "originalName": "Anneaux et Écailles du Dragon",
+        "contentVersion": "0.10.0",
+        "folderPath": "Mystères du Dragon"
+      }
+    }
+  },
+  {
+    "name": "Lancer et contrer un rituel sanguin",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Effectuez le sacrifice avant le premier jet. Pour le Crúac, dépensez 1 Vitae par niveau de rite, dont le premier point payé par le ritualiste. Pour un miracle thébain, le ritualiste paie 1 Volonté et présente l’offrande indiquée.</p><p>Crúac : Manipulation + Occultisme + Crúac. Sorcellerie thébaine : Intelligence + Érudition + Sorcellerie thébaine.</p><p>Action étendue, 30 minutes par jet, ou 15 minutes si la Discipline dépasse le niveau du rituel. Le maximum de jets correspond à la réserve non modifiée. Une interruption met fin au rite et le sacrifice est perdu. Le ritualiste ne bénéficie pas de sa Défense pendant l’action.</p><p>Appliquez l’Opposition ou la Résistance de la fiche. Une victime consciente peut employer la Volonté pour +3 à son jet opposé ou +2 à sa Résistance. La puissance du rituel vaut 1 plus les succès excédentaires. Un succès exceptionnel offre des options supplémentaires, dont un temps de jet réduit ou un État bénéfique, détaillées p. 152.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 151–152</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-rules-lancer-et-contrer-un-rituel-sanguin",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 151,
+        "originalName": "Lancer et contrer un rituel sanguin",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sorcellerie sanguine",
+        "sourceEndPage": 152
+      }
+    }
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "name": "Uma Suguthkuth",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>UMA SUGUTHKUTH (• TO •••••; ST YLE)</p><p>Prerequisites: Strength 3, Brawl 4</p><p>Effect: Your character has trained in the ritualized art of killing known as the Uma Suguthkuth. This style developed over centuries and Lodge practitioners use it as a technique for rending Essence and slaying werewolves with great spir itual might. Uma Suguthkuth can normally only be used with unarmed attacks or natural weapons. A Lodge-made fetish weapon called a Predator’s Doom (•••) is an exception to this, and does allow its wielder to use the fighting style with that weapon. A Predator’s Doom is usually in the form of an axe, glaive, or spear. Essence Spasm (•): The Garmir may use Essence Spasm by spending 1 point of Essence when she inflicts damage on a werewolf. For the remainder of the scene, the prey loses the 10-again benefit on dice pools that include his Primal Urge and suffers his Primal Urge as a penalty to his Initiative. Primal Wound (••): The Garmir may use Primal Wound by spending 1 point of Essence when she inflicts damage on a werewolf. For the next turn, the prey is treated as Primal Urge 1 for the purposes of regenerating Lethal damage. Flense Shape (•••): The Garmir may use Flense Shape by spending 1 point of Essence when she inflicts damage on a werewolf. On his following turn, the prey must succeed at a Stamina + Resolve – the prey’s own Primal Urge roll or be forced to change into another form of his choosing; if he is in Gauru then he does not need to change, but he does lose his Primal Urge bonus to the number of turns he can retain the form for. Flense Shape has no effect on characters expe riencing Death Rage. Essence Bleed (••••): The Garmir may inflict Essence Bleed as a Tilt as a result of a Brawl attack to the victim’s head or through the Weaken the Prey ability of the Urshul form. While suffering Essence Bleed, the prey automatically expends all remaining Essence per turn that he can at the end of his turn, bleeding it away into nothing. Essence Bleed lasts for three turns. Jaws of Garm (•••••): The Garmir may use Jaws of Garm when dealing damage in a grapple to prey that has already taken at least 1 point of aggravated damage. The Garmir spends 1 point of Essence and adds half the prey’s Primal Urge to the damage she deals that turn. He’s on the road out of town, pedal to the metal. The wolves were on his bloody trail, but he knows they’re territorial animals and no way they’ll track him on the highway. He glances at his wing mirror and his eyes widen; he sees a car coming up behind, headlights bright in the night. The shape behind the wheel has a grin that’s far too wide, and filled with way too many teeth. The Thousand Steel Teeth are road warriors, hunters of the highways, oil-smeared wolves riding war-wagons bound with spirits. Claws hitting tarmac isn’t enough for a gear dog; no thrill matches that of hunting from a chariot of steel. The Lodge exists wherever mankind has clogged the air with exhaust fumes and wherever the roads stretch out for miles. Prey fear the Thousand Steel Teeth because not much is as terrifying as being pursued by an adrenaline junkie werewolf screaming down the road in a van made of murder-spirits. The Lodge isn’t just about roaring engines and blood on the asphalt though. Gear dogs provide the Forsaken with vital lines of transport, communication, and mechanical expertise. The Thousand Steel Teeth choose those who would take to the road as their sacred prey, hunting humans and Claimed and Uratha alike upon steel steeds. Holiness is in the snarl of the ma chine, the thunder of the wind, and divine exhilaration in the sheer speed and adrenaline and impact of vehicle against flesh. So many prey think they can outrun the judgment of the hunt or the wrath of the Urdaga. So many prey think that taming a beast of metal makes them a superior predator than the wolves. The Thousand Steel Teeth prove them all wrong. Most gear dogs come to the Lodge from the Iron Masters — Uratha who believe the flows of traffic and movement that run through humanity’s domain hide deeper secrets and mysteries, or who simply thrill at the sensation of hunting on the wheel. A surprising number of Storm Lords and Bone Shadows also join the Thousand Steel Teeth, usually because they concern themselves with spirits of machinery and travel; the Lodge has hunted down no few bizarre possessed and Claimed vehicles bent on their own bloody rampages along the tarmac. Gear dogs in less densely settled areas tend to be nomadic, travelling from place to place and claiming only the roads as their territory. This sort of lifestyle has its benefits for other Forsaken; nomadic Steel Teeth take on the role of trusted messengers and cou riers who always get the delivery through no matter what obstacle gets in their way. More settled Steel Teeth build lairs where they can tend to their great passion — garages and workshops of customized and modified vehicles. Gear dogs are often in deep with biker gangs, illegal racing circuits, highway police, car thieves, and — in lawless lands — actual road bandits. Adherents know the road networks like the back of their hands, learn every shortcut and underpass in the bustling, clogged city, and call upon little gods of wheel and steel at their bloody shrines to roadrage and tar.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 83–84</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-tools-merits-uma-suguthkuth",
+        "sourceBook": "The Pack",
+        "sourcePage": 83,
+        "originalName": "Uma Suguthkuth",
+        "contentVersion": "0.10.0",
+        "folderPath": "",
+        "sourceEndPage": 84,
+        "meritCategory": "Surnaturels"
+      }
+    }
+  }
+]

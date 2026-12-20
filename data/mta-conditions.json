@@ -1,0 +1,436 @@
+[
+  {
+    "name": "Vaincu",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage a été vaincu lors d’un Duel Arcanique, humilié et rendu métaphysiquement vulnérable à son adversaire. Tant que cet État persiste, il ne peut dépenser de Volonté ni utiliser la magie pour nuire au mage qui l’a vaincu. Le vainqueur possède en outre une connexion sympathique <strong>Forte</strong> avec lui.</p><p><strong>Résolution :</strong> s’humilier publiquement à grand coût personnel, ou laisser le vainqueur exploiter cette sympathie d’une manière qui blesse ou abuse du perdant. Prenez un Battement.</p><p><strong>Battement :</strong> chaque fois que le personnage est maltraité ou humilié à cause de sa défaite.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 315 — Defeated</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-condition-defeated",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 315,
+        "originalName": "Defeated",
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Mage"
+      }
+    }
+  },
+  {
+    "name": "Handicapé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage possède une capacité limitée, voire inexistante, à marcher. Sa Vitesse effective est de 1. Il doit utiliser un fauteuil roulant ou un dispositif similaire. Un fauteuil manuel possède une Vitesse égale à la Force du personnage et occupe ses mains ; un fauteuil électrique a une Vitesse de 3 et laisse les mains libres.</p><p><strong>Résolution :</strong> le handicap est guéri par des moyens ordinaires ou surnaturels.</p><p><strong>Battement :</strong> la mobilité réduite gêne le personnage ou le rend trop lent pour réagir.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 315 — Disabled</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-condition-disabled",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 315,
+        "originalName": "Disabled",
+        "contentVersion": "0.7.0",
+        "folderPath": "États généraux présents dans Mage"
+      }
+    }
+  },
+  {
+    "name": "Énervé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Deuxième étape de la perte d’âme. En plus des effets de Sans âme, le personnage ne peut plus regagner de Volonté grâce à sa Vertu, seulement grâce à son Vice. Chaque fois qu’il s’abandonne à son Vice, sa Volonté permanente baisse d’un point avant qu’il ne récupère des points jusqu’à ce nouveau maximum. Un mage perd également un point de Gnose à chaque perte de Volonté permanente, jusqu’à un minimum de 0.</p><p><strong>Résolution :</strong> récupérer son âme.</p><p><strong>Battement :</strong> perdre un point de Volonté permanente.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 315 — Enervated</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-condition-enervated",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 315,
+        "originalName": "Enervated",
+        "contentVersion": "0.7.0",
+        "folderPath": "États liés à l’âme"
+      }
+    }
+  },
+  {
+    "name": "Mégalomaniaque",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage est consumé par la certitude de sa propre grandeur. Il échoue automatiquement à toute action utilisant Empathie. Il gagne en outre un Vice supplémentaire <strong>Égoïste</strong> et une Obsession <strong>Dominer les autres</strong> qui remplace l’une de ses Obsessions tant que l’État persiste.</p><p><strong>Résolution :</strong> blesser une personne importante d’une façon qui risque d’entraîner une nouvelle perte de Sagesse.</p><p><strong>Battement :</strong> aucun.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 317 — Megalomaniacal</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-condition-megalomaniacal",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 317,
+        "originalName": "Megalomaniacal",
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Mage"
+      }
+    }
+  },
+  {
+    "name": "Commandements du Mystère",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage entend les voix des Exarques ou perçoit leurs commandements au plus profond de son Oneiros. La volonté de son Exarque devient une <strong>Obsession supplémentaire</strong> avec tous les avantages associés. Le Conteur peut transmettre des ordres et le personnage peut interpréter le contexte pour agir au nom de son Exarque ; toute action conforme à ses volontés fondamentales peut relever de cet État.</p><p><strong>Résolution :</strong> rompre ses liens avec l’Exarque. Les autres serviteurs portant cet État chercheront alors à le punir ou à le tuer s’il refuse de revenir au service du Trône.</p><p><strong>Battement arcanique :</strong> subir un revers, un danger ou un sacrifice significatif en raison des commandements.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 317 — Mystery Commands</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-condition-mystery-commands",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 317,
+        "originalName": "Mystery Commands",
+        "contentVersion": "0.7.0",
+        "folderPath": "États des Prophètes du Trône"
+      }
+    }
+  },
+  {
+    "name": "Débridé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage emploie sa magie avec imprudence et sans retenue. Lorsqu’un problème possède une solution magique raisonnable, choisir une solution purement ordinaire coûte <strong>1 Volonté</strong>, qui n’ajoute aucun dé. Le personnage gagne également l’Obsession <strong>Employer la magie sans discrimination</strong>, qui remplace l’une de ses Obsessions tant que l’État persiste.</p><p><strong>Résolution :</strong> subir un Paradoxe.</p><p><strong>Battement :</strong> aucun.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 317 — Rampant</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-condition-rampant",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 317,
+        "originalName": "Rampant",
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Mage"
+      }
+    }
+  },
+  {
+    "name": "Éprouvé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage a évité de justesse une perte d’Intégrité après avoir été témoin de magie. Il subit <strong>−1</strong> au prochain jet de point de rupture. Avec l’Atout approprié permettant d’accumuler cet effet, chaque nouveau refus d’affronter le point de rupture augmente le malus de −1, jusqu’à −5 ; au-delà, le personnage ne peut plus éviter le jet.</p><p><strong>Résolution :</strong> subir une perte d’Intégrité ; gagnez alors un Battement supplémentaire en plus de celui du point de rupture.</p><p><strong>Battement :</strong> aucun.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 318 — Strained</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-condition-strained",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 318,
+        "originalName": "Strained",
+        "contentVersion": "0.7.0",
+        "folderPath": "États des Dormeurs"
+      }
+    }
+  },
+  {
+    "name": "Âme choquée",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage a été tué alors que sa conscience voyageait hors de son corps et son identité psychique est profondément ébranlée. Lorsqu’il reçoit cet État, lancez ses <strong>points actuels de Volonté</strong> comme réserve, sans 10-relance et sans dé de chance si elle est vide. Il conserve un point de Volonté par succès et perd immédiatement le reste. Tant que l’État persiste, il ne récupère pas de Volonté par sa Vertu, son Vice ou des traits équivalents, mais peut encore en récupérer par le repos, l’abandon ou d’autres moyens.</p><p><strong>Résolution :</strong> retrouver son maximum de Volonté.</p><p><strong>Battement :</strong> aucun.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 318 — Soul Shocked</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-condition-soul-shocked",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 318,
+        "originalName": "Soul Shocked",
+        "contentVersion": "0.7.0",
+        "folderPath": "États liés à l’âme"
+      }
+    }
+  },
+  {
+    "name": "Asservi",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Dernier stade de la perte d’âme. Le personnage ne peut dépenser de Volonté, ne peut appliquer sa Défense en combat, ne peut dépenser d’Expériences et subit aussi tous les effets de l’État Brisé. Un mage ne peut plus lancer de sorts. Un personnage joueur ne devrait rester jouable dans cet état que s’il existe une possibilité réelle de récupérer une âme.</p><p><strong>Résolution :</strong> récupérer une âme.</p><p><strong>Battement :</strong> chaque fois que le personnage est victime de quelqu’un à cause de cet État.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 318 — Thrall</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-condition-thrall",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 318,
+        "originalName": "Thrall",
+        "contentVersion": "0.7.0",
+        "folderPath": "États liés à l’âme"
+      }
+    }
+  },
+  {
+    "name": "Triomphant",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage a remporté un Duel Arcanique et cette victoire rayonne dans son Nimbus. Tant que l’État persiste, il obtient un succès exceptionnel avec <strong>trois succès au lieu de cinq</strong> sur ses jets Sociaux contre les membres de la société Éveillée au courant de sa victoire.</p><p><strong>Résolution :</strong> la première fois qu’il échoue à un jet Social avec un membre de la société Éveillée, prenez un Battement et mettez fin à l’État.</p><p><strong>Battement :</strong> chaque fois qu’il étale sa victoire au visage de quelqu’un, même si cela risque de provoquer colère ou ressentiment.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 319 — Triumphant</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-condition-triumphant",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 319,
+        "originalName": "Triumphant",
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Mage"
+      }
+    }
+  },
+  {
+    "name": "Nimbus abyssal",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le Nimbus du mage est défiguré par l’Abysse et la corruption se propage à travers ses liens sympathiques. Le mage et tous les sujets affectés par son Nimbus reçoivent l’État <strong>Résonant</strong> approprié aux entités abyssales ; si le jet de Paradoxe qui a infligé cet État a obtenu un succès exceptionnel, ils reçoivent <strong>Ouvert</strong> à la place. La corruption est évidente pour quiconque examine son Nimbus signature et déforme les effets de son Nimbus à long terme.</p><p><strong>Résolution :</strong> une entité abyssale utilise l’État pour se Manifester ; le mage l’élimine de son Schéma par Drain ; ou il laisse l’État expirer selon la durée imposée par sa Sagesse.</p><p><strong>Battement arcanique :</strong> lorsqu’il expire de lui-même.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 116 — Abyssal Nimbus</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-condition-abyssal-nimbus",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 116,
+        "originalName": "Abyssal Nimbus",
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Paradoxe"
+      }
+    }
+  },
+  {
+    "name": "Imago abyssale",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Abysse a déformé la capacité du mage à concevoir clairement sa volonté Supernelle. Chaque fois qu’il lance un sort, il doit engager une quantité d’Allonge supplémentaire égale aux succès du jet de Paradoxe ayant infligé cet État. S’il refuse ou ne le peut pas, le sort échoue automatiquement et ajoute au jet de Paradoxe un nombre de dés égal à la réserve d’incantation.</p><p><strong>Résolution :</strong> lancer avec succès un sort qui ne risque aucun Paradoxe ; éliminer l’État de son Schéma par Drain ; ou le laisser expirer selon la Sagesse.</p><p><strong>Battement arcanique :</strong> lorsqu’il expire de lui-même.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 117 — Abyssal Imago</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-condition-abyssal-imago",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 117,
+        "originalName": "Abyssal Imago",
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Paradoxe"
+      }
+    }
+  },
+  {
+    "name": "Contrecoup abyssal",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le mage a attiré l’attention d’une vaste intelligence abyssale, un Annunaki, qui cherche à corrompre davantage sa magie. La prochaine fois que le mage lance un sort risquant le Paradoxe, ajoutez à la réserve de Paradoxe un nombre de dés égal aux succès obtenus sur le jet ayant infligé cet État.</p><p><strong>Résolution :</strong> contenir complètement un Paradoxe ; éliminer l’État du Schéma par Drain ; ou le laisser expirer selon la Sagesse.</p><p><strong>Battement arcanique :</strong> lorsqu’il expire de lui-même.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 117 — Abyssal Backlash</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-condition-abyssal-backlash",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 117,
+        "originalName": "Abyssal Backlash",
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Paradoxe"
+      }
+    }
+  },
+  {
+    "name": "Familier",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-mage.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’entité a été liée à un mage. Elle peut employer librement ses autres Manifestations et ne subit plus la perte d’Essence. Le mage et le Familier possèdent l’un envers l’autre une connexion sympathique <strong>Connectée</strong> et peuvent, par une action réflexe, employer les sens l’un de l’autre. Lancer un sort à travers le Familier nécessite une Allonge pour la vision distante, mais ne requiert pas l’Accomplissement Portée sympathique.</p><p>Ils peuvent transférer Mana et Essence entre eux : le Mana donné au Familier devient de l’Essence et l’Essence donnée au mage devient du Mana, mais <strong>un point de la ressource transférée est perdu</strong> lors de l’échange. Si l’entité est désincarnée, elle se reforme en un lieu portant le Nimbus signature du mage.</p><p><strong>Cause :</strong> cet État est créé par le sort Familier.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Mage: The Awakening 2e, p. 260 — Familiar</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "mta-condition-familiar",
+        "sourceBook": "Mage: The Awakening Second Edition",
+        "sourcePage": 260,
+        "originalName": "Familiar",
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Manifestation — Mage"
+      }
+    }
+  }
+]

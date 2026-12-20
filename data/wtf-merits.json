@@ -1,0 +1,1085 @@
+[
+  {
+    "name": "Ancré",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Harmonie.</p><p><strong>Effet :</strong> Votre personnage entretient une association plus forte avec l'une de ses Pierres de touche qu'avec l'autre. Choisissez l'une de ses Pierres de touche lorsque vous achetez cet Atout. Lorsqu'elle fait appel à cette Pierre de touche pour résister à un point de rupture, elle bénéficie de <strong>+3 dés</strong>. Avec la version à deux points de l'Atout, elle bénéficie de <strong>+4 dés</strong>.</p><p><strong>Inconvénient :</strong> La force de cette association implique de négliger l'autre moitié. Lorsqu'elle fait appel à la Pierre de touche opposée, elle ne bénéficie que de <strong>+1 dé</strong>. Avec la version à deux points de l'Atout, l'autre Pierre de touche n'accorde aucun bonus de dés, seulement ses éventuels inconvénients.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 105 — Anchored</em></p>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-anchored",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 105,
+        "originalName": "Anchored",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Affinité de Sang ou d’Os",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Harmonie entre 3 et 8.</p><p><strong>Effet :</strong> Choisissez <strong>Sang</strong> ou <strong>Os</strong> lorsque vous prenez la version à deux points de cet Atout. La version à cinq points englobe à la fois le Sang et l'Os.</p><p>Une fois par chapitre, lorsque votre personnage entreprend une action qui lui permettrait de récupérer toute sa Volonté grâce au trait de Sang ou d'Os choisi, vous pouvez appliquer la qualité <strong>action routinière</strong> au jet (voir p. 162).</p><p><strong>Inconvénient :</strong> Votre personnage est fortement liée au ou aux traits choisis. Chaque fois qu'elle a l'occasion d'en satisfaire un, elle doit dépenser <strong>un point de Volonté</strong> pour choisir de ne pas le faire.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 105 — Blood Or Bone Affinity</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-blood-or-bone-affinity",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 105,
+        "originalName": "Blood Or Bone Affinity",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Code d’honneur",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Harmonie 8 ou plus.</p><p><strong>Effet :</strong> Votre personnage a établi et conservé un code de comportement humain. Elle suit peut-être une tradition chevaleresque, ou appartenait peut-être avant son Changement à une société secrète transmise de génération en génération. Lorsque vous achetez cet Atout, choisissez une <strong>Vertu</strong> (p. 158) qui reflète son Code d'honneur.</p><p>En plus des avantages d'une Vertu, comme la récupération de Volonté, elle bénéficie de <strong>+3 dés</strong> à tout jet de <strong>Vigueur, Résolution ou Sang-froid</strong> visant à préserver l'intégrité de son code.</p><p><strong>Inconvénient :</strong> Un système de croyances rigide possède ses désavantages. Chaque fois que le personnage est confronté à un défi envers ses croyances ou à une occasion de les trahir, elle doit dépenser un point de Volonté ou défendre et respecter ses croyances à n'importe quel prix. Elle ne peut bénéficier de cet Atout ni récupérer de Volonté tant qu'elle n'a pas ostensiblement défendu ses croyances face à une adversité importante.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 105 — Code Of Honor</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-code-of-honor",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 105,
+        "originalName": "Code Of Honor",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Mentaux"
+      }
+    }
+  },
+  {
+    "name": "Rage contenue",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Résolution •••, Sang-froid •••.</p><p><strong>Effet :</strong> Votre personnage subit une forme atténuée de <strong>Wasu-Im</strong>, la première étape de la Rage meurtrière. Lorsqu'elle entre en Wasu-Im, elle adopte la forme <strong>Hishu</strong> ou <strong>Urhan</strong>, et non Dalu ou Urshul. Si elle parvient à obtenir un tour de lucidité (voir p. 102), elle peut dépenser <strong>un point de Volonté</strong> pour repousser entièrement la Rage.</p><p><strong>Inconvénient :</strong> Votre personnage ne peut adopter que ces deux formes en Wasu-Im, ce qui peut créer des complications capables de la pousser vers Basu-Im.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 105 — Controlled Burn</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-controlled-burn",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 105,
+        "originalName": "Controlled Burn",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Tacticien créatif",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Pureté ••.</p><p><strong>Effet :</strong> Votre personnage possède un esprit intuitif pour la stratégie. Chaque fois qu'elle agit comme tacticienne ou organisatrice lors d'une action en équipe (voir p. 162), les participants ignorent des pénalités circonstancielles jusqu'à concurrence de ses points de <strong>Pureté</strong>.</p><p>De plus, une fois par chapitre, l'acteur principal peut gagner un <strong>Beat</strong> s'il suit les conseils stratégiques de votre personnage. Votre personnage n'a pas besoin d'être l'acteur principal pour utiliser cet Atout.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 105 — Creative Tactician</em></p>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-creative-tactician",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 105,
+        "originalName": "Creative Tactician",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Mentaux"
+      }
+    }
+  },
+  {
+    "name": "Locus consacré",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Lieu sûr •.</p><p><strong>Effet :</strong> La meute possède sur son territoire un locus accordé à la résonance de son totem. Si la plupart des meutes protègent un locus, un <strong>Locus consacré</strong> représente un lieu dans lequel elles ont profondément investi et qui fournit une Essence abondante et particulièrement rapide à utiliser.</p><p>Le score du locus est égal aux points de cet Atout. De plus, la meute peut utiliser l'Essence filtrée et concentrée plus rapidement que les autres formes d'Essence.</p><p>Collectivement, les membres de la meute possédant cet Atout peuvent dépenser au cours d'une journée un nombre de points d'Essence égal au coût de l'Atout <strong>au-delà de leurs limites normales par tour</strong>. Par exemple, un Uratha d'Instinct primal 1 appartenant à une meute possédant Locus consacré ••• peut dépenser quatre points d'Essence en un tour, mais cela consomme cette capacité pour toute la meute jusqu'à la fin de la journée.</p><p>Une meute peut partager le score de cet Atout, en répartissant son coût entre autant de personnages qu'elle le souhaite. Seuls les personnages ayant contribué des points peuvent utiliser ses bénéfices. Le locus doit être ancré à un <strong>Lieu sûr</strong> possédant au moins le même nombre de points.</p><p><strong>Inconvénient :</strong> Le locus est assez puissant pour attirer une attention excessive de la part des esprits locaux à la recherche d'un festin de choix.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 106 — Dedicated Locus</em></p>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-dedicated-locus",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 106,
+        "originalName": "Dedicated Locus",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Incarnation du Premier-Né",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> ne peut pas être un Loup fantôme.</p><p><strong>Effet :</strong> Votre personnage est l'image parfaite de l'un des descendants de Père Loup. Elle lui ressemble à un point tel que sa présence ébranle l'âme de ceux qui la contemplent.</p><p>Choisissez un <strong>Attribut</strong> reflétant sa relation avec le Premier-Né. Elle gagne un point dans cet Attribut, et celui-ci peut dépasser de un son maximum normal — généralement jusqu'à six points, sauf si elle possède un niveau élevé d'Instinct primal.</p><p>Elle peut s'appuyer sur sa prestance pour intimider ses adversaires. Lorsque le joueur dépense un point de Volonté, quiconque tente d'attaquer le personnage pendant ce tour gagne la Condition <strong>Ébranlé</strong>.</p><p><strong>Inconvénient :</strong> Votre personnage attire une attention indésirable. Des esprits courroucés aux longues mémoires tenteront de régler, à travers elle, de vieux comptes avec l'être dont elle porte l'apparence.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 106 — Embodiment of the Firstborn</em></p>",
+      "rating": 5,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-embodiment-of-the-firstborn",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 106,
+        "originalName": "Embodiment of the Firstborn",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Effacement",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Ruse ••.</p><p><strong>Effet :</strong> Votre personnage possède une affinité avec les ombres, et son caractère éthéré s'accentue avec chaque personne qui ne la remarque pas.</p><p>Chaque fois qu'un individu échoue à remarquer votre personnage au cours d'une scène, toutes ses tentatives futures pour la remarquer durant cette même scène subissent une pénalité cumulative de <strong>−1</strong>.</p><p>Une fois par scène, ajoutez la <strong>Ruse</strong> de votre personnage à un jet visant à agir sans être remarquée ou de manière discrète.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 106 — Fading</em></p>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-fading",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 106,
+        "originalName": "Fading",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Forme favorite",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Instinct primal égal au score de l'Atout +1.</p><p><strong>Effet :</strong> Votre personnage favorise l'une de ses quatre formes autres que Hishu. Lorsqu'elle adopte cette forme, elle est plus grande, plus forte et plus rapide que la plupart des Uratha. Chaque point de cet Atout accorde un avantage supplémentaire précis dans cette forme. Les augmentations d'Attributs accordées par cet Atout modifient également les traits dérivés.</p><ul><li><strong>• :</strong> Choisissez une Compétence Physique. Lorsqu'elle utilise cette Compétence dans la forme favorite, les succès exceptionnels se produisent avec <strong>trois succès au lieu de cinq</strong>.</li><li><strong>•• :</strong> Choisissez un Attribut. Gagnez un point supplémentaire dans cet Attribut lorsque vous adoptez la forme favorite. Il ne peut pas s'agir d'un Attribut normalement pénalisé dans cette forme, comme Manipulation en Urshul.</li><li><strong>••• :</strong> Choisissez une Facette. Lorsqu'elle utilise cette Facette dans la forme favorite, les succès exceptionnels se produisent avec trois succès au lieu de cinq.</li><li><strong>•••• :</strong> Choisissez un autre Attribut. Gagnez un point supplémentaire dans cet Attribut lorsque vous adoptez la forme favorite. Il ne peut pas être normalement pénalisé dans cette forme.</li><li><strong>••••• :</strong> Choisissez une Compétence pertinente. Appliquez la qualité <strong>Action avancée</strong> (voir p. 162) aux utilisations de cette Compétence dans la forme favorite.</li></ul><p><strong>Inconvénient :</strong> Les autres formes souffrent de la dépendance du personnage envers sa forme favorite. Pour chaque point de cet Atout, choisissez un point d'Attribut Mental ou Physique appartenant à une autre forme. Lorsque le personnage adopte cette forme, réduisez cet Attribut de un, ainsi que tous les traits dérivés concernés. Ces pénalités peuvent être réparties entre plusieurs formes.</p><p><strong>Note :</strong> Vous ne pouvez choisir cet Atout que pour une seule forme.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 106 — Favored Form</em></p>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-favored-form",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 106,
+        "originalName": "Favored Form",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Forme fortifiée",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Vigueur •••, Survie ••.</p><p><strong>Effet :</strong> Votre personnage possède une forme particulièrement résistante par rapport aux autres. Choisissez une forme autre que Hishu lorsque vous achetez cet Atout. Cette forme possède une peau plus dure, une fourrure plus épaisse et des os plus solides.</p><p>La version à <strong>trois points</strong> accorde une armure <strong>1/0</strong> dans cette forme. La version à <strong>quatre points</strong> accorde <strong>1/1</strong>. La version à <strong>cinq points</strong> accorde <strong>2/2</strong>.</p><p>Vous pouvez prendre cet Atout plusieurs fois pour représenter une armure dans différentes formes.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 106 — Fortified Form</em></p>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-fortified-form",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 106,
+        "originalName": "Fortified Form",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Entendre les murmures",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Ombre d'Os.</p><p><strong>Effet :</strong> Votre Ombre d'Os perçoit ce qui est profond, sombre et embarrassant chez les autres. Après un tour d'observation attentive, elle peut identifier les <strong>Conditions persistantes</strong> du sujet.</p><p>Si votre personnage soupçonne d'autres faiblesses, elle peut les identifier avec un jet d'<strong>Astuce + Compétence</strong>. Chaque faiblesse exige un jet séparé et au moins un tour d'observation ; le Conteur détermine la Compétence selon la faiblesse soupçonnée. Ne posséder aucun point dans une Compétence compte comme une faiblesse à cette fin, ainsi que tout ce que le Conteur juge approprié.</p><p>Cette capacité ne permet pas d'identifier l'<strong>interdit d'un esprit</strong>.</p><p><strong>Inconvénient :</strong> En dehors de la capacité liée aux Conditions, elle doit avoir une raison de soupçonner l'existence d'une faiblesse pour utiliser cet Atout. Ce soupçon exige souvent un travail préparatoire avant que l'Ombre d'Os puisse profiter de ses sens affûtés.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 106 — Hearing Whispers</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-hearing-whispers",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 106,
+        "originalName": "Hearing Whispers",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Médiateur impartial",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Honneur ••.</p><p><strong>Effet :</strong> Votre personnage sait aller droit au cœur d'un argument. Elle peut intervenir entre des parties en conflit pour faire émerger la vérité — ou favoriser un camp au détriment de l'autre sans que personne ne doute de son impartialité.</p><p>Lorsqu'elle entre dans une dispute ou un débat et prend le temps d'écouter les deux camps, effectuez un jet de <strong>Présence + Persuasion + Honneur</strong> opposé au plus haut score de <strong>Résolution + Honneur</strong> de chaque camp. Si vous obtenez plus de succès que le jet opposé d'un camp, celui-ci accepte votre interprétation de la vérité.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 106 — Impartial Mediator</em></p>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-impartial-mediator",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 106,
+        "originalName": "Impartial Mediator",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Arme vivante",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Vigueur •••, Survie ••.</p><p><strong>Effet :</strong> Votre personnage possède des armes naturelles améliorées dans une forme. Ses mâchoires sont peut-être plus grandes, ses dents plus tranchantes ou ses griffes dures comme la pierre.</p><p>Choisissez une forme — <strong>Dalu, Gauru, Urshul ou Urhan</strong> — lorsque vous achetez cet Atout, puis choisissez la <strong>morsure</strong> ou les <strong>griffes</strong>.</p><p>Avec <strong>trois points</strong>, l'attaque gagne <strong>2 points de perforation d'armure</strong> (voir p. 169). Avec <strong>quatre points</strong>, augmentez ses dégâts de <strong>+1</strong> en plus de ses avantages normaux. Avec <strong>cinq points</strong>, elle ignore toute armure non magique.</p><p>Vous pouvez prendre cet Atout plusieurs fois pour représenter différentes améliorations dans différentes formes.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 107 — Living Weapon</em></p>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-living-weapon",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 107,
+        "originalName": "Living Weapon",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Physiques"
+      }
+    }
+  },
+  {
+    "name": "Marqué par la Lune",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> une Compétence d'auspice à •• ou plus.</p><p><strong>Effet :</strong> L'auspice de votre personnage l'affecte davantage que la plupart des autres Uratha. Lorsque vous prenez cet Atout, choisissez l'une de ses trois <strong>Compétences d'auspice</strong>. Cette Compétence bénéficie de la qualité <strong>9-again</strong>. Si vous disposez déjà de 9-again, utilisez <strong>8-again</strong>.</p><p>Lorsque la lune correspondant à son auspice est visible, dépenser de la Volonté accorde <strong>+4 dés</strong> aux jets utilisant cette Compétence au lieu de +3.</p><p>Vous pouvez prendre cet Atout plusieurs fois pour différentes Compétences d'auspice.</p><p><strong>Inconvénient :</strong> Lorsque vous prenez cet Atout, choisissez une Compétence ne relevant pas de l'auspice dans laquelle votre personnage possède des points. Les jets utilisant cette Compétence ne bénéficient pas de la qualité <strong>10-again</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 107 — Moon-Kissed</em></p>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-moon-kissed",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 107,
+        "originalName": "Moon-Kissed",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Nulle part où fuir",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Chasseur des Ténèbres.</p><p><strong>Effet :</strong> N'importe quel Chasseur des Ténèbres peut traquer une proie. Votre personnage, toutefois, possède une conscience instinctive de sa proie et des endroits que celle-ci considère comme « sûrs ».</p><p>À partir d'indices subtils laissés par sa proie — odeurs, fibres, traces — il peut identifier les lieux où elle se cache et récupère. Après un tour d'observation, il connaît immédiatement les détails de base et l'emplacement approximatif de tout <strong>Lieu sûr</strong> que possède la proie.</p><p>Avec un jet d'<strong>Astuce + Investigation</strong>, il peut identifier d'autres sites consacrés, refuges et cachettes. Chaque succès révèle un de ces lieux.</p><p><strong>Inconvénient :</strong> Les instincts de votre personnage atteignent leur apogée lorsqu'il connaît les lieux sûrs de sa proie. Il doit laisser sa marque sur chacun de ces lieux lorsqu'il s'y rend. Cette marque peut être aussi subtile qu'une odeur, mais doit être quelque chose que la proie peut remarquer si elle revient.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 107 — Nowhere To Run</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-nowhere-to-run",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 107,
+        "originalName": "Nowhere To Run",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Mentaux"
+      }
+    }
+  },
+  {
+    "name": "Dynamique de meute",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Votre personnage fonctionne avec sa meute comme elle fonctionne avec ses propres membres. Elle comprend intuitivement leurs comportements et sait instinctivement compléter leurs actions.</p><p>Chaque fois qu'elle participe à une action en équipe (voir p. 162), ajoutez respectivement <strong>+1, +2 ou +3 dés</strong> à ses jets avec les versions à trois, quatre ou cinq points de cet Atout.</p><p>Ce bonus s'ajoute également aux jets utilisant ses Attributs de Résistance — <strong>Résolution, Vigueur et Sang-froid</strong> — lorsqu'elle défend sa meute.</p><p><strong>Inconvénient :</strong> Lorsqu'elle ignore où se trouve un membre de sa meute, elle devient agitée et inquiète. Le bonus de l'Atout devient alors une <strong>pénalité à tous ses jets</strong> tant qu'un membre de la meute manque à l'appel.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 107 — Pack Dynamics</em></p>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-pack-dynamics",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 107,
+        "originalName": "Pack Dynamics",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Zone résidentielle",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Le territoire de votre meute comprend une zone résidentielle que votre personnage a solidement sécurisée. Il peut s’agir d’un immeuble d’appartements, d’une résidence fermée ou de tout endroit où des groupes variés de personnes vivent et dorment.</p><p>Une fois par session de jeu, vous pouvez accéder à un nombre de points d’Atouts égal au nombre de points de votre <strong>Zone résidentielle</strong>. Ces points peuvent être répartis comme vous le souhaitez entre <strong>Alliés</strong>, <strong>Contacts</strong> et <strong>Serviteurs</strong>. Ces Atouts doivent rester cohérents avec le territoire. Un immeuble délabré d’un quartier pauvre ne donnera probablement pas accès, par exemple, à des Alliés de haut niveau dans le domaine médical.</p><p><strong>Inconvénient :</strong> Chaque fois que vous accédez à un Atout grâce à Zone résidentielle, les personnages représentés par ces Atouts exigeront en retour quelques menus services pour leur aide.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 107 — Residential Area</em></p>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-residential-area",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 107,
+        "originalName": "Residential Area",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Sculpteur de résonance",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sagesse ••.</p><p><strong>Effet :</strong> Votre personnage maîtrise la manière dont l’Essence s’écoule et se remodèle. Entre ses mains expertes, l’Essence est manifestement malléable.</p><p>Effectuez une action étendue de <strong>Manipulation + Occultisme</strong>. Chaque jet représente une heure de travail sur une petite source d’Essence, ou une journée de travail sur un locus. Avec <strong>5 succès</strong>, elle peut modifier la résonance d’un seul point d’Essence. Avec <strong>10 succès par niveau du locus</strong>, elle peut modifier la résonance de ce locus.</p><p>La manière dont elle accomplit cela est propre à sa relation avec le Hisil. Certains Uratha façonnent la résonance par la musique, d’autres par la danse, d’autres encore en modelant littéralement leur environnement.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 107 — Resonance Shaper</em></p>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-resonance-shaper",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 107,
+        "originalName": "Resonance Shaper",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Maîtrise de soi",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Résolution ••••.</p><p><strong>Effet :</strong> Votre personnage peut contenir sa nature spirituelle. Lorsqu’une faible Harmonie la contraint à changer de forme dans une situation stressante (voir p. 96), vous pouvez dépenser <strong>1 point de Volonté</strong> pour lui permettre de conserver sa forme actuelle pendant le reste de la scène.</p><p>Agir ainsi constitue un <strong>point de rupture vers la Chair</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 107 — Self-Control</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-self-control",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 107,
+        "originalName": "Self-Control",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Mentaux"
+      }
+    }
+  },
+  {
+    "name": "Une chanson dans le cœur",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Gloire ••.</p><p><strong>Effet :</strong> Votre personnage chante, hurle et raconte des histoires comme nul autre. Ses paroles résonnent chez ceux qui l’écoutent et les poussent à tirer des leçons de ses récits.</p><p>Cet Atout fonctionne comme l’Atout <strong>Inspirant</strong> (voir p. 111). Votre personnage n’a pas besoin d’en remplir les prérequis, mais ne peut en bénéficier que lorsqu’elle chante, hurle ou raconte une histoire.</p><p>Les auditeurs peuvent recevoir la Condition <strong>Inspiré</strong> (voir p. 308) comme Condition persistante, gagnant un Beat chaque fois qu’ils entreprennent une action importante inspirée par le récit de votre personnage.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 107 — Song In Your Heart</em></p>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-song-in-your-heart",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 107,
+        "originalName": "Song In Your Heart",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Les sons de la ville",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Maître de Fer.</p><p><strong>Effet :</strong> Votre Maître de Fer garde le doigt sur le pouls de la ville et perçoit le mouvement de ses différentes monnaies d’échange : pas seulement l’argent, mais aussi les faveurs, la popularité et le statut. Par de subtiles manipulations, il peut interrompre ce flux.</p><p>Le joueur effectue un jet d’<strong>Astuce + Politique</strong>. En cas de succès, après un tour d’observation attentive, le personnage identifie un Atout Social que possède sa proie, choisi par le Conteur.</p><p>De plus, au prix d’une scène d’efforts, il peut neutraliser un nombre de points d’Atouts Sociaux égal à son <strong>Renom de Ruse</strong>. Seules les influences humaines peuvent être ainsi coupées : <strong>Alliés, Contacts, Célébrité, Ressources et Statut</strong>. La proie perd l’accès à ces points tant que le Maître de Fer le souhaite. Il ne peut maintenir neutralisés qu’un nombre de points égal à sa Ruse ; pour en bloquer de nouveaux, il doit abandonner l’effet sur certains des précédents.</p><p><strong>Inconvénient :</strong> Tant qu’il neutralise les Atouts Sociaux d’autrui, les propres Atouts Sociaux humains du Maître de Fer comptent comme ayant <strong>un point de moins</strong>. Cela s’applique aussi lorsqu’ils servent à se défendre contre des attaques ou des investigations sociales.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 107 — Sounds Of The City</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-sounds-of-the-city",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 107,
+        "originalName": "Sounds Of The City",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Mentaux"
+      }
+    }
+  },
+  {
+    "name": "Cordes du cœur",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Seigneur des Tempêtes.</p><p><strong>Effet :</strong> La première étape pour amener quelqu’un à faire ce que vous voulez est de découvrir ce qu’il désire, puis de le lui promettre, de le menacer de le lui retirer ou de le lui offrir. Votre Seigneur des Tempêtes possède un talent particulier pour trouver précisément cette chose.</p><p>Après un tour passé à observer attentivement sa proie, demandez à son joueur : <strong>« Qu’est-ce que ton personnage désire le plus ? »</strong> Votre Seigneur des Tempêtes connaît instinctivement la réponse, même s’il n’en comprend pas le contexte. « Je veux épouser Davis » est bien plus utile si elle sait qui est Davis, mais elle n’a pas besoin de le connaître pour obtenir cette réponse.</p><p>Lorsqu’elle exploite cette information dans une <strong>manœuvre sociale</strong>, son niveau d’Impression est considéré comme supérieur d’un cran et elle ignore <strong>une Porte</strong>. De plus, la proie ne peut résister à une menace, une offre ou une tentation directement liée à ce désir sans dépenser <strong>1 point de Volonté</strong>.</p><p><strong>Inconvénient :</strong> Comprendre aussi intimement ce que désire quelqu’un crée une sympathie durable. Lorsque cette proie entreprend une manœuvre sociale contre votre Seigneur des Tempêtes, celle-ci possède toujours <strong>une Porte de moins</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 108 — Strings Of The Heart</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-strings-of-the-heart",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 108,
+        "originalName": "Strings Of The Heart",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Totem",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Effet :</strong> Votre personnage entretient une relation avec un esprit-totem, soit personnellement, soit par l’intermédiaire du totem de sa meute. Chaque point investi dans cet Atout ajoute <strong>un point de Totem</strong> lors de la création du totem (voir p. 91).</p><p>Un personnage ne peut posséder plus de <strong>cinq points</strong> dans cet Atout. Un totem de meute est limité par le nombre de membres de la meute, mais peut devenir extrêmement puissant si suffisamment de membres y investissent des points.</p><p>L’Atout Totem ajoute également un nombre de dés égal à ses points à toute <strong>action Sociale avec l’esprit-totem concerné</strong>.</p><p><strong>Inconvénient :</strong> Être lié à un totem place le personnage sous certaines obligations envers lui. Si votre personnage met le totem en colère, les points investis dans cet Atout cessent de produire leurs effets. La meute peut devoir renégocier les avantages qu’accorde le totem. Les points peuvent redevenir utilisables après réparation de l’offense, mais si l’Atout a véritablement été perdu, il doit être racheté normalement.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 108 — Totem</em></p>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-totem",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 108,
+        "originalName": "Totem",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Maillon faible",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Griffe de Sang.</p><p><strong>Effet :</strong> Votre personnage repère immédiatement les points faibles d’une dynamique sociale. Après un tour passé à examiner au moins deux personnages associés, elle identifie le plus faible d’entre eux selon le critère que le Conteur juge le plus approprié à la situation. Aucun jet n’est nécessaire.</p><p>À titre indicatif, les <strong>Compétences, Atouts, Dons, Renoms et l’Instinct primal</strong> peuvent déterminer qui est le plus faible. Tout dépend du contexte : le manque de Ressources d’un personnage ne le rend pas faible lorsqu’une bataille est sur le point d’éclater.</p><p><strong>Inconvénient :</strong> Cette capacité dépend du contexte narratif. Le Conteur utilise le critère le plus pertinent et n’est pas obligé de révéler lequel. Lors d’une conférence technologique, par exemple, le maillon faible pourrait être celui ayant le moins d’Informatique ou le Statut le plus faible au sein de l’organisation concernée.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 108 — Weakest Link</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-weakest-link",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 108,
+        "originalName": "Weakest Link",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Mentaux"
+      }
+    }
+  },
+  {
+    "name": "Défi",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Honneur ••, Intimidation ••, Sang-froid •••.</p><p><strong>Effet :</strong> Votre personnage se bat avec honneur et dignité. Lorsqu’il lance un défi à son adversaire, celui-ci doit respecter ce défi.</p><p>En utilisant une <strong>action instantanée</strong> pour provoquer un combattant potentiel, cet adversaire subit le <strong>Renom d’Honneur</strong> de votre personnage comme malus à toute attaque dirigée contre quelqu’un d’autre. S’il attaque malgré tout une autre personne, votre personnage ajoute son Honneur à toutes ses attaques contre lui.</p><p><strong>Inconvénient :</strong> Si quelqu’un d’autre attaque l’adversaire que vous avez défié, le défi est rompu. À partir de ce moment, votre adversaire ajoute l’Honneur de votre personnage comme bonus à ses réserves de dés contre lui pour le reste de la scène.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 108 — Call Out</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-call-out",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 108,
+        "originalName": "Call Out",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Tueur efficace",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Pureté ••, Bagarre •••, Médecine ••, Force ••• ; utilisable uniquement en Gauru.</p><p><strong>Effet :</strong> Votre personnage est passée maître dans l’art de tuer immédiatement et avec une efficacité presque miséricordieuse. Elle sait exactement où refermer ses mâchoires pour mettre fin à une vie d’un seul coup.</p><p>En forme <strong>Gauru</strong>, chaque fois qu’un adversaire est totalement privé de sa Défense — par exemple parce qu’il l’a sacrifiée pour une attaque totale, à la suite d’une embuscade réussie ou à cause de certains Atouts — vous pouvez utiliser Tueur efficace. Sacrifiez la Défense de votre personnage pour le tour : elle peut alors porter un <strong>Coup mortel</strong> (voir p. 168).</p><p><strong>Inconvénient :</strong> Cet Atout ne fonctionne que contre des créatures vivantes possédant des points faibles anatomiques discernables. De plus, accomplir un meurtre aussi brutal constitue couramment un déclencheur de Kuruth.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 108 — Efficient Killer</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-efficient-killer",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 108,
+        "originalName": "Efficient Killer",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Physiques"
+      }
+    }
+  },
+  {
+    "name": "Prise de flanc",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Ruse ••, Astuce •••, Furtivité ••, Bagarre ••.</p><p><strong>Effet :</strong> Votre personnage peut soutenir un autre combattant en harcelant les flancs d’un ennemi. Elle agrippe, mord ou entrave autrement l’adversaire afin d’offrir une ouverture à un compagnon de meute.</p><p>Chaque fois qu’elle réussit une attaque, vous pouvez choisir de ne pas infliger de dégâts et d’appliquer à la place ses succès comme <strong>malus à l’Initiative et à la Défense de la victime pour le tour</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 108 — Flanking</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-flanking",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 108,
+        "originalName": "Flanking",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Physiques"
+      }
+    }
+  },
+  {
+    "name": "Défense instinctive",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Instinct primal ••, Athlétisme ••.</p><p><strong>Effet :</strong> Les instincts de votre personnage la protègent lorsqu’elle adopte ses formes canines. En <strong>Urhan</strong> et en <strong>Urshul</strong>, utilisez la plus élevée de son <strong>Astuce</strong> et de sa <strong>Dextérité</strong> pour calculer sa Défense, au lieu de la plus faible.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 109 — Instinctive Defense</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-instinctive-defense",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 109,
+        "originalName": "Instinctive Defense",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Physiques"
+      }
+    }
+  },
+  {
+    "name": "Assaut implacable",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Force •••, Vigueur •••, Bagarre ••.</p><p><strong>Effet :</strong> Votre personnage combat avec un abandon total. Elle se jette sur ses adversaires sans réflexion ni hésitation, devenant une machine à tuer impitoyable. Elle est la première à entrer dans la mêlée et la dernière à en sortir. Bien que ce Style soit surtout utile en Urshul et Gauru, un Uratha peut l’utiliser sous n’importe quelle forme. Il ne s’applique qu’aux attaques utilisant <strong>Bagarre</strong>, mais peut être employé pendant le Kuruth.</p><p><strong>Au quart de tour (•) :</strong> Votre personnage passe de zéro à la violence absolue dès que le combat commence. Au premier tour d’un combat, si elle effectue une <strong>attaque totale</strong>, elle gagne <strong>+3 à l’Initiative</strong>. Ce bonus disparaît ensuite.</p><p><strong>Œil du tigre (••) :</strong> Choisissez une cible. Lorsque votre personnage effectue une attaque totale contre cette cible, elle conserve sa <strong>Défense contre les attaques de cette cible</strong>.</p><p><strong>Puiser au fond de soi (•••) :</strong> Avant une attaque, retirez <strong>1 dé</strong> de la réserve. En échange, augmentez de <strong>+1 le modificateur d’arme</strong> des griffes ou des crocs utilisés pour cette attaque.</p><p><strong>Serrer les dents (••••) :</strong> Lorsqu’elle effectue une attaque totale, votre personnage gagne une <strong>armure 1/1</strong> pour le tour. Cette protection se cumule avec d’autres armures.</p><p><strong>Sentier de guerre (•••••) :</strong> Lorsque votre personnage remplit la dernière case de Santé d’un adversaire avec des dégâts létaux ou aggravés, elle peut immédiatement effectuer une attaque supplémentaire contre une autre cible à portée. Si cette seconde attaque inflige des dégâts, elle entre immédiatement en <strong>Basu-Im</strong>, sans possibilité d’y résister.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 109 — Relentless Assault</em></p>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-relentless-assault",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 109,
+        "originalName": "Relentless Assault",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Physiques"
+      }
+    }
+  },
+  {
+    "name": "Blocage spirituel",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Sagesse ••, Bagarre •, Occultisme •••, Astuce •••.</p><p><strong>Effet :</strong> Votre personnage perçoit le flux et le reflux de l’Essence chez ses adversaires. Par des frappes précisément placées, elle peut entraver la circulation de cette Essence et priver une victime de son carburant spirituel.</p><p>Vous pouvez choisir d’utiliser Blocage spirituel chaque fois que votre personnage effectue une attaque de <strong>Bagarre</strong> ou d’<strong>Armes</strong> contre une créature qui utilise de l’Essence. Effectuez l’attaque avec un <strong>malus de −2</strong>. Si elle inflige des dégâts, la victime perd <strong>1 Essence</strong> ; sur un succès exceptionnel, elle en perd <strong>2</strong>.</p><p>Cette Essence est considérée comme <strong>dépensée</strong>, et non détruite : elle compte donc dans la quantité d’Essence que la victime peut dépenser pendant ce tour.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 109 — Spiritual Blockage</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-spiritual-blockage",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 109,
+        "originalName": "Spiritual Blockage",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Métamorphose tactique",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Astuce •••, Dextérité •••, Athlétisme ••.</p><p><strong>Effet :</strong> Votre personnage sait changer rapidement de forme afin de maximiser son efficacité au combat. Elle peut descendre vers une forme plus petite pour esquiver une attaque ou changer brutalement vers une forme plus massive pour donner davantage de force à un coup.</p><p>Pour cet Atout, <strong>« monter »</strong> signifie adopter une forme de Taille supérieure, tandis que <strong>« descendre »</strong> signifie perdre de la Taille. Si votre personnage change dans la bonne direction, elle peut profiter de plusieurs manœuvres du Style au cours du même tour.</p><p><strong>Ressort (•) :</strong> Au début du tour, descendez d’une forme. Votre personnage gagne <strong>+2 à l’Initiative</strong> et <strong>+5 en Vitesse</strong> pour ce tour.</p><p><strong>Élargissement (••) :</strong> Montez d’une forme. Toute personne engagée au corps à corps avec votre personnage qui n’Esquive pas subit un nombre de <strong>dégâts contondants égal à la différence de Taille</strong>. Toute victime blessée doit réussir <strong>Dextérité + Athlétisme</strong> ou subir la Tilt <strong>Renversé</strong>.</p><p><strong>Mouvement fluide (•••) :</strong> Lorsqu’elle est attaquée, descendez d’une forme. Pour chaque point de Taille perdu, tous les adversaires subissent <strong>−1 à leurs jets d’attaque contre elle</strong> pendant ce tour.</p><p><strong>Encaisser (••••) :</strong> Lorsqu’elle est attaquée, montez d’une forme pour ignorer <strong>1 point de dégâts contondants ou létaux</strong> de l’attaque.</p><p><strong>Écrasement (•••••) :</strong> Lorsque votre personnage lutte avec quelqu’un, elle peut monter d’une forme par action réflexive. La victime subit automatiquement un nombre de <strong>dégâts létaux égal à la différence de Taille</strong>.</p><p><strong>Inconvénient :</strong> Chacune de ces manœuvres exige que le personnage puisse effectuer le changement de forme indiqué comme action réflexive. Si elle ne peut pas changer de forme de cette manière, elle ne peut pas utiliser la manœuvre.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 110 — Tactical Shifting</em></p>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-tactical-shifting",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 110,
+        "originalName": "Tactical Shifting",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Physiques"
+      }
+    }
+  },
+  {
+    "name": "Cri de guerre",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p><strong>Prérequis :</strong> Gloire ••, Présence •••, Expression ••, Intimidation •• ; utilisable uniquement en Gauru, Urshul ou Urhan.</p><p><strong>Effet :</strong> Votre personnage pousse un hurlement bref et violent qui ébranle ses adversaires jusqu’au plus profond d’eux-mêmes. Le cri résonne de part et d’autre du Voile, faisant trembler aussi bien l’éphémère spirituel que la chair.</p><p>Effectuez un jet de <strong>Présence + Expression</strong> en action instantanée. Le hurlement affecte un nombre d’auditeurs de votre choix égal aux succès obtenus. Les victimes subissent <strong>−1 à la Défense et aux jets d’attaque</strong>, ainsi que <strong>−2 à l’Initiative</strong>, pour le reste de la scène. Un personnage ne peut subir cet effet qu’une fois par scène.</p><p><strong>Inconvénient :</strong> Le cri se propage également dans le Hisil. Dans les <strong>trois tours</strong>, des esprits curieux commencent à se présenter pour découvrir ce qui a produit un tel vacarme. Rien ne garantit qu’ils soient amicaux.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 110 — Warcry</em></p>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-merit-warcry",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 110,
+        "originalName": "Warcry",
+        "contentVersion": "0.4.1",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Aspect du Chasseur — Monstrueux",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p>Quand un Cahalith est en chasse, le monde semble reconnaître le monstre qui s’avance. Sa présence donne à la proie le sentiment terrible que sa fin est inévitable.</p><p><strong>Capacité innée d'auspice :</strong> cet Item utilise le type <em>Mérite</em> uniquement pour être facilement ajouté à une fiche. <strong>Ce n'est pas un Mérite achetable en RAW</strong> et il ne coûte aucune Expérience.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Réserve de dés :</strong> <strong>Attribut de Puissance + Compétence + Renom d'auspice</strong>, contesté par <strong>Sang-froid + Instinct primal</strong> de la proie.</p><p>L’<strong>Attribut de Puissance</strong> dépend du contexte : utilisez normalement <strong>Force</strong> lors d’une poursuite physique, <strong>Présence</strong> pour une confrontation directe, ou <strong>Intelligence</strong> lorsque l’Uratha surpasse sa proie par la ruse. La <strong>Compétence</strong> dépend elle aussi de l’approche ; Intimidation, Persuasion et Subterfuge sont courantes, mais Bagarre, Athlétisme, Survie ou toute autre Compétence appropriée peuvent convenir.</p><p><strong>Succès :</strong> la proie reçoit la Condition correspondant à l’aspect jusqu’à la fin de la scène.</p><p><strong>Succès exceptionnel :</strong> la Condition dure <strong>un jour par point d’Instinct primal</strong> de l’Uratha. Cette expiration automatique n’accorde pas de Beat.</p><p>Une créature ne peut subir qu’<strong>une seule Condition d’Aspect du Chasseur à la fois</strong>. Tant qu’elle en possède déjà une, les autres tentatives visant à lui imposer un Aspect du Chasseur échouent.</p><p><strong>Effet de l’auspice :</strong> en cas de succès, cet aspect impose la Condition <strong>Résigné</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 98 — Hunter’s Aspect / The Monstrous Aspect</em></p>",
+      "rating": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "Attribut de Puissance + Compétence + Gloire contre Sang-froid + Instinct primal",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-hunters-aspect-cahalith",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 98,
+        "originalName": "The Monstrous Aspect",
+        "hunterAuspice": "Cahalith",
+        "kind": "hunter-aspect",
+        "contentVersion": "0.4.5",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Aspect du Chasseur — Isolant",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p>La proie se retrouve seule. Les autres l’évitent comme s’ils pressentaient déjà son sort, tandis qu’elle cherche instinctivement à se cacher et à attendre que le danger passe.</p><p><strong>Capacité innée d'auspice :</strong> cet Item utilise le type <em>Mérite</em> uniquement pour être facilement ajouté à une fiche. <strong>Ce n'est pas un Mérite achetable en RAW</strong> et il ne coûte aucune Expérience.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Réserve de dés :</strong> <strong>Attribut de Puissance + Compétence + Renom d'auspice</strong>, contesté par <strong>Sang-froid + Instinct primal</strong> de la proie.</p><p>L’<strong>Attribut de Puissance</strong> dépend du contexte : utilisez normalement <strong>Force</strong> lors d’une poursuite physique, <strong>Présence</strong> pour une confrontation directe, ou <strong>Intelligence</strong> lorsque l’Uratha surpasse sa proie par la ruse. La <strong>Compétence</strong> dépend elle aussi de l’approche ; Intimidation, Persuasion et Subterfuge sont courantes, mais Bagarre, Athlétisme, Survie ou toute autre Compétence appropriée peuvent convenir.</p><p><strong>Succès :</strong> la proie reçoit la Condition correspondant à l’aspect jusqu’à la fin de la scène.</p><p><strong>Succès exceptionnel :</strong> la Condition dure <strong>un jour par point d’Instinct primal</strong> de l’Uratha. Cette expiration automatique n’accorde pas de Beat.</p><p>Une créature ne peut subir qu’<strong>une seule Condition d’Aspect du Chasseur à la fois</strong>. Tant qu’elle en possède déjà une, les autres tentatives visant à lui imposer un Aspect du Chasseur échouent.</p><p><strong>Effet de l’auspice :</strong> en cas de succès, cet aspect impose la Condition <strong>Isolé</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 98 — Hunter’s Aspect / The Isolating Aspect</em></p>",
+      "rating": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "Attribut de Puissance + Compétence + Honneur contre Sang-froid + Instinct primal",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-hunters-aspect-elodoth",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 98,
+        "originalName": "The Isolating Aspect",
+        "hunterAuspice": "Elodoth",
+        "kind": "hunter-aspect",
+        "contentVersion": "0.4.5",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Aspect du Chasseur — Bienheureux",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p>La proie ne comprend pas qu’elle est chassée. Elle continue sa vie avec une fausse sensation de sécurité et ne remarque pas le prédateur qui se rapproche.</p><p><strong>Capacité innée d'auspice :</strong> cet Item utilise le type <em>Mérite</em> uniquement pour être facilement ajouté à une fiche. <strong>Ce n'est pas un Mérite achetable en RAW</strong> et il ne coûte aucune Expérience.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Réserve de dés :</strong> <strong>Attribut de Puissance + Compétence + Renom d'auspice</strong>, contesté par <strong>Sang-froid + Instinct primal</strong> de la proie.</p><p>L’<strong>Attribut de Puissance</strong> dépend du contexte : utilisez normalement <strong>Force</strong> lors d’une poursuite physique, <strong>Présence</strong> pour une confrontation directe, ou <strong>Intelligence</strong> lorsque l’Uratha surpasse sa proie par la ruse. La <strong>Compétence</strong> dépend elle aussi de l’approche ; Intimidation, Persuasion et Subterfuge sont courantes, mais Bagarre, Athlétisme, Survie ou toute autre Compétence appropriée peuvent convenir.</p><p><strong>Succès :</strong> la proie reçoit la Condition correspondant à l’aspect jusqu’à la fin de la scène.</p><p><strong>Succès exceptionnel :</strong> la Condition dure <strong>un jour par point d’Instinct primal</strong> de l’Uratha. Cette expiration automatique n’accorde pas de Beat.</p><p>Une créature ne peut subir qu’<strong>une seule Condition d’Aspect du Chasseur à la fois</strong>. Tant qu’elle en possède déjà une, les autres tentatives visant à lui imposer un Aspect du Chasseur échouent.</p><p><strong>Effet de l’auspice :</strong> en cas de succès, cet aspect impose la Condition <strong>Inconscient du danger</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 98 — Hunter’s Aspect / The Blissful Aspect</em></p>",
+      "rating": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "Attribut de Puissance + Compétence + Ruse contre Sang-froid + Instinct primal",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-hunters-aspect-irraka",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 98,
+        "originalName": "The Blissful Aspect",
+        "hunterAuspice": "Irraka",
+        "kind": "hunter-aspect",
+        "contentVersion": "0.4.5",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Aspect du Chasseur — Mystique",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p>La proie sent le monde spirituel autour d’elle sans parvenir à le comprendre. Ses sens et ses superstitions se retournent contre elle ; sur un esprit, l’effet se renverse vers la peur du monde matériel.</p><p><strong>Capacité innée d'auspice :</strong> cet Item utilise le type <em>Mérite</em> uniquement pour être facilement ajouté à une fiche. <strong>Ce n'est pas un Mérite achetable en RAW</strong> et il ne coûte aucune Expérience.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Réserve de dés :</strong> <strong>Attribut de Puissance + Compétence + Renom d'auspice</strong>, contesté par <strong>Sang-froid + Instinct primal</strong> de la proie.</p><p>L’<strong>Attribut de Puissance</strong> dépend du contexte : utilisez normalement <strong>Force</strong> lors d’une poursuite physique, <strong>Présence</strong> pour une confrontation directe, ou <strong>Intelligence</strong> lorsque l’Uratha surpasse sa proie par la ruse. La <strong>Compétence</strong> dépend elle aussi de l’approche ; Intimidation, Persuasion et Subterfuge sont courantes, mais Bagarre, Athlétisme, Survie ou toute autre Compétence appropriée peuvent convenir.</p><p><strong>Succès :</strong> la proie reçoit la Condition correspondant à l’aspect jusqu’à la fin de la scène.</p><p><strong>Succès exceptionnel :</strong> la Condition dure <strong>un jour par point d’Instinct primal</strong> de l’Uratha. Cette expiration automatique n’accorde pas de Beat.</p><p>Une créature ne peut subir qu’<strong>une seule Condition d’Aspect du Chasseur à la fois</strong>. Tant qu’elle en possède déjà une, les autres tentatives visant à lui imposer un Aspect du Chasseur échouent.</p><p><strong>Effet de l’auspice :</strong> en cas de succès, cet aspect impose la Condition <strong>Mystifié</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 98 — Hunter’s Aspect / The Mystic Aspect</em></p>",
+      "rating": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "Attribut de Puissance + Compétence + Sagesse contre Sang-froid + Instinct primal",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-hunters-aspect-ithaeur",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 98,
+        "originalName": "The Mystic Aspect",
+        "hunterAuspice": "Ithaeur",
+        "kind": "hunter-aspect",
+        "contentVersion": "0.4.5",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Aspect du Chasseur — Dominant",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<p>La proie est persuadée qu’elle peut gagner. Au lieu de se préparer convenablement au danger, elle se comporte comme si le combat à venir n’était rien qu’elle ne puisse surmonter.</p><p><strong>Capacité innée d'auspice :</strong> cet Item utilise le type <em>Mérite</em> uniquement pour être facilement ajouté à une fiche. <strong>Ce n'est pas un Mérite achetable en RAW</strong> et il ne coûte aucune Expérience.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Réserve de dés :</strong> <strong>Attribut de Puissance + Compétence + Renom d'auspice</strong>, contesté par <strong>Sang-froid + Instinct primal</strong> de la proie.</p><p>L’<strong>Attribut de Puissance</strong> dépend du contexte : utilisez normalement <strong>Force</strong> lors d’une poursuite physique, <strong>Présence</strong> pour une confrontation directe, ou <strong>Intelligence</strong> lorsque l’Uratha surpasse sa proie par la ruse. La <strong>Compétence</strong> dépend elle aussi de l’approche ; Intimidation, Persuasion et Subterfuge sont courantes, mais Bagarre, Athlétisme, Survie ou toute autre Compétence appropriée peuvent convenir.</p><p><strong>Succès :</strong> la proie reçoit la Condition correspondant à l’aspect jusqu’à la fin de la scène.</p><p><strong>Succès exceptionnel :</strong> la Condition dure <strong>un jour par point d’Instinct primal</strong> de l’Uratha. Cette expiration automatique n’accorde pas de Beat.</p><p>Une créature ne peut subir qu’<strong>une seule Condition d’Aspect du Chasseur à la fois</strong>. Tant qu’elle en possède déjà une, les autres tentatives visant à lui imposer un Aspect du Chasseur échouent.</p><p><strong>Effet de l’auspice :</strong> en cas de succès, cet aspect impose la Condition <strong>Fanfaronnant</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 98 — Hunter’s Aspect / The Dominant Aspect</em></p>",
+      "rating": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "Attribut de Puissance + Compétence + Pureté contre Sang-froid + Instinct primal",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-hunters-aspect-rahu",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 98,
+        "originalName": "The Dominant Aspect",
+        "hunterAuspice": "Rahu",
+        "kind": "hunter-aspect",
+        "contentVersion": "0.4.5",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  }
+]

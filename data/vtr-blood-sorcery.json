@@ -1,0 +1,631 @@
+[
+  {
+    "name": "Affres de Proserpine",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 6 Opposition : Calme + Puissance de sang La victime ressent une faim dévorante qui, chez la Famille, provoque la frénésie. Elle doit se trouver dans un rayon d’1,5 kilomètre du rituel et, lorsqu’elle effectue son jet pour résister à la frénésie, on considère qu’elle est affamée, quelle que soit la quantité de sang qu’elle a consommée.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 152</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Cruac",
+      "level": 1,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-affres-de-proserpine",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 152,
+        "originalName": "Affres de Proserpine",
+        "contentVersion": "0.10.0",
+        "folderPath": "Crúac"
+      }
+    }
+  },
+  {
+    "name": "Rigor Mortis",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 5</p><p>Résistance : Calme La victime, qui doit être un Vampire situé dans un rayon d’1,5 kilomètre du rituel, perd une partie du pouvoir vitalisant de sa Vitae. Sa prochaine action physique subit un malus de -3 dés.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 152</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Cruac",
+      "level": 1,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-rigor-mortis",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 152,
+        "originalName": "Rigor Mortis",
+        "contentVersion": "0.10.0",
+        "folderPath": "Crúac"
+      }
+    }
+  },
+  {
+    "name": "La Vitae de l’hydre",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 5 Le ritualiste jette une malédiction à son propre sang, qu’il transforme en poison. Tout Vampire ou Stryge qui en boit subit 1 point de dégât létal par point de Vitae ingéré, qui ne le nourrit pas. Tout mortel ou goule qui boit ce sang subit 2 points de dégât létal. Le sang ne reste venimeux que tant qu’il demeure dans le système sanguin du ritualiste, et l’effet s’achève au prochain lever du soleil.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 152–153</em></p></div>",
+      "cost": "2 Vitae",
+      "discipline": "Cruac",
+      "level": 2,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-la-vitae-de-lhydre",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 152,
+        "originalName": "La Vitae de l’hydre",
+        "contentVersion": "0.10.0",
+        "folderPath": "Crúac",
+        "sourceEndPage": 153
+      }
+    }
+  },
+  {
+    "name": "Reflet de psyché",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 5</p><p>Résistance : Calme Le sujet de ce rituel doit être présent pendant son déroulement et être touché par le ritualiste. Pour le reste de la nuit, ce dernier voit et entend ce que le sujet voit et entend, quelle que soit la distance qui les sépare.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 153</em></p></div>",
+      "cost": "2 Vitae",
+      "discipline": "Cruac",
+      "level": 2,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-reflet-de-psyche",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 153,
+        "originalName": "Reflet de psyché",
+        "contentVersion": "0.10.0",
+        "folderPath": "Crúac"
+      }
+    }
+  },
+  {
+    "name": "Déflexion du bois fatal",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 6 Le ritualiste se protège contre les tentatives visant à lui percer le cœur : elles échouent toutes jusqu’au prochain lever de soleil.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 153</em></p></div>",
+      "cost": "3 Vitae",
+      "discipline": "Cruac",
+      "level": 3,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-deflexion-du-bois-fatal",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 153,
+        "originalName": "Déflexion du bois fatal",
+        "contentVersion": "0.10.0",
+        "folderPath": "Crúac"
+      }
+    }
+  },
+  {
+    "name": "Toucher de Morrigan",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 6 Le ritualiste imprègne ses mains de la force vorace et destructrice de sa Bête. Il peut tenter de frapper un adversaire de sa paume ouverte (toucher une cible nécessite un jet de Dextérité + Bagarre lors d’un combat). La première fois qu’il y parvient, la victime subit un nombre de dégâts létaux égal à la Puissance du rituel. Ce dernier s’achève dès qu’il est utilisé ou au prochain lever du soleil.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 153</em></p></div>",
+      "cost": "3 Vitae",
+      "discipline": "Cruac",
+      "level": 3,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-toucher-de-morrigan",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 153,
+        "originalName": "Toucher de Morrigan",
+        "contentVersion": "0.10.0",
+        "folderPath": "Crúac"
+      }
+    }
+  },
+  {
+    "name": "Consomption sanguine",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 8 Opposition : Vigueur + Puissance de sang Le ritualiste anéantit mystiquement le sang de sa victime. Si elle est mortelle, elle subit un nombre de dégâts létaux égal à la Puissance du rituel. Les Damnés, les Stryges et les goules perdent un nombre de points de Vitae équivalent, ce qui suscite généralement un jet de frénésie chez les Damnés.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 153</em></p></div>",
+      "cost": "4 Vitae",
+      "discipline": "Cruac",
+      "level": 4,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-consomption-sanguine",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 153,
+        "originalName": "Consomption sanguine",
+        "contentVersion": "0.10.0",
+        "folderPath": "Crúac"
+      }
+    }
+  },
+  {
+    "name": "Nourrir la Guenaude",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 10 La mâchoire du ritualiste se hérisse de crocs cruels et acérés. Il ne gagne plus de Vitae en se nourrissant tant que l’effet du rituel perdure, mais sa morsure occasionne +2 dégâts aggravés. Les effets du rituel s’estompent au prochain lever du soleil, ou si le ritualiste utilise 1 Vitae pour les annuler prématurément et reprendre son apparence normale.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 153</em></p></div>",
+      "cost": "4 Vitae",
+      "discipline": "Cruac",
+      "level": 4,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-nourrir-la-guenaude",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 153,
+        "originalName": "Nourrir la Guenaude",
+        "contentVersion": "0.10.0",
+        "folderPath": "Crúac"
+      }
+    }
+  },
+  {
+    "name": "Prix du sang",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 8 Opposition : Calme + Puissance de sang Le ritualiste s’approprie le sang consommé par le sujet du rituel. Ce dernier doit être un Vampire ou une goule et être présent lors de l’incantation. Chaque fois que le sujet boit du sang, le ritualiste gagne à sa place un nombre de points de Vitae qui ne peut dépasser la Puissance du rituel. Si le sujet boit plus de Vitae que le rituel n’en ponctionne, il reçoit le surplus. L’effet s’achève au prochain lever du soleil.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 153</em></p></div>",
+      "cost": "4 Vitae",
+      "discipline": "Cruac",
+      "level": 4,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-prix-du-sang",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 153,
+        "originalName": "Prix du sang",
+        "contentVersion": "0.10.0",
+        "folderPath": "Crúac"
+      }
+    }
+  },
+  {
+    "name": "Vitae indéfectible",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 7 Le ritualiste s’immunise contre le Vinculum et l’addiction au sang jusqu’à la fin de la nuit. Le rituel n’a toutefois aucun effet contre les Vinculum et les addictions déjà contractés.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 153</em></p></div>",
+      "cost": "4 Vitae",
+      "discipline": "Cruac",
+      "level": 4,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-vitae-indefectible",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 153,
+        "originalName": "Vitae indéfectible",
+        "contentVersion": "0.10.0",
+        "folderPath": "Crúac"
+      }
+    }
+  },
+  {
+    "name": "Châtiment sévère",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 5 Opposition : Résolution + Puissance de sang Sacrifice : un morceau de papier comportant le nom de la victime Le ritualiste nomme une victime, qui doit se trouver dans un rayon d’1,5 kilomètre du rituel. La prochaine fois qu’elle subit des dégâts contondants, ceux-ci deviennent létaux. Le rituel aggrave tous les dégâts d’une unique attaque et s’achève au lever du soleil si la victime n’a pas été blessée de la nuit. Une version à 4 points de ce miracle nécessite 8 succès et fait passer les dégâts de létaux à aggravés.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 153</em></p></div>",
+      "cost": "1 Volonté + offrande",
+      "discipline": "Theban Sorcery",
+      "level": 1,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-chatiment-severe",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 153,
+        "originalName": "Châtiment sévère",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sorcellerie thébaine"
+      }
+    }
+  },
+  {
+    "name": "Fouet de sang",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 6 Sacrifice : le propre sang du ritualiste (au moins 1 Vitae) Le ritualiste transforme une partie de son sang en arme. À tout moment avant le lever du soleil, il peut créer un fouet de Vitae (une arme infligeant +2 dégâts létaux), lequel tombe en poussière à la fin de la scène où il est utilisé ou lorsque l’effet du rituel prend fin, au lever du soleil.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 153</em></p></div>",
+      "cost": "1 Volonté + offrande",
+      "discipline": "Theban Sorcery",
+      "level": 1,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-fouet-de-sang",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 153,
+        "originalName": "Fouet de sang",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sorcellerie thébaine"
+      }
+    }
+  },
+  {
+    "name": "Reliquaire de Vitae",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 5 Sacrifice : n’importe quel objet de Taille inférieure ou égale à ••• Le ritualiste imprègne un objet d’un nombre de points de Vitae inférieur ou égal à la Puissance du rituel. La Vitae stockée est transférée mystiquement depuis son corps et peut être récupérée par n’importe quel Vampire, Stryge ou goule qui touche l’objet. Elle provoque toujours le Vinculum et l’addiction chez quiconque l’absorbe. Au bout d’un mois lunaire, le rituel prend fin et l’objet tombe en poussière.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 153–154</em></p></div>",
+      "cost": "1 Volonté + offrande",
+      "discipline": "Theban Sorcery",
+      "level": 1,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-reliquaire-de-vitae",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 153,
+        "originalName": "Reliquaire de Vitae",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sorcellerie thébaine",
+        "sourceEndPage": 154
+      }
+    }
+  },
+  {
+    "name": "Fléau du menteur",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 5 Opposition : Résolution + Puissance de sang Sacrifice : une carapace d’insecte Le ritualiste maudit sa victime, qui doit être présente lors du rituel, pour l’empêcher de proférer des mensonges. Si elle ment au cours de la prochaine scène, elle se met à vomir une nuée de scarabées.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 154</em></p></div>",
+      "cost": "1 Volonté + offrande",
+      "discipline": "Theban Sorcery",
+      "level": 2,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-fleau-du-menteur",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 154,
+        "originalName": "Fléau du menteur",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sorcellerie thébaine"
+      }
+    }
+  },
+  {
+    "name": "Malédiction de Babel",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 6</p><p>Résistance : Résolution Sacrifice : une langue animale ou humaine La victime de ce rituel, qui doit se trouver dans un rayon d’1,5 kilomètre du rituel, ne peut plus ni parler ni écrire jusqu’au prochain lever du soleil.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 154</em></p></div>",
+      "cost": "1 Volonté + offrande",
+      "discipline": "Theban Sorcery",
+      "level": 2,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-malediction-de-babel",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 154,
+        "originalName": "Malédiction de Babel",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sorcellerie thébaine"
+      }
+    }
+  },
+  {
+    "name": "Malédiction de désespoir",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 13 Opposition : Résolution + Puissance de sang Sacrifice : une mèche de cheveux de la victime Le ritualiste maudit une action spécifique de sa victime, qui doit se trouver dans un rayon d’1,5 kilomètre du rituel. La prochaine fois qu’elle effectue l’action en question, elle subit un malus de -5 dés. Cet effet n’a lieu qu’une seule fois. La malédiction est levée au bout d’un mois lunaire si l’effet ne s’est pas produit.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 154</em></p></div>",
+      "cost": "1 Volonté + offrande",
+      "discipline": "Theban Sorcery",
+      "level": 3,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-malediction-de-desespoir",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 154,
+        "originalName": "Malédiction de désespoir",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sorcellerie thébaine"
+      }
+    }
+  },
+  {
+    "name": "Don de Lazare",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 8 Sacrifice : une hostie de communion placée sous la langue du cadavre Le ritualiste ranime un cadavre humain afin qu’il devienne son serviteur. Ce dernier n’a pas de Volonté, mais conserve toutes les Compétences dont il disposait de son vivant. Pour chaque jour écoulé entre sa mort et le rituel, réduisez un Attribut du serviteur d’1 point. Le ritualiste peut lui donner lui-même des ordres ou lui dire d’accepter ceux d’un tiers. Lorsque sa case de Santé la plus à droite reçoit un dégât aggravé ou qu’un mois lunaire s’est écoulé, le rituel s’achève et le serviteur est détruit.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 154</em></p></div>",
+      "cost": "1 Volonté + offrande",
+      "discipline": "Theban Sorcery",
+      "level": 4,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-don-de-lazare",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 154,
+        "originalName": "Don de Lazare",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sorcellerie thébaine"
+      }
+    }
+  },
+  {
+    "name": "Stigmates",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 5</p><p>Résistance : Vigueur Sacrifice : un crucifix Le ritualiste impose les plaies du Christ à sa victime, qui doit être présente lors du rituel. Les Stigmates durent un nombre de tours égal à la Puissance du rituel. L’hémorragie inflige 1 point de dégât létal à une victime humaine par tour, ou retire 1 Vitae par tour dans le cas d’un Vampire ou d’une goule. Si ce rituel met un Vampire à court de Vitae, il commence à subir à la place des dégâts létaux qui provoquent la frénésie.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 154</em></p></div>",
+      "cost": "1 Volonté + offrande",
+      "discipline": "Theban Sorcery",
+      "level": 4,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-stigmates",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 154,
+        "originalName": "Stigmates",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sorcellerie thébaine"
+      }
+    }
+  },
+  {
+    "name": "Transsubstantiation",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Nombre de succès requis : 5</p><p>Résistance : Vigueur + Puissance de sang Sacrifice : une goutte d’or liquide Le ritualiste transforme une substance en une autre : de l’eau en vin, du plomb en or, un humain en pierre ou un loup en chat. La créature, la personne ou l’objet transformé doit être présent lors du rituel. Celui-ci ne peut pas affecter un sujet plus grand que le ritualiste, le doter d’intelligence ou l’endommager. Toutefois, les dégâts ou les blessures subis lors de sa transformation demeurent lorsque l’effet se dissipe, au prochain lever du soleil.</p><p>modifient l’aura prédatrice, les Anneaux manipulent l’essence même du Vampire. Chacun est lié à un aspect universel de la condition vampirique et vise à altérer la Malédiction et la Bête au profit des Damnés. En outre, les Anneaux n’épuisent pas la précieuse Vitae, bien qu’ils puissent en modifier certains effets. Le débat fait rage au sein de l’Ordre quant à l’issue de cette quête. Certains affirment que leurs recherches visent au bout du compte à dominer totalement les fléaux, tandis que, pour d’autres, la vraie évolution consisterait à manipuler la Bête, pas à l’ignorer. Certains s’en tiennent aux récits d’origine stipulant que la transcendance est un défi lancé à la face de Dieu ou de la nature. D’autres encore n’y voient que des métaphores du triomphe du Vampire sur les forces par ailleurs inconnues qui lui ont donné naissance.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 154</em></p></div>",
+      "cost": "1 Volonté + offrande",
+      "discipline": "Theban Sorcery",
+      "level": 5,
+      "action": "Étendue",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-blood-sorcery-transsubstantiation",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 154,
+        "originalName": "Transsubstantiation",
+        "contentVersion": "0.10.0",
+        "folderPath": "Sorcellerie thébaine"
+      }
+    }
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "name": "Hunting Nature: Human",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>The pack values preparation and practice over blind in stinct. It relishes the thrill of a well-executed scheme, where everyone performs their roles as rehearsed, and the prey is overwhelmed and brought low exactly as planned. The pack can spend Experiences to learn, develop, and use Pack Tactics of any dot rating. The pack gains a pool of Willpower points equal to the number of Uratha in the pack each lunar cycle. Any packmate in Hishu or Dalu can spend from this pool instead of their own.</p><p>Possible Sources: Hunting Natures</p><p>Resolution: The pack’s actions and behavior cause a shift in hunting nature at the turn of the next lunar cycle.</p><p>Beat: The pack can sometimes have difficulty with actions that rely on instinct more than reason. When rolling a dice pool using Physical Skills, a character may choose to suffer -2 dice to the roll. If the character fails this roll, she gains a Beat.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 104</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-conditions-hunting-nature-human",
+        "sourceBook": "The Pack",
+        "sourcePage": 104,
+        "originalName": "Hunting Nature: Human",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Hunting Nature: Wolf",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>The pack values instinct over reason, the thrill of the chase, and the freedom of acting without the constant need for thought. Every member of the pack knows what to do and when to do it. The pack can use spontaneous Pack Tactics, and create and use tactics up to three dots. The pack gains a pool of Willpower points equal to the number of Uratha in the pack each lunar cycle. Any packmate in Urshul or Urhan can spend from this pool. The pack can’t use tactics greater than three dots even if previously purchased with Experiences; they’ve lost the connection between complex, rehearsed plans and action.</p><p>Possible Sources: Hunting Natures</p><p>Resolution: The pack’s actions and behavior causes a shift in hunting nature at the turn of the next lunar cycle.</p><p>Beat: The pack can sometimes have difficulty with actions that rely on reason more than instinct. When rolling a dice pool using Mental Skills, a character may choose to suffer -2 dice to the roll. If the character fails this roll, he gains a Beat.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 104</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-conditions-hunting-nature-wolf",
+        "sourceBook": "The Pack",
+        "sourcePage": 104,
+        "originalName": "Hunting Nature: Wolf",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Hunting Nature: Werewolf",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>The pack has incorporated the strengths of both wolf and human into its hunting. It relishes the thrill of instinctive free action, as much as the joy of a well-executed scheme. The pack can spend Experiences to learn, develop, and use tactics of any dot rating, but can also spontaneously use tactics with out spending time to develop them. The pack gains a pool of Willpower points equal to the number of Uratha in the pack, which refreshes at each lunar cycle. Any packmate can spend from this pool regardless of form. The pool also gains a point each time a packmate enters Basu-Im, to a maximum of the number of Uratha in the pack. The pack suffers none of the limitations of packs imbal anced towards either human or wolf hunting natures. Prey can sense the predatory nature of these monsters; the pack gains 2 dice to Intimidation rolls.</p><p>Possible Sources: Hunting Natures</p><p>Resolution: The pack’s actions and behavior cause a shift in hunting nature at the turn of the next lunar cycle.</p><p>Beat: The pack’s predatory nature can sit very close to the surface, at times causing unease in those nearby. When rolling a dice pool using a Social Skill (except Intimidate), a character may choose to suffer -2 dice to the roll. If the char acter fails this roll, she gains a Beat.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 104</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-conditions-hunting-nature-werewolf",
+        "sourceBook": "The Pack",
+        "sourcePage": 104,
+        "originalName": "Hunting Nature: Werewolf",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Lost Cohesion",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>The packmates just can’t seem to communicate properly, or understand each other’s intentions. While suffering this Condition, any dice roll made in the presence of another pack mate suffers a 2-dice penalty. Additionally, actions intended to directly assist other pack members (such as in tactics) suffer a further -2 dice to the roll (for a total of -4).</p><p>Possible Sources: A pack rolling Dramatic Failure when trying to use a pack tactic, or a wolf- or werewolf-Hunting Nature pack failing to spontaneously use a pack tactic</p><p>Resolution: The pack succeeds in using a Pack Tactic.</p><p>Beat: n/a</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 105</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-conditions-lost-cohesion",
+        "sourceBook": "The Pack",
+        "sourcePage": 105,
+        "originalName": "Lost Cohesion",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Lost Hunters",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>The pack has somehow lost touch with its instincts, feeling out-of-touch with both the wolf and human aspects of its nature. Until a member of the pack exemplifies what the pack stands for, or Luna’s light inspires the pack, every mem ber suffers -2 dice to any roll involving the hunt, protecting territory, or seeking prey.</p><p>Possible Sources: Dramatically failing a Hunting Natures roll.</p><p>Resolution: A pack member achieves an Exceptional Success despite the -2 dice penalty, or the pack’s lunar cycle resets. If this Condition resolves due to Luna’s influence, the pack loses any Hunting Nature for that month.</p><p>Beat: n/a</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 105</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-conditions-lost-hunters",
+        "sourceBook": "The Pack",
+        "sourcePage": 105,
+        "originalName": "Lost Hunters",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  }
+]

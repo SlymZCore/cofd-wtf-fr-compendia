@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Banshee Howl",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>This rite draws upon pacts with spirits of fear and doom, denying lesser predators their kill.</p><p>Symbols: Death, earth, screaming, water</p><p>Sample Rite: The banshee unstops the cork from the vial, and pours the stolen tears held within onto his cheeks. He pulls and tears at his clothes, moans and wails, seizes handfuls of wet mud from the ground, and smears it on his skin. As he casts back and forth, reciting the names of his kills as if they were beloved kindred, his wailing grows to a shrieking howl. (Presence + Expression)</p><p>Action: Extended (5 successes; 1 roll per round)</p><p>Duration: Until sunrise.</p><p>Success: This rite lays claim to every death across an area of a mile’s radius around the ritemaster, affecting any corpses in the area at the time of the rite and any killings for the rite’s duration. A supernatural creature cannot gain any strength from such killings during this time; a nightmarish serial killer regains no Willpower from his slayings, a murder-Claimed cannot benefit from the Home Ground Dread Power when standing in its victim’s blood, and a fear spirit cannot draw Essence from the terror of humans witnessing the violent slaughter of their friend. The ritemaster and his pack are unaffected by this. He made it past security and into the party, and it was every thing he had hoped for; half the city’s big names in a grand orgy, all decadence and debauchery. The concealed camera caught it all, enough to ruin a governor, a mayor, and a pop star alike. Then the beautiful blonde had his hand, her grip surprisingly strong and her musk entrancing it. Somehow they ended up in another room, a grand old hall of faux-Hellenic designs and marble statues of wolves. When she gave that predatory grin and pushed him back onto the stone altar, he thought he was in for the night of his life. He was, but not the way he hoped. The Temple of Apollo rejects the creed of both Forsaken and Pure. Enclaves of the Temple thrive in cities and amongst the rich and wealthy, building a secret society of debauchery and decadence that they call the “Culte de la Raison.” Apollonians see no point in de nying themselves the luxuries and power that their spiritual blessings can acquire. They are, after all, the chosen priests and priestesses of Apollo, Wolf of the Sun. As far as most Forsaken are aware, the Temple of Apollo build and maintain holy shrines that seem to be of the utmost importance to the cult, and they take as their sacred prey anyone who transgresses and intrudes into such a shrine. The Temple swears to protect its altars and its secrets, and is relentless in chasing down anyone — human, Uratha, or otherwise — who pierces into its inner mysteries. What outsiders don’t realize is that the Temple has a second sacred prey — when the sun is right, Apollo’s hungry maw must be filled with the life energies of human sacrifices. The Temple of Apollo is made up of Ghost Wolves and converts from the Tribes. Temple members form entire packs of Lodge members, fiercely loyal to each other and to the cause. Outsiders need not apply. Every pack centers its activities around a shrine or temple, usually well-hidden and guarded with the finest security money can buy. Outsiders who breach the sanctum are killed. Apollonians are treated with suspicion at best and hostility at worst by the Pure and the Forsaken, but the cult often tries to position itself as a neutral go-between that can mediate between the two sides. The Culte de la Raison, the human wing of the Temple, gets its hooks into the rich and powerful by satisfying their hungers and darker appetites; Apollonians often try to do the same to werewolves. No whim or desire is too sick or twisted, and tales circulate of Apollonians luring werewolves into cannibalism. The Temple is strongest across Europe and North America, but has a surprising number of enclaves across the rest of the world. Most werewolves presume that the Temple actually worships Helios or one of the sun spirit’s mightiest servants, and explain the cult’s persistence and power through the spiritual aid of such beings.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 87–88</em></p></div>",
+      "level": 3,
+      "riteType": "Pack Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-tools-rites-banshee-howl",
+        "sourceBook": "The Pack",
+        "sourcePage": 87,
+        "originalName": "Banshee Howl",
+        "contentVersion": "0.10.0",
+        "folderPath": "",
+        "sourceEndPage": 88
+      }
+    }
+  },
+  {
+    "name": "Carrion Feast",
+    "type": "werewolf_rite",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The carrion feast draws upon laws and pacts that Ravening Wolf half-remembers, granting power to those who would eat of the dead.</p><p>Symbols: Hunger, wisdom, drums, horses</p><p>Sample Rite: The ritemaster rattles out the drumbeat on a crude little thing of taught horse-skin, the mane-hair of a dozen fine stallions hanging from its rims. He calls on the names of ancestors who died in times of famine; he calls upon shamans before him who won great boons from spirits of hunger. As the slow, grim rite continues, the supplicant kneels before the carcass and partakes, cracking bones and rending rancid meat with her teeth. (Intelligence + Occult)</p><p>Action: Extended (5 successes; 1 roll per five minutes)</p><p>Success: This rite requires the subject to consume most of a carcass or corpse of at least Size 2 during its performance. The carcass must not have been killed by the ritemaster, the ritemaster’s pack, or the supplicant’s pack, and cannot have been given as a gift. If successful, the consumed meat will not cause the werewolf to sicken regardless of how rotten it was, and furthermore she gains a single point of Essence that is rich with the resonance of hunger and death. Additionally, she can draw upon the dead creature’s power three times before the next full moon, adding three dice to a roll that uses the attribute most symbolically associated with the creature. A swift-footed deer might enhance Dexterity; a ferocious bear would enhance Strength. A werewolf can only benefit from one Carrion Feast at a time. Consuming a human does not offer this benefit, but restores all expended Willpower points.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 91</em></p></div>",
+      "level": 3,
+      "riteType": "Wolf Rite",
+      "action": "Extended"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-tools-rites-carrion-feast",
+        "sourceBook": "The Pack",
+        "sourcePage": 91,
+        "originalName": "Carrion Feast",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  }
+]

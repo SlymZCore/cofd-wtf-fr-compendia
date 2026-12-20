@@ -1,0 +1,392 @@
+[
+  {
+    "name": "Déconnexion démoniaque",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le démon perd le peu d’emprise qu’il avait sur son humanité. Il se retrouve incapable d’éprouver la moindre compassion envers les mortels et subit un malus de -2 sur tous ses jets Sociaux pour interagir avec eux.</p><h3 class=\"cofd-fr-section\">État</h3><p class=\"cofd-fr-result\"><strong>Causes de l’État  :</strong> Cet État est le résultat d’un comportement trop froid et insensible avec les humains, et s’applique si le démon tue un humain sous forme démoniaque. Cet État peut également être causé par un échec à un jet de compromission en étant sous forme démoniaque. Notez que cela ne s’applique qu’après que le démon a endossé cette forme.</p><p class=\"cofd-fr-result\"><strong>Résoudre l’État  :</strong> Cet État se résout lorsque le démon choisit d’échouer à un jet Social contre un humain ou quitte sa forme démoniaque. Le joueur obtient un Battement.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 207</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-condition-deconnexion-demoniaque",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 207,
+        "contentVersion": "0.7.0",
+        "folderPath": "États démoniaques"
+      }
+    }
+  },
+  {
+    "name": "Hémorragie éthérique",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le démon est exténué et a atteint ses limites. Il ne peut plus gérer sa réserve d’Éther et commence à l’expulser hors de son corps. À chaque tour, il perd un point d’Éther pour tous les deux points de Primum qu’il possède, arrondi à l’inférieur (au moins un point par tour).</p><h3 class=\"cofd-fr-section\">État</h3><p class=\"cofd-fr-result\"><strong>Causes de l’État  :</strong> Cet État est causé par une dépense trop rapide d’Éther. Si le démon dépense tout son Éther plus de deux fois dans la même scène, il commence à perdre cette ressource au lieu de la conserver en lui. Cet État peut également être causé par un échec à un jet de compromission en étant sous forme démoniaque. Notez que cela ne s’applique qu’après que le démon a endossé cette forme.</p><p class=\"cofd-fr-result\"><strong>Résoudre l’État  :</strong> L’État se résout lorsque le démon tombe complètement à court d’Éther, lorsqu’il en récolte dans une Infrastructure, ou lorsqu’il quitte sa forme démoniaque. Le joueur obtient un Battement.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 207</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-condition-hemorragie-etherique",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 207,
+        "contentVersion": "0.7.0",
+        "folderPath": "États démoniaques"
+      }
+    }
+  },
+  {
+    "name": "Rage démoniaque",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le démon est empli de douleur et de rage au point qu’il devient incontrôlable, ne cessant d’attaquer ce qui se trouve devant lui, la colère brouillant son esprit. Il ne peut effectuer d’action Mentale ou Sociale tant qu’il possède cet État, et il subit également un malus de -2 sur toute action Physique qui ne soit pas une attaque.</p><h3 class=\"cofd-fr-section\">État</h3><p class=\"cofd-fr-result\"><strong>Causes de l’État  :</strong> Cet État est obtenu lorsque le démon fait face à une situation désespérée en étant sous sa forme démoniaque. Le démon peut également l’obtenir lorsqu’il reçoit en un seul coup davantage de dégâts que sa valeur de Vigueur ou s’il subit des dégâts provenant de deux sources différentes ou plus lors d’un même tour. Cet État peut encore être causé par un échec à un jet de compromission en étant sous forme démoniaque. Notez que cela ne s’applique qu’après que le démon a endossé cette forme.</p><p class=\"cofd-fr-result\"><strong>Résoudre l’État  :</strong> L’État se résout lorsque le démon tue quelqu’un, s’il n’a plus aucune cible à attaquer, ou lorsqu’il quitte sa forme démoniaque. Le joueur obtient un Battement.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 207</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-condition-rage-demoniaque",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 207,
+        "contentVersion": "0.7.0",
+        "folderPath": "États démoniaques"
+      }
+    }
+  },
+  {
+    "name": "Captivé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Quelque chose préoccupe votre personnage, qui a du mal à se concentrer sur une situation nouvelle. Le personnage subit un malus de -3 à toutes ses actions qui ne sont pas liées à son objectif immédiat ainsi qu’un malus de -3 à sa Défense étant donné qu’il est trop distrait pour se défendre lui-même.</p><p>action à cause de sa distraction, ou laisse se produire une seule</p><p>action contre lui.</p><h3 class=\"cofd-fr-section\">État</h3><p class=\"cofd-fr-result\"><strong>Résolution  :</strong> Le personnage cesse d’utiliser Vision clairvoyante. S’il ne le fait pas, cet État se résout lorsqu’il choisit d’échouer une</p><p class=\"cofd-fr-result\"><strong>Battement  :</strong> Aucun.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 209</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-condition-captive",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 209,
+        "contentVersion": "0.7.0",
+        "folderPath": "Nouveaux États"
+      }
+    }
+  },
+  {
+    "name": "Désorienté",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage ne peut se repérer et gérer des tâches simples lui semble insurmontable. Il subit un malus de -2 sur toute action Physique. Il peut se défendre normalement, mais sa confusion l’empêche de faire des attaques à distance.</p><h3 class=\"cofd-fr-section\">État</h3><p class=\"cofd-fr-result\"><strong>Résolution  :</strong> Le personnage doit trouver de l’aide pour s’orienter dans son environnement, comme un repère familier ou un ami. Si un pouvoir surnaturel cause cet État, il se résout lorsque le pouvoir prend fin.</p><p class=\"cofd-fr-result\"><strong>Battement  :</strong> Aucun.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 209</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-condition-desoriente",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 209,
+        "contentVersion": "0.7.0",
+        "folderPath": "Nouveaux États"
+      }
+    }
+  },
+  {
+    "name": "Branché",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-demon.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le démon a détourné la Couverture d’un ange mais reste connecté au réseau d’informations de la Machine-Dieu. Les anges le considèrent automatiquement comme l’un des leurs ; en contrepartie, la Machine-Dieu connaît en permanence sa position. Chaque fois qu’il obtient un État à la suite d’un jet de compromission, il obtient aussi <strong>Exposé</strong>.</p><p><strong>Résolution :</strong> accomplir la tâche initialement confiée à l’ange détourné, ou accéder à une Infrastructure capable de déconnecter le personnage de la Machine-Dieu. Résoudre l’État accorde un Battement de Couverture applicable à cette nouvelle Couverture.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 118 — Branché</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-condition-branche",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 118,
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Couverture"
+      }
+    }
+  },
+  {
+    "name": "Évincé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-demon.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage a attiré tant d’attention que sa simple proximité met en danger les autres démons. En sa présence, les autres démons subissent <strong>−2 aux jets de compromission</strong>.</p><p><strong>Résolution :</strong> gagner un point de Couverture, ou convaincre un autre démon — personnage joueur ou autre — de lui venir en aide malgré le risque.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 119 — Évincé</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-condition-evince",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 119,
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Couverture"
+      }
+    }
+  },
+  {
+    "name": "Exposé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-demon.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La Machine-Dieu voit à travers cette Couverture. Même avec plusieurs identités, elle a repéré la fréquence du démon ; le seul moyen de la semer consiste à détruire la Couverture compromise. Le personnage ne peut employer <strong>Distraction</strong> sur les anges, les cultistes de la Machine-Dieu, ni sur une personne possédant Perception du surnaturel (Machine-Dieu).</p><p><strong>Battement :</strong> des anges ou d’autres instruments de la Machine-Dieu percent le personnage à jour.</p><p><strong>Résolution :</strong> détruire l’identité de Couverture exposée.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 119 — Exposé</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-condition-expose",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 119,
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Couverture"
+      }
+    }
+  },
+  {
+    "name": "Imposteur",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-demon.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Après avoir employé Légende pour simuler artificiellement ce que la Couverture aurait normalement dû lui fournir, le personnage se sent vide. Il subit un <strong>malus cumulatif de −1</strong> à chaque nouvelle utilisation de Légende jusqu’à la résolution de l’État.</p><p><strong>Résolution :</strong> acheter un point dans un Atout ou une Compétence qui avait été imité avec Légende. Résoudre cet État accorde un Battement de Couverture.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 119 — Imposteur</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-condition-imposteur",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 119,
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Couverture"
+      }
+    }
+  },
+  {
+    "name": "Marqué",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-demon.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La Machine-Dieu ou l’un de ses agents soupçonne le personnage. Les tentatives pour employer <strong>Distraction</strong> sur ses agents subissent <strong>−3</strong>.</p><p><strong>Résolution :</strong> convaincre un agent de la Machine-Dieu que le personnage est un humain parfaitement ordinaire, sans utiliser sa capacité de leurre.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 119 — Marqué</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-condition-marque",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 119,
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Couverture"
+      }
+    }
+  },
+  {
+    "name": "Pourchassé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-demon.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La Machine-Dieu a identifié la menace et dépêché des chasseurs : un ange majeur de Rang 4–5, trois à cinq anges mineurs de Rang 2–3, ou dix à quinze cultistes, au choix du Conteur. Ils connaissent la dernière position connue du démon et une description générale de son identité. Leur seule motivation est de le poursuivre et de le détruire par tous les moyens nécessaires.</p><p><strong>Battement :</strong> les poursuivants trouvent et attaquent le personnage.</p><p><strong>Résolution :</strong> tuer les poursuivants ou les semer définitivement ; cette dernière option sera souvent une action étendue et opposée dépendant de l’histoire.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 119 — Pourchassé</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-condition-pourchasse",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 119,
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Couverture"
+      }
+    }
+  },
+  {
+    "name": "Surveillé",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-demon.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage fait l’objet d’une surveillance permanente par des agents ennemis qui n’ont pas encore reçu l’ordre d’agir. Au début de chaque chapitre, le Conteur lance une réserve égale à <strong>10 − Couverture actuelle</strong>. Les succès s’accumulent au cours de l’histoire. Lorsque leur total atteint la Couverture actuelle, résolvez cet État et appliquez <strong>Pourchassé</strong>.</p><p><strong>Résolution :</strong> laisser l’accumulation atteindre le seuil, ou découvrir les moyens de surveillance ennemis et les rendre inutiles. L’État ne disparaît pas à la fin de l’histoire, mais les succès accumulés sont alors remis à zéro.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 120 — Surveillé</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-condition-surveille-couverture",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 120,
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Couverture"
+      }
+    }
+  },
+  {
+    "name": "Trahi",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition-demon.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un allié du personnage le trahit auprès de la Machine-Dieu ou de ses agents au pire moment. Le Conteur choisit un personnage jusque-là considéré comme un allié. Le traître obtient la qualité <strong>8-relance</strong> sur tous ses jets contre le démon.</p><p><strong>Battement :</strong> le traître gêne le personnage, le met en danger ou ruine ses plans.</p><p><strong>Résolution :</strong> tuer le traître, le convaincre de trahir son nouveau maître, ou adopter une nouvelle identité de Couverture.</p><hr/><p class=\"cofd-fr-source\"><em>Source : Demon : La Damnation, p. 120 — Trahi</em></p></div>",
+      "isPersistent": true,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-condition-trahi",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 120,
+        "contentVersion": "0.7.0",
+        "folderPath": "États de Couverture"
+      }
+    }
+  }
+]

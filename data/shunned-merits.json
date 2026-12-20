@@ -1,0 +1,392 @@
+[
+  {
+    "name": "Distillation Of Form",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Prerequisites: Ivory Claw, Primal Urge 3</p><p>Effect: Your character gains +1 Size and +1 Strength in her Gauru and Urshul forms.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 21</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-merits-distillation-of-form",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 21,
+        "originalName": "Distillation Of Form",
+        "contentVersion": "0.10.0",
+        "folderPath": "Griffes d’ivoire",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Legacy Of The Hunt",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Prerequisites: Ivory Claw, Primal Urge 5</p><p>Effect: Your character can reflexively enter a Clash of Wills using her highest Renown against any supernatural effect that would slow her, bind her, or otherwise prevent her from pursuing prey.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 21</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-merits-legacy-of-the-hunt",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 21,
+        "originalName": "Legacy Of The Hunt",
+        "contentVersion": "0.10.0",
+        "folderPath": "Griffes d’ivoire",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Refinement Of Flesh",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Prerequisites: Ivory Claw, Primal Urge 2</p><p>Effect: Your character no longer needs to spend Essence to cause her regeneration to heal lethal instead of bashing damage; she can choose which type of damage she wishes to regenerate each turn.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 21</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-merits-refinement-of-flesh",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 21,
+        "originalName": "Refinement Of Flesh",
+        "contentVersion": "0.10.0",
+        "folderPath": "Griffes d’ivoire",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Refinement Of Spirit",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Prerequisites: Ivory Claw, Primal Urge 3</p><p>Effect: Your character’s effective spirit Rank is increased by 1.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 21</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-merits-refinement-of-spirit",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 21,
+        "originalName": "Refinement Of Spirit",
+        "contentVersion": "0.10.0",
+        "folderPath": "Griffes d’ivoire",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Silver-Scoured",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Prerequisites: Ivory Claw, Primal Urge 3</p><p>Effect: Your character no longer treats silver as a general trigger for Death Rage. She still suffers aggravated damage from silver attacks but gains 1 point of armor against all damage from sources of silver.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 21</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-merits-silver-scoured",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 21,
+        "originalName": "Silver-Scoured",
+        "contentVersion": "0.10.0",
+        "folderPath": "Griffes d’ivoire",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Echoes Of Pangaea",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Prerequisites: Predator King, Primal Urge 2</p><p>Effect: After your character successfully completes the Sacred Hunt on her territory by killing her prey, she gains a mantle of primal power that lasts for her Primal Urge in days. During this time, she gains a +2 bonus and the 9-again quality on all rolls to hunt another character — perception, tracking, attack rolls, endurance, and so forth. This same bonus applies to attempts to reshape or sculpt material, whether with tools, supernatural powers, or just her hands. She may expend this mantle as a reflexive action to cause a character she can perceive who is interacting with an animal to suffer a dramatic failure on that interaction.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 21</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-merits-echoes-of-pangaea",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 21,
+        "originalName": "Echoes Of Pangaea",
+        "contentVersion": "0.10.0",
+        "folderPath": "Rois prédateurs",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Hunter’s Sacrifice",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Prerequisites: Predator King, Primal Urge 3</p><p>Effect: After your character successfully completes the Sacred Hunt on her territory by killing her prey, she may offer the kill as a sacrifice to the Shadow. Up to her honorary Rank in spirits present in the scene will not suffer Essence bleed while in the Flesh for a number of days equal to the werewolf’s Primal Urge.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 21</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-merits-hunters-sacrifice",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 21,
+        "originalName": "Hunter’S Sacrifice",
+        "contentVersion": "0.10.0",
+        "folderPath": "Rois prédateurs",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Blood Of Pangaea",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Prerequisites: Predator King, Primal Urge 4</p><p>Effect: While your character is on the Sacred Hunt, the first time in a scene that she suffers lethal damage, she may reflexively use the Awe, Dement, or Emotional Aura Numina as if she possessed them and at no cost in Essence, rolling her Presence + Wits as the activation pool.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 21</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-merits-blood-of-pangaea",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 21,
+        "originalName": "Blood Of Pangaea",
+        "contentVersion": "0.10.0",
+        "folderPath": "Rois prédateurs",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Witch Stride",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Prerequisites: Predator King, Primal Urge 5</p><p>Effect: While your character is on the Sacred Hunt, she can spend a point of Willpower to reach across the Gauntlet without a Locus in either direction, regardless of her Harmony</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 21</em></p></div>",
+      "rating": 5,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-merits-witch-stride",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 21,
+        "originalName": "Witch Stride",
+        "contentVersion": "0.10.0",
+        "folderPath": "Rois prédateurs",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Apocalypsis Fidei",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Prerequisites: Human only, no supernatural background or abilities.</p><p>Effect: Faith inspires. Your character is a disciple of the Divine Wolf. She has received the revelation and opened her mind to the truth. When called to make a breaking point roll due to Lunacy, the character gains the Enraptured Condition on a success, and the Awestruck Condition on a failure. The character can also choose to gain the Enraptured Condition on an exceptional success, as well as the usual effects. On a dramatic failure, the character becomes Wolf-Blooded, losing this Merit and all for which it is a prerequisite, as she learns the truth of what she worshiped.</p><p>Drawback: Only the truly faithful can take this Merit. It is not available to any pretenders.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 134</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-merits-apocalypsis-fidei",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 134,
+        "originalName": "Apocalypsis Fidei",
+        "contentVersion": "0.10.0",
+        "folderPath": "Church of the Wolf",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Invenire Venandi",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Prerequisites: Apocalypsis fidei Merit.</p><p>Effect: Faith guides. The character is adept at finding Uratha to worship. She automatically receives a general sense of being in the correct area when within [Wits x 10] miles of a werewolf, and may roll Perception to pinpoint the divine presence within [Empathy x 10] yards of an Uratha. Uratha in Hishu form apply their Primal Urge penalty to this roll as usual.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 134</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-merits-invenire-venandi",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 134,
+        "originalName": "Invenire Venandi",
+        "contentVersion": "0.10.0",
+        "folderPath": "Church of the Wolf",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Manticae",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Prerequisites: Invenire venandi Merit</p><p>Effect: Faith protects. Uratha suffering Basu-im will not target the character, considering her a Gauru-form packmate also in Kuruth.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 134</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-merits-manticae",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 134,
+        "originalName": "Manticae",
+        "contentVersion": "0.10.0",
+        "folderPath": "Church of the Wolf",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Ligulae",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Prerequisites: Manticae Merit</p><p>Effect: Faith reveals. The character’s presence is a general Kuruth trigger to Uratha. The werewolf need not know who or what the character is, she suffers the trigger if she comes within Primal Urge yards of the character.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 134</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-merits-ligulae",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 134,
+        "originalName": "Ligulae",
+        "contentVersion": "0.10.0",
+        "folderPath": "Church of the Wolf",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  }
+]

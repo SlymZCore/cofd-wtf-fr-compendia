@@ -1,0 +1,3026 @@
+[
+  {
+    "name": "Étreinte froide",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_physical.stamina",
+          "skills_mental.medicine",
+          "werewolf_renown.cunning"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Grâce à cette Facette, l’Uratha embrasse le froid de la tombe pour faire taire les battements de son cœur. Sa chair refroidit. À toutes fins utiles, elle semble morte.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Vigueur + Médecine + Ruse</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 heure par succès.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha s’approche trop près de la mort et subit <strong>1 dégât aggravé</strong>.</p><p><strong>Échec :</strong> L’Uratha ne parvient pas à suspendre ses signes vitaux.</p><p><strong>Succès :</strong> L’Uratha suspend ses signes vitaux. Elle paraît fraîchement morte : aucun pouls ni respiration, et sa régénération naturelle cesse pendant toute la durée. Ses blessures coagulent et son corps présente tous les signes d’un cadavre. L’Uratha peut néanmoins agir. Toute créature capable de détecter pouls et signes vitaux la prendra probablement pour une créature morte-vivante, peut-être un vampire ou un revenant. Agir alors que l’étincelle de vie est éteinte impose une pénalité à toutes les actions égale à <strong>5 − Renom de Ruse</strong>.</p><p><strong>Succès exceptionnel :</strong> Sa chair morbide devient également plus résistante et <strong>réduit de 1 tous les dégâts qu’elle subit</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 121 — COLD EMBRACE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 hour/success",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Mort"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-cold-embrace",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 121,
+        "originalName": "COLD EMBRACE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Mort",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Barghest",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le simple fait d’être mort ne suffit pas à sauver une proie de la Chasse.</p><p><strong>Coût :</strong> Aucun.</p><p><strong>Durée :</strong> Permanente.</p><p>L’Uratha peut percevoir les <strong>fantômes</strong> ainsi que les autres morts désincarnés ou êtres imprégnés de mort qui se trouvent dans le Crépuscule. En <strong>Gauru, Urshul et Urhan</strong>, elle peut attaquer ces êtres du Crépuscule et leur infliger des dégâts en dépensant <strong>1 Essence par scène</strong>. Elle ajoute son <strong>Renom de Gloire</strong> aux réserves de Perception et d’Empathie contre toute forme de mort-vivant. Si elle blesse un mort-vivant corporel dans l’une de ces formes, elle peut dépenser réflexivement <strong>1 Essence</strong> pour lui retirer <strong>1 point de Volonté</strong>. Une proie qui n’a plus de Volonté subit à la place <strong>2 dégâts létaux supplémentaires</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 121 — BARGHEST</em></p></div>",
+      "cost": {
+        "value": 0,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "Permanent",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Mort"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-barghest",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 121,
+        "originalName": "BARGHEST",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Mort",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Memento mori",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La vie est fugace. Il faut s’accrocher à ce qui compte maintenant : les liens brûlants de vie et de sang qui composent la meute.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p><strong>Durée :</strong> 1 scène.</p><p>Pendant la durée de la Facette, l’Uratha sait exactement combien de dégâts ses compagnons de meute ont subis et peut, en action réflexive, <strong>transférer leurs blessures sur elle-même</strong>. À chaque tour, elle peut absorber jusqu’à un nombre de points de dégâts contondants ou létaux égal à son <strong>Renom d’Honneur</strong> depuis des compagnons qu’elle peut percevoir, ou <strong>1 dégât aggravé</strong>. Les blessures s’ouvrent immédiatement sur son propre corps. Un Uratha irréfléchi ou désespéré peut parfaitement se tuer de cette façon.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 121 — MEMENTO MORI</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Mort"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-memento-mori",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 121,
+        "originalName": "MEMENTO MORI",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Mort",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Ronger les os",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Briser l’os, manger la moelle puis mâcher les éclats. Il y a du pouvoir à en tirer.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>En dévorant ou rongeant des os humains ou de loup-garou, l’Uratha peut obtenir l’un des bénéfices suivants. L’âge de l’os n’a aucune importance, mais il doit être relativement intact et est consommé ou détruit durant le processus. Si l’os est frais, ce Don viole le <strong>Serment de la Lune</strong> ; s’il est débarrassé de sa chair et vieux de plus de six mois, il a perdu toute saveur autrefois tentante.</p><ul><li>Connaissances élémentaires sur le défunt : nom, âge, sexe, présence d’une maladie, d’un poison ou de drogues au moment de sa mort, ainsi que les grandes lignes de sa vie. L’Uratha apprend aussi approximativement la date et l’heure de la mort ; plus les os sont anciens, plus cette information est vague.</li><li>Un seul secret ou élément de savoir que le défunt jugeait important de son vivant. L’Uratha doit réussir <strong>Présence + Empathie + Pureté</strong> pour discerner une information précise qu’elle recherche. Si le défunt a laissé un fantôme présent sur place, celui-ci peut contester le jet avec sa <strong>Résistance</strong>.</li><li>Si l’os vient d’un humain, l’Uratha gagne temporairement <strong>1 point dans la Compétence la plus élevée</strong> du défunt pendant une scène.</li><li>Si l’os vient d’un loup-garou, l’Uratha gagne temporairement <strong>1 point dans le Renom le plus élevé</strong> du défunt pendant une scène.</li></ul><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 121 — BONE GNAW</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Mort"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-bone-gnaw",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 121,
+        "originalName": "BONE GNAW",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Mort",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Yeux des morts",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_mental.occult",
+          "werewolf_renown.wisdom"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les derniers instants de la vie se reflètent dans les yeux des morts.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Occultisme + Sagesse</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>L’Uratha peut utiliser cette Facette sur tout reste — humain ou autre — qui possède encore ses yeux. Ils n’ont pas besoin d’être parfaitement intacts, mais doivent être présents. L’état du reste du cadavre est sans importance.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha est submergée par le contact glacé de la mort et gagne la Condition <strong>Interdit</strong> : elle ne peut regarder directement quelqu’un dans les yeux jusqu’à sa résolution.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> L’Uratha voit avec une grande netteté <strong>la dernière chose que la victime a vue avant de mourir</strong>. Elle perçoit aussi ce qu’elle ressentait alors — douleur, peur, confusion, etc. Pour toute personne visible dans cette image, elle ressent l’opinion générale que la victime avait d’elle et apprend son nom si la victime le connaissait.</p><p><strong>Succès exceptionnel :</strong> L’Uratha reçoit les souvenirs de la victime précédant sa mort, sous la forme d’une vision d’une durée, en minutes, égale à son <strong>Renom de Sagesse</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 122 — EYES OF THE DEAD</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Mort"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-eyes-of-the-dead",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 122,
+        "originalName": "EYES OF THE DEAD",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Mort",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Attrait primitif",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.manipulation",
+          "skills_social.subterfuge",
+          "werewolf_renown.cunning"
+        ],
+        "macro": "",
+        "comment": "contre Résolution + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Même lorsque la proie sait que quelque chose ne va pas, il est difficile de résister au magnétisme brut du prédateur qui parle d’une voix si séduisante.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Manipulation + Subterfuge + Ruse</strong> contre <strong>Résolution + Instinct primal</strong>.</p><p><strong>Action :</strong> Contestée.</p><p><strong>Durée :</strong> 1 scène.</p><p>La Facette ne peut être utilisée que sur une proie avec laquelle l’Uratha a interagi socialement pendant au moins un tour, assez longtemps pour former une première impression.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> La proie est troublée par la présence de l’Uratha. Ajoutez <strong>2 Portes</strong> à toute tentative de l’influencer socialement pendant une semaine.</p><p><strong>Échec :</strong> La Facette n’influence pas la proie.</p><p><strong>Succès :</strong> L’Uratha charme la proie par sa personnalité. Il bénéficie d’une <strong>impression parfaite</strong> avec elle pendant le reste de la scène, mais uniquement pour des objectifs sociaux visant à lui faire accomplir une action immédiate — « viens dehors avec moi », « signe ce contrat », etc. Toute manœuvre sociale qui causerait immédiatement un point de rupture met fin à la Facette et oblige à réévaluer l’impression de la proie.</p><p><strong>Succès exceptionnel :</strong> L’Uratha peut tenter d’amener la proie à accomplir une action qui provoquerait un point de rupture. La Facette prend fin une fois l’action accomplie, lorsque la proie revient à elle face aux conséquences.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 122 — PRIMAL ALLURE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Contested",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Dominance"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-primal-allure",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 122,
+        "originalName": "PRIMAL ALLURE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Dominance",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Lunacie glorieuse",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Irradiant la puissance brute et glorieuse de Luna, l’Uratha inspire la stupeur à ceux qui osent lui faire face.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p><strong>Durée :</strong> 1 scène.</p><p>Lorsqu’il adopte une forme qui provoque la Lunacie, l’Uratha peut activer Lunacie glorieuse pour imposer la Condition <strong>Émerveillé</strong> à toutes les proies à la place d’une autre Condition de Lunacie.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 122 — GLORIOUS LUNACY</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Dominance"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-glorious-lunacy",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 122,
+        "originalName": "GLORIOUS LUNACY",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Dominance",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Faire plier le défiant",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.intimidation",
+          "werewolf_renown.honor"
+        ],
+        "macro": "",
+        "comment": "contre Sang-froid + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Parfois, il n’existe pas d’autre choix que d’établir sa dominance dans le sang et la violence.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Présence + Intimidation + Honneur</strong> contre <strong>Sang-froid + Instinct primal</strong>.</p><p><strong>Action :</strong> Réflexive et contestée.</p><p>Cette Facette peut être utilisée lorsque l’Uratha inflige des dégâts à un adversaire avec une attaque de Bagarre ou d’Armes blanches.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> Le mépris de l’Uratha attise la défiance de la proie ; l’adversaire récupère <strong>1 point de Volonté dépensé</strong>.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> L’adversaire gagne la Condition <strong>Soumis</strong>. L’Uratha peut aussi ajouter son <strong>Honneur</strong> à sa prochaine réserve fondée sur Présence de cette scène.</p><p><strong>Succès exceptionnel :</strong> Ayant affirmé sa dominance, l’Uratha récupère <strong>1 point de Volonté dépensé</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 122 — LAY LOW THE CHALLENGER</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive / Contested",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Dominance"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-lay-low-the-challenger",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 122,
+        "originalName": "LAY LOW THE CHALLENGER",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Dominance",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Grognement du prédateur",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Lorsque le loup grogne, le troupeau s’empresse d’obéir.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>L’Uratha peut utiliser cette Facette lorsqu’il tente de <strong>forcer des Portes</strong> au cours d’une manœuvre sociale, sa demande grondée étant soutenue par sa présence dominante. Réduisez la pénalité correspondant au nombre de Portes encore fermées du <strong>Renom de Pureté</strong> de l’Uratha.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 123 — SNARL OF THE PREDATOR</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Dominance"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-snarl-of-the-predator",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 123,
+        "originalName": "SNARL OF THE PREDATOR",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Dominance",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Mener la meute inférieure",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Il arrive que des étrangers doivent être intégrés à la chasse : alliés de circonstance ou chasseurs confrontés à la même terrible proie.</p><p><strong>Coût :</strong> <strong>1 Essence par personnage</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 jour.</p><p>L’Uratha peut ajouter un personnage à la meute. La cible doit être informée d’une façon ou d’une autre — d’un simple « tu es avec nous » grondé jusqu’à une initiation ritualisée. Si elle accepte verbalement, même sans bien comprendre ce qu’elle accepte, elle devient <strong>membre de la meute pendant un jour</strong>. Elle est alors traitée comme un compagnon de meute pour tous les bénéfices et inconvénients : Dons, avantages totémiques, déclencheurs de Rage meurtrière, etc. Le nouveau membre ressent un puissant lien de loyauté et gagne un bonus égal au <strong>Renom de Sagesse</strong> de l’Uratha sur toutes les réserves destinées à résister à la coercition ou aux manœuvres sociales provenant de l’extérieur de la meute. Il éprouve aussi un intense sentiment d’appartenance et peut chercher à le retrouver lorsque l’effet prend fin. L’Uratha ne peut avoir simultanément plus de membres temporaires que son Renom de Sagesse ; toute tentative d’en ajouter davantage échoue.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 123 — LEAD THE LESSER PACK</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": "par personnage"
+      },
+      "action": "Instant",
+      "duration": "1 day",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Dominance"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-lead-the-lesser-pack",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 123,
+        "originalName": "LEAD THE LESSER PACK",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Dominance",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Souffle d’air",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Grâce à cette Facette, l’Uratha devient maîtresse de l’air. Les vents hurlent et dansent à son appel.</p><p><strong>Coût :</strong> Variable.</p><p>L’Uratha gagne <strong>Influence (Air)</strong> à une valeur égale à ses points de <strong>Ruse</strong> et l’utilise comme le ferait un esprit. Sa réserve pour les jets de cette Influence est <strong>Astuce + Athlétisme + Ruse</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 123 — BREATH OF AIR</em></p></div>",
+      "cost": {
+        "value": 0,
+        "misc": "variable selon l’Influence utilisée"
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don des Éléments"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-breath-of-air",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 123,
+        "originalName": "BREATH OF AIR",
+        "contentVersion": "0.4.3",
+        "gift": "Don des Éléments",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Catastrophe",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_physical.survival",
+          "werewolf_renown.glory"
+        ],
+        "macro": "",
+        "comment": "Action étendue : 15 succès, un jet par heure.",
+        "ignoreUnskilled": false,
+        "extended": true,
+        "target_successes": 15
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Uratha peut déchaîner une destruction élémentaire d’ampleur cataclysmique.</p><p><strong>Coût :</strong> <strong>5 Essence par niveau d’Influence utilisé</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Présence + Survie + Gloire</strong>.</p><p><strong>Action :</strong> Étendue — <strong>15 succès</strong>, un jet par heure.</p><p>Cette Facette s’emploie conjointement avec l’Influence accordée par une autre Facette élémentaire et en augmente brutalement l’échelle. Un Uratha qui possède Catastrophe est également <strong>immunisé contre les Influences augmentées par Catastrophe d’autres Uratha</strong> : il peut traverser une rue en flammes sans dommage ou affronter le porteur d’un vent hurlant presque sans être affecté.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Surcharge d’Essence</strong>.</p><p><strong>Échec :</strong> Aucun succès n’est accumulé et l’Uratha gagne la Condition <strong>Trébuché</strong>.</p><p><strong>Succès :</strong> Les succès s’accumulent. Lorsque le seuil est atteint, l’Influence se déchaîne à une échelle massive, affectant une zone d’un rayon en miles égal à <strong>deux fois le Renom de Gloire</strong> de l’Uratha. Même de faibles manifestations élémentaires deviennent catastrophiques à cette échelle : inondations, incendies incontrôlables et autres désastres.</p><p><strong>Succès exceptionnel :</strong> L’Uratha est imprégné de puissance élémentaire brute. Pendant le jour suivant, il peut utiliser les Influences de toutes ses Facettes élémentaires <strong>sans coût d’Essence</strong> ; les utilisations ultérieures de Catastrophe coûtent toujours l’Essence normale.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 123 — CATASTROPHE</em></p></div>",
+      "cost": {
+        "value": 5,
+        "misc": "par niveau d’Influence utilisé"
+      },
+      "action": "Extended (15 successes; 1 hour/roll)",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don des Éléments"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-catastrophe",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 123,
+        "originalName": "CATASTROPHE",
+        "contentVersion": "0.4.3",
+        "gift": "Don des Éléments",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Chair de terre",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Cette Facette accorde à l’Uratha la maîtrise de la terre. Roche et sol deviennent des extensions de son corps et de sa volonté.</p><p><strong>Coût :</strong> Variable.</p><p>L’Uratha gagne <strong>Influence (Terre)</strong> à une valeur égale à ses points d’<strong>Honneur</strong> et l’utilise comme un esprit. Sa réserve est <strong>Force + Survie + Honneur</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 123 — FLESH OF EARTH</em></p></div>",
+      "cost": {
+        "value": 0,
+        "misc": "variable selon l’Influence utilisée"
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don des Éléments"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-flesh-of-earth",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 123,
+        "originalName": "FLESH OF EARTH",
+        "contentVersion": "0.4.3",
+        "gift": "Don des Éléments",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Langue de flamme",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Uratha qui possède cette Facette est maîtresse de la flamme et de la fumée, une marcheuse du feu devant laquelle le brasier s’incline.</p><p><strong>Coût :</strong> Variable.</p><p>L’Uratha gagne <strong>Influence (Feu)</strong> à une valeur égale à ses points de <strong>Pureté</strong> et l’utilise comme un esprit. Sa réserve est <strong>Présence + Empathie + Pureté</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 123 — TONGUE OF FLAME</em></p></div>",
+      "cost": {
+        "value": 0,
+        "misc": "variable selon l’Influence utilisée"
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don des Éléments"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-tongue-of-flame",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 123,
+        "originalName": "TONGUE OF FLAME",
+        "contentVersion": "0.4.3",
+        "gift": "Don des Éléments",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Cœur d’eau",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Cette Facette accorde le pouvoir sur les vagues et l’eau, la pluie et les rivières. À l’appel de l’Uratha, l’eau enfle, se renforce ou se retire.</p><p><strong>Coût :</strong> Variable.</p><p>L’Uratha gagne <strong>Influence (Eau)</strong> à une valeur égale à ses points de <strong>Sagesse</strong> et l’utilise comme un esprit. Sa réserve est <strong>Manipulation + Occultisme + Sagesse</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 123 — HEART OF WATER</em></p></div>",
+      "cost": {
+        "value": 0,
+        "misc": "variable selon l’Influence utilisée"
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don des Éléments"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-heart-of-water",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 123,
+        "originalName": "HEART OF WATER",
+        "contentVersion": "0.4.3",
+        "gift": "Don des Éléments",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Pieds de brume",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Parfois, le chasseur devient la proie. Lorsqu’un Uratha possédant cette Facette est traqué, toute trace de son passage disparaît. Il pourrait tout aussi bien ne pas exister.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 heure.</p><p>Pendant toute la durée, <strong>toutes les tentatives de pister ou localiser l’Uratha échouent</strong>. Il ne laisse aucune trace, aucun appareil ne peut révéler sa position, et même les Dons et divinations des chasseurs surnaturels les plus puissants vacillent. Si cela provoque un <strong>Conflit de Volontés</strong> contre un autre pouvoir surnaturel de localisation, la réserve de l’Uratha bénéficie de la qualité <strong>Rote Action</strong>. La Facette ne le rend cependant pas invisible : quiconque tombe directement sur lui le perçoit normalement.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 123 — FEET OF MIST</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 hour",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de l’Évasion"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-feet-of-mist",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 123,
+        "originalName": "FEET OF MIST",
+        "contentVersion": "0.4.3",
+        "gift": "Don de l’Évasion",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Brouillard de guerre",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_social.subterfuge",
+          "werewolf_renown.glory"
+        ],
+        "macro": "",
+        "comment": "contre Sang-froid + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Dans le chaos d’une bataille ou d’une rue bondée, il est facile de manquer sa cible.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Subterfuge + Gloire</strong> contre <strong>Sang-froid + Instinct primal</strong>.</p><p><strong>Action :</strong> Réflexive et contestée.</p><p>Cette Facette fait parvenir à la mauvaise cible quelque chose de précis : balle tirée, SMS, bouquet de fleurs ou colis. Elle ne fonctionne que s’il existe assez d’activité et de confusion ambiantes pour qu’une erreur soit plausible — distraction entraînant une mauvaise touche, confusion d’une bataille, agitation d’un centre de tri, etc. La personne qui effectue la livraison résiste à la Facette : tireur, livreur, ou personne qui vient d’envoyer un message à ses compagnons chasseurs de monstres.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong> : il ne peut volontairement donner aucun de ses biens à quelqu’un d’autre tant qu’elle dure.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Contre une attaque à distance, celle-ci est redirigée vers une autre cible située à un nombre de yards de la cible initiale au plus égal au <strong>Renom de Gloire</strong> de l’Uratha ; l’attaquant relance avec les modificateurs correspondant à la nouvelle cible. Pour une livraison moins mortelle, l’objet est remis à la mauvaise personne à la suite d’un concours de circonstances. En dépensant <strong>1 Essence supplémentaire</strong>, l’Uratha peut choisir le nouveau destinataire tant que celui-ci reste vaguement plausible au regard du mode de livraison — un colis peut aller à un autre locataire du même immeuble, ou à l’Uratha lui-même s’il se place dans le hall au bon moment.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 124 — FOG OF WAR</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive / Contested",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de l’Évasion"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-fog-of-war",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 124,
+        "originalName": "FOG OF WAR",
+        "contentVersion": "0.4.3",
+        "gift": "Don de l’Évasion",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Tout nier",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Sur le terrain de chasse de l’influence, de l’interrogatoire et de la manipulation, cette Facette constitue une excellente défense. Son pouvoir élève l’esquive verbale et la dissimulation au rang d’art.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p>L’Uratha peut ajouter son <strong>Renom d’Honneur</strong> à un seul jet destiné à résister à une <strong>manœuvre sociale</strong> ou à une action fondée sur <strong>Manipulation</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 124 — DENY EVERYTHING</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de l’Évasion"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-deny-everything",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 124,
+        "originalName": "DENY EVERYTHING",
+        "contentVersion": "0.4.3",
+        "gift": "Don de l’Évasion",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Frapper et fuir",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_physical.dexterity",
+          "skills_physical.stealth",
+          "werewolf_renown.purity"
+        ],
+        "macro": "",
+        "comment": "contre Sang-froid + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Un Uratha possédant cette Facette peut rompre le combat et abandonner ses proies à une confusion craintive.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Dextérité + Furtivité + Pureté</strong> contre <strong>Sang-froid + Instinct primal</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p>La Facette peut interrompre une action d’attaque visant l’Uratha. Avant que l’action ne soit effectuée, l’Uratha peut immédiatement se désengager et se déplacer jusqu’à sa <strong>Vitesse</strong>. Cela peut suffire à faire échouer l’attaque. S’il atteint un endroit hors de la ligne de vue de toutes ses proies, il effectue alors le jet de la Facette contre le Sang-froid le plus élevé parmi celles qui pouvaient auparavant le voir. L’Uratha ne peut interrompre qu’<strong>une action par tour</strong> de cette manière.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> Les proies savent exactement où l’Uratha a fui et gagnent <strong>+2</strong> pour résister à toutes ses autres tentatives d’utiliser cette Facette ou de les tromper pendant le reste de la scène.</p><p><strong>Échec :</strong> Aucun effet supplémentaire.</p><p><strong>Succès :</strong> Les proies perdent complètement la trace de la position actuelle de l’Uratha. Les ennemis dont le Sang-froid est inférieur ou égal au nombre de succès gagnent la Condition <strong>Paranoïa de l’Ombre</strong> pendant un nombre de tours égal au <strong>Renom de Pureté</strong> de l’Uratha.</p><p><strong>Succès exceptionnel :</strong> Après avoir échappé à l’ennemi, l’Uratha peut immédiatement se déplacer à nouveau de sa <strong>Vitesse</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 124 — HIT AND RUN</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de l’Évasion"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-hit-and-run",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 124,
+        "originalName": "HIT AND RUN",
+        "contentVersion": "0.4.3",
+        "gift": "Don de l’Évasion",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Stratégie de sortie",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_social.socialize",
+          "werewolf_renown.wisdom"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Un Uratha possédant cette Facette peut toujours flairer une issue de secours ou une cache.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Entregent + Sagesse</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>En payant simplement le coût, l’Uratha évalue immédiatement son environnement et connaît <strong>toutes les voies de sortie utilisables</strong>, y compris les fausses pistes — porte bloquée ou verrouillée, tunnel sans issue, etc. À la place, il peut rechercher une caractéristique précise pour sa cache et effectuer le jet de la Facette.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> La Facette l’oriente vers un endroit totalement inutile, voire franchement dangereux, comme une impasse ou un piège.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> La Facette accorde instinctivement l’une des informations suivantes :<ul><li>L’emplacement de la cache inhabitée et sûre la plus proche où l’Uratha peut se terrer, jusqu’à une distance en miles égale à son <strong>Renom de Sagesse</strong>.</li><li>Une voie de fuite particulièrement bien dissimulée ou encombrée qui inflige à tout poursuivant une pénalité aux jets de poursuite à pied égale au <strong>Renom de Sagesse</strong> de l’Uratha.</li><li>Un chemin vers un véhicule ou un équipement utile dont les points sont inférieurs ou égaux au Renom de Sagesse — voiture avec les clés sur le contact, pied-de-biche permettant d’arracher une grille, etc.</li><li>Le moyen le plus proche de franchir un obstacle précis, comme un passage inférieur sous une route chargée ou un tronc permettant de traverser une rivière, jusqu’à une distance en miles égale au Renom de Sagesse.</li></ul>L’Uratha ne peut pas expliquer aux autres les détails de ce savoir, mais la Facette le conduit vers ce qu’il cherche.</p><p><strong>Succès exceptionnel :</strong> L’Uratha peut ajouter son <strong>Renom de Sagesse</strong> à toute réserve physique visant à s’échapper de son environnement actuel, à l’exception des jets d’attaque.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 124 — EXIT STRATEGY</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de l’Évasion"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-exit-strategy",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 124,
+        "originalName": "EXIT STRATEGY",
+        "contentVersion": "0.4.3",
+        "gift": "Don de l’Évasion",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Exploiter la faiblesse",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.empathy",
+          "werewolf_renown.cunning"
+        ],
+        "macro": "",
+        "comment": "contre Sang-froid + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Cette Facette arrache la façade derrière laquelle la proie se dissimule et révèle ses faiblesses au chasseur.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Présence + Empathie + Ruse</strong> contre <strong>Sang-froid + Instinct primal</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>L’Uratha peut l’utiliser contre un individu qu’il a pu observer pendant au moins un tour.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> La proie demeure opaque à son examen et gagne <strong>+3 à tous ses jets de Subterfuge</strong> contre l’Uratha pendant le reste de la scène.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> L’Uratha apprend immédiatement les informations suivantes : son <strong>Sang et son Os</strong> — ou traits équivalents ; combien de dégâts elle subit actuellement ; toutes ses faiblesses, y compris Conditions et Tilts physiques ou mentaux ; si elle est malade, empoisonnée ou droguée ; et si elle est sous l’emprise d’émotions fortes comme la colère ou le chagrin. S’il exploite l’une de ces informations dans un jet social ou une manœuvre sociale contre la proie pendant cette scène, il gagne <strong>+3</strong> à sa réserve.</p><p><strong>Succès exceptionnel :</strong> S’il exploite ces informations dans une manœuvre sociale contre la proie, il <strong>ouvre automatiquement une Porte supplémentaire</strong>, en plus des autres résultats de l’action.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 125 — PREY ON WEAKNESS</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de l’Intuition"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-prey-on-weakness",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 125,
+        "originalName": "PREY ON WEAKNESS",
+        "contentVersion": "0.4.3",
+        "gift": "Don de l’Intuition",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Lire la trame du monde",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_social.socialize",
+          "werewolf_renown.glory"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le monde déborde d’informations apparemment triviales qui offrent de précieux aperçus à ceux qui savent les lire.</p><p><strong>Coût :</strong> <strong>5 Essence</strong>, réduit à <strong>3 Essence</strong> dans le territoire de la meute.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Entregent + Gloire</strong>.</p><p><strong>Action :</strong> Instantanée.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha lit un faux message dans son environnement ; un vol d’oiseaux lui fait par exemple croire qu’une meute hostile approche alors qu’il n’en est rien.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> L’environnement révèle un événement, une menace ou une circonstance importante pour l’Uratha dans un rayon en miles égal à son <strong>Renom de Gloire</strong>. Les informations portent sur le présent ou le futur proche ; au-delà de 24 heures, elles deviennent probablement très vagues. L’Uratha choisit un thème :<ul><li><strong>Menaces</strong> — raid policier en préparation, loups-garous venus provoquer la meute, immeuble sur le point de s’effondrer, retour d’un vieil esprit.</li><li><strong>Surnaturel</strong> — quelque chose chasse les humains du quartier, habite la tour ou engourdit les esprits des résidents.</li><li><strong>Voile</strong> — déchiré, épais et étouffant, traversé par des esprits.</li><li><strong>Hisil</strong> — quelqu’un cultive une résonance particulière, des umia sont en guerre, des intrus sont entrés dans l’Hisil.</li><li><strong>Violence</strong> — une émeute couve, des meurtres suivent un motif, une chasse est en cours.</li><li><strong>Conflits</strong> — gangs en guerre, société attaquée financièrement, élection qui tourne mal.</li><li><strong>Météo</strong> — tempête imminente, chaleur qui durera une semaine, pluie masquant des meurtres.</li></ul>Si aucun renseignement significatif n’existe sur le thème choisi, le personnage peut en choisir un autre.</p><p><strong>Succès exceptionnel :</strong> L’Uratha choisit <strong>deux thèmes</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 125 — READ THE WORLD’S LOOM</em></p></div>",
+      "cost": {
+        "value": 5,
+        "misc": "3 dans le territoire de la meute"
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de l’Intuition"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-read-the-worlds-loom",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 125,
+        "originalName": "READ THE WORLD’S LOOM",
+        "contentVersion": "0.4.3",
+        "gift": "Don de l’Intuition",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Rêve-écho",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_mental.investigation",
+          "werewolf_renown.honor"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le monde est rempli d’échos spirituels de ce qui fut, de motifs usés dans sa trame. Cette Facette permet à l’Uratha de les entendre et d’en tirer des révélations.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Investigation + Honneur</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>L’Uratha se concentre sur un seul objet ou lieu qu’il manipule ou touche, d’une taille maximale équivalente à une pièce moyenne.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> Submergé par les visions qui déferlent dans son esprit, l’Uratha est étourdi et perd <strong>1 Volonté</strong>.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> L’Uratha reçoit une vision d’un événement spirituellement important du passé de l’objet ou du lieu : meurtre, explosion émotionnelle ou autre événement. Les échos ne subsistent généralement que quelques années, mais les impressions très puissantes peuvent durer beaucoup plus longtemps. La vision est claire, mais ses représentations sont souvent très symboliques.</p><p><strong>Succès exceptionnel :</strong> La vision devient une véritable source de compréhension : son symbolisme s’efface au profit d’une vérité directe, et l’Uratha peut utiliser <strong>Exploiter la faiblesse</strong> ou <strong>Sentir l’anormal</strong> sur tout personnage perçu dans la vision.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 125 — ECHO DREAM</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de l’Intuition"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-echo-dream",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 125,
+        "originalName": "ECHO DREAM",
+        "contentVersion": "0.4.3",
+        "gift": "Don de l’Intuition",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Sentir l’anormal",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_mental.occult",
+          "werewolf_renown.purity"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Uratha qui possède cette Facette peut sentir la présence souillée des créatures et pouvoirs qui défient l’ordre naturel de la Chair et de l’Hisil.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Occultisme + Pureté</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>La Facette détecte les créatures et effets surnaturels dans un rayon de <strong>10 yards par point de Renom de Pureté</strong>. Elle ne détecte ni les Uratha ni l’usage de Dons, et ne détecte pas les esprits ou leurs pouvoirs lorsqu’ils sont dans l’Hisil. Elle détecte en revanche les <strong>Ridden, Hosts, vampires, goules, mages</strong> et autres créatures surnaturelles, ainsi que leurs sorts, objets, enchantements et pouvoirs actifs.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong> : il doit porter sur lui un objet parfumé et en respirer l’odeur au moins une fois par scène.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> L’Uratha sent une présence surnaturelle proche. Chaque succès révèle un être ou un effet surnaturel situé dans la portée, son emplacement et, pour un effet, la zone qu’il couvre. La Facette ne révèle pas sa nature précise, sauf pour les <strong>Hosts</strong> et les <strong>Claimed</strong>, dont elle identifie immédiatement la catégorie sans préciser le type de Host ou l’esprit qui possède la victime.</p><p><strong>Succès exceptionnel :</strong> L’Uratha mémorise l’odeur précise des individus et effets surnaturels détectés et les reconnaîtra facilement à l’avenir sans devoir réutiliser la Facette.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 126 — SCENT THE UNNATURAL</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de l’Intuition"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-scent-the-unnatural",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 126,
+        "originalName": "SCENT THE UNNATURAL",
+        "contentVersion": "0.4.3",
+        "gift": "Don de l’Intuition",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Une longueur d’avance",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Où que coure la proie, où qu’elle fuie, le prédateur conserve toujours une longueur d’avance.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>Pour utiliser la Facette, l’Uratha doit pouvoir percevoir sa proie, le bâtiment ou lieu dans lequel elle se trouve actuellement, ou une carte sur laquelle sa position actuelle est indiquée. Il comprend alors quelles seront probablement ses prochaines actions à l’échelle observée, particulièrement dans le contexte de la chasse. Face à elle, il sait quelle sortie elle prendra dans une pièce ou où sa ronde et ses déplacements la mèneront. En observant un bâtiment ou une cache, il sait par quelle sortie elle ressortira si elle est alarmée, débusquée ou attirée dehors. Sur une carte, il devine vers quel lieu elle tentera de fuir ou de voyager. Ces informations reposent sur la situation actuelle et peuvent devenir obsolètes si les circonstances changent radicalement.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 126 — ONE STEP AHEAD</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de l’Intuition"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-one-step-ahead",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 126,
+        "originalName": "ONE STEP AHEAD",
+        "contentVersion": "0.4.3",
+        "gift": "Don de l’Intuition",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Inspiration lunatique",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.manipulation",
+          "skills_social.empathy",
+          "werewolf_renown.cunning"
+        ],
+        "macro": "",
+        "comment": "contre Sang-froid .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Par un contact et quelques mots d’encouragement, l’Uratha devient une muse qui insuffle la folie.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Manipulation + Empathie + Ruse</strong> contre <strong>Sang-froid</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> Jusqu’à la prochaine pleine lune.</p><p>La Facette permet à l’Uratha d’infecter d’inspiration accordée par la Lune un <strong>humain ou Sang-de-Loup qu’elle touche</strong>.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong>. Elle doit se marquer de peinture, couleur ou teinture en motifs saisissants et chercher à modifier ces motifs à chaque scène.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Après son prochain sommeil, la proie gagne à la fois les Conditions <strong>Inspiré</strong> et <strong>Folie</strong>. Chaque nuit, des rêves déments la poussent vers de nouveaux sommets de créativité et de révélation, renouvelant Inspiré chaque jour jusqu’à la fin de la Facette. Elle est poussée à créer une œuvre d’art reflétant ses visions avant la fin de l’effet. Si elle y parvient, achever l’œuvre résout Folie. Cette œuvre peut éventuellement contenir un message, indice ou avertissement de Luna ou des umia lunaires pour ceux qui savent quoi chercher.</p><p><strong>Succès exceptionnel :</strong> L’humain inspiré gagne la Condition <strong>Épris</strong> envers l’Uratha.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 127 — LUNATIC INSPIRATION</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "until next full moon",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de l’Inspiration"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-lunatic-inspiration",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 127,
+        "originalName": "LUNATIC INSPIRATION",
+        "contentVersion": "0.4.3",
+        "gift": "Don de l’Inspiration",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Chasseur sans peur",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Uratha est le grand méchant loup, le plus féroce des prédateurs. Elle ne peut se permettre de flancher devant sa proie, si terrifiante soit-elle, et doit mener par l’exemple.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 scène.</p><p>Pendant la durée, elle ajoute son <strong>Renom de Gloire</strong> à toutes les réserves contestant les pouvoirs qui influencent l’esprit et la peur, ainsi qu’à son <strong>Sang-froid</strong> et sa <strong>Résolution</strong> lorsqu’elle résiste à de tels effets. Si elle remporte un jet contesté contre un tel pouvoir, tous ses compagnons de meute qui peuvent la voir et sont soumis au même effet y <strong>résistent automatiquement</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 127 — FEARLESS HUNTER</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de l’Inspiration"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-fearless-hunter",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 127,
+        "originalName": "FEARLESS HUNTER",
+        "contentVersion": "0.4.3",
+        "gift": "Don de l’Inspiration",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "La meute triomphe ensemble",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Lorsque la meute chasse ensemble, elle agit comme une machine parfaitement huilée. La voix de l’Uratha qui possède cette Facette est l’un des rouages essentiels de ce mécanisme.</p><p><strong>Coût :</strong> <strong>1 Essence par compagnon affecté</strong>, minimum 1.</p><p><strong>Action :</strong> Réflexive.</p><p><strong>Durée :</strong> 1 scène.</p><p>La Facette peut être activée au moment de jeter l’Initiative au début d’un combat. Après tous les jets, l’Uratha et tous les compagnons ciblés peuvent <strong>augmenter leur Initiative jusqu’à celle du membre de la meute ayant obtenu la valeur la plus élevée</strong>. À la place, la Facette peut être activée hors combat lors d’une action de travail d’équipe : tous les compagnons ciblés bénéficient alors de <strong>8-again</strong> sur les jets de travail d’équipe contribuant à cette action pendant le reste de la scène.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 127 — PACK TRIUMPHS TOGETHER</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": "par membre de la meute affecté (minimum 1)"
+      },
+      "action": "Reflexive",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de l’Inspiration"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-pack-triumphs-together",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 127,
+        "originalName": "PACK TRIUMPHS TOGETHER",
+        "contentVersion": "0.4.3",
+        "gift": "Don de l’Inspiration",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Unité",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La meute est plus soudée qu’une famille et plus dévouée qu’un culte. Grâce à cette Facette, ces liens deviennent presque incassables.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>Cette Facette peut être utilisée pendant une <strong>manœuvre sociale visant un compagnon de meute</strong>. L’Uratha lui adresse un mot de soutien ou repousse verbalement la proie qui conduit la manœuvre. Le compagnon ajoute alors la <strong>Pureté</strong> de l’Uratha au nombre de <strong>Portes</strong> que la manœuvre doit franchir pour réussir. Unité ne peut être utilisée qu’une fois contre une même manœuvre.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 127 — UNITY</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de l’Inspiration"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-unity",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 127,
+        "originalName": "UNITY",
+        "contentVersion": "0.4.3",
+        "gift": "Don de l’Inspiration",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Petite voix calme",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.persuasion",
+          "werewolf_renown.wisdom"
+        ],
+        "macro": "",
+        "comment": "contre Résolution + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les mots prononcés grâce à cette Facette traversent avec une tranquille assurance les flammes furieuses du Kuruth.</p><p><strong>Coût :</strong> <strong>1 Essence par Uratha ciblé</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Présence + Persuasion + Sagesse</strong> contre <strong>Résolution + Instinct primal</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>La Facette peut viser n’importe quel nombre d’Uratha en <strong>Wasu-Im</strong> capables d’entendre l’orateur. Les cibles ne peuvent pas choisir de ne pas résister, même si elles souhaitent ardemment s’abandonner à la fureur qui monte.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> La nature contagieuse du Kuruth frappe l’Uratha qui parle et la force elle aussi à entrer en <strong>Wasu-Im</strong>.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Les paroles apaisantes arrachent les cibles au Wasu-Im et les ramènent à la normale.</p><p><strong>Succès exceptionnel :</strong> Tous les Uratha présents qui peuvent entendre l’orateur ajoutent sa <strong>Sagesse</strong> à leurs réserves pour résister à la <strong>Rage meurtrière</strong> pendant le reste de la scène.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 127 — STILL SMALL VOICE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": "par Uratha ciblé"
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de l’Inspiration"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-still-small-voice",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 127,
+        "originalName": "STILL SMALL VOICE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de l’Inspiration",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Aiguille",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.manipulation",
+          "skills_social.subterfuge",
+          "werewolf_renown.cunning"
+        ],
+        "macro": "",
+        "comment": "contre Sang-froid + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Chercher un savoir délibérément caché revient parfois à chercher une aiguille dans une botte de foin. Cette Facette veille à ce que ce soit bien le cas.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Manipulation + Subterfuge + Ruse</strong> contre <strong>Sang-froid + Instinct primal</strong>.</p><p><strong>Action :</strong> Contestée.</p><p><strong>Durée :</strong> 1 mois.</p><p>L’Uratha choisit une information dont une copie se trouve en sa présence et la proie à laquelle elle sera cachée. Cela peut être un fait, un livre précis, une carte ou les horaires des transports publics : tout convient.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong>. Il doit porter sur lui une copie de l’information ciblée et l’examiner attentivement ou en lire un fragment à chaque scène.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> La proie perd toute copie de l’information cachée qu’elle porte : elle la laisse tomber sans s’en apercevoir, l’égare, ou découvre que le fichier informatique est corrompu. Si elle cherche cette information, l’activité spirituelle et le hasard conspirent contre elle. Toutes les réserves destinées à révéler ou découvrir ce savoir subissent une pénalité égale à la <strong>Ruse</strong> de l’Uratha, et les temps de recherche sont <strong>doublés</strong>.</p><p><strong>Succès exceptionnel :</strong> La pénalité infligée est <strong>doublée</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 127 — NEEDLE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Contested",
+      "duration": "1 month",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don du Savoir"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-needle",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 127,
+        "originalName": "NEEDLE",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Savoir",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Cette histoire est vraie",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_mental.academics",
+          "werewolf_renown.glory"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les récits du passé peuvent enseigner d’importantes leçons au présent. Peu importe que l’histoire soit factuellement vraie, tant que son sens symbolique l’est suffisamment.</p><p><strong>Coût :</strong> <strong>2 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Présence + Érudition + Gloire</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 heure par succès.</p><p>L’Uratha raconte une histoire dont le sens ou la leçon est important pour un problème ou défi actuel. Elle peut accorder cette leçon à elle-même ou à un compagnon de meute qui entend ses paroles.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong>. Elle se sent contrainte de parler entièrement sous forme d’histoires et de vers, répondant même aux questions les plus simples par de la poésie, des récits interminables ou des rimes.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> La Facette accorde un nombre de points égal aux succès obtenus dans <strong>une seule Compétence</strong> où la cible possède au plus deux points. Elle ne peut faire dépasser <strong>5</strong>. L’Uratha ne peut maintenir cet effet que sur une seule cible à la fois ; l’utiliser sur une nouvelle cible retire immédiatement les points accordés à la précédente.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 128 — THIS STORY IS TRUE</em></p></div>",
+      "cost": {
+        "value": 2,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 hour/success",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don du Savoir"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-this-story-is-true",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 128,
+        "originalName": "THIS STORY IS TRUE",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Savoir",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Connais ta proie",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_social.socialize",
+          "werewolf_renown.honor"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Cette Facette murmure aux oreilles de l’Uratha lorsqu’il contemple sa proie, lui révélant ce que les autres savent d’elle.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Entregent + Honneur</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>Elle peut viser tout personnage présent que l’Uratha peut percevoir. L’Atout <strong>Anonymat</strong> pénalise la réserve de ce pouvoir, mais la cible ne bénéficie sinon d’aucune résistance : Connais ta proie cherche ses réponses dans le monde autour d’elle.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong>. Il découvre les noms de la proie comme en cas de succès, mais s’approprie l’un d’eux, y répond et cherche à l’inscrire ou le peindre sur ses possessions.</p><p><strong>Échec :</strong> La Facette échoue et ne peut plus viser la même cible pendant cette scène.</p><p><strong>Succès :</strong> L’Uratha connaît immédiatement <strong>tous les noms sous lesquels la proie est connue</strong>, pourvu qu’au moins une autre personne les connaisse. Il connaît ses Atouts <strong>Identité alternative</strong> et <strong>Célébrité</strong>. Il apprend aussi tous ses Atouts <strong>Alliés, Contacts, Serviteur, Ressources, Personnel</strong> et <strong>Statut</strong> dont la valeur est inférieure ou égale au nombre de succès obtenus.</p><p><strong>Succès exceptionnel :</strong> L’Uratha apprend une information supplémentaire que quelqu’un, quelque part, connaît sur la proie. Il s’agit probablement de quelque chose de précieux ou relativement secret : information compromettante, numéro d’identification officiel, etc.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 128 — KNOW THY PREY</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don du Savoir"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-know-thy-prey",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 128,
+        "originalName": "KNOW THY PREY",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Savoir",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Savoir du territoire",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.intelligence",
+          "skills_physical.survival",
+          "werewolf_renown.purity"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le lien entre les Uratha et leur territoire est profond, et cette Facette y puise des réponses.</p><p><strong>Coût :</strong> <strong>2 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Intelligence + Survie + Pureté</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 scène.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong>. Il cherche à garder sa peau en contact avec le sol, retire ses chaussures et préfère la terre nue où remuer ses orteils.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Chaque succès révèle un <strong>rite, une résonance spirituelle ou un autre effet surnaturel étendu</strong> qui affecte le territoire où se trouve l’Uratha. S’il s’agit du territoire de sa propre meute, la Facette révèle aussi la présence de toutes les créatures dans un rayon de <strong>Pureté × 100 yards</strong>, ainsi que les autres dangers physiques : incendies, pièges, fosses, explosifs. Seules les créatures physiquement présentes sont détectées ; les esprits, fantômes et autres êtres du Crépuscule ne le sont pas.</p><p><strong>Succès exceptionnel :</strong> Pendant le reste de la scène, l’Uratha ajoute sa <strong>Pureté</strong> à tous les jets visant à naviguer ou se déplacer dans le territoire.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 128 — LORE OF THE LAND</em></p></div>",
+      "cost": {
+        "value": 2,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don du Savoir"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-lore-of-the-land",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 128,
+        "originalName": "LORE OF THE LAND",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Savoir",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Tamiser les sables",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.intelligence",
+          "skills_mental.academics",
+          "werewolf_renown.wisdom"
+        ],
+        "macro": "",
+        "comment": "Action étendue : 10 succès, un jet par minute.",
+        "ignoreUnskilled": false,
+        "extended": true,
+        "target_successes": 10
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Lorsque l’Uratha sage appelle, le savoir lui-même répond. Assis au milieu des connaissances accumulées par autrui, il peut mener des recherches complexes en quelques minutes et le savoir caché se révèle de lui-même.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Intelligence + Érudition + Sagesse</strong>.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet par minute.</p><p>La Facette ne peut être utilisée qu’en présence d’une réserve de connaissances : bibliothèque, salle de coffres, baie de serveurs, etc. L’Uratha choisit l’information recherchée et met les esprits à sa recherche. Des signes accompagnent leur passage : pages qui chuchotent et battent, serveurs qui crépitent, livres qui bondissent des rayonnages.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong>. Il ne peut plus lire ni comprendre les glyphes ou symboles visuels, comme les panneaux routiers. Entendre quelqu’un lire lui est insupportable et lui donne envie de fuir.</p><p><strong>Échec :</strong> Il n’accumule aucun succès et gagne la Condition <strong>Trébuché</strong>.</p><p><strong>Succès :</strong> Les succès s’accumulent. Au seuil, l’Uratha sait immédiatement si l’information recherchée est présente et, si elle l’est, elle lui est livrée malgré tous verrous, sécurités, chiffrement ou autres obstacles. Pour des données, l’information est transmise directement à son esprit. Dans l’heure qui suit, il peut toucher un livre vierge ou un support de stockage et dépenser <strong>1 Essence</strong> pour y faire transcrire immédiatement l’information.</p><p><strong>Succès exceptionnel :</strong> Pendant un mois, tous les jets de recherche effectués à partir de cette réserve de savoir prennent <strong>deux fois moins de temps</strong> et ajoutent la <strong>Sagesse</strong> de l’Uratha à leur réserve.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 128 — SIFT THE SANDS</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Extended (10 successes; 1 minute/roll)",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don du Savoir"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-sift-the-sands",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 128,
+        "originalName": "SIFT THE SANDS",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Savoir",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Appel de la nature",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.manipulation",
+          "skills_physical.survival",
+          "werewolf_renown.cunning"
+        ],
+        "macro": "",
+        "comment": "contre Sang-froid + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’appel du sauvage peut se faire irrésistible et attirer l’imprudent dans ses griffes.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Manipulation + Survie + Ruse</strong> contre <strong>Sang-froid + Instinct primal</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 scène.</p><p>La Facette peut viser une personne isolée ou un petit groupe dont l’effectif ne dépasse pas le <strong>Renom de Ruse</strong> de l’Uratha. Elle ne fonctionne pas sur les Uratha et ne peut arracher des individus à un groupe plus important. La proie doit se trouver à la lisière d’une zone sauvage. L’Appel fonctionne aussi bien dans les parcs et friches de la ville que dans les bois de la campagne.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> La peur saisit les proies, qui gagnent la Condition <strong>Effrayé</strong>. Elles refusent l’appel et comprennent que quelque chose les a attirées.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Les proies sont attirées dans la zone sauvage, gagnent la Condition <strong>Leurré</strong> et ressentent pendant le reste de la scène un puissant désir de gagner son cœur. Elles peuvent apercevoir un objet désirable, entendre quelqu’un qu’elles croient en danger ou simplement vouloir explorer l’obscurité fraîche sous les arbres. Tant qu’elles restent dans la zone sauvage, elles subissent à l’Initiative une pénalité égale au <strong>Renom de Ruse</strong> de l’Uratha.</p><p><strong>Succès exceptionnel :</strong> Tant qu’elles restent dans la zone sauvage, elles subissent également aux jets de <strong>Perception</strong> une pénalité égale au Renom de Ruse de l’Uratha.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 129 — NATURE’S LURE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Nature"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-natures-lure",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 129,
+        "originalName": "NATURE’S LURE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Nature",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Terre noire, faim rouge",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Nourris la terre affamée de sang et d’Essence, puis récolte sa moisson rouge.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>Une éruption végétale déchaînée jaillit du sol là où l’Uratha répand quelques gouttes de son sang — ou du sang de quelqu’un d’autre. En une minute, la végétation remplit une zone dont le rayon peut atteindre <strong>10 × Renom de Gloire yards</strong>. L’Uratha peut guider cette croissance : lianes montant un mur, fourré d’épines, labyrinthe de haies sauvages, arbres surgissant du sol. Tous les cadavres présents dans la zone sont entièrement consommés par plantes, mousses et champignons, sans même laisser d’os.</p><p>Jusqu’au prochain lever du soleil, l’Uratha connaît parfaitement la présence de toutes les créatures ayant un battement de cœur dans la zone envahie, ainsi que de celles qui n’en ont pas mais qui <strong>saignent</strong>. Lors de tout tour où une autre créature est blessée dans la zone et répand du sang parmi les plantes, la régénération de l’Uratha <strong>soigne du létal sans dépense d’Essence</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 129 — BLACK EARTH, RED HUNGER</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "until next sunrise",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Nature"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-black-earth-red-hunger",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 129,
+        "originalName": "BLACK EARTH, RED HUNGER",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Nature",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Chemins noués",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_physical.survival",
+          "werewolf_renown.honor"
+        ],
+        "macro": "",
+        "comment": "contre Sang-froid + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Une fois prise au piège, la proie ne peut plus s’échapper. Chaque chemin qu’elle emprunte pour fuir ne fait que la ramener devant les crocs du chasseur.</p><p><strong>Coût :</strong> <strong>1 Essence par proie</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Survie + Honneur</strong> contre <strong>Sang-froid + Instinct primal</strong>.</p><p><strong>Action :</strong> Contestée.</p><p><strong>Durée :</strong> 1 jour.</p><p>La Facette vise des proies que l’Uratha peut percevoir et qui se trouvent dans une zone sauvage.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> La proie peut quitter les lieux sans difficulté et gagne <strong>+3 à l’Initiative</strong> si l’Uratha l’attaque avant son départ.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Quoi qu’elle fasse, la proie ne peut quitter la zone pendant la durée de la Facette. Les chemins forestiers sinueux la ramènent à la clairière de départ ; une friche urbaine semble se replier sur elle-même ; une route traversant une vallée reculée ne parvient jamais réellement à sa frontière.</p><p><strong>Succès exceptionnel :</strong> Si plusieurs proies voyagent ensemble, elles se retrouvent rapidement séparées et se perdent de vue. Une proie isolée cède bientôt à la peur et gagne la Condition <strong>Paranoïa de l’Ombre</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 129 — KNOTTED PATHS</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": "par proie ciblée"
+      },
+      "action": "Contested",
+      "duration": "1 day",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Nature"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-knotted-paths",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 129,
+        "originalName": "KNOTTED PATHS",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Nature",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Parent de meute",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.animalKen",
+          "werewolf_renown.purity"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false,
+        "extended": true,
+        "target_successes": 5
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Cette Facette appelle l’instinct du chasseur chez un animal prédateur et forge un lien avec l’Uratha.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Présence + Animaux + Pureté</strong>.</p><p><strong>Action :</strong> Étendue — <strong>5 succès</strong>, un jet toutes les 30 minutes.</p><p>L’Uratha peut intégrer un animal prédateur à la meute, en faisant un compagnon loyal à part entière. L’animal doit au minimum tolérer sa présence et ne pas être hostile ; la Facette de Chasse <strong>Parler aux bêtes</strong> peut l’y aider.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> La bête prend peur et se met en colère, devient hostile envers l’Uratha et met fin à la Facette.</p><p><strong>Échec :</strong> Aucun succès n’est obtenu et l’Uratha gagne la Condition <strong>Trébuché</strong>.</p><p><strong>Succès :</strong> Les succès s’accumulent. Au seuil, l’animal est lié à la meute de manière permanente. Il comprend tout ordre donné par un membre de la meute ; il lui est extrêmement loyal et obéit volontiers à tout ordre qui n’est pas manifestement suicidaire ; il gagne <strong>+3</strong> pour résister aux pouvoirs et Conditions surnaturels affectant l’esprit qui proviennent de l’extérieur de la meute. Un Uratha peut avoir ainsi un nombre de prédateurs égal à son <strong>Renom de Pureté</strong>. Plusieurs Uratha possédant cette Facette peuvent chacun ajouter leur propre groupe.</p><p><strong>Succès exceptionnel :</strong> Le lien spirituel de l’animal avec la meute est profond. Toute Facette qui coûte de l’Essence par compagnon ciblé peut l’inclure gratuitement. Il gagne aussi la Condition <strong>Open</strong>, mais uniquement vis-à-vis de l’esprit-totem de la meute.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 129 — PACK KIN</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Extended (5 successes; 30 minutes/roll)",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Nature"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-pack-kin",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 129,
+        "originalName": "PACK KIN",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Nature",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Chevaucher la bête",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_social.animalKen",
+          "werewolf_renown.wisdom"
+        ],
+        "macro": "",
+        "comment": "− Résolution de l’animal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Cette Facette permet à l’Uratha d’étirer son esprit et de chevaucher l’esprit d’une autre créature.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Animaux + Sagesse − Résolution de l’animal</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>Elle peut viser un mammifère, poisson, oiseau ou reptile que l’Uratha peut percevoir.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong>. Elle adopte certains comportements de l’animal qu’elle a tenté de chevaucher et trouve toutes les créatures de cette espèce fascinantes au point d’en être captivée.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> L’esprit de l’Uratha chevauche l’animal aussi longtemps qu’elle le souhaite, et ses sens se fondent dans ceux de la bête. Elle peut la laisser agir librement ou la contrôler directement. Pendant ce temps, elle ne perçoit plus rien avec ses propres sens et semble plongée dans un sommeil profond. Revenir à son propre corps exige une action instantanée et met fin à la Facette. Si l’animal meurt pendant qu’elle le chevauche, elle est rejetée dans son corps et traite cela comme un <strong>point de rupture vers l’Esprit</strong>. Si l’Uratha meurt alors qu’elle chevauche l’animal, un fragment de son esprit se mêle à celui-ci et crée un <strong>Claimed unique</strong>.</p><p><strong>Succès exceptionnel :</strong> L’Uratha conserve une conscience partielle de son environnement réel et est avertie si son corps est blessé.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 130 — BEAST RIDE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Nature"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-beast-ride",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 130,
+        "originalName": "BEAST RIDE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Nature",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Attiser la fureur",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.manipulation",
+          "skills_social.subterfuge",
+          "werewolf_renown.cunning"
+        ],
+        "macro": "",
+        "comment": "contre Sang-froid + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Il est facile de pousser la proie à une rage stupide lorsque la langue porte un aiguillon surnaturel.</p><p><strong>Coût :</strong> <strong>2 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Manipulation + Subterfuge + Ruse</strong> contre <strong>Sang-froid + Instinct primal</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>La Facette vise une seule cible que l’Uratha peut percevoir et qui peut entendre son grognement moqueur ou provocateur.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha entre en <strong>Wasu-Im</strong>.</p><p><strong>Échec :</strong> La Facette n’a aucun effet.</p><p><strong>Succès :</strong> Si la proie est un Uratha, elle entre en <strong>Wasu-Im</strong>. Les humains et autres êtres surnaturels gagnent la Condition <strong>Berserk</strong>. Un Uratha ne peut être visé qu’une fois par scène par cette Facette ; ensuite, sa rage se ferme aux influences extérieures.</p><p><strong>Succès exceptionnel :</strong> L’Uratha ajoute sa <strong>Ruse</strong> à sa prochaine réserve de la scène pour résister à la Rage meurtrière.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 130 — INCITE FURY</em></p></div>",
+      "cost": {
+        "value": 2,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Rage"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-incite-fury",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 130,
+        "originalName": "INCITE FURY",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Rage",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Puissance du berserker",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Ceint de cette Facette, le loup-garou devient un terrifiant mastodonte qui ignore les blessures les plus graves.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p>Cette Facette peut être utilisée <strong>une fois par tour</strong> en Dalu, Gauru ou Urshul. L’Uratha choisit soit de réduire les dégâts d’une source unique de son <strong>Renom de Gloire</strong>, soit de guérir immédiatement un Tilt représentant une blessure physique, comme Bras hors d’usage, Aveuglé ou Jambe hors d’usage. En <strong>Basu-Im</strong>, la Facette ne coûte aucune Essence et l’Uratha l’emploie instinctivement.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 130 — BERSERKER’S MIGHT</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Rage"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-berserkers-might",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 130,
+        "originalName": "BERSERKER’S MIGHT",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Rage",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Rage perfectionnée",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La fureur brute et écrasante de Gauru est trop intense pour être supportée longtemps, sauf lorsque l’Essence même de l’Uratha a été sculptée de nouveaux canaux de rage.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p>En activant cette Facette au moment de prendre la forme <strong>Gauru</strong>, l’Uratha ajoute son <strong>Renom d’Honneur</strong> au nombre de tours pendant lesquels il peut maintenir cette forme.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 130 — PERFECTED RAGE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Rage"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-perfected-rage",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 130,
+        "originalName": "PERFECTED RAGE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Rage",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Massacreur",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La rage n’est qu’une autre source de force. Bois profondément à son pouvoir et laisse couler le sang.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p>La Facette ne peut être utilisée qu’en <strong>Gauru</strong> lorsqu’une attaque de <strong>Bagarre</strong> touche. L’Uratha ajoute son <strong>Renom de Pureté</strong> aux dégâts infligés. En <strong>Basu-Im</strong>, elle ne coûte aucune Essence et est employée instinctivement.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 130 — SLAUGHTERER</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Rage"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-slaughterer",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 130,
+        "originalName": "SLAUGHTERER",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Rage",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Lunacie furieuse",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Baigné dans la vision démente de Luna, l’Uratha devient une étincelle qui allume une fureur irrationnelle dans l’âme.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p><strong>Durée :</strong> 1 scène.</p><p>Lorsqu’il adopte une forme qui provoque la Lunacie, l’Uratha peut déclencher cette Facette pour infliger la Condition <strong>Berserk</strong> aux victimes à la place d’une autre Condition de Lunacie.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 131 — RAGING LUNACY</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Rage"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-raging-lunacy",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 131,
+        "originalName": "RAGING LUNACY",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Rage",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Taupe",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>En tournant le pouvoir du Don du Façonnage vers elle-même, l’Uratha se modèle en un étrange hybride fouisseur.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 scène.</p><p>Cette Facette ne peut être utilisée qu’en <strong>Dalu</strong>. Les mains de l’Uratha deviennent de larges griffes puissantes capables de creuser à travers les matériaux solides à un rythme constant. Elle écarte facilement terre, roche et béton. Elle gagne une <strong>Vitesse de fouissage égale à Force + Renom de Ruse</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 131 — MOLDYWARP</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don du Façonnage"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-moldywarp",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 131,
+        "originalName": "MOLDYWARP",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Façonnage",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Brise-bouclier",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Sous les coups martelés de l’Uratha, les boucliers éclatent et les armures se plient.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p>L’Uratha peut activer la Facette lorsqu’elle frappe un ennemi avec une attaque de <strong>Bagarre</strong> ou d’<strong>Armes blanches</strong>. Cette attaque gagne une valeur de <strong>perforation d’armure égale à son Renom de Gloire</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 131 — SHIELD-BREAKER</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don du Façonnage"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-shield-breaker",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 131,
+        "originalName": "SHIELD-BREAKER",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Façonnage",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Tribut de l’entropie",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.expression",
+          "werewolf_renown.honor"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le hurlement décapant de l’Uratha fait éclater les vitres, effrite la pierre et réduit le métal en rouille.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Présence + Expression + Honneur</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>L’Uratha vise un objet ou une structure qu’elle peut voir. Elle hurle et déchaîne contre lui le pouvoir destructeur de l’entropie ; son cri est évidemment audible par tous ceux qui se trouvent à proximité.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’énergie entropique ravage l’Uratha, qui subit <strong>1 dégât aggravé</strong>.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Chaque succès inflige <strong>2 points de dégâts de Structure</strong> à l’objet, en ignorant toute Solidité.</p><p><strong>Succès exceptionnel :</strong> En plus des dégâts supplémentaires, l’Uratha peut transférer ses succès vers d’autres objets proches.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 131 — ENTROPY’S TOLL</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don du Façonnage"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-entropys-toll",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 131,
+        "originalName": "ENTROPY’S TOLL",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Façonnage",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Perfection de la forme",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_mental.crafts",
+          "werewolf_renown.purity"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>D’un murmure et d’une caresse, l’Uratha affine un outil jusqu’à un état de perfection.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Artisanat + Pureté</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 jour ou jusqu’à utilisation.</p><p>La Facette vise un seul objet que l’Uratha tient et qui accorde un <strong>bonus d’équipement</strong>.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’objet est détruit ou rendu inutilisable.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Le bonus d’équipement de l’objet augmente d’un nombre égal aux succès obtenus. Ce bonus supplémentaire s’applique à sa <strong>prochaine utilisation</strong>, puis disparaît. Si l’objet est endommagé, la Facette répare aussi un nombre de points de Structure égal aux succès.</p><p><strong>Succès exceptionnel :</strong> En plus du bonus, l’objet bénéficie de <strong>9-again</strong> sur un jet ; s’il possède déjà 9-again, il gagne <strong>8-again</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 131 — PERFECTION OF FORM</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 day or until used",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don du Façonnage"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-perfection-of-form",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 131,
+        "originalName": "PERFECTION OF FORM",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Façonnage",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Sculpter",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.intelligence",
+          "skills_mental.crafts",
+          "werewolf_renown.wisdom"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Cette Facette oblige même les substances les plus résistantes à céder aux intentions de l’Uratha.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Intelligence + Artisanat + Sagesse</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 30 minutes.</p><p>La Facette vise un objet ou une partie d’une structure dont la Taille est inférieure ou égale au <strong>Renom de Sagesse</strong> de l’Uratha. Elle doit toucher la matière.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> La Facette échoue et l’objet ou la structure ne peut plus être affecté par Sculpter pendant un jour.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> L’objet ou la matière devient malléable comme de l’argile. L’Uratha peut aisément le tordre, le modeler et le sculpter, quelle que soit sa composition. Après 30 minutes, l’objet retrouve sa solidité habituelle ; au même moment, l’Uratha peut dépenser à nouveau 1 Essence pour prolonger la malléabilité de 30 minutes, et répéter cela tant qu’elle peut payer. Les objets mécaniques et électroniques ont peu de chances de fonctionner après avoir été déformés.</p><p><strong>Succès exceptionnel :</strong> Tous les jets d’<strong>Artisanat</strong> servant à façonner ou travailler la substance ramollie ajoutent le <strong>Renom de Sagesse</strong> de l’Uratha.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 131 — SCULPT</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "30 minutes",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don du Façonnage"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-sculpt",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 131,
+        "originalName": "SCULPT",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Façonnage",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Pelage d’ombre",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Cette Facette appelle les ombres elles-mêmes pour masquer la présence du chasseur.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 scène.</p><p>Une fois la Facette activée, l’Uratha peut traiter un nombre de jets de <strong>Furtivité</strong> égal à son <strong>Renom de Ruse</strong> comme des <strong>actions routinières (Rote Actions)</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 131 — SHADOW PELT</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Furtivité"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-shadow-pelt",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 131,
+        "originalName": "SHADOW PELT",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Furtivité",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Ombre du prédateur",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.intimidation",
+          "werewolf_renown.glory"
+        ],
+        "macro": "",
+        "comment": "contre Sang-froid + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les sages craignent les ténèbres où le chasseur caché peut attendre. Les imprudents laissent cette peur les submerger.</p><p><strong>Coût :</strong> <strong>1 Essence par proie</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Présence + Intimidation + Gloire</strong> contre <strong>Sang-froid + Instinct primal</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>La Facette peut viser n’importe quel nombre de proies que l’Uratha peut percevoir.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> La proie gagne la Condition <strong>Inébranlable</strong>.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Chaque proie obtenant moins de succès que l’Uratha gagne la Condition <strong>Paranoïa de l’Ombre</strong>.</p><p><strong>Succès exceptionnel :</strong> Pendant le reste de la scène, l’Uratha peut ajouter son <strong>Renom de Gloire</strong> à ses jets de Furtivité contre les proies.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 132 — PREDATOR’S SHADOW</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": "par proie"
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Furtivité"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-predators-shadow",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 132,
+        "originalName": "PREDATOR’S SHADOW",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Furtivité",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "La meute traque la proie",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le traqueur expérimenté doit ouvrir la voie et ses compagnons placer leurs pas dans ses empreintes.</p><p><strong>Coût :</strong> <strong>1 Essence par compagnon</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p>Lorsque l’Uratha réussit un jet de <strong>Furtivité</strong> mais qu’un compagnon de meute échoue, il peut utiliser cette Facette. Le compagnon <strong>réussit automatiquement</strong> au lieu d’utiliser le résultat de son jet initial.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 132 — PACK STALKS THE PREY</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": "par membre de la meute"
+      },
+      "action": "Reflexive",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Furtivité"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-pack-stalks-the-prey",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 132,
+        "originalName": "PACK STALKS THE PREY",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Furtivité",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Le chasseur attend",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le prédateur rusé sait quand attendre et quand frapper. Une embuscade parfaite exige de la patience.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 scène.</p><p>Tant que l’Uratha reste relativement immobile et n’attire pas l’attention, tous les jets de <strong>Perception</strong> et de pouvoirs surnaturels destinés à le repérer subissent une pénalité égale à son <strong>Renom de Pureté</strong>. S’il réussit une attaque surprise, il peut ajouter son Renom de Pureté à son <strong>Initiative</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 132 — THE HUNTER WAITS</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Furtivité"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-the-hunter-waits",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 132,
+        "originalName": "THE HUNTER WAITS",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Furtivité",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Course silencieuse",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Parfois, la chasse exige à la fois vitesse et silence, même sur les terrains les plus abrupts.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 scène.</p><p>Pendant la durée de la Facette, l’Uratha réduit de son <strong>Renom de Sagesse</strong> tous les dégâts dus aux chutes ainsi que toutes les pénalités à l’Athlétisme et au déplacement imposées par le terrain. Il peut tenter des jets de <strong>Furtivité même en se déplaçant à pleine vitesse</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 132 — RUNNING SILENT</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Furtivité"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-running-silent",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 132,
+        "originalName": "RUNNING SILENT",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Furtivité",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Déchaîné",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le Peuple n’est pas composé de chiens domestiqués que l’on peut attacher ou tenir en laisse. Rien ne peut contenir sa rage et sa puissance.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p>L’Uratha peut utiliser cette Facette pour <strong>briser ou s’arracher à toute chaîne ou entrave</strong> qui la retient, quelle qu’en soit la matière, même si elle est surnaturelle ou magique. Si cela provoque un Conflit de Volontés contre un pouvoir surnaturel qui cherche à la retenir, sa réserve bénéficie de la qualité <strong>Rote Action</strong>. Elle peut aussi utiliser la Facette pour ajouter son <strong>Renom de Ruse</strong> à ses jets de lutte. En <strong>Basu-Im</strong>, la Facette ne coûte aucune Essence et est employée instinctivement.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 132 — UNCHAINED</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Force"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-unchained",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 132,
+        "originalName": "UNCHAINED",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Force",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Poursuite inégalée du prédateur",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le Peuple est déjà composé de prédateurs rapides. Cette Facette met la force brute du loup-garou au service de la poursuite.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 scène.</p><p>Pendant le reste de la scène, l’Uratha multiplie la distance de tous ses sauts par <strong>1 + Renom de Gloire</strong>. Elle ajoute également son Renom de Gloire à sa <strong>Vitesse de base en Urhan et Urshul</strong>, et peut dépenser réflexivement <strong>1 Essence</strong> pour <strong>doubler sa Vitesse</strong> dans n’importe quelle forme pendant un tour. En <strong>Basu-Im</strong>, elle active instinctivement cette Facette sans coût.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 132 — PREDATOR’S UNMATCHED PURSUIT</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Force"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-predators-unmatched-pursuit",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 132,
+        "originalName": "PREDATOR’S UNMATCHED PURSUIT",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Force",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Coup écrasant",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>D’un coup brutal, l’Uratha laisse la proie chancelante.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p>La Facette peut être activée lorsqu’une attaque de <strong>Bagarre</strong> touche, même si elle n’inflige aucun dégât. La proie subit une pénalité à sa <strong>Défense</strong> égale au <strong>Renom d’Honneur</strong> de l’Uratha. Cette pénalité ne s’applique qu’à la prochaine attaque portée contre elle par l’Uratha ou un compagnon de meute. Si elle est utilisée en <strong>Hishu</strong>, l’attaque à mains nues de l’Uratha inflige des dégâts <strong>létaux</strong> au lieu de contondants.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 132 — CRUSHING BLOW</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Force"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-crushing-blow",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 132,
+        "originalName": "CRUSHING BLOW",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Force",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Force primale",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [
+        {
+          "name": "attributes_physical.strength",
+          "value": 0,
+          "overFive": true
+        }
+      ],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Grâce à cette Facette, la force spirituelle de l’Uratha se déverse dans son sang et ses os.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p><strong>Durée :</strong> 1 scène.</p><p>L’Uratha ajoute son <strong>Renom de Pureté</strong> à sa <strong>Force</strong> pendant la durée. Si elle tombe en <strong>Basu-Im</strong>, elle active instinctivement la Facette sans coût.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 132 — PRIMAL STRENGTH</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Force"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-primal-strength",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 132,
+        "originalName": "PRIMAL STRENGTH",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Force",
+        "renown": "Pureté",
+        "dynamicEffects": [
+          {
+            "name": "attributes_physical.strength",
+            "source": "werewolf_renown.purity",
+            "overFive": true
+          }
+        ],
+        "automationNote": "Activez les Effets de l’Item pendant la scène : le module ajoute automatiquement la Pureté à la Force."
+      }
+    }
+  },
+  {
+    "name": "Griffes déchirantes",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Cette Facette renforce les serres et mâchoires de l’Uratha pour en faire des armes cruelles capables de déchirer acier, brique et bois aussi aisément que chair et os.</p><p><strong>Durée :</strong> Permanente.</p><p>En <strong>Gauru</strong> ou <strong>Urshul</strong>, l’Uratha ignore jusqu’à un nombre de points de <strong>Solidité</strong> égal à son <strong>Renom de Sagesse</strong> lorsqu’elle frappe un objet ou un bâtiment. Elle inflige également autant de <strong>dégâts de Structure supplémentaires</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 133 — RENDING CLAWS</em></p></div>",
+      "cost": {
+        "value": 0,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "Permanent",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Force"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-rending-claws",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 133,
+        "originalName": "RENDING CLAWS",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Force",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Brouiller",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.intelligence",
+          "skills_mental.science",
+          "werewolf_renown.cunning"
+        ],
+        "macro": "",
+        "comment": "− Sang-froid de la proie.",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La technologie moderne est censée aider, pas gêner. L’Uratha possédant cette Facette peut la retourner contre son utilisateur — une expérience terrifiante pour ceux qui dépendent de l’ingéniosité humaine.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Intelligence + Science + Ruse − Sang-froid</strong> de la proie.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 scène.</p><p>La Facette peut être utilisée contre un personnage que l’Uratha peut percevoir.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> Toute technologie devient au contraire remarquablement efficace pour la proie, qui gagne <strong>+1 de bonus d’équipement</strong> de tout objet technologique qu’elle utilise pendant le reste de la scène.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> La technologie se retourne contre la victime au bénéfice de l’Uratha. Un ascenseur la dépose à l’étage choisi par le loup-garou, et non au sien ; ses appels semblent aboutir mais c’est un esprit qui répond et lui murmure mensonges et fausses directions ; courriels et messages deviennent conspiratoires ou sont remplacés par des virus. La proie <strong>ne peut faire confiance à aucun appareil technologique</strong> pour accomplir ce qu’elle veut ou lui dire la vérité.</p><p><strong>Succès exceptionnel :</strong> La première fois que la proie utilise un appareil technologique qui devrait lui accorder un bonus d’équipement, elle subit un <strong>échec critique</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 133 — GARBLE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Technologie"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-garble",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 133,
+        "originalName": "GARBLE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Technologie",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Défaire",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_mental.crafts",
+          "werewolf_renown.glory"
+        ],
+        "macro": "",
+        "comment": "contre Résolution + Instinct primal — seulement si l’objet est actuellement utilisé.",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>D’un ordre grondé, l’Uratha condamne une machine à s’autodétruire.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Artisanat + Gloire</strong> contre <strong>Résolution + Instinct primal</strong> — seulement si l’objet est actuellement utilisé.</p><p><strong>Action :</strong> Instantanée, peut être contestée.</p><p>La Facette vise un objet comportant des pièces mobiles que l’Uratha peut percevoir. Elle peut affecter un objet d’une Taille maximale égale à <strong>5 × Renom de Gloire</strong>. Un objet sans utilisateur n’effectue aucun jet de résistance.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong> et se sent obsessionnellement contraint de réparer les objets et appareils endommagés qui passent entre ses mains, qu’il en soit capable ou non.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> L’objet ciblé se <strong>démonte immédiatement en toutes ses pièces mobiles</strong>. Une voiture s’effondre en plaques, pistons et électronique ; une voiture lancée devient un piège mortel de débris projetés ; une arme pointée tombe en composants, jusqu’à éjecter la cartouche chambrée.</p><p><strong>Succès exceptionnel :</strong> L’objet ne peut être réparé ni remonté pendant <strong>un mois</strong> ; toute tentative provoque un échec critique.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 133 — UNMAKE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant / Contested",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Technologie"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-unmake",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 133,
+        "originalName": "UNMAKE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Technologie",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Commander l’artifice",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.intelligence",
+          "skills_mental.science",
+          "werewolf_renown.honor"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Un simple murmure, tissé d’Essence insistante, et la technologie s’empresse d’obéir.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Intelligence + Science + Honneur</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>La Facette vise un seul appareil technologique que l’Uratha peut percevoir.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’appareil se brise irréparablement et cette Facette ne peut plus jamais être utilisée sur lui.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> L’Uratha prononce une commande d’une phrase et l’appareil obéit si cela lui est matériellement possible. Même défaillant ou légèrement cassé, il exécute l’ordre. Une commande comme « dors » rend l’appareil inerte pendant un nombre d’heures maximal égal au <strong>Renom d’Honneur</strong> de l’Uratha ; il ne fonctionne absolument plus pendant ce temps.</p><p><strong>Succès exceptionnel :</strong> L’Uratha peut donner un ordre plus complexe comprenant des conditions ou des déclencheurs auxquels l’appareil doit réagir.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 134 — COMMAND ARTIFICE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Technologie"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-command-artifice",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 134,
+        "originalName": "COMMAND ARTIFICE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Technologie",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Extinction",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.intimidation",
+          "werewolf_renown.purity"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Cette Facette transforme le paysage moderne en terrain de chasse idéal. Elle refuse à la proie tout refuge offert par la lumière ou la surveillance.</p><p><strong>Coût :</strong> <strong>2 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Présence + Intimidation + Pureté</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 scène.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong>. Elle se sent obligée d’éteindre tout appareil technologique qu’elle rencontre, de l’interrupteur à la voiture.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Toutes les lumières de la structure où se trouve l’Uratha, ou dans une zone de <strong>Renom de Pureté × 100 yards</strong> — selon la plus grande de ces zones — s’éteignent immédiatement, hormis quelques clignotements inquiétants. CCTV, caméras et enregistreurs ne produisent que de la neige ; systèmes de sécurité et de détection refusent de fonctionner ; téléphones meurent ou grésillent. L’Uratha peut volontairement réduire la zone, par exemple à un étage ou une seule ruelle.</p><p><strong>Succès exceptionnel :</strong> Si la proie du <strong>Siskur-Dah</strong> se trouve dans la zone, elle gagne la Condition <strong>Paranoïa de l’Ombre</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 134 — SHUTDOWN</em></p></div>",
+      "cost": {
+        "value": 2,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Technologie"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-shutdown",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 134,
+        "originalName": "SHUTDOWN",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Technologie",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Esclave de fer",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_mental.crafts",
+          "werewolf_renown.wisdom"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Cette Facette force même les bêtes grondantes de fer et d’engrenages à se coucher et à porter l’esprit de l’Uratha.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Artisanat + Sagesse</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 scène.</p><p>Elle vise un véhicule mécanique ou une autre réalisation d’ingénierie importante — grue, chaîne de production ou équivalent — que l’Uratha peut voir.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong>. Elle veut vénérer les machines du type ciblé et cherche à déposer des offrandes à leurs esprits ou à les peindre de glyphes honorifiques.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> L’Uratha plonge ses sens dans la machine et perçoit son environnement. Elle peut la laisser fonctionner normalement ou la contrôler directement. Tant qu’elle la chevauche, elle ne perçoit son propre environnement que très vaguement et semble hébétée ou endormie. Revenir à ses sens exige une action instantanée et met fin à la Facette. Si la machine est détruite pendant qu’elle la chevauche, elle est rejetée dans son corps et traite cela comme un <strong>point de rupture vers l’Esprit</strong>. Si l’Uratha meurt pendant qu’elle chevauche la machine, le fragment de son esprit absorbé par celle-ci peut créer un <strong>Claimed unique et étrange</strong>.</p><p><strong>Succès exceptionnel :</strong> L’Uratha reste pleinement consciente de son propre environnement.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 134 — IRON SLAVE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Technologie"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-iron-slave",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 134,
+        "originalName": "IRON SLAVE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Technologie",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Protection labyrinthique",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Cette Facette tord la géométrie même du monde et protège un lieu contre les approches indésirables.</p><p><strong>Coût :</strong> <strong>5 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 mois.</p><p>Elle affecte tout ou partie d’une structure ou une zone dont le rayon peut atteindre <strong>Renom de Ruse × 100 yards</strong>. Les intrus — tous ceux qui ne sont pas membres de la meute — doivent lutter contre le paysage lui-même pour avancer. Toutes leurs tentatives de navigation, poursuite à pied ou pistage dans la zone subissent une pénalité égale au <strong>Renom de Ruse</strong> de l’Uratha. Quiconque échoue à un tel jet se retrouve au <strong>bord de la zone protégée</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 134 — MAZE WARD</em></p></div>",
+      "cost": {
+        "value": 5,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 month",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Protection"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-maze-ward",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 134,
+        "originalName": "MAZE WARD",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Protection",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Protéger la tanière du loup",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le loup doit avoir un sanctuaire, une tanière où revenir dormir en sécurité.</p><p><strong>Coût :</strong> <strong>5 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 mois.</p><p>Elle affecte tout ou partie d’une structure ou une zone dont le rayon peut atteindre <strong>Renom de Gloire × 10 yards</strong>. Dans cette zone, toutes les tentatives de traverser le Voile, d’ouvrir une porte vers un autre royaume ou d’utiliser tout moyen de scrutation, portail ou brèche surnaturelle subissent une pénalité égale au <strong>Renom de Gloire</strong> de l’Uratha. Celui-ci sent immédiatement toute ouverture ou porte qui se forme et peut dépenser réflexivement <strong>1 Essence</strong> pour provoquer un <strong>Conflit de Volontés</strong> et la fermer. Utiliser la Facette sur un locus de la zone <strong>le scelle</strong> pendant un nombre d’heures égal au Renom de Gloire.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 134 — WARD THE WOLF’S DEN</em></p></div>",
+      "cost": {
+        "value": 5,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 month",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Protection"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-ward-the-wolfs-den",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 134,
+        "originalName": "WARD THE WOLF’S DEN",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Protection",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Toutes les portes verrouillées",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Où que fuie la proie, cette Facette veille à ce qu’elle ne puisse franchir un seuil que si le chasseur l’autorise.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 scène.</p><p>Elle affecte toutes les portes, fenêtres et autres entrées d’un bâtiment ou véhicule que l’Uratha touche ou dans lequel il se trouve. Il prend immédiatement conscience de toutes ces ouvertures, de leur emplacement et de leur état ouvert ou fermé. Par une simple pensée, il peut <strong>ouvrir ou fermer n’importe laquelle</strong>, y compris la verrouiller. La Facette sert souvent à canaliser des proies paniquées dans la direction voulue, à les empêcher de s’échapper d’une structure, ou simplement à ouvrir toutes les portes d’un bâtiment pour passer sans obstacle.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 135 — ALL DOORS LOCKED</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Protection"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-all-doors-locked",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 135,
+        "originalName": "ALL DOORS LOCKED",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Protection",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Revendiquer du prédateur",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Cette protection enduit une zone de l’Essence de l’Uratha et renforce sa domination contre tout esprit qui l’y défie.</p><p><strong>Coût :</strong> <strong>5 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 mois.</p><p>Elle affecte une zone dont le rayon peut atteindre <strong>Renom de Pureté × 10 yards</strong>. Le <strong>Rang spirituel honorifique</strong> de l’Uratha augmente de <strong>+2</strong> lorsqu’il attaque un esprit dans la zone. Cela peut temporairement faire dépasser 5 à ce Rang, bien que l’Uratha ne puisse toujours pas défier physiquement les esprits de Rang 6 ou plus.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 135 — PREDATOR’S CLAIM</em></p></div>",
+      "cost": {
+        "value": 5,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 month",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Protection"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-predators-claim",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 135,
+        "originalName": "PREDATOR’S CLAIM",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Protection",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Protection des frontières",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le loup doit surveiller ses frontières contre ceux qui souilleraient son territoire.</p><p><strong>Coût :</strong> <strong>5 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 mois.</p><p>Elle affecte tout ou partie d’une structure ou une zone dont le rayon peut atteindre <strong>Renom de Sagesse × 100 yards</strong>. Dans le territoire de la meute, la zone peut atteindre un rayon en miles égal au Renom de Sagesse. L’Uratha désigne un type d’être — humains, Uratha, Claimed, Hosts, esprits dans le Crépuscule ou autre type surnaturel. Lorsqu’un être du type choisi <strong>franchit la limite</strong>, l’Uratha ressent un picotement mental et sait approximativement où la frontière a été traversée. La protection ne suit pas ensuite l’intrus dans la zone. Une catégorie trop commune — par exemple les humains au cœur d’une ville — produit évidemment un flot constant d’informations inutiles et un sérieux mal de tête.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 135 — BOUNDARY WARD</em></p></div>",
+      "cost": {
+        "value": 5,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 month",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don de la Protection"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-boundary-ward",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 135,
+        "originalName": "BOUNDARY WARD",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Protection",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Manteau de brume et de brouillard",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_physical.dexterity",
+          "skills_physical.stealth",
+          "werewolf_renown.cunning"
+        ],
+        "macro": "",
+        "comment": "Action étendue : 5 succès, un jet par minute.",
+        "ignoreUnskilled": false,
+        "extended": true,
+        "target_successes": 5
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Uratha hurle et fait monter une brume qui épaissit l’air et étouffe les sons : le manteau parfait pour la chasse du prédateur.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Dextérité + Furtivité + Ruse</strong>.</p><p><strong>Action :</strong> Étendue — <strong>5 succès</strong>, un jet par minute.</p><p><strong>Durée :</strong> 1 heure par succès.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong>. Il désire le silence et refuse de parler.</p><p><strong>Échec :</strong> L’Uratha n’accumule aucun succès et gagne la Condition <strong>Trébuché</strong>.</p><p><strong>Succès :</strong> Les succès s’accumulent. Au seuil, une nappe opaque envahit la zone ; selon le climat, il peut s’agir d’un brouillard épais ou d’une tempête de poussière ou de sable. Tous les jets de <strong>Perception auditive et visuelle</strong> et les <strong>attaques à distance</strong> dans cette nappe subissent une pénalité égale au <strong>Renom de Ruse</strong> de l’Uratha.</p><p><strong>Succès exceptionnel :</strong> La nappe est si dense que les personnages n’y voient guère plus loin que leurs bras. Réussir <strong>Astuce + Survie − Renom de Ruse</strong> est nécessaire pour ne pas s’y perdre.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 135 — CLOAK OF MIST AND HAZE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Extended (5 successes; 1 minute/roll)",
+      "duration": "1 hour/success",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don du Temps"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-cloak-of-mist-and-haze",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 135,
+        "originalName": "CLOAK OF MIST AND HAZE",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Temps",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Cieux déchaînés",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_physical.survival",
+          "werewolf_renown.glory"
+        ],
+        "macro": "",
+        "comment": "Action étendue : 10 succès, un jet par minute.",
+        "ignoreUnskilled": false,
+        "extended": true,
+        "target_successes": 10
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Un hurlement vers les cieux reçoit pour réponse le tonnerre roulant et la rage de l’orage.</p><p><strong>Coût :</strong> <strong>5 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Présence + Survie + Gloire</strong>.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet par minute.</p><p><strong>Durée :</strong> 1 heure par succès.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong>. Il est contraint d’être bruyant et de faire continuellement du bruit ; tout silence le met profondément mal à l’aise et il cherche à le rompre.</p><p><strong>Échec :</strong> Aucun succès n’est accumulé et l’Uratha gagne la Condition <strong>Trébuché</strong>.</p><p><strong>Succès :</strong> Au seuil, le ciel déverse une pluie torrentielle ponctuée de tonnerre et d’éclairs. Même sous un ciel auparavant bleu, des nuages noirs accourent de l’horizon. Tous ceux pris dans l’orage subissent à leur <strong>Vitesse</strong> et leur <strong>Initiative</strong> une pénalité égale au <strong>Renom de Gloire</strong> de l’Uratha. Si Manteau de brume et de brouillard est aussi actif, son effet représente alors la pluie elle-même devenue sensoriellement écrasante. L’averse peut produire des conséquences naturelles : rivières débordantes, caves inondées et dégâts matériels ; des usages répétés peuvent devenir dévastateurs.</p><p><strong>Succès exceptionnel :</strong> L’orage inflige également une pénalité à l’utilisation des Atouts <strong>Alliés, Contacts, Serviteur, Personnel</strong> et <strong>Statut</strong> pour obtenir de l’aide pendant la durée.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 135 — HEAVENS UNLEASHED</em></p></div>",
+      "cost": {
+        "value": 5,
+        "misc": ""
+      },
+      "action": "Extended (10 successes; 1 minute/roll)",
+      "duration": "1 hour/success",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don du Temps"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-heavens-unleashed",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 135,
+        "originalName": "HEAVENS UNLEASHED",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Temps",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Chasse sous des cieux de fer",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le loup-garou qui porte cette Facette gravée dans son esprit est l’exemple même du chasseur endurci, indifférent à la tempête, au givre comme à la chaleur desséchante.</p><p><strong>Coût :</strong> Aucun.</p><p><strong>Durée :</strong> Permanente.</p><p>L’Uratha réduit de son <strong>Renom d’Honneur</strong> toutes les pénalités dues au temps ou aux conditions environnementales, y compris les Tilts environnementaux. Ses propres Facettes de Temps ne le gênent jamais et ne lui infligent aucune pénalité. Il peut également rendre ses compagnons de meute immunisés aux pénalités de ses Facettes de Temps pendant une scène pour <strong>1 Essence par personnage</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 136 — HUNT UNDER IRON SKIES</em></p></div>",
+      "cost": {
+        "value": 0,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "Permanent",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don du Temps"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-hunt-under-iron-skies",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 136,
+        "originalName": "HUNT UNDER IRON SKIES",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Temps",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Étreinte des vents hurlants",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.manipulation",
+          "skills_physical.survival",
+          "werewolf_renown.purity"
+        ],
+        "macro": "",
+        "comment": "− Vigueur de la proie.",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le hurlement de l’Uratha devient une rafale rugissante chargée d’Essence.</p><p><strong>Coût :</strong> <strong>2 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Manipulation + Survie + Pureté − Vigueur</strong> de la proie.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 tour par succès.</p><p>La Facette vise une seule proie que l’Uratha peut percevoir.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong>. Il ne peut rester immobile et doit être constamment en mouvement.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> La proie est frappée par un vent hurlant qui lui martèle le corps et rend chaque pas difficile. Elle subit une pénalité égale au <strong>Renom de Pureté</strong> de l’Uratha à sa <strong>Vitesse</strong> et à toutes ses réserves <strong>Physiques</strong> aussi longtemps que la Facette dure ou jusqu’à ce qu’elle échappe à la vue de l’Uratha.</p><p><strong>Succès exceptionnel :</strong> Au moment où l’effet commence, l’Uratha peut également repousser la proie directement loin de lui d’une distance maximale égale à <strong>deux fois sa Pureté en yards</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 136 — GRASP OF HOWLING WINDS</em></p></div>",
+      "cost": {
+        "value": 2,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 turn/success",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don du Temps"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-grasp-of-howling-winds",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 136,
+        "originalName": "GRASP OF HOWLING WINDS",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Temps",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Chasse de feu et de glace",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.intelligence",
+          "skills_mental.occult",
+          "werewolf_renown.wisdom"
+        ],
+        "macro": "",
+        "comment": "Action étendue : 10 succès, un jet par minute.",
+        "ignoreUnskilled": false,
+        "extended": true,
+        "target_successes": 10
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le soleil brûlant et le froid de la glace épuisent également la proie et la laissent affaiblie, désespérée de trouver un abri.</p><p><strong>Coût :</strong> <strong>5 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Intelligence + Occultisme + Sagesse</strong>.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet par minute.</p><p><strong>Durée :</strong> 1 heure par succès.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Uratha gagne la Condition <strong>Interdit</strong>. Il doit toujours porter sur lui une source de chaleur ou de froid extrême.</p><p><strong>Échec :</strong> Aucun succès n’est accumulé et l’Uratha gagne la Condition <strong>Trébuché</strong>.</p><p><strong>Succès :</strong> Au seuil, la zone locale est rapidement frappée par le Tilt environnemental <strong>Froid extrême</strong> ou <strong>Chaleur extrême</strong>, selon son climat normal. La Facette affecte un rayon en miles maximal égal au <strong>Renom de Sagesse</strong> de l’Uratha.</p><p><strong>Succès exceptionnel :</strong> La chaleur ou le froid s’acharne aussi sur les proies de l’Uratha d’autres manières : l’humain qui fuit trouve le moteur de sa voiture gelé et impossible à démarrer ; un personnage assoiffé découvre que sa réserve d’eau s’est gâtée.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 136 — HUNT OF FIRE AND ICE</em></p></div>",
+      "cost": {
+        "value": 5,
+        "misc": ""
+      },
+      "action": "Extended (10 successes; 1 minute/roll)",
+      "duration": "1 hour/success",
+      "giftType": "shadow",
+      "level": 1,
+      "gift": "Don du Temps"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-hunt-of-fire-and-ice",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 136,
+        "originalName": "HUNT OF FIRE AND ICE",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Temps",
+        "renown": "Sagesse"
+      }
+    }
+  }
+]

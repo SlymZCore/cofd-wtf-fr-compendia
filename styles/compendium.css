@@ -1,0 +1,47 @@
+.cofd-fr-entry { line-height: 1.35; }
+.cofd-fr-entry p { margin: 0.45em 0; }
+.cofd-fr-entry ul { margin: 0.35em 0 0.65em 1.25em; }
+.cofd-fr-entry li { margin: 0.2em 0; }
+.cofd-fr-entry strong { font-weight: 700; }
+.cofd-fr-source { opacity: 0.78; font-size: 0.9em; margin-top: 0.75em !important; }
+
+.cofd-fr-entry h3 { margin: 0.75em 0 0.3em; font-size: 1.05em; border-bottom: 1px solid rgba(128,128,128,.35); padding-bottom: .15em; }
+.cofd-fr-entry table.cofd-fr-stats { width: 100%; border-collapse: collapse; margin: .5em 0 .75em; }
+.cofd-fr-entry table.cofd-fr-stats th,
+.cofd-fr-entry table.cofd-fr-stats td { padding: .2em .4em; border-bottom: 1px solid rgba(128,128,128,.25); vertical-align: top; }
+.cofd-fr-entry table.cofd-fr-stats th { text-align: left; width: 34%; font-weight: 700; }
+
+
+/* v0.6.0 — mise en forme Vampire : Disciplines, Atouts et États */
+.cofd-fr-entry .cofd-fr-section {
+  margin: 0.9em 0 0.45em;
+  padding: 0.22em 0.45em;
+  border-top: 1px solid rgba(130, 90, 55, .55);
+  border-bottom: 1px solid rgba(130, 90, 55, .35);
+  font-size: 1.05em;
+}
+.cofd-fr-entry .cofd-fr-rules {
+  margin: 0.25em 0 0.8em;
+  padding: 0.45em 0.65em;
+  border-left: 3px solid rgba(120, 70, 45, .55);
+  background: rgba(70, 45, 25, .06);
+}
+.cofd-fr-entry .cofd-fr-rules .cofd-fr-label { display: inline-block; margin-top: 0.18em; }
+.cofd-fr-entry .cofd-fr-break { display: block; content: ""; margin-top: 0.22em; }
+.cofd-fr-entry .cofd-fr-result {
+  margin: 0.3em 0;
+  padding: 0.35em 0.55em;
+  border-left: 2px solid rgba(128,128,128,.35);
+}
+.cofd-fr-entry .cofd-fr-result strong { font-weight: 700; }
+.cofd-fr-entry .cofd-fr-bullets {
+  margin: .45em 0 .8em 1.15em;
+  padding-left: 1.1em;
+}
+.cofd-fr-entry .cofd-fr-bullets > li {
+  margin: .38em 0;
+  padding-left: .12em;
+  line-height: 1.42;
+}
+.cofd-fr-entry .cofd-fr-bullets > li::marker { font-size: 1.05em; }
+.cofd-fr-entry .cofd-fr-after-list { margin-top: .65em; }

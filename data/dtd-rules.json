@@ -1,0 +1,284 @@
+[
+  {
+    "name": "L’Énigme",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Énigme relie quatre Encodages personnels, appelés Clés. Le personnage commence avec sa première Clé. Découvrir les suivantes dans l’ordre donne accès à des Imbrications. Tester une Clé qui n’est pas la suivante peut infliger des dégâts aggravés égaux au Primum et déclencher un jet de glitch permanent. Tester un Encodage qui n’est pas une Clé expose à un glitch éphémère et à des dégâts létaux égaux au Primum. La procédure de recherche des Clés et les résultats figurent aux p. 155–156.</p><hr><p class=\"cofd-fr-source\"><em>Demon : La Damnation, p. 154–156</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-rules-lenigme",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 154,
+        "originalName": "L’Énigme",
+        "contentVersion": "0.10.0",
+        "folderPath": "Énigme",
+        "sourceEndPage": 156
+      }
+    }
+  },
+  {
+    "name": "Imbrications",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Lorsqu’une nouvelle Clé est découverte, le Conteur conçoit un pouvoir unique à partir des Clés qu’elle relie. Partez des effets et des thèmes des Encodages concernés, définissez une application plus puissante mais plus spécifique et notez le groupement de dés et les limites propres au pouvoir. Les Imbrications ne sont pas des Encodages supplémentaires.</p><hr><p class=\"cofd-fr-source\"><em>Demon : La Damnation, p. 155–156</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-rules-imbrications",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 155,
+        "originalName": "Imbrications",
+        "contentVersion": "0.10.0",
+        "folderPath": "Énigme",
+        "sourceEndPage": 156
+      }
+    }
+  },
+  {
+    "name": "Guérilla sociale — exemple d’Imbrication",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Exemple de la quatrième Clé de Gabrielle, Il paraît que…</p><p>Groupement : Présence + Expérience de la rue.</p><p>Succès : la cible devient le point de mire de groupes contestataires et subit vandalisme ou harcèlement pendant une semaine par succès.</p><hr><p class=\"cofd-fr-source\"><em>Demon : La Damnation, p. 156–157</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-rules-guerilla-sociale-exemple-dimbrication",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 156,
+        "originalName": "Guérilla sociale — exemple d’Imbrication",
+        "contentVersion": "0.10.0",
+        "folderPath": "Énigme",
+        "sourceEndPage": 157
+      }
+    }
+  },
+  {
+    "name": "Glitchs éphémères et permanents",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Des changements de Primum ou de Couverture peuvent provoquer des anomalies physiques, psychiques ou environnementales. Certaines ne durent qu’un temps, d’autres suivent le Déchaîné à travers ses Couvertures. Consultez les déclencheurs et la procédure de détermination de la durée aux p. 182–184.</p><hr><p class=\"cofd-fr-source\"><em>Demon : La Damnation, p. 182–184</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-rules-glitchs-ephemeres-et-permanents",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 182,
+        "originalName": "Glitchs éphémères et permanents",
+        "contentVersion": "0.10.0",
+        "folderPath": "Glitchs",
+        "sourceEndPage": 184
+      }
+    }
+  },
+  {
+    "name": "Pactes — rédaction et rupture",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le contrat est écrit sur un support durable auquel le pacte donne +1 en Solidité. Les deux parties signent des clauses précises. Le coût de base est un point de Volonté, auquel s’ajoute la différence si les clauses favorisent davantage le démon. Détruire le contrat annule ses effets, provoque une compromission et coûte au démon un point de Volonté. Si un aspect acquis a été intégré à sa Couverture, la perte de cette facette entraîne aussi une perte de Couverture et un jet de glitch permanent.</p><hr><p class=\"cofd-fr-source\"><em>Demon : La Damnation, p. 187–190</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-rules-pactes-redaction-et-rupture",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 187,
+        "originalName": "Pactes — rédaction et rupture",
+        "contentVersion": "0.10.0",
+        "folderPath": "Pactes",
+        "sourceEndPage": 190
+      }
+    }
+  },
+  {
+    "name": "Pacte d’âme",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un pacte d’âme est signé dans le sang par les deux parties. Il coûte un point permanent de Volonté au lieu du coût de base temporaire, plus la dépense temporaire due à l’éventuel déséquilibre des clauses. L’âme peut fournir une identité complète au démon. Le livre détaille la prise de possession et les effets d’une destruction du support aux p. 188–190.</p><hr><p class=\"cofd-fr-source\"><em>Demon : La Damnation, p. 188–190</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dtd-rules-pacte-dame",
+        "sourceBook": "Demon : La Damnation",
+        "sourcePage": 188,
+        "originalName": "Pacte d’âme",
+        "contentVersion": "0.10.0",
+        "folderPath": "Pactes",
+        "sourceEndPage": 190
+      }
+    }
+  }
+]

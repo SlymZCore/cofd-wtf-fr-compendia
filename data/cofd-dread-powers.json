@@ -1,0 +1,1017 @@
+[
+  {
+    "name": "Maître des bêtes",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature domine les bêtes inférieures. En dépensant <strong>1 Volonté</strong>, elle peut faire apparaître un essaim de vermine, de petits animaux, de poissons ou d’oiseaux appropriés à sa nature. Ces animaux obéissent à ses ordres et elle peut communiquer clairement avec eux. Elle peut également utiliser ce pouvoir sur un seul animal plus grand.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 145 — BEASTMASTER</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-beastmaster",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 145,
+        "originalName": "BEASTMASTER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Horreur caméléon",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature peut se fondre dans son environnement, reproduisant non seulement les couleurs mais aussi les textures et caractéristiques de ce qui l’entoure. Tous les jets visant à la percevoir subissent <strong>−3</strong>, porté à <strong>−6</strong> si elle reste immobile.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 145 — CHAMELEON HORROR</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-chameleon-horror",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 145,
+        "originalName": "CHAMELEON HORROR",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Discorporation",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Si la créature subit des dégâts qui devraient la tuer — ou même si elle souhaite simplement fuir la scène — elle peut se discorporer : son corps se dissout en un immense essaim de vermine, charognards ou autres petites créatures répugnantes qui fuient dans toutes les directions. Si une seule s’échappe, l’esprit de la créature survit. Elle peut se reformer dès la scène suivante, ou nécessiter une heure, une journée, voire davantage pour reconstituer son corps.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 145 — DISCORPORATE</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-discorporate",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 145,
+        "originalName": "DISCORPORATE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Œil espion",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature dispose d’une forme précise de vision à distance. Elle peut voir à travers toute caméra de surveillance reliée à un réseau auquel elle accède, à travers les yeux d’un corbeau qu’elle a touché, ou arracher son propre œil pour laisser l’organe sanglant observer à sa place. Utiliser cette capacité coûte <strong>1 Volonté par heure</strong>. La créature reste consciente de son environnement pendant qu’elle surveille ainsi.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 145 — EYE SPY</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-eye-spy",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 145,
+        "originalName": "EYE SPY",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Élémentaire de feu",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le corps de la créature est fait de feu, ou elle peut enflammer et carboniser sa propre chair. Toute personne à moins d’un yard subit <strong>3 dégâts létaux par tour</strong>. La créature est immunisée contre les dégâts de chaleur ou de feu.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 145 — FIRE ELEMENTAL</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-fire-elemental",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 145,
+        "originalName": "FIRE ELEMENTAL",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Influence",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Comme un esprit ou un fantôme, cette Horreur possède une Influence sur un phénomène donné. Utiliser l’Influence coûte de la <strong>Volonté</strong> au lieu d’Essence et ne nécessite aucun jet, sauf si l’activation est directement opposée par un personnage. Pour les actions contestées ou résistées, choisissez une réserve <strong>Attribut + Compétence</strong> adaptée à la nature du monstre.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 145 — INFLUENCE (• TO •••••)</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-influence",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 145,
+        "originalName": "INFLUENCE (• TO •••••)",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Gremlin",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les appareils mécaniques et électriques tombent en panne en présence de la créature : lumières qui vacillent, téléphones sans réception, télévisions et machines qui s’allument ou s’éteignent seules. En outre, la créature peut dépenser <strong>1 Volonté</strong> pour désactiver un appareil mécanique ou électrique, ou en prendre le contrôle. Cet effet peut transformer un bonus d’équipement en pénalité ou, si l’appareil peut blesser, permettre à la créature d’attaquer le personnage qui le tient ou se trouve à proximité avec une réserve appropriée. L’attaque inflige des dégâts létaux et utilise le bonus d’équipement de l’appareil comme modificateur de dégâts.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 145 — GREMLIN</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-gremlin",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 145,
+        "originalName": "GREMLIN",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Terrain familier",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature possède un type précis de terrain familier sur lequel elle bénéficie de bonus surnaturels : bâtiment, bosquet, sang d’une proie fraîchement tuée, cendres d’une maison incendiée, etc. Sur ce terrain, elle ajoute <strong>+3 à toutes ses réserves Physiques et à ses jets d’Influence</strong>, réduit tous les dégâts qu’elle subit de <strong>3</strong> et gagne <strong>+3</strong> aux jets pour résister aux effets surnaturels.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 145 — HOME GROUND</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-home-ground",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 145,
+        "originalName": "HOME GROUND",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Sens du chasseur",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature possède des sens extraordinairement aiguisés envers un type précis de proie — roux, adolescents, descendants des hommes qui l’ont tuée, etc. Contre cette proie, elle gagne <strong>+4 à tous les jets de Perception</strong> et bénéficie de <strong>9-again</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 145 — HUNTER&#x27;S SENSES</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-hunters-senses",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 145,
+        "originalName": "HUNTER'S SENSES",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Regard hypnotique",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le regard de la créature charme et ensorcelle. Lorsqu’elle croise celui de la cible, elle peut dépenser <strong>1 Volonté</strong> et effectuer <strong>Présence + Persuasion</strong>, contesté par le <strong>Sang-froid</strong> de la cible. En cas de succès, la créature est considérée comme bénéficiant d’une <strong>Impression parfaite</strong> contre la cible pour les manœuvres sociales jusqu’à la fin de la scène.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 145 — HYPNOTIC GAZE</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-hypnotic-gaze",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 145,
+        "originalName": "HYPNOTIC GAZE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Immortel",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature n’est pas soumise aux lois mortelles de la vie et de la mort. Elle n’est pas indestructible, mais si elle est tuée par autre chose que son fléau, elle revient simplement lors d’une scène ultérieure comme si rien ne s’était passé. Même détruite par son fléau, elle n’est jamais réellement disparue : un rituel maudit, une conjonction astrologique ou un événement improbable peut toujours permettre son retour dans une histoire future.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 145 — IMMORTAL</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-immortal",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 145,
+        "originalName": "IMMORTAL",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Sursaut horrifique",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature apparaît soudainement ou se remet brutalement en mouvement au moment où on la croyait neutralisée. En dépensant <strong>1 Volonté</strong>, elle peut résoudre la Condition <strong>Shaken</strong> d’un autre personnage en choisissant quelle action échouera automatiquement ; le personnage gagne normalement son Beat. Elle peut à la place dépenser 1 Volonté pour transformer cet échec automatique en <strong>échec dramatique</strong>. Dans ce cas, le personnage gagne deux Beats : un pour la résolution de la Condition et un pour l’échec dramatique.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 146 — JUMP SCARE</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-jump-scare",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 146,
+        "originalName": "JUMP SCARE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Bond prodigieux",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature peut effectuer d’immenses bonds. En dépensant <strong>1 Volonté</strong>, elle peut sauter environ quatre étages verticalement ou franchir une autoroute de six voies — ou une distance équivalente.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 146 — PRODIGIOUS LEAP</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-prodigious-leap",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 146,
+        "originalName": "PRODIGIOUS LEAP",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Folie et terreur",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le regard du monstre — ou sa voix, son contact, son sang toxique, etc. — provoque folie et terreur. En dépensant <strong>1 Volonté</strong> et en effectuant une réserve appropriée contestée par le <strong>Sang-froid</strong> de la victime, l’Horreur peut lui infliger l’une des Conditions suivantes : <strong>Guilty, Shaken ou Spooked</strong>. Pour <strong>3 Volonté</strong>, elle peut à la place infliger <strong>Broken, Fugue ou Madness</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 146 — MADNESS AND TERROR</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-madness-and-terror",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 146,
+        "originalName": "MADNESS AND TERROR",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Labyrinthe",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature peut transformer l’intérieur d’un bâtiment en architecture impossible digne d’Escher. En dépensant <strong>3 Volonté</strong> et en touchant le bâtiment, elle change ses pièces et couloirs en un dédale qui se replie sur lui-même pendant une heure. Toute autre personne essayant de quitter la zone ou d’atteindre un endroit précis doit réussir <strong>Astuce + Sang-froid − Résolution de la créature</strong> à chaque tentative ; en cas d’échec, elle ne progresse pas et s’égare davantage.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 146 — MAZE</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-maze",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 146,
+        "originalName": "MAZE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Miracle",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le monstre peut accomplir des prodiges miraculeux à la demande des humains. Les miracles comprennent notamment :</p><ul><li>retirer ou appliquer n’importe quelle Condition ou Tilt — ou une affliction analogue non représentée par ces mécaniques ;</li><li>accorder n’importe quel Atout, Compétence ou Attribut à <strong>5 points</strong> ;</li><li>causer la mort de quelqu’un ;</li><li>accomplir une Aspiration de la victime.</li></ul><p>L’Horreur ne peut accomplir aucun de ces prodiges sans qu’un humain vivant le lui demande explicitement. Certaines peuvent satisfaire presque n’importe quel souhait ; d’autres n’accordent qu’un type de demande très précis. Le miracle peut aussi provenir d’une partie du monstre plutôt que du monstre lui-même.</p><p>La plupart des Horreurs ne peuvent accorder qu’un à trois souhaits à une même personne. Enfin, cette magie a toujours un prix : lorsque l’Horreur exauce un souhait, <strong>une Aspiration de la victime est détruite définitivement</strong>. Le personnage ne pourra jamais l’accomplir ni la remplacer par une autre Aspiration.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 146 — MIRACLE</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-miracle",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 146,
+        "originalName": "MIRACLE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Forme de brume",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>En dépensant <strong>1 Volonté</strong>, la créature peut devenir gazeuse : air pur, miasme brumeux, nuage de feuilles ou essaim de corbeaux. Cette forme dure une scène ou jusqu’à ce qu’elle la quitte ; elle peut voler à sa Vitesse de base, passer par des fissures et contourner les obstacles en s’écoulant autour d’eux.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 147 — MIST FORM</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-mist-form",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 147,
+        "originalName": "MIST FORM",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Armes naturelles",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature est dotée d’armes naturelles redoutables : mâchoires, serres, éperons osseux, lames métalliques, etc. Leur <strong>modificateur d’arme</strong> et leur <strong>perforation d’armure</strong> sont tous deux égaux au nombre de points dans ce Pouvoir d’effroi. Si l’arme naturelle comprend une morsure, la créature n’a pas besoin d’établir une lutte avant de mordre.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 147 — NATURAL WEAPONS (• TO •••)</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-natural-weapons",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 147,
+        "originalName": "NATURAL WEAPONS (• TO •••)",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Numen",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>À la place d’un Pouvoir d’effroi, la créature peut choisir un Numen parmi les règles des Entités éphémères. Le Numen coûte de la <strong>Volonté</strong> au lieu d’Essence et, s’il possède une réserve de dés, choisissez une combinaison <strong>Attribut + Compétence</strong> appropriée à l’Horreur.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 147 — NUMEN</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-numen",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 147,
+        "originalName": "NUMEN",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Connaître l’âme",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature peut voir les profondeurs de l’âme de sa victime. En dépensant <strong>1 Volonté</strong>, elle apprend automatiquement sa Vertu, son Vice, ses Aspirations et son Intégrité actuelle. En dépensant un point de Volonté supplémentaire, elle apprend les circonstances du plus récent point de rupture raté ; chaque point supplémentaire révèle un point de rupture plus ancien. Si elle utilise ensuite ces connaissances contre la victime, elle obtient un <strong>succès exceptionnel avec trois succès ou plus</strong> sur le jet concerné.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 147 — KNOW SOUL</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-know-soul",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 147,
+        "originalName": "KNOW SOUL",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Saccade de réalité",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La présence de la créature fait convulser la réalité, lui permettant de clignoter d’un endroit à l’autre. Lorsqu’elle se déplace, elle peut dépenser réflexivement <strong>1 Volonté</strong> pour se transloquer vers n’importe quel endroit visible situé jusqu’à sa Vitesse en mètres. Aux yeux des témoins, elle disparaît et réapparaît par saccades. Elle gagne ainsi <strong>+2 Défense</strong> pour le tour.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 147 — REALITY STUTTER</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-reality-stutter",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 147,
+        "originalName": "REALITY STUTTER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Régénération",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature possède une régénération extraordinaire. Une fois par tour, en action réflexive, elle peut dépenser jusqu’à <strong>1 Volonté par point</strong> dans ce Pouvoir d’effroi. Chaque point dépensé soigne <strong>1 dégât létal</strong> ou <strong>2 dégâts contondants</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 147 — REGENERATE (• TO •••••)</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-regenerate",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 147,
+        "originalName": "REGENERATE (• TO •••••)",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Entrave",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature peut créer une entrave capable d’emprisonner ses victimes : toiles collantes, racines agrippantes, câbles fouettants, etc. En dépensant <strong>1 Volonté</strong>, elle désigne une zone allant jusqu’à <strong>10 yards carrés</strong> et peut tenter d’agripper toutes les victimes dans cette zone avec l’entrave, en utilisant ses propres Attributs et Compétences avec <strong>+3 dés</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 147 — SNARE</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-snare",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 147,
+        "originalName": "SNARE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Voleur de peau",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature peut voler le visage et la peau d’une autre personne. Elle doit d’abord tuer la victime, puis dépenser <strong>2 Volonté</strong> et fusionner les traits du cadavre avec les siens. Le changement est permanent : elle ne peut pas reprendre un visage ou une apparence antérieurs.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 147 — SKIN-TAKER</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-skin-taker",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 147,
+        "originalName": "SKIN-TAKER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Voleur d’âme",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature peut voler les âmes humaines, pour se nourrir ou par pur sadisme. Lorsque vous lui attribuez ce pouvoir, définissez une restriction ou condition à remplir : convaincre la victime d’offrir son âme volontairement, la ramener dans son repaire et la fixer à une machine infernale, etc.</p><p>Une fois la condition remplie, la créature peut dépenser <strong>3 Volonté</strong> et effectuer une réserve appropriée, contestée par la <strong>Résolution</strong> de la victime. Si elle réussit, elle vole l’âme et inflige la Condition <strong>Soulless</strong>. La victime ou ses alliés peuvent éventuellement restaurer l’âme — en tuant la créature, en s’introduisant dans son repaire pour retrouver le bon réceptacle, ou par une autre solution adaptée.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 147 — SOUL THIEF</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-soul-thief",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 147,
+        "originalName": "SOUL THIEF",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Entrée surprise",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Peu importe à quel point ses victimes se croient en sécurité : en dépensant <strong>1 Volonté</strong>, la créature peut apparaître soudainement dans la scène — depuis un angle impossible, un reflet ou en traversant simplement le mur. Tout personnage témoin de cette entrée doit réussir un jet réflexif de <strong>Résolution + Sang-froid</strong> ou acquérir la Condition <strong>Shaken</strong>.</p><p>Si les personnages ont activement pris des mesures appropriées pour l’empêcher d’entrer — portes barricadées, miroirs brisés, etc. — il lui faut un tour entier pour forcer le passage, laissant aux personnages le temps de réagir. Sinon, elle apparaît en action réflexive et peut encore entreprendre une action avant que quiconque ne puisse réagir.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 148 — SURPRISE ENTRANCE</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-surprise-entrance",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 148,
+        "originalName": "SURPRISE ENTRANCE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Toxique",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature possède une morsure empoisonnée ou infectieuse, ou sa simple présence est pestilentielle. À <strong>•</strong>, ce pouvoir inflige la version modérée du Tilt <strong>Empoisonné</strong> ou <strong>Malade</strong> ; à <strong>••</strong>, il inflige la version grave. Selon la nature de l’Horreur, cela peut se produire automatiquement lorsqu’elle inflige des dégâts, ou nécessiter <strong>1 Volonté</strong> et un jet approprié contesté par la <strong>Vigueur</strong> de la victime.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 148 — TOXIC (• OR ••)</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-toxic",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 148,
+        "originalName": "TOXIC (• OR ••)",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Indestructible",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature est presque indestructible. Toute attaque qui n’obtient pas un succès exceptionnel ne lui inflige qu’<strong>1 dégât contondant</strong>. Les succès exceptionnels infligent leurs dégâts normalement. Si la créature possède une faiblesse particulière, les attaques exploitant cette faiblesse ignorent ce pouvoir.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 148 — UNBREAKABLE</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-unbreakable",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 148,
+        "originalName": "UNBREAKABLE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Marche aux murs",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La créature peut marcher sur les murs et même s’accrocher au plafond, tout en se déplaçant à sa Vitesse complète.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 148 — WALL CLIMB</em></p></div>",
+      "rating": 1,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-dread-wall-climb",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 148,
+        "originalName": "WALL CLIMB",
+        "contentVersion": "0.4.1"
+      }
+    }
+  }
+]

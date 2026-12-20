@@ -1,0 +1,576 @@
+[
+  {
+    "name": "Voleur de peau",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Aussi macabre soit-elle, cette Facette permet à l’Uratha d’enfiler la peau d’une victime comme s’il s’agissait de son propre pelage.</p><p><strong>Coût :</strong> <strong>5 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>La Facette ne peut être utilisée qu’en <strong>Hishu</strong>. L’Uratha doit écorcher un humain ou un animal prédateur d’une taille approximativement comparable à celle d’un loup — assez pour pouvoir au minimum porter la peau sur ses épaules — puis la revêtir. Après le paiement de l’Essence, sa peau ondule et se déforme avant de reproduire l’apparence, l’ossature et la musculature du défunt.</p><p>S’il s’agit d’un humain, l’Uratha devient une <strong>copie physiquement parfaite</strong> de la proie jusqu’à ce qu’il abandonne volontairement la peau volée ou se métamorphose, déchirant alors la gaine dans le sang. S’il s’agit d’un animal, sa forme <strong>Urhan</strong> devient une copie du prédateur tué pendant <strong>un mois lunaire</strong>, sans changer ses Traits. En dépensant <strong>1 Volonté</strong>, l’Uratha peut conserver indéfiniment cette apparence d’Urhan, jusqu’à ce qu’il copie un autre animal ou choisisse de reprendre celle d’un loup. Qu’il imite un humain ou un animal, <strong>ses yeux restent toujours les siens</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 136 — SKIN THIEF</em></p></div>",
+      "cost": {
+        "value": 5,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "wolf",
+      "level": 1,
+      "gift": "Don du Changement"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-skin-thief",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 136,
+        "originalName": "SKIN THIEF",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Changement",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Regard de la Lune",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Uratha attire dans son regard la brillante folie de la Lune ; ses yeux deviennent un instant d’argent pur.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>L’Uratha vise un seul humain qui peut clairement voir ses yeux. La proie subit tous les effets de la <strong>Lunacie comme si l’Uratha était en Gauru</strong>, et l’Uratha choisit laquelle des trois Conditions de Lunacie lui est infligée.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 136 — GAZE OF THE MOON</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "wolf",
+      "level": 1,
+      "gift": "Don du Changement"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-gaze-of-the-moon",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 136,
+        "originalName": "GAZE OF THE MOON",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Changement",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Étreinte de Luna",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Uratha possédant cette Facette peut changer de sexe aussi facilement qu’il ou elle change de forme.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>La Facette change le sexe de l’Uratha jusqu’à la prochaine utilisation d’Étreinte de Luna, qui permet de revenir à l’état précédent. Le changement est <strong>biologiquement complet et fonctionnel</strong>. L’apparence se transforme de sorte que l’Uratha ressemble désormais fortement à un frère ou une sœur jumeau de son ancienne apparence.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 136 — LUNA’S EMBRACE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "wolf",
+      "level": 1,
+      "gift": "Don du Changement"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-lunas-embrace",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 136,
+        "originalName": "LUNA’S EMBRACE",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Changement",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Forme du Père",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Uratha peut prendre la forme Gauru sans devoir continuellement attaquer ni risquer de tomber dans le Kuruth. Cette Facette appelle la forme de Père Loup tout en réprimant la folie sanguinaire de Mère Lune.</p><p><strong>Coût :</strong> Aucun.</p><p>L’Uratha peut passer en <strong>Gauru hors combat sans tomber dans le Kuruth</strong>. Elle perd toutefois plusieurs avantages : sa régénération fonctionne comme dans ses autres formes, elle ne bénéficie pas automatiquement du combat <em>Down and Dirty</em>, et elle provoque la Lunacie comme si elle était en <strong>Urshul</strong>.</p><p>La rage réprimée brûle et accumule de la pression. Si l’Uratha effectue une attaque ou subit pendant la scène plus de dégâts létaux que son <strong>Renom de Pureté</strong>, la Facette prend fin et elle suit les règles normales de Gauru. En outre, prendre Gauru sans combattre va contre les attentes ancestrales de Père Loup : <strong>changer de forme pour mettre fin à cette Facette constitue un point de rupture vers la Chair</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 137 — THE FATHER’S FORM</em></p></div>",
+      "cost": {
+        "value": 0,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "wolf",
+      "level": 1,
+      "gift": "Don du Changement"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-the-fathers-form",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 137,
+        "originalName": "THE FATHER’S FORM",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Changement",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Chair de vif-argent",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>À son ordre, la chair de l’Uratha coule comme du mercure et brouille les frontières entre les formes qu’elle peut prendre.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 scène.</p><p>À chaque utilisation, l’Uratha transforme une partie de sa forme actuelle pour emprunter un seul bénéfice à une autre forme :</p><ul><li><strong>Sens aiguisés</strong> — +3 aux jets de Perception (Hishu).</li><li><strong>Mains préhensiles</strong> — les pattes deviennent des mains capables de saisir et manipuler (Urshul, Urhan).</li><li><strong>Foulée rapide</strong> — +2 Vitesse (Hishu, Dalu, Gauru).</li><li><strong>Serres rasoirs</strong> — griffes infligeant 1L (Hishu, Dalu, Urhan).</li><li><strong>Gueule d’homme</strong> — peut parler clairement les langues humaines mais perd toute attaque de morsure (Urshul, Urhan).</li></ul><p>D’autres modifications sont possibles avec l’accord du joueur et du Conteur. En <strong>Urhan</strong> ou <strong>Hishu</strong>, toute modification manifestement contre-nature fait provoquer à l’Uratha la <strong>Lunacie comme s’il était en Dalu</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 137 — QUICKSILVER FLESH</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "wolf",
+      "level": 1,
+      "gift": "Don du Changement"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-quicksilver-flesh",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 137,
+        "originalName": "QUICKSILVER FLESH",
+        "contentVersion": "0.4.3",
+        "gift": "Don du Changement",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Sens aiguisés",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le moindre détail, aussi subtil soit-il, peut faire la différence entre la réussite de la chasse et son échec.</p><p><strong>Coût :</strong> Aucun.</p><p><strong>Durée :</strong> Permanente.</p><p>L’Uratha obtient un <strong>succès exceptionnel sur les jets de Perception avec trois succès au lieu de cinq</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 137 — HONED SENSES</em></p></div>",
+      "cost": {
+        "value": 0,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "Permanent",
+      "giftType": "wolf",
+      "level": 1,
+      "gift": "Don de la Chasse"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-honed-senses",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 137,
+        "originalName": "HONED SENSES",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Chasse",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Intimider la proie",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Tout le monde tremble lorsque les loups-garous chassent. La proie sait que l’Uratha possédant cette Facette est un adversaire implacable que rien n’arrêtera.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p>L’Uratha dépense 1 Essence lorsqu’elle active son <strong>Aspect du chasseur</strong>. La Condition associée devient <strong>Persistante</strong> ; la proie gagne un Beat lorsqu’elle transforme en échec critique un jet réussi contre le loup-garou.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 137 — COW THE PREY</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "",
+      "giftType": "wolf",
+      "level": 1,
+      "gift": "Don de la Chasse"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-cow-the-prey",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 137,
+        "originalName": "COW THE PREY",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Chasse",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Parler aux bêtes",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La langue primale de l’Uratha maîtrise aisément les langages des bêtes et des oiseaux.</p><p><strong>Coût :</strong> Aucun.</p><p><strong>Durée :</strong> Permanente.</p><p>L’Uratha peut <strong>communiquer avec tout animal connu et le comprendre</strong>. Les animaux peuvent avoir une compréhension limitée du monde et sont susceptibles d’avoir peur d’un loup-garou, mais cette Facette permet à l’Uratha d’effectuer des <strong>manœuvres sociales contre un animal</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 137 — BEAST TALKER</em></p></div>",
+      "cost": {
+        "value": 0,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "Permanent",
+      "giftType": "wolf",
+      "level": 1,
+      "gift": "Don de la Chasse"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-beast-talker",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 137,
+        "originalName": "BEAST TALKER",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Chasse",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Chasseur infatigable",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Peu importe la longueur de la chasse ou les lieux où elle la mène : la chasseuse endure.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 jour.</p><p>Tant que la Facette est active et que l’Uratha possède la <strong>Condition Siskur-Dah</strong>, elle ignore jusqu’à son <strong>Renom de Pureté</strong> en pénalités provenant de la fatigue, de l’épuisement et du mauvais moral. Elle peut également ignorer les Conditions qui l’empêcheraient de dépenser de la Volonté, tant que l’action concernée la rapproche de l’aboutissement de la chasse. Elle n’a même pas besoin de manger ni de boire. Ce bénéfice ne peut cependant être maintenu plus de <strong>Renom de Pureté jours consécutifs</strong> ; ensuite, elle doit se gorger de nourriture et boire pendant au moins une journée de repos.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 137 — TIRELESS HUNTER</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 day",
+      "giftType": "wolf",
+      "level": 1,
+      "gift": "Don de la Chasse"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-tireless-hunter",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 137,
+        "originalName": "TIRELESS HUNTER",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Chasse",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Piste impossible",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Tous les Uratha sont d’excellents chasseurs ; ceux qui possèdent cette Facette surpassent leurs semblables. Leurs sens sont accordés à des traces inhabituelles, voire impossibles : photons perturbés par l’ombre de la proie, ondulations d’air qui se résorbent lentement, poignée de main électromagnétique d’un smartphone avec un point d’accès sans fil — tout laisse une piste.</p><p><strong>Coût :</strong> Aucun ou <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p><strong>Durée :</strong> 1 scène.</p><p>Lors des jets de <strong>Pistage</strong>, l’Uratha ajoute <strong>2 succès à chaque jet réussi</strong>. Aucun succès n’est ajouté si le jet échoue. De plus, elle peut dépenser <strong>1 Essence</strong> pour supprimer tous les modificateurs négatifs dus à l’âge de la piste, puis dépenser de l’Essence supplémentaire pour annuler la pénalité chaque fois que la piste devrait se dégrader à cause des conditions environnementales. Peu importe l’ancienneté de la trace ou l’hostilité du temps : un Uratha possédant cette Facette peut toujours trouver quelque chose à suivre.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 137 — IMPOSSIBLE SPOOR</em></p></div>",
+      "cost": {
+        "value": 0,
+        "misc": "ou 1 pour l’effet optionnel"
+      },
+      "action": "Reflexive",
+      "duration": "1 scene",
+      "giftType": "wolf",
+      "level": 1,
+      "gift": "Don de la Chasse"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-impossible-spoor",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 137,
+        "originalName": "IMPOSSIBLE SPOOR",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Chasse",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Facettes réfléchies",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Un loup-garou est une arme chargée de Dons. À la manière d’un tir d’artillerie guidé, cette Facette permet à la meute d’orienter sa puissance.</p><p><strong>Coût :</strong> <strong>+1 Essence</strong>.</p><p><strong>Durée :</strong> Spéciale.</p><p>L’Uratha peut utiliser ses Dons contre une proie qu’elle ne perçoit pas elle-même, tant qu’<strong>un de ses compagnons de meute peut la percevoir</strong>. Cela coûte 1 Essence de plus que le coût normal de la Facette utilisée. La louve ne sait pas automatiquement quand son compagnon voit la proie ; il faut donc coordonner l’action par d’autres Dons, signaux ou technologies.</p><p>Elle peut également transférer sur un compagnon une Facette qui <strong>renforce l’utilisateur</strong> plutôt que de viser une proie. Elle active la Facette en payant +1 Essence et ses effets apparaissent sur le compagnon choisi. Elle ne peut pas la réactiver tant que le transfert reste actif, mais peut l’annuler par une action réflexive. Dans les deux cas, la portée maximale est un nombre de miles égal au <strong>Renom de Ruse</strong> de l’Uratha.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 138 — REFLECTED FACETS</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": "supplémentaire au coût normal de la Facette"
+      },
+      "action": "Instant",
+      "duration": "Special",
+      "giftType": "wolf",
+      "level": 1,
+      "gift": "Don de la Meute"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-reflected-facets",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 138,
+        "originalName": "REFLECTED FACETS",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Meute",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Abattre la proie",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Une meute d’Uratha agissant de concert offre un spectacle glorieux — et souvent mortel.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p>L’Uratha peut utiliser cette Facette lorsqu’elle touche un ennemi qui a été blessé par un compagnon de meute depuis son tour précédent. Elle choisit l’un des effets suivants à appliquer à la proie :</p><ul><li><strong>−2</strong> à la prochaine réserve de dés de la proie.</li><li><strong>+2 à la Défense</strong> de l’Uratha contre la proie pendant un tour.</li><li>Le Tilt <strong>Renversé</strong>, à condition que la Défense de la proie contre l’attaque ait été de 0.</li></ul><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 138 — DOWN THE PREY</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "",
+      "giftType": "wolf",
+      "level": 1,
+      "gift": "Don de la Meute"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-down-the-prey",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 138,
+        "originalName": "DOWN THE PREY",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Meute",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Colère du totem",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_mental.occult",
+          "werewolf_renown.honor"
+        ],
+        "macro": "",
+        "comment": "contre Puissance + Finesse + Résistance .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le loup-garou injecte la Rage meurtrière dans le totem et le force à prendre forme physique ; une enveloppe semblable au Gauru se forme précipitamment autour de lui. Le totem n’est alors plus lui-même : c’est un meurtrier en plein Kuruth qui ne distingue plus que « meute » et « pas meute ». La plupart des totems considèrent cette Facette comme une violation de leur pacte avec la meute, même ceux qui aiment la violence. Son usage peut profondément affecter la relation entre totem et meute.</p><p><strong>Coût :</strong> <strong>5 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Présence + Occultisme + Honneur</strong> contre <strong>Puissance + Finesse + Résistance</strong>.</p><p><strong>Action :</strong> Contestée.</p><p>Le totem gagne immédiatement la Condition <strong>Matérialisé</strong>. La Facette lui impose une enveloppe charnelle évoquant le Gauru. Il gagne <strong>Puissance +3, Finesse +1, Résistance +2 et Taille 7</strong>, ce qui modifie également ses Traits dérivés de <strong>Corpus +2, Initiative +1, Vitesse +4</strong>. Il applique sa Défense contre les armes à feu, provoque la Lunacie et utilise la capacité <strong>Peur primale</strong> comme un Gauru.</p><p>Poussé par la rage, le totem suit les règles d’un loup-garou en <strong>Basu-Im</strong>, mais n’attaque aucun compagnon possédant l’Atout Totem. Les autres membres de la meute peuvent tomber en Basu-Im à cause de ses actions. Le totem perd <strong>1 Essence par tour</strong>. À 0 Essence, ou si l’Uratha qui a utilisé la Facette le renvoie, il explose en éphémère dans un dernier hurlement.</p><p>Après son renvoi, le totem se retire de la meute. Pendant <strong>un jour par tour</strong> durant lequel il était actif, la meute ne peut bénéficier d’aucun de ses bonus ni utiliser les Dons ou rites qui dépendent de sa présence, y compris cette Facette.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 138 — TOTEM’S WRATH</em></p></div>",
+      "cost": {
+        "value": 5,
+        "misc": ""
+      },
+      "action": "Contested",
+      "duration": "",
+      "giftType": "wolf",
+      "level": 1,
+      "gift": "Don de la Meute"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-totems-wrath",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 138,
+        "originalName": "TOTEM’S WRATH",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Meute",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Gueule de folie",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les mâchoires de l’Uratha deviennent une source de souillure démente, infectant la proie d’un spasme de l’amour fou de la Lune.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p>Lorsque l’Uratha inflige avec succès des dégâts par une <strong>morsure</strong> à une victime vivante qui n’est pas un Uratha, celle-ci gagne la Condition <strong>Souillure lunaire (Moon Taint)</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 138 — MAW OF MADNESS</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "",
+      "giftType": "wolf",
+      "level": 1,
+      "gift": "Don de la Meute"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-maw-of-madness",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 138,
+        "originalName": "MAW OF MADNESS",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Meute",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Conscience de la meute",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La meute est une extension de l’esprit même de l’Uratha, sa vie entrelacée avec la sienne. La meute est tout.</p><p><strong>Coût :</strong> Aucun ou <strong>1 Essence</strong>.</p><p>Cette Facette donne en permanence à l’Uratha un sens général de la <strong>position relative de chacun de ses compagnons</strong>, ainsi que de son état général et de son bien-être, dans un rayon en miles égal à son <strong>Renom de Sagesse</strong>. Elle ne peut être surprise par un ennemi dont l’un de ses compagnons a conscience, ce qui rend une embuscade extrêmement difficile lorsqu’elle se trouve avec sa meute. Enfin, l’Uratha peut dépenser <strong>1 Essence</strong> pour communiquer <strong>d’esprit à esprit</strong> pendant une scène avec tout compagnon de meute qu’elle peut voir.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 138 — PACK AWARENESS</em></p></div>",
+      "cost": {
+        "value": 0,
+        "misc": "ou 1 pour la communication mentale"
+      },
+      "action": "Instant",
+      "duration": "Permanent / 1 scene telepathy",
+      "giftType": "wolf",
+      "level": 1,
+      "gift": "Don de la Meute"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-pack-awareness",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 138,
+        "originalName": "PACK AWARENESS",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Meute",
+        "renown": "Sagesse"
+      }
+    }
+  }
+]

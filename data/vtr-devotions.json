@@ -1,0 +1,931 @@
+[
+  {
+    "name": "Aura débilitante",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Majesté •, Résilience •)</p><p>Nombre de Daeva maîtrisant Célérité et Puissance affirment que Majesté ne vaut rien face à un poing capable de vous défoncer le crâne. Cette Dévotion tend à prouver le contraire. Elle tire profit de votre présence non pas pour subjuguer une foule, mais pour soumettre et affaiblir un sujet unique. Elle n’arrêtera pas complètement un assaillant, mais permettra d’égaliser les chances lors d’une bagarre.</p><p>Coût : 1 Vitae</p><p>Groupement de dés : Présence + Intimidation + Majesté contre Calme + Puissance de sang</p><p>Action : opposée ; la résistance se fait par réflexe En cas de succès, cette Dévotion retire un certain nombre de points, répartis à votre guise, à la Célérité, la Résilience et la Puissance de la victime. Pour la durée de la scène, ces points sont inutilisables, mais vous devez vous retirer vous-même autant de points de Majesté, sans dépasser le nombre de succès que vous avez obtenus. Par exemple, vous pouvez sacrifier 3 points de votre Majesté (à condition d’avoir obtenu au moins 3 succès) et en perdre l’usage pour cette scène, afin de retirer 2 points de Puissance et 1 point de Résilience à votre victime. Apprendre cette Dévotion coûte 3 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 142</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "opposée ; la résistance se fait par réflexe En cas de succès, cette Dévotion retire un certain nombre de points, répartis à votre guise, à la Célérité, la Résilience et la Puissance de la victime. Pour la durée de la scène, ces points sont inutilisables, mais vous devez vous retirer vous-même autant de points de Majesté, sans dépasser le nombre de succès que vous avez obtenus. Par exemple, vous pouvez sacrifier 3 points de votre Majesté (à condition d’avoir obtenu au moins 3 succès) et en perdre l’usage pour cette scène, afin de retirer 2 points de Puissance et 1 point de Résilience à votre victime. Apprendre cette Dévotion coûte 3 Expériences.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-aura-debilitante",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 142,
+        "originalName": "Aura débilitante",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Cauchemar ensoleillé",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Cauchemar •••••, Résilience ••)</p><p>Rien n’effraie plus la Famille que les rayons vengeurs du soleil ou la chaleur d’un feu. Certains peuvent survivre de brefs instants en plein jour, mais la plupart évitent cette lumière autant que possible. Cette Dévotion inflige à une victime endormie le calvaire d’un Vampire au soleil, ainsi que d’horribles rêves liés à son contact purificateur. Au terme de ces songes diurnes, la victime se réveille terrorisée et brûlée. Cette Dévotion ne peut être utilisée que contre la Famille. Son apprentissage coûte 4 Expériences.</p><p>Coût : 1 Vitae</p><p>Groupement de dés : Manipulation + Empathie + Cauchemar contre Calme + Puissance de sang</p><p>Action : opposée ; la résistance se fait par réflexe Une fois utilisée avec succès, cette Dévotion reste active un nombre de nuits égal aux succès obtenus. Dès lors, la victime, que vous devez avoir touchée, subit toutes les blessures dues au soleil que vous recevez quand elle est endormie. Vous subissez également les dégâts. Les blessures peuvent réveiller la victime, auquel cas elle reçoit l’État Terrifié (voir p. 307).</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 142</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "opposée ; la résistance se fait par réflexe Une fois utilisée avec succès, cette Dévotion reste active un nombre de nuits égal aux succès obtenus. Dès lors, la victime, que vous devez avoir touchée, subit toutes les blessures dues au soleil que vous recevez quand elle est endormie. Vous subissez également les dégâts. Les blessures peuvent réveiller la victime, auquel cas elle reçoit l’État Terrifié (voir p. 307).",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-cauchemar-ensoleille",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 142,
+        "originalName": "Cauchemar ensoleillé",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Chaîne de commandement",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Domination •••, Puissance •)</p><p>Les maîtres en Domination peuvent implanter des suggestions et des ordres dans l’esprit de leurs victimes. Cette Dévotion vous permet de transmettre une seule utilisation de votre propre Domination à la victime, qui en fera usage ultérieurement. Il vous faut expliquer clairement contre qui elle devra utiliser ce don, et comment. Vous pouvez donner une description générale comme « la première personne à porter du rouge que tu verras », ou spécifique, comme « dis ceci à Gregor, à 11h45 précises ».</p><p>Coût : 2 Vitae</p><p>Groupement de dés : Intelligence + Persuasion + Domination contre Résolution + Puissance de sang</p><p>Action : opposée ; la résistance se fait par réflexe La victime n’est pas forcée de résister si elle ne le désire pas. En cas de succès, vous implantez un de vos effets de Domination chez la victime. Au moment indiqué, celle-ci utilisera le commandement de Domination comme vous le lui avez expliqué, avec votre groupement de dés et non le sien. Apprendre cette Dévotion coûte 2 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 142</em></p></div>",
+      "cost": "2 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "opposée ; la résistance se fait par réflexe La victime n’est pas forcée de résister si elle ne le désire pas. En cas de succès, vous implantez un de vos effets de Domination chez la victime. Au moment indiqué, celle-ci utilisera le commandement de Domination comme vous le lui avez expliqué, avec votre groupement de dés et non le sien. Apprendre cette Dévotion coûte 2 Expériences.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-chaine-de-commandement",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 142,
+        "originalName": "Chaîne de commandement",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Conditionnement",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Domination ••••)</p><p>Pendant plusieurs semaines, vous conditionnez votre victime en la forçant à répéter sans cesse les mêmes tâches jusqu’à ce qu’elle ne puisse plus résister à votre voix. Vous finissez par exercer un tel contrôle sur elle qu’elle parvient à peine à exprimer ses pensées ou ses sentiments. Elle n’est plus qu’une coquille vide qui attend les ordres de son maître.</p><p>Coût : aucun</p><p>Groupement de dés : Astuce + Subterfuge + Domination contre Résolution + Puissance de sang Condition : vous devez avoir infligé l’État Hypnotisé à la victime. Conditionnement ne peut être utilisé sur une même victime qu’une fois toutes les deux nuits.</p><p>Action : instantanée Résultats possibles</p><p>Échec critique : la victime reprend le dessus de façon spectaculaire. Elle résout l’État Hypnotisé et conserve le bonus pour y résister pendant une semaine.</p><p>Échec : vous ne parvenez pas à forcer votre victime à répéter la même tâche pour le moment.</p><p>Succès : la volonté de votre victime cède. Vous lui infligez l’État Servile (p. 307).</p><p>Succès exceptionnel : La volonté de votre victime ploie complètement sous le poids écrasant de vos ordres. Vous lui infligez l’État Servile, et elle reçoit une coche supplémentaire. Chaque fois que vous infligez l’État Servile à un personnage, faites une coche ou autre marque au-dessus d’un des points de Volonté de ce dernier, en commençant par la gauche. Chaque point ne peut avoir qu’une seule coche. Si l’État Servile disparaît naturellement, retirez la coche la plus à droite. Quand chacun des points de Volonté porte une coche, l’État Servile est remplacé par Soumis (p. 307). Apprendre cette Dévotion coûte 2 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 142–143</em></p></div>",
+      "cost": "aucun",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "instantanée Résultats possibles",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-conditionnement",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 142,
+        "originalName": "Conditionnement",
+        "contentVersion": "0.10.0",
+        "folderPath": "",
+        "sourceEndPage": 143
+      }
+    }
+  },
+  {
+    "name": "Convocation",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Domination •••• ou Majesté ••••)</p><p>Vous orientez votre esprit vers quelqu’un que vous connaissez, où qu’il soit, et vous le convoquez à vos côtés. La victime sait que vous réclamez sa présence et ne reculera devant rien pour vous rejoindre. La Convocation n’est pas instantanée, mais la victime n’hésitera pas à vider son compte en banque ou à voler ses amis et sa famille pour faire le voyage. Elle sait qui l’a appelée et comment le rejoindre, mais le besoin qui la pousse est une contrainte émotionnelle et non un ordre surnaturel. Elle ne se mettra pas inutilement en danger pour vous rejoindre : un Vampire reste suffisamment prudent pour se réfugier le jour, même s’il a été convoqué. Au moment où vous la convoquez, vous pouvez forcer la victime à apporter quelque chose avec elle : des armes pour défendre son maître, ou un sacrifice pour un étrange rituel de Sorcellerie sanguine. Les Damnés peuvent développer cette Dévotion s’ils disposent du niveau requis en Domination ou en Majesté. Les effets sont les mêmes, mais la Dévotion acquise reste liée à une seule Discipline. Les conditions et le groupement de dés sont déterminés quand vous la développez. Apprendre cette Dévotion coûte 2 Expériences.</p><p>Coût : 1 Vitae Condition : Domination : vous devez avoir infligé l’État Hypnotisé à la victime durant l’année passée. Majesté : vous devez avoir utilisé Révérence contre la victime durant l’année passée.</p><p>Groupement de dés : Manipulation + Persuasion + (Domination ou Majesté) contre Calme + Puissance de sang.</p><p>Action : opposée ; la résistance se fait par réflexe</p><p>Durée : une nuit Résultats possibles</p><p>Échec critique : la victime sait que vous voulez qu’elle vous rejoigne et où vous vous trouvez, mais fait tout ce qui est en son pouvoir pour vous éviter.</p><p>Échec : quelque chose empêche la victime de vous rejoindre.</p><p>Succès : la victime sait où vous êtes et éprouve le besoin soudain de vous rejoindre. Elle voyagera par le moyen le plus direct en ne s’arrêtant que si elle y est obligée. Ce besoin la tenaille jusqu’à la fin de la nuit, de votre point de vue : si vous invoquez quelqu’un qui se trouve à l’autre bout du monde, les effets durent jusqu’à l’aube de l’endroit où vous vous trouvez.</p><p>Succès exceptionnel : le besoin de la victime dure jusqu’à la journée et la nuit suivante, assez longtemps pour effectuer des voyages internationaux... ou au moins pour qu’elle trouve le moyen de traverser les océans.</p><p>Modificateurs possibles</p><p>Vous savez exactement où se trouve votre victime. Vous n’avez aucune idée de l’endroit où se trouve votre victime, mais vous savez qu’elle est dans le même domaine.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 143</em></p></div>",
+      "cost": "1 Vitae Condition : Domination : vous devez avoir infligé l’État Hypnotisé à la victime durant l’année passée. Majesté : vous devez avoir utilisé Révérence contre la victime durant l’année passée.",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "opposée ; la résistance se fait par réflexe",
+      "duration": "une nuit Résultats possibles",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-convocation",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 143,
+        "originalName": "Convocation",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Cuirasse de sang",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Puissance •••, Résilience •••••) Cette Dévotion rare permet à un ancien de se rendre totalement invulnérable pour quelques instants. Votre peau exsude votre sang, qui vous recouvre comme une armure. Même les plus puissants Damnés ne peuvent utiliser ce pouvoir plus de quelques secondes d’affilée, mais il les transforme alors en véritables dieux de sang.</p><p>Coût : 5 Vitae par tour</p><p>Groupement de dés : aucun</p><p>Action : réflexe Cette Dévotion nécessite que vous dépensiez 5 points de Vitae par tour pour devenir invulnérable. Tous les dégâts (contondants, létaux et aggravés, y compris ceux occasionnés par le feu ou le soleil) sont absorbés par votre sang avant de toucher votre peau. Rien ne peut vous blesser. Remarquez que cette Dévotion ne vous permet pas de dépenser plus de Vitae : il vous faut être capable d’en utiliser 5 points par tour pour vous en servir sans préparation. Vous pouvez dépenser les 4 premiers points lors des tours précédents, et le cinquième lorsque vous voulez recourir à cette protection. Invoquer la Cuirasse de sang reste toutefois une action réflexe et vous pouvez dépenser la Vitae après qu’un adversaire a réussi un jet d’attaque. Apprendre cette Dévotion coûte 4 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 143</em></p></div>",
+      "cost": "5 Vitae par tour",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "réflexe Cette Dévotion nécessite que vous dépensiez 5 points de Vitae par tour pour devenir invulnérable. Tous les dégâts (contondants, létaux et aggravés, y compris ceux occasionnés par le feu ou le soleil) sont absorbés par votre sang avant de toucher votre peau. Rien ne peut vous blesser. Remarquez que cette Dévotion ne vous permet pas de dépenser plus de Vitae : il vous faut être capable d’en utiliser 5 points par tour pour vous en servir sans préparation. Vous pouvez dépenser les 4 premiers points lors des tours précédents, et le cinquième lorsque vous voulez recourir à cette protection. Invoquer la Cuirasse de sang reste toutefois une action réflexe et vous pouvez dépenser la Vitae après qu’un adversaire a réussi un jet d’attaque. Apprendre cette Dévotion coûte 4 Expériences.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-cuirasse-de-sang",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 143,
+        "originalName": "Cuirasse de sang",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Culte de la personnalité",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Majesté ••••, Puissance •••)</p><p>En temps normal, Loyauté force une unique victime à l’obéissance. Cette Dévotion vous permet, quant à elle, de diffuser votre charme autour de vous et de soumettre tous ceux qui se trouvent en votre présence. Tous suivent le mouvement et vous vénèrent, excepté les plus fortes têtes.</p><p>Coût : 10 Vitae</p><p>Groupement de dés : Présence + Entregent + Majesté</p><p>Action : instantanée En cas de succès, cette Dévotion étend les effets de Loyauté à toute l’assistance, affectant tout personnage dont le total de (Calme + Puissance de sang) est inférieur à vos succès en lui infligeant l’État Dévoué. Apprendre cette Dévotion coûte 4 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 144</em></p></div>",
+      "cost": "10 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "instantanée En cas de succès, cette Dévotion étend les effets de Loyauté à toute l’assistance, affectant tout personnage dont le total de (Calme + Puissance de sang) est inférieur à vos succès en lui infligeant l’État Dévoué. Apprendre cette Dévotion coûte 4 Expériences.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-culte-de-la-personnalite",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 144,
+        "originalName": "Culte de la personnalité",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Déchirer le linceul",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Auspex ••, Puissance •)</p><p>Grâce à Auspex, la Famille peut percer le voile d’Occultation et des autres Disciplines (et pouvoirs surnaturels) que certains utilisent pour se dissimuler. Cette Dévotion octroie un surcroît de puissance qui déchire les illusions et expose leurs utilisateurs aux yeux de tous.</p><p>Coût : 2 Vitae</p><p>Groupement de dés : aucun</p><p>Action : réflexe Activez cette Dévotion lorsque vous remportez une Confrontation mentale (voir p. 125) pour percer à jour un individu utilisant une capacité de dissimulation. En plus d’être vainqueur, vous mettez immédiatement un terme à la capacité en question. La victime peut la réactiver au tour suivant si elle en a la possibilité. Apprendre cette Dévotion coûte 2 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 144</em></p></div>",
+      "cost": "2 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "réflexe Activez cette Dévotion lorsque vous remportez une Confrontation mentale (voir p. 125) pour percer à jour un individu utilisant une capacité de dissimulation. En plus d’être vainqueur, vous mettez immédiatement un terme à la capacité en question. La victime peut la réactiver au tour suivant si elle en a la possibilité. Apprendre cette Dévotion coûte 2 Expériences.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-dechirer-le-linceul",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 144,
+        "originalName": "Déchirer le linceul",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Dominer la bête inférieure",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Animalisme ••••, Domination ••)</p><p>Vous rivez votre regard à celui d’un animal pour vous emparer de son corps. Vous ne pouvez piloter de la sorte qu’un prédateur, un parasite, un charognard ou un vecteur d’épidémie, jamais une simple proie. Vous dominez complètement la conscience de l’animal que vous contrôlez comme une marionnette vivante. Pendant ce temps, votre propre corps plonge dans un état semblable à la torpeur.</p><p>Coût : 1 Vitae</p><p>Groupement de dés : Manipulation + Animaux + Animalisme - Résolution de l’animal Condition : vous devez donner 1 Vitae à boire à l’animal (compris dans le coût)</p><p>Action : réflexe Résultats possibles</p><p>Échec critique : l’animal repousse votre tentative. Pendant le reste de la nuit, vous souffrez de tics physiques liés au comportement de l’animal en question. Tous vos jets Sociaux subissent un malus de -2.</p><p>Échec : vous ne parvenez pour le moment pas à prendre le contrôle de l’animal.</p><p>Succès : vous vous emparez du corps de l’animal pour une nuit par succès. Vous utilisez ses Attributs Physiques et n’avez plus accès à vos Atouts Physiques ou de Combat. Vous pouvez rester éveillé le jour en dépensant 1 point de Volonté à l’aube, et le soleil ne vous blesse pas. Si vous ne dépensez pas de Volonté, vous réintégrez votre corps. Vous ne pouvez utiliser ni Disciplines ni Sorcellerie sanguine tant que vous occupez le corps de l’animal, mais vous disposez de ses sens, de ses armes naturelles et de ses moyens de déplacement innés. Tant que vous contrôlez son corps, le vôtre demeure dans un état de torpeur en attendant votre retour. Vous devez toujours dépenser 1 point de Vitae chaque nuit pour rester actif. Si vous restez dans le corps animal assez longtemps pour que votre propre enveloppe sombre dans la torpeur, vous la réintégrez immédiatement.</p><p>Succès exceptionnel : vous avez toujours accès à Auspex dans le corps animal. Apprendre cette Dévotion coûte 3 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 144–145</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "réflexe Résultats possibles",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-dominer-la-bete-inferieure",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 144,
+        "originalName": "Dominer la bête inférieure",
+        "contentVersion": "0.10.0",
+        "folderPath": "",
+        "sourceEndPage": 145
+      }
+    }
+  },
+  {
+    "name": "Émeute",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Animalisme ••••, Majesté •••••)</p><p>Infection sauvage confère à l’utilisateur d’Animalisme le pouvoir de provoquer des accès de rage chez un petit groupe d’individus. En l’associant à la capacité suprême de Majesté, un ancien peut déclencher un véritable chaos au sein d’une foule, qu’il s’agisse pour ceux qui la composent de s’attaquer les uns les autres, de détruire des biens ou de se livrer à d’autres comportements violents et antisociaux. Grâce à cette Dévotion, vous imposez tout le poids de votre aura prédatrice à votre entourage.</p><p>Coût : 10 Vitae</p><p>Groupement de dés : Présence + Animaux + Majesté</p><p>Action : instantanée Une fois activée, cette Dévotion affecte une vaste zone (un pâté de maisons ou un diamètre de huit cents mètres) et tous ceux qui l’occupent. Quiconque a un total de Calme + Puissance de sang inférieur au nombre de succès que vous obtenez subit les États Bestial, Hargneux et Dissolu. Les victimes s’abandonnent à des actes agressifs et primitifs. Il ne s’agit pas d’un comportement animal, mais d’une attitude purement destructrice, irresponsable et égoïste. Il peut en résulter un bain de sang à grande échelle. Utiliser cette Dévotion représente un point de rupture d’Humanité 1. Apprendre cette Dévotion coûte 5 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 145</em></p></div>",
+      "cost": "10 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "instantanée Une fois activée, cette Dévotion affecte une vaste zone (un pâté de maisons ou un diamètre de huit cents mètres) et tous ceux qui l’occupent. Quiconque a un total de Calme + Puissance de sang inférieur au nombre de succès que vous obtenez subit les États Bestial, Hargneux et Dissolu. Les victimes s’abandonnent à des actes agressifs et primitifs. Il ne s’agit pas d’un comportement animal, mais d’une attitude purement destructrice, irresponsable et égoïste. Il peut en résulter un bain de sang à grande échelle. Utiliser cette Dévotion représente un point de rupture d’Humanité 1. Apprendre cette Dévotion coûte 5 Expériences.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-emeute",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 145,
+        "originalName": "Émeute",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Envoûtement",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Majesté ••••, Occultation ••)</p><p>Majesté attire l’attention sur vous et altère les sentiments en votre faveur. Cette Dévotion y ajoute une touche d’Occultation, vous permettant de rediriger ces sentiments vers autrui, voire vers un lieu ou un objet.</p><p>Coût : 1 Vitae</p><p>Groupement de dés : Manipulation + Empathie + Majesté contre Calme + Puissance de sang</p><p>Action : opposée, la résistance se fait par réflexe En cas de succès, cette Dévotion fonctionne comme Loyauté, mais vous pouvez désigner une autre source que vous-même pour l’État Dévoué. Tous les autres paramètres restent identiques, mais la victime se retrouve à protéger et chérir un lieu, un objet ou une autre personne que vous. Il vous faut désigner d’une façon ou d’une autre cette source à la victime pour que cette Dévotion fonctionne. Apprendre cette Dévotion coûte 2 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 145</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "opposée, la résistance se fait par réflexe En cas de succès, cette Dévotion fonctionne comme Loyauté, mais vous pouvez désigner une autre source que vous-même pour l’État Dévoué. Tous les autres paramètres restent identiques, mais la victime se retrouve à protéger et chérir un lieu, un objet ou une autre personne que vous. Il vous faut désigner d’une façon ou d’une autre cette source à la victime pour que cette Dévotion fonctionne. Apprendre cette Dévotion coûte 2 Expériences.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-envoutement",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 145,
+        "originalName": "Envoûtement",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Familier immortel",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Animalisme ••, Résilience ••)</p><p>Éveiller le familier ranime un animal pour qu’il serve son maître Damné, mais la bête doit être morte. Cette Dévotion s’affranchit de l’étape intermédiaire et réveille une goule animale vivante au moment où elle trépasse. Apprendre cette Dévotion coûte 1 Expérience.</p><p>Coût : 2 Vitae</p><p>Groupement de dés : aucun</p><p>Action : instantanée Activez cette Dévotion et Éveiller le familier en même temps, tout en donnant votre Vitae à boire à un animal. Tant que ce dernier reste votre goule, la Dévotion demeure active. S’il meurt pendant cette période, il est automatiquement ranimé par Éveiller le familier, mais son existence de mort-vivant se mesure en semaines plutôt qu’en nuits.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 145</em></p></div>",
+      "cost": "2 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "instantanée Activez cette Dévotion et Éveiller le familier en même temps, tout en donnant votre Vitae à boire à un animal. Tant que ce dernier reste votre goule, la Dévotion demeure active. S’il meurt pendant cette période, il est automatiquement ranimé par Éveiller le familier, mais son existence de mort-vivant se mesure en semaines plutôt qu’en nuits.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-familier-immortel",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 145,
+        "originalName": "Familier immortel",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Fidèle serviteur",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Domination •••, Résilience •)</p><p>Cette Dévotion vous permet de transmettre via votre sang une partie de votre résistance surnaturelle afin de disposer de serviteurs et de gardes du corps plus robustes. Le sujet boit votre Vitae et subit les effets ordinaires (entretien de l’état de goule, addiction, lien de sang), puis reçoit un soupçon de votre Résilience.</p><p>Coût : 1 Vitae</p><p>Groupement de dés : aucun</p><p>Action : instantanée Quand le sujet boit votre sang, vous lui transmettez vos points de Résilience. Il lui faut toujours de la Vitae pour activer Résilience, mais l’exécution de cette Dévotion lui en confère 1 point. Il ne peut pas bénéficier de cette Dévotion s’il a déjà Résilience à un niveau supérieur ou égal au vôtre. Cette Dévotion dure une nuit. Vous pouvez renforcer ainsi un nombre de sujets égal à votre Puissance de sang. Ceux-ci acquièrent également les effets passifs de Résilience, tandis que vous ne perdez pas accès à la Discipline. Apprendre cette Dévotion coûte 2 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 145–146</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "instantanée Quand le sujet boit votre sang, vous lui transmettez vos points de Résilience. Il lui faut toujours de la Vitae pour activer Résilience, mais l’exécution de cette Dévotion lui en confère 1 point. Il ne peut pas bénéficier de cette Dévotion s’il a déjà Résilience à un niveau supérieur ou égal au vôtre. Cette Dévotion dure une nuit. Vous pouvez renforcer ainsi un nombre de sujets égal à votre Puissance de sang. Ceux-ci acquièrent également les effets passifs de Résilience, tandis que vous ne perdez pas accès à la Discipline. Apprendre cette Dévotion coûte 2 Expériences.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-fidele-serviteur",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 145,
+        "originalName": "Fidèle serviteur",
+        "contentVersion": "0.10.0",
+        "folderPath": "",
+        "sourceEndPage": 146
+      }
+    }
+  },
+  {
+    "name": "Force dans la douleur",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Résilience •••, Puissance •)</p><p>Les Damnés formés à cette Dévotion peuvent dépasser la douleur et y puiser de la force. Au premier abord, on croirait à du masochisme : les coups les plus handicapants vous renforcent et vous revigorent. Cette Dévotion convertit l’énergie d’une attaque violente en carburant pour votre Puissance.</p><p>Coût : 1 Vitae</p><p>Groupement de dés : Vigueur + Survie + Résilience</p><p>Action : réflexe Pendant 1 tour par succès, vous ne subissez aucun malus de blessure. En outre, à chaque tour où vous subissez des dégâts, vous n’avez pas besoin de dépenser de Vitae pour activer un effet de Puissance. Apprendre cette Dévotion coûte 2 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 146</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "réflexe Pendant 1 tour par succès, vous ne subissez aucun malus de blessure. En outre, à chaque tour où vous subissez des dégâts, vous n’avez pas besoin de dépenser de Vitae pour activer un effet de Puissance. Apprendre cette Dévotion coûte 2 Expériences.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-force-dans-la-douleur",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 146,
+        "originalName": "Force dans la douleur",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Force de la nature",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Protéisme ••••, Puissance ••, Résilience ••••)</p><p>La plupart des dons de Protéisme modifient votre apparence de façon subtile, ou en accord avec la nature. Aspect surnaturel va plus loin en vous conférant une mutation de nature occulte. Quand vous activez Force de la nature, votre corps subit une succession de métamorphoses accélérées. De nouveaux membres vous poussent et disparaissent en un clin d’œil. Votre peau durcit comme le roc, puis devient gélatineuse. Vous devenez réellement protéiforme, aussi changeant que l’eau d’un torrent. Résilience est toutefois nécessaire pour vous éviter de vous affaler en un tas informe.</p><p>Coût : 8 Vitae</p><p>Groupement de dés : aucun</p><p>Action : instantanée Quand vous activez Force de la nature, vous obtenez autant d’avantages d’Aspect du prédateur, Peau de bête et Aspect surnaturel que vous le souhaitez, sans payer de Vitae. Vous pouvez adopter des mutations supplémentaires ou en abandonner au prix d’une action réflexe. Une action instantanée vous permet également de retirer des points dans des Attributs Physiques pour les reporter dans d’autres, à concurrence de votre score en Protéisme. Les caractéristiques associées changent également, et ces valeurs peuvent excéder les limites ordinaires. L’effet de Force de la nature dure jusqu’à la fin de la scène. Apprendre cette Dévotion coûte 5 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 146</em></p></div>",
+      "cost": "8 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "instantanée Quand vous activez Force de la nature, vous obtenez autant d’avantages d’Aspect du prédateur, Peau de bête et Aspect surnaturel que vous le souhaitez, sans payer de Vitae. Vous pouvez adopter des mutations supplémentaires ou en abandonner au prix d’une action réflexe. Une action instantanée vous permet également de retirer des points dans des Attributs Physiques pour les reporter dans d’autres, à concurrence de votre score en Protéisme. Les caractéristiques associées changent également, et ces valeurs peuvent excéder les limites ordinaires. L’effet de Force de la nature dure jusqu’à la fin de la scène. Apprendre cette Dévotion coûte 5 Expériences.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-force-de-la-nature",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 146,
+        "originalName": "Force de la nature",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Grand manteau",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Occultation •••••)</p><p>Les esprits ne retiennent pas plus votre présence qu’une blessure ne parvient à retenir le sang, mais au lieu de choisir vos victimes une à une, vous pouvez faire disparaître tout un groupe. Vous pouvez également dissimuler vos camarades ou empêcher tout un groupe de victimes réticentes d’être perçues par l’esprit des passants pour les laisser mariner dans la peur et l’isolement.</p><p>Coût : 2 Vitae</p><p>Groupement de dés : aucun</p><p>Action : aucune Grand manteau intensifie l’effet de Toucher de l’ombre et de Manteau de nuit. En payant 2 points de Vitae supplémentaires, vous pouvez étendre l’effet de Toucher de l’ombre à un nombre de personnes égal à votre Puissance de sang (tout en respectant les conditions de Taille de cette Discipline). Vous pouvez également choisir d’activer Quidam en même temps. Si vous payez également le coût supplémentaire de Manteau de nuit pour disparaître tout à fait plutôt que de vous fondre dans le décor, cet effet s’applique à tous les individus cachés par Grand manteau. Pour un total de 4 points de Vitae, vous pouvez donc disparaître avec un nombre de personnes égal à votre Puissance de sang. Vous n’avez pas besoin de toucher tous ceux que vous emmenez avec vous, mais ils doivent se trouver dans un rayon de (Occultation + Puissance de sang) mètres. Apprendre cette Dévotion coûte 2 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 146</em></p></div>",
+      "cost": "2 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "aucune Grand manteau intensifie l’effet de Toucher de l’ombre et de Manteau de nuit. En payant 2 points de Vitae supplémentaires, vous pouvez étendre l’effet de Toucher de l’ombre à un nombre de personnes égal à votre Puissance de sang (tout en respectant les conditions de Taille de cette Discipline). Vous pouvez également choisir d’activer Quidam en même temps. Si vous payez également le coût supplémentaire de Manteau de nuit pour disparaître tout à fait plutôt que de vous fondre dans le décor, cet effet s’applique à tous les individus cachés par Grand manteau. Pour un total de 4 points de Vitae, vous pouvez donc disparaître avec un nombre de personnes égal à votre Puissance de sang. Vous n’avez pas besoin de toucher tous ceux que vous emmenez avec vous, mais ils doivent se trouver dans un rayon de (Occultation + Puissance de sang) mètres. Apprendre cette Dévotion coûte 2 Expériences.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-grand-manteau",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 146,
+        "originalName": "Grand manteau",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Intercontamination",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Cauchemar •, Majesté •)</p><p>Majesté ébahit les victimes, tandis que Cauchemar les terrifie. Cette Dévotion mélange les deux effets et crée une aura troublante dont les victimes oscillent entre la terreur et l’euphorie.</p><p>Coût : aucun</p><p>Groupement de dés : Présence + Empathie + plus petit niveau entre Majesté et Cauchemar</p><p>Action : instantanée Une fois active, cette Dévotion déstabilise tous ceux qui se trouvent en votre présence et fait balancer leurs émotions entre adoration et dégoût. Il en résulte plusieurs effets :</p><p>• Confus et désorientés, ils ne savent plus quoi penser ou ressentir. Cet effet réduit d’1 point leur Calme effectif.</p><p>• Vous focalisez l’attention de la foule. Détourner le regard de vous nécessite un jet de Calme + Puissance de sang opposé à vos succès. La victime doit seulement obtenir le même nombre de succès que vous.</p><p>• Tout jet effectué pour résister aux Manœuvres sociales basées sur Persuasion et Intimidation perd la qualité 10-relance.</p><p>• Un personnage ne peut pas activer Révérence et Présence terrifiante en même temps qu’Intercontamination. Apprendre cette Dévotion coûte 1 Expérience.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 146</em></p></div>",
+      "cost": "aucun",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "instantanée Une fois active, cette Dévotion déstabilise tous ceux qui se trouvent en votre présence et fait balancer leurs émotions entre adoration et dégoût. Il en résulte plusieurs effets :",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-intercontamination",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 146,
+        "originalName": "Intercontamination",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Le Souhait",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Célérité ••, Majesté ••, Puissance ••)</p><p>« Pendant trois nuits, tu deviendras rapide, fort et beau, et tu sortiras du lot. Et ensuite tu m’appartiendras. Entendu ? » Cette Dévotion des Daeva fait partie des classiques de l’Étreinte des Serpents. Vous trouvez un individu que vous voulez élever à un rang supérieur et vous lui offrez cette supériorité temporaire. Il goûte au pouvoir et il en redemande. Au terme du marché, la victime s’attache irrévocablement à vous. Il en coûte une grande quantité de Vitae, mais vous obtenez un serviteur fidèle. Cette Dévotion ne peut être utilisée qu’une fois contre un personnage donné, et seulement sur les mortels. Son apprentissage coûte 2 Expériences.</p><p>Coût : 5 Vitae</p><p>Groupement de dés : Manipulation + Persuasion + Majesté</p><p>Action : instantanée Pour que cette Dévotion fonctionne, la victime doit en accepter les termes : trois nuits de pouvoir, après quoi elle vous appartient. Vous pouvez choisir de ne pas préciser outre mesure ces termes, mais il faut les énoncer et les faire accepter sans moyen de coercition surnaturel. La victime doit se nourrir de votre Vitae après avoir accepté. Une fois le marché conclu, elle gagne les avantages suivants pour trois nuits :</p><p>• Deux niveaux de Célérité et de Puissance. Elle peut les activer en dépensant de la Volonté au lieu de la Vitae.</p><p>• Trois niveaux de Majesté. Elle peut les activer en dépensant de la Volonté au lieu de la Vitae.</p><p>• Elle n’a plus besoin de dormir, de s’alimenter ou de boire. À la fin de cette période, elle reçoit l’État Persistant Dévoué. Il persiste indéfiniment.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 147</em></p></div>",
+      "cost": "5 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "instantanée Pour que cette Dévotion fonctionne, la victime doit en accepter les termes : trois nuits de pouvoir, après quoi elle vous appartient. Vous pouvez choisir de ne pas préciser outre mesure ces termes, mais il faut les énoncer et les faire accepter sans moyen de coercition surnaturel. La victime doit se nourrir de votre Vitae après avoir accepté. Une fois le marché conclu, elle gagne les avantages suivants pour trois nuits :",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-le-souhait",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 147,
+        "originalName": "Le Souhait",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Marée de vermine",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Animalisme •••, Célérité ••, Puissance ••)</p><p>Cette Dévotion s’appuie sur Convoquer la chasse, dont elle accroît exponentiellement l’effet. Marée de vermine invoque tous les petits animaux des environs pour faire place nette dans la zone désignée. Non seulement ils se nourrissent des créatures vivantes, mais ils éliminent tout ce qui traîne. Efficaces pour prendre des groupes d’assaut, ils permettent également de nettoyer une scène de crime. Contrairement à Convoquer la chasse, l’effet de cette Dévotion ne passe jamais pour une simple coïncidence. La Marée de vermine est une véritable plaie d’Égypte. Elle a tendance à bousculer un peu la Mascarade, mais suscite également l’incrédulité des témoins. Quant à ceux qui se retrouvent submergés par la marée, ils ne survivent pas pour le raconter. Apprendre cette Dévotion coûte 4 Expériences.</p><p>Coût : 10 Vitae</p><p>Groupement de dés : Présence + Animaux + Animalisme</p><p>Action : instantanée Pour activer cette Dévotion, vous devez répandre votre Vitae sur une zone pas plus vaste qu’une petite maison ou une ruelle. Après activation, tout animal de Taille inférieure ou égale à 2 rapplique avec une vitesse et une énergie correspondant à votre Célérité et à votre Puissance (effets persistants uniquement). Il peut s’agir de vermine, de chats, d’oiseaux et d’insectes. Ils déferlent sur la zone et détruisent, rongent et déchiquettent tout sur leur passage. Tout ce qui se trouve dans la zone subit un nombre de dégâts égal à vos points d’Animalisme à chaque tour, ignorant toute protection non magique. Les personnages qui traversent la marée se déplacent à la moitié de leur Vitesse. Les vermines occupent la zone affectée jusqu’à la fin de la scène. Seul un véritable incendie peut les ralentir, et uniquement à l’endroit où il s’applique directement.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 147–148</em></p></div>",
+      "cost": "10 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "instantanée Pour activer cette Dévotion, vous devez répandre votre Vitae sur une zone pas plus vaste qu’une petite maison ou une ruelle. Après activation, tout animal de Taille inférieure ou égale à 2 rapplique avec une vitesse et une énergie correspondant à votre Célérité et à votre Puissance (effets persistants uniquement). Il peut s’agir de vermine, de chats, d’oiseaux et d’insectes. Ils déferlent sur la zone et détruisent, rongent et déchiquettent tout sur leur passage. Tout ce qui se trouve dans la zone subit un nombre de dégâts égal à vos points d’Animalisme à chaque tour, ignorant toute protection non magique. Les personnages qui traversent la marée se déplacent à la moitié de leur Vitesse. Les vermines occupent la zone affectée jusqu’à la fin de la scène. Seul un véritable incendie peut les ralentir, et uniquement à l’endroit où il s’applique directement.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-maree-de-vermine",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 147,
+        "originalName": "Marée de vermine",
+        "contentVersion": "0.10.0",
+        "folderPath": "",
+        "sourceEndPage": 148
+      }
+    }
+  },
+  {
+    "name": "Œil vif",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Auspex •, Célérité •)</p><p>Grâce à l’acuité sensorielle surnaturelle d’Auspex et à la vitesse stupéfiante de Célérité, votre perception de l’espace et du temps frise la perfection. L’espace d’un instant, vous voyez tout au ralenti et vous pouvez réagir en un éclair.</p><p>Coût : 1 Vitae</p><p>Groupement de dés : aucun</p><p>Action : réflexe Une fois activé, Œil vif dure un tour. Vous pouvez examiner en détail des objets rapides et réagir avec une vivacité surhumaine. Vous pouvez également lire plusieurs pages de texte en trois secondes. Votre Défense s’applique aux attaques à distance et vous pouvez instantanément bénéficier du bonus de visée, lequel est normalement de +1 par tour passé à viser, jusqu’à un maximum de +3. Apprendre cette Dévotion coûte 1 Expérience.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 148</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "réflexe Une fois activé, Œil vif dure un tour. Vous pouvez examiner en détail des objets rapides et réagir avec une vivacité surhumaine. Vous pouvez également lire plusieurs pages de texte en trois secondes. Votre Défense s’applique aux attaques à distance et vous pouvez instantanément bénéficier du bonus de visée, lequel est normalement de +1 par tour passé à viser, jusqu’à un maximum de +3. Apprendre cette Dévotion coûte 1 Expérience.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-il-vif",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 148,
+        "originalName": "Œil vif",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Pollution nocturne",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Cauchemar ••, Majesté ••) Cette Dévotion associe les effets inconscients de Majesté et de Cauchemar pour hanter le sommeil de la victime. Ses songes lui laissent une impression de dégoût d’elle-même, mais aussi d’inassouvissement sexuel. Apprendre cette Dévotion coûte 2 Expériences.</p><p>Coût : 1 Vitae</p><p>Groupement de dés : Manipulation + Empathie + Majesté contre Calme + Puissance de sang</p><p>Action : opposée, la résistance se fait par réflexe En cas de réussite, cette Dévotion prend effet la prochaine fois que la victime s’endort. Ses rêves, effrayants et sensuels à la fois, lui infligent les États En pâmoison et Perturbé (voir p. 304 et 306), dont vous choisissez le sujet. La victime se débarrasse de chaque État individuellement, mais tous deux ne lui donnent qu’un Battement, et uniquement une fois qu’ils sont résolus l’un et l’autre.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 148</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "opposée, la résistance se fait par réflexe En cas de réussite, cette Dévotion prend effet la prochaine fois que la victime s’endort. Ses rêves, effrayants et sensuels à la fois, lui infligent les États En pâmoison et Perturbé (voir p. 304 et 306), dont vous choisissez le sujet. La victime se débarrasse de chaque État individuellement, mais tous deux ne lui donnent qu’un Battement, et uniquement une fois qu’ils sont résolus l’un et l’autre.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-pollution-nocturne",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 148,
+        "originalName": "Pollution nocturne",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Présence spectrale",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Cauchemar •, Occultation •••)</p><p>Cette Dévotion vous permet de vous faire disparaître, vous ou quelque chose d’autre, de l’esprit d’autrui, pour vous faire réapparaître ailleurs. Elle vous permet de distraire un poursuivant ou de lancer quelqu’un sur une fausse piste. Apprendre cette Dévotion coûte 2 Expériences.</p><p>Coût : 1 Vitae</p><p>Groupement de dés : Astuce + Subterfuge + Occultation</p><p>Action : instantanée Activez cette Dévotion lorsque vous utilisez Manteau de nuit. Vous projetez l’image exacte du sujet choisi à un autre endroit que vous pouvez voir. À moins que vous ne vous concentriez pour la faire bouger, celle-ci demeure immobile, mais elle effectue les mouvements nécessaires pour paraître réaliste (l’image d’un humain respire, par exemple). L’image ne peut toutefois pas parler ni émettre de sons. Elle disparaît dès qu’on la touche. Pour interrompre cet effet sans toucher le mirage, il faut recourir à une Confrontation mentale ordinaire (voir p. 125).</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 148</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "instantanée Activez cette Dévotion lorsque vous utilisez Manteau de nuit. Vous projetez l’image exacte du sujet choisi à un autre endroit que vous pouvez voir. À moins que vous ne vous concentriez pour la faire bouger, celle-ci demeure immobile, mais elle effectue les mouvements nécessaires pour paraître réaliste (l’image d’un humain respire, par exemple). L’image ne peut toutefois pas parler ni émettre de sons. Elle disparaît dès qu’on la touche. Pour interrompre cet effet sans toucher le mirage, il faut recourir à une Confrontation mentale ordinaire (voir p. 125).",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-presence-spectrale",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 148,
+        "originalName": "Présence spectrale",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Soupçon de peur",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Cauchemar ••, Célérité ••)</p><p>D’ordinaire, Visage bestial nécessite un contact visuel prolongé et représente ainsi pour tout spectateur une tentative criante de terroriser votre victime. En tirant profit d’un usage subtil de Célérité, cette Dévotion vous permet de lancer des coups d’œil brefs et indétectables pour dévoiler le Visage bestial. Si vous ne vous désignez pas vous-même comme la source de la terreur, tout le monde n’y verra que du feu.</p><p>Coût : 1 Vitae plus 1 autre pour Visage bestial</p><p>Groupement de dés : aucun, vous lancez les dés normalement pour Visage bestial</p><p>Action : réflexe Cette Dévotion vous permet d’utiliser Visage bestial en tant qu’action réflexe. Elle requiert un deuxième point de Vitae, aussi devez-vous donc être capable de dépenser 2 Vitae en un tour sans préparation. Apprendre cette Dévotion coûte 2 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 148</em></p></div>",
+      "cost": "1 Vitae plus 1 autre pour Visage bestial",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "réflexe Cette Dévotion vous permet d’utiliser Visage bestial en tant qu’action réflexe. Elle requiert un deuxième point de Vitae, aussi devez-vous donc être capable de dépenser 2 Vitae en un tour sans préparation. Apprendre cette Dévotion coûte 2 Expériences.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-soupcon-de-peur",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 148,
+        "originalName": "Soupçon de peur",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Tombe impie",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Cauchemar •, Protéisme •)</p><p>Lorsque vous vous enterrez dans une Tombe invisible, vous devenez passif, à peine conscient de votre environnement et strictement incapable de l’influencer. Cette Dévotion vous permet de projeter votre aura prédatrice sur ceux qui se trouvent dans les environs. Certains l’utilisent pour détourner des poursuivants, voire pour gagner du temps face à une meute d’assaillants.</p><p>Coût : 1 Vitae</p><p>Groupement de dés : aucun</p><p>Action : réflexe Vous n’êtes pas complètement à l’affût, mais vous ressentez vaguement toute présence proche. Vous recevez un aperçu mental des mortels qui se trouvent dans les environs et sentez l’aura de la Famille. Vous pouvez activer votre aura prédatrice même depuis votre Tombe invisible, mais elle vous coûte 1 point de Vitae en plus de la Volonté requise si la victime fait partie de la Famille. Apprendre cette Dévotion coûte 1 Expérience.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 148–149</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "réflexe Vous n’êtes pas complètement à l’affût, mais vous ressentez vaguement toute présence proche. Vous recevez un aperçu mental des mortels qui se trouvent dans les environs et sentez l’aura de la Famille. Vous pouvez activer votre aura prédatrice même depuis votre Tombe invisible, mais elle vous coûte 1 point de Vitae en plus de la Volonté requise si la victime fait partie de la Famille. Apprendre cette Dévotion coûte 1 Expérience.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-tombe-impie",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 148,
+        "originalName": "Tombe impie",
+        "contentVersion": "0.10.0",
+        "folderPath": "",
+        "sourceEndPage": 149
+      }
+    }
+  },
+  {
+    "name": "Toucher de privation",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Occultation ••••, Domination ••)</p><p>Grâce à cette Dévotion, vous pouvez priver une victime de ses sens d’un simple toucher. Lorsque vous activez cette Dévotion, vous choisissez un seul sens, qui disparaît temporairement. Beaucoup s’en servent pour aveugler des ennemis ou assourdir une victime à un moment critique. Apprendre cette Dévotion coûte 3 Expériences.</p><p>Coût : 1 Vitae</p><p>Groupement de dés : Intelligence + Médecine + Auspex contre Résolution + Puissance de sang</p><p>Action : instantanée Pour activer cette Dévotion, vous devez toucher votre victime (voir Toucher un adversaire, page 177). En cas de succès, vous privez la victime du sens choisi jusqu’à la fin de la scène. Cette Dévotion peut être utilisée pour retirer une capacité d’Auspex à un sujet qui en dispose.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 149</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "instantanée Pour activer cette Dévotion, vous devez toucher votre victime (voir Toucher un adversaire, page 177). En cas de succès, vous privez la victime du sens choisi jusqu’à la fin de la scène. Cette Dévotion peut être utilisée pour retirer une capacité d’Auspex à un sujet qui en dispose.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-toucher-de-privation",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 149,
+        "originalName": "Toucher de privation",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Vigilance de la Gargouille",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Auspex •, Résilience ••)</p><p>Cette Dévotion octroie à un Vampire patient et vigilant la capacité de superviser son havre avec une clairvoyance hors du commun. Vous avez conscience de ce qui se passe sur le moindre centimètre carré de votre domaine et pouvez réagir en un éclair. Quand vous vous en prenez à un intrus, rien ne vous arrête. Votre Résilience vous confère une patience stoïque afin de pouvoir répartir votre attention sur l’ensemble du lieu où vous vous reposez.</p><p>Coût : 1 Vitae</p><p>Groupement de dés : aucun</p><p>Action : réflexe Pour utiliser cette Dévotion, vous devez demeurer immobile en un lieu correspondant à l’Atout Refuge (voir p. 123). Il vous faut rester en place au moins dix minutes avant de bénéficier de ses effets. Tant que vous restez sans bouger, vous disposez de l’ensemble de vos capacités d’Auspex, focalisées sur un point de votre choix dans votre refuge. Vous pouvez déplacer à volonté votre point de vue en n’importe quel endroit de votre refuge. Vous bénéficiez de +5 dés supplémentaires aux jets destinés à détecter les intrus. Si vous décidez de vous en prendre à un intrus, vous bénéficiez d’un bonus de +5 à l’Initiative pour la scène. En outre, vous n’avez pas besoin de dépenser de Vitae pour activer votre Résilience. Au prix d’1 point de Volonté, vous pouvez maintenir cette Dévotion active pendant votre sommeil. Apprendre cette Dévotion coûte 1 Expérience. Une version avancée existe. Elle nécessite Protéisme 5, coûte 4 Expériences et vous permet de devenir une statue, immunisée contre le feu et le soleil tant que vous restez immobile.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 149</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "réflexe Pour utiliser cette Dévotion, vous devez demeurer immobile en un lieu correspondant à l’Atout Refuge (voir p. 123). Il vous faut rester en place au moins dix minutes avant de bénéficier de ses effets. Tant que vous restez sans bouger, vous disposez de l’ensemble de vos capacités d’Auspex, focalisées sur un point de votre choix dans votre refuge. Vous pouvez déplacer à volonté votre point de vue en n’importe quel endroit de votre refuge. Vous bénéficiez de +5 dés supplémentaires aux jets destinés à détecter les intrus. Si vous décidez de vous en prendre à un intrus, vous bénéficiez d’un bonus de +5 à l’Initiative pour la scène. En outre, vous n’avez pas besoin de dépenser de Vitae pour activer votre Résilience. Au prix d’1 point de Volonté, vous pouvez maintenir cette Dévotion active pendant votre sommeil. Apprendre cette Dévotion coûte 1 Expérience. Une version avancée existe. Elle nécessite Protéisme 5, coûte 4 Expériences et vous permet de devenir une statue, immunisée contre le feu et le soleil tant que vous restez immobile.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-vigilance-de-la-gargouille",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 149,
+        "originalName": "Vigilance de la Gargouille",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Vue partagée",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Auspex ••••, Domination •)</p><p>Lorsqu’il emploie la transe de Domination, celui qui pratique cette Dévotion peut conférer une partie de sa perception à son sujet. Il s’agit d’une version plus limitée et moins efficace de son Auspex, mais elle n’en ouvre pas moins l’esprit des non-initiés.</p><p>Coût : 2 Vitae</p><p>Groupement de dés : Intelligence + Empathie + Auspex</p><p>Action : instantanée Quand vous activez cette Dévotion, vous pouvez transmettre à autrui un nombre de vos points d’Auspex inférieur ou égal aux succès obtenus. Le destinataire dispose d’un accès total aux capacités ainsi transmises, mais ne peut pas utiliser votre groupement de dés pour l’activation. Il doit effectuer ses jets avec les points d’Attributs, de Compétences et d’Auspex dont il dispose. Il conserve les points transmis jusqu’à la fin de la scène. Pendant ce temps, le nombre de points transmis s’applique en malus à tous vos jets d’Auspex. Apprendre cette Dévotion coûte 2 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 149</em></p></div>",
+      "cost": "2 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "instantanée Quand vous activez cette Dévotion, vous pouvez transmettre à autrui un nombre de vos points d’Auspex inférieur ou égal aux succès obtenus. Le destinataire dispose d’un accès total aux capacités ainsi transmises, mais ne peut pas utiliser votre groupement de dés pour l’activation. Il doit effectuer ses jets avec les points d’Attributs, de Compétences et d’Auspex dont il dispose. Il conserve les points transmis jusqu’à la fin de la scène. Pendant ce temps, le nombre de points transmis s’applique en malus à tous vos jets d’Auspex. Apprendre cette Dévotion coûte 2 Expériences.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-vue-partagee",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 149,
+        "originalName": "Vue partagée",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Zone de tranquillité",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>(Animalisme ••••, Résilience ••)</p><p>Animalisme peut exacerber le comportement animal d’un individu, mais cette Dévotion permet au contraire de l’étouffer. En répandant votre Vitae dans un bâtiment ou un lieu de rassemblement, vous pouvez empêcher les Damnés de perdre le contrôle et de déchaîner leur Bête pour une courte période. C’est pour cette raison que les Gangrel Maîtres de l’Élysée ne sont pas rares.</p><p>Coût : 5 Vitae</p><p>Groupement de dés : aucun</p><p>Action : instantanée Vous devez répandre votre Vitae dans le lieu (généralement un bâtiment ou un espace ouvert) que vous souhaitez pacifier. Pendant toute la soirée, tous les Vampires qui s’y trouvent subissent à leurs jets d’aura prédatrice un malus égal à vos points de Résilience. Ce même chiffre s’ajoute en dés supplémentaires aux jets destinés à résister à la frénésie. Apprendre cette Dévotion coûte 3 Expériences.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 149</em></p></div>",
+      "cost": "5 Vitae",
+      "discipline": "Devotion",
+      "level": 1,
+      "action": "instantanée Vous devez répandre votre Vitae dans le lieu (généralement un bâtiment ou un espace ouvert) que vous souhaitez pacifier. Pendant toute la soirée, tous les Vampires qui s’y trouvent subissent à leurs jets d’aura prédatrice un malus égal à vos points de Résilience. Ce même chiffre s’ajoute en dés supplémentaires aux jets destinés à résister à la frénésie. Apprendre cette Dévotion coûte 3 Expériences.",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-devotions-zone-de-tranquillite",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 149,
+        "originalName": "Zone de tranquillité",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  }
+]

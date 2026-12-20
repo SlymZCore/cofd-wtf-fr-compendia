@@ -1,0 +1,140 @@
+[
+  {
+    "name": "Animal Magnetism",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>ANIMAL MAGNETISM (•)</p><p>The pack moves through the crowd like sharks circling their prey. Pheromones ooze from their pores. They engage the humans in conversation, discussing the virtues and desir ability of the primary actor. They divide groups and introduce inculcated people into conversations ever closer to the prey. The room is abuzz with talk of the primary actor — everyone wants to be near her, to be like her. The prey’s pulse races and goosebumps ripple across his skin as the primary actor enters the room. His heart skips a beat as she meets his gaze and walks towards him.</p><p>Themes: Hishu, Revelry</p><p>Dice Pool: Presence + Socialize vs. target’s Composure + Subterfuge</p><p>Success: Improve Social maneuvering first impressions one step</p><p>Exceptional Success: Remove one Door in Social maneuvering</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 62</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-tactics-animal-magnetism",
+        "sourceBook": "The Pack",
+        "sourcePage": 62,
+        "originalName": "Animal Magnetism",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "All Alone",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>ALL ALONE (•••)</p><p>Everywhere the prey turns, she sees the pack. Werewolves always stand at the edge of vision, watching her every move. Sometimes she turns her head and they’ve disappeared. Those are the good times. Other times, they’re still there, gesturing towards her, or whispering to her. She can’t hear the words, not from this distance, but she doesn’t need to. She knows what they’re saying — she’s doomed. Not even her friends listen to her ramblings; they see madness in her eyes.</p><p>Themes: Darkness, Friends, Shadows, Solitude, Strangers, The Pack</p><p>Dice Pool: Manipulation + Intimidation vs. victim’s Composure + Empathy</p><p>Success: Inflict the Paranoid Condition; weaken Social maneuvering first impressions one step for the scene</p><p>Exceptional Success: Inflict the Shadow Paranoia Condition</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 62</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-tactics-all-alone",
+        "sourceBook": "The Pack",
+        "sourcePage": 62,
+        "originalName": "All Alone",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Overkill",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>OVERKILL (•••••)</p><p>The pack fights to kill. The prey must be destroyed. To allow it to live even a moment longer is too great a risk. This is the time for overwhelming force; shock and awe. The pack surrounds the prey, feinting and attacking from all sides. The prey whirls, trying to defend, but the pack never seems to be where the prey turns. The prey is confused; it doesn’t know where the killing blow will come from. This is when the pack strikes.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 62</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-tactics-overkill",
+        "sourceBook": "The Pack",
+        "sourcePage": 62,
+        "originalName": "Overkill",
+        "contentVersion": "0.10.0",
+        "folderPath": ""
+      }
+    }
+  }
+]

@@ -1,0 +1,611 @@
+[
+  {
+    "name": "Bras hors d’usage",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre bras brûle de douleur, puis devient insensible. Il peut être démis, foulé ou brisé ; quoi qu’il en soit, vous ne pouvez plus bouger ce membre.</p><p><strong>Effet :</strong> Si votre bras est brisé ou autrement inutilisable, vous lâchez tout ce que vous tenez avec ce bras et ne pouvez pas vous en servir pour attaquer. À moins de posséder l’Atout <strong>Ambidextre</strong>, vous subissez les pénalités de main non directrice à tous les jets nécessitant de la dextérité manuelle. Si l’effet touche les deux bras, tous les jets nécessitant de la dextérité manuelle sont réduits à un <strong>dé de chance</strong>, et toutes les autres actions Physiques subissent <strong>−3</strong>.</p><p><strong>Cause :</strong> Certains pouvoirs surnaturels peuvent estropier un membre ou briser les os d’un simple contact. Un personnage peut subir ce Tilt à la suite d’une attaque ciblée contre le bras (<strong>−2</strong>) qui inflige plus de dégâts que sa Vigueur. Une attaque ciblée contre la main inflige ce Tilt dès qu’elle cause au moins un point de dégâts.</p><p><strong>Fin :</strong> Si le Tilt résulte d’une attaque, marquez un X sous la case de Santé la plus à gauche affectée par cette attaque. Le Tilt prend fin lorsque les dégâts qui l’ont causé sont guéris. Si ces dégâts sont aggravés, le personnage perd définitivement l’usage du bras — voire le bras lui-même.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 280 — ARM WRACK</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-arm-wrack",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 280,
+        "originalName": "ARM WRACK",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Vaincu",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage n’a plus la volonté de se battre.</p><p><strong>Effet :</strong> Le personnage ne peut plus prendre une part active au combat sans effort supplémentaire. Le joueur doit dépenser <strong>1 Volonté</strong> chaque fois qu’il veut que son personnage entreprenne une action violente pendant le combat. Il peut toujours fuir, Esquiver et appliquer sa Défense. Pour toute autre action, le Conteur détermine si elle est suffisamment agressive pour nécessiter cette dépense.</p><p><strong>Cause :</strong> Le personnage subit des dégâts contondants supérieurs à sa Vigueur, ou n’importe quelle quantité de dégâts létaux.</p><p><strong>Fin :</strong> Le personnage se rend et donne à l’agresseur ce qu’il veut. Il récupère alors <strong>1 Volonté</strong> et gagne un <strong>Beat</strong>, mais ne peut plus agir pendant ce combat. Si l’agresseur cherche à le tuer ou le blesser, se rendre n’est évidemment pas une bonne solution.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 280 — BEATEN DOWN</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-beaten-down",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 280,
+        "originalName": "BEATEN DOWN",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Aveuglé",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les yeux du personnage sont endommagés ou détruits.</p><p><strong>Effet :</strong> Si un seul œil est aveuglé, le personnage subit <strong>−3</strong> à tous les jets reposant sur la vue — y compris les attaques — et sa Défense est divisée par deux. Si les deux yeux sont affectés, la pénalité passe à <strong>−5</strong> et il perd toute Défense.</p><p><strong>Cause :</strong> La méthode normale consiste à endommager les yeux par une attaque ciblée à <strong>−5</strong>. Une attaque réussie endommage normalement un œil ; un succès exceptionnel est nécessaire pour aveugler complètement. Une cécité temporaire peut aussi être infligée en tailladant le front, jetant du sable dans les yeux ou projetant de la poussière : effectuez alors une attaque de <strong>Dextérité + Athlétisme −3</strong>, à laquelle s’applique la Défense de la victime. En cas de succès, la cible est Aveuglée jusqu’au prochain tour.</p><p><strong>Fin :</strong> Si une attaque contre l’œil inflige des dégâts, marquez un X sous la case de Santé la plus à gauche affectée par cette attaque. Si les dégâts sont aggravés, la vision de cet œil est perdue définitivement. Sinon, le Tilt prend fin lorsque les dégâts qui l’ont causé sont guéris.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 281 — BLINDED</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-blinded",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 281,
+        "originalName": "BLINDED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Blizzard",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Une neige épaisse recouvre le sol tandis que des vents hurlants la soulèvent en un rideau blanc tourbillonnant.</p><p><strong>Effet :</strong> Les blizzards rendent la vision à distance extrêmement difficile. Les jets pour voir quelque chose jusqu’à une longueur de bras subissent <strong>−1</strong>. Chaque tranche supplémentaire de 10 yards ajoute un nouveau <strong>−1 cumulatif</strong> aux jets de Perception visuelle ; cette pénalité s’applique aussi aux attaques à distance. Se déplacer dans la neige est difficile : chaque tranche de quatre pouces de neige impose <strong>−1</strong> aux jets Physiques appropriés, y compris combat et Athlétisme. Ce Tilt apparaît rarement seul ; le Conteur peut aussi appliquer <strong>Froid extrême</strong>, <strong>Vents violents</strong> et/ou <strong>Verglas</strong>.</p><p><strong>Cause :</strong> La météo est généralement hors du contrôle des personnages. Le Conteur devrait annoncer l’arrivée d’un blizzard avant qu’il frappe. Certains pouvoirs surnaturels peuvent toutefois en créer un.</p><p><strong>Fin :</strong> Sans pouvoir surnaturel, les personnages ne peuvent pas mettre fin au blizzard ; ils peuvent seulement s’abriter ou attendre qu’il cesse. Un équipement adapté — lunettes, bottes de neige, etc. — peut fournir <strong>+1 à +3</strong> afin de compenser certaines pénalités. Si le Tilt est causé par un pouvoir surnaturel, interrompre la concentration de son auteur peut éventuellement y mettre fin.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 281 — BLIZZARD</em></p></div>",
+      "isEnvironmental": true,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-blizzard",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 281,
+        "originalName": "BLIZZARD",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Assourdi",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage ne peut plus entendre : acouphènes intenses, grondement du sang dans les oreilles ou traumatisme sonore.</p><p><strong>Effet :</strong> S’il est sourd d’une seule oreille, il subit <strong>−3</strong> aux jets de Perception fondés sur l’ouïe. S’il est sourd des deux oreilles, ces jets sont réduits à un <strong>dé de chance</strong> et tous ses jets liés au combat subissent <strong>−2</strong>.</p><p><strong>Cause :</strong> Un bruit particulièrement violent à moins de 10 pieds peut causer une surdité temporaire des deux oreilles. Une attaque ciblée contre l’oreille, à <strong>−4</strong>, peut également assourdir. Les créatures aux sens surnaturellement aiguisés peuvent être assourdies par des bruits plus éloignés.</p><p><strong>Fin :</strong> La surdité due à un bruit violent disparaît après <strong>10 − (Vigueur + Résolution)</strong> tours. Si une attaque contre l’oreille inflige des dégâts, marquez un X sous la case de Santé la plus à gauche affectée. Si les dégâts sont aggravés, l’ouïe de cette oreille est perdue définitivement ; sinon, le Tilt prend fin lorsque les dégâts sont guéris.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 281 — DEAFENED</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-deafened",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 281,
+        "originalName": "DEAFENED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Drogué",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’esprit du personnage est altéré par des substances psychoactives, comme l’alcool ou les drogues.</p><p><strong>Effet :</strong> Un narcotique générique impose <strong>−2 à la Vitesse</strong> (et à la Défense statique, si elle est utilisée) ainsi que <strong>−3 à tous les jets en combat</strong>, y compris Défense et Perception. Le personnage ignore en revanche les pénalités de blessure.</p><p><strong>Cause :</strong> Si le personnage a volontairement pris de la drogue, il en subit simplement les effets. Administrer une drogue à autrui est une attaque de <strong>Dextérité + Armes blanches</strong>, avec <strong>−1</strong> pour l’arme improvisée. Si la substance doit atteindre une partie précise du corps, l’attaque doit viser cette zone.</p><p><strong>Fin :</strong> Un narcotique générique dure <strong>10 − (Vigueur + Résolution)</strong> heures. Des soins médicaux, comme un lavage d’estomac ou une purge du système, divisent cette durée par deux.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 281 — DRUGGED</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-drugged",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 281,
+        "originalName": "DRUGGED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Séisme",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Tout tremble et se disloque tandis que des fissures déchirent le sol.</p><p><strong>Effet :</strong> Pendant le séisme, tous les jets basés sur la Dextérité — ainsi que la Défense — subissent une pénalité de <strong>−1 à −5</strong> selon sa violence. Les personnages subissent <strong>1 à 3 dégâts létaux par tour</strong> pendant la secousse ; un jet réflexif de <strong>Vigueur + Athlétisme</strong> peut convertir ces dégâts en contondants, ou les annuler entièrement sur un succès exceptionnel.</p><p><strong>Cause :</strong> Sans puissance surnaturelle considérable, provoquer un séisme est presque impossible. Un puissant explosif déclenché sous terre peut en simuler les effets pendant quelques secondes sur un pâté de maisons.</p><p><strong>Fin :</strong> Les séismes sont heureusement très brefs. Il est extrêmement rare qu’ils durent plus d’une minute — 20 tours — et le meilleur moyen d’y survivre est généralement d’attendre la fin.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 282 — EARTHQUAKE</em></p></div>",
+      "isEnvironmental": true,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-earthquake",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 282,
+        "originalName": "EARTHQUAKE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Froid extrême",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Des vents glacials mordent le personnage, ou une progression dans une neige profonde lui enlève toute sensation dans les membres. Toute température inférieure à 0 °C peut provoquer ces effets. Ce Tilt peut aussi être personnel, par exemple en cas d’hypothermie ou sous l’effet d’un pouvoir surnaturel.</p><p><strong>Effet :</strong> Sous le point de congélation, les personnages ne peuvent pas guérir les dégâts contondants : le froid cause des dommages au même rythme que leur guérison normale. Les êtres surnaturels et les personnages guérissant plus vite que la normale voient plutôt leur rythme de guérison <strong>divisé par deux</strong>. Pour chaque heure d’exposition continue, le personnage accumule <strong>−1 à tous ses jets</strong>. Lorsque cette pénalité atteint −5, chaque heure supplémentaire inflige à la place <strong>1 dégât létal</strong>.</p><p><strong>Cause :</strong> Le Tilt provient d’un environnement gelé, qu’il s’agisse de la toundra arctique ou d’une chambre froide. Jeter quelqu’un dans un lac glacé ou l’enfermer assez longtemps dans un congélateur peut provoquer l’hypothermie.</p><p><strong>Fin :</strong> Il faut trouver une source de chaleur : bâtiment chauffé, vêtements chauds ou autre protection. Un personnage souffrant d’hypothermie nécessite des soins médicaux.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 282 — EXTREME COLD</em></p></div>",
+      "isEnvironmental": true,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-extreme-cold",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 282,
+        "originalName": "EXTREME COLD",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Chaleur extrême",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage traverse un désert sous un soleil écrasant, court dans des conduits de vapeur ou souffre d’une fièvre débilitante. Une chaleur extrême correspond normalement à une température supérieure à 40 °C, interne ou externe.</p><p><strong>Effet :</strong> Lorsque la température est très supérieure à la normale, les personnages ne peuvent pas guérir les dégâts contondants : la chaleur inflige des dommages au même rythme que leur guérison normale. Les êtres surnaturels et les personnages qui guérissent plus vite voient plutôt leur rythme de guérison <strong>divisé par deux</strong>. Pour chaque heure d’exposition continue, le personnage accumule <strong>−1 à tous ses jets</strong>. Lorsque cette pénalité atteint −5, chaque heure supplémentaire inflige à la place <strong>1 dégât létal</strong>.</p><p><strong>Cause :</strong> Ce Tilt vient normalement de l’environnement — désert en plein midi, sauna, forge — ou d’une infection provoquant de la fièvre. On peut aussi l’infliger en attachant quelqu’un près d’une chaudière ou en l’abandonnant dans le désert.</p><p><strong>Fin :</strong> Il suffit de quitter la chaleur : trouver de l’ombre dans un désert ou s’éloigner de la source de température anormale.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 282 — EXTREME HEAT</em></p></div>",
+      "isEnvironmental": true,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-extreme-heat",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 282,
+        "originalName": "EXTREME HEAT",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Inondation",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>De l’eau, de la boue, du sang ou des eaux usées montent suffisamment pour entraver les déplacements.</p><p><strong>Effet :</strong> Chaque pied de liquide impose <strong>−2 à toutes les réserves de dés Physiques</strong>. Si le liquide dépasse la tête, le personnage doit nager avec <strong>Dextérité + Athlétisme</strong>, avec une pénalité adaptée à la vitesse du courant, ou retenir son souffle avec <strong>Vigueur + Sang-froid</strong> s’il ne peut garder la tête hors de l’eau.</p><p><strong>Cause :</strong> Une pluie abondante, une fonte des neiges soudaine ou une canalisation rompue peuvent provoquer ce Tilt. Les personnages peuvent aussi briser un chauffe-eau ou faire sauter un petit barrage. Certains êtres surnaturels peuvent appeler une inondation.</p><p><strong>Fin :</strong> Gagner les hauteurs suffit à échapper aux effets immédiats. Une solution durable exige de drainer la zone, chaque inondation nécessitant sa propre réponse.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 282 — FLOODED</em></p></div>",
+      "isEnvironmental": true,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-flooded",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 282,
+        "originalName": "FLOODED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Pluie torrentielle",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Une pluie torrentielle fouette le sol comme des lames. Le vacarme est constant et d’épais rideaux gris réduisent la visibilité.</p><p><strong>Effet :</strong> Une pluie proche d’une tempête tropicale ou pire impose <strong>−3 aux jets de Perception visuelle et auditive</strong>. Si elle dure une heure ou davantage, le Tilt <strong>Inondation</strong> suit rapidement. Elle s’accompagne souvent de <strong>Vents violents</strong>, et un personnage exposé peut aussi subir <strong>Froid extrême</strong>.</p><p><strong>Cause :</strong> À moins d’un pouvoir surnaturel ou d’une flotte d’avions d’ensemencement des nuages, la pluie torrentielle résulte des conditions météorologiques naturelles.</p><p><strong>Fin :</strong> Le meilleur moyen est de s’abriter à l’intérieur. À moins d’un véritable déluge apocalyptique, il suffit généralement d’attendre que la pluie se calme.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 283 — HEAVY RAIN</em></p></div>",
+      "isEnvironmental": true,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-heavy-rain",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 283,
+        "originalName": "HEAVY RAIN",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Vents violents",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Des vents hurlants frappent les personnages, projettent du mobilier urbain et arrachent des toitures. Les plus puissants peuvent lancer des voitures comme des jouets.</p><p><strong>Effet :</strong> Le vacarme impose <strong>−3 aux jets de Perception auditive</strong>. Les vents reçoivent un niveau de 1 à 5 : 1 correspond à une tempête tropicale, 3 à un ouragan et 5 à une tornade. Ce niveau est la pénalité appliquée à <strong>tous les jets Physiques</strong> effectués à l’extérieur, y compris Conduite. Les débris volants infligent chaque tour un nombre de dégâts contondants égal au niveau du vent ; un jet réflexif de <strong>Dextérité + Athlétisme</strong> permet d’éviter ces dégâts.</p><p><strong>Cause :</strong> Les vents violents sont un phénomène naturel : siroccos, tornades, cisaillements de vent et autres tempêtes.</p><p><strong>Fin :</strong> Il faut sortir du vent. Un véhicule immobile peut offrir un abri, mais les bâtiments sont beaucoup plus sûrs.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 283 — HEAVY WINDS</em></p></div>",
+      "isEnvironmental": true,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-heavy-winds",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 283,
+        "originalName": "HEAVY WINDS",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Verglas",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le sol est couvert d’une couche parfaitement lisse de glace qui fait patiner les roues et dérobe les appuis. Elle peut être presque invisible ou former l’unique surface séparant les personnages d’un lac gelé.</p><p><strong>Effet :</strong> Lorsque le personnage ne peut pas se fier à ses appuis, sa Vitesse est <strong>divisée par deux</strong> et tous ses jets Physiques — ainsi que sa Défense — subissent <strong>−2</strong>. Il peut tenter de se déplacer à pleine Vitesse, mais la pénalité Physique passe alors à <strong>−4</strong>. Tout échec dramatique à un jet Physique inflige le Tilt <strong>Renversé</strong>. En véhicule, l’Accélération est divisée par deux et les jets de Conduite subissent <strong>−5</strong>.</p><p><strong>Cause :</strong> Ce Tilt s’applique à toute surface extrêmement glissante, pas seulement à la glace : lubrifiant industriel, plancher parfaitement ciré, etc. Un jet de <strong>Dextérité + Artisanat</strong> peut permettre de répandre un produit glissant. Sous <strong>Froid extrême</strong>, de l’eau suffit.</p><p><strong>Fin :</strong> Quitter la surface est la solution la plus simple. La chaleur ou le feu peuvent faire fondre la glace ; du sel ou du gravier peuvent améliorer l’adhérence.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 284 — ICE</em></p></div>",
+      "isEnvironmental": true,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-ice",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 284,
+        "originalName": "ICE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Immobilisé",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Quelque chose maintient le personnage fermement en place : adversaire qui le plaque, camisole renforcée de chaînes, cercueil fermé de l’extérieur, etc.</p><p><strong>Effet :</strong> Le personnage ne peut rien faire d’autre que se débattre. Il n’applique pas sa Défense aux attaques reçues et ne peut entreprendre aucune action liée au combat. S’il est maintenu physiquement par quelqu’un, il peut dépenser <strong>1 Volonté</strong> pour donner un coup de tête ou une attaque similaire, sans garantie de se libérer.</p><p><strong>Cause :</strong> Le moyen le plus courant est la manœuvre de lutte <strong>Immobiliser</strong>. Des moyens matériels peuvent aussi être utilisés : ruban adhésif, liens plastiques, coffre de voiture, prises articulaires douloureuses, etc.</p><p><strong>Fin :</strong> Une cible Immobilisée peut échapper à une lutte ou briser ses liens. Si elle est agrippée, elle lutte normalement mais ne peut choisir que la manœuvre <strong>Se libérer</strong> en cas de succès. Si elle est retenue par un objet, elle effectue <strong>Force + Athlétisme − Solidité de l’objet</strong>. Bras et jambes tous liés : <strong>−2</strong> ; attaché en position recroquevillée : <strong>−4</strong>. Un succès brise ou libère les liens. Chaque jet, réussi ou non, inflige <strong>1 dégât contondant</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 284 — IMMOBILIZED</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-immobilized",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 284,
+        "originalName": "IMMOBILIZED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Folie",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage subit une crise de panique, un déséquilibre soudain ou un épisode psychotique complet. Son pouls s’emballe et son esprit ne parvient plus à se concentrer.</p><p><strong>Effet :</strong> Le personnage bénéficie de <strong>+1 à tous ses jets de combat</strong>, mais agit après tous les autres. Si plusieurs personnages ont ce Tilt, ils agissent tous après les autres puis comparent normalement leur Initiative. Il ne peut pas dépenser de Volonté en combat et subit <strong>−3 à tous les jets Sociaux</strong>.</p><p><strong>Cause :</strong> Dans des circonstances extraordinaires, un personnage possédant une Condition appropriée peut acquérir ce Tilt. Le Conteur peut demander <strong>Résolution + Sang-froid</strong> pour résister à une anxiété envahissante ; un échec inflige le Tilt. Devant une horreur véritablement traumatisante, le Conteur peut décider qu’il est inévitable. Un autre personnage peut aussi provoquer délibérément la crise par manipulation, drogues ou certains pouvoirs surnaturels.</p><p><strong>Fin :</strong> Les effets ne durent normalement pas au-delà de la scène. Pour retrouver son équilibre plus tôt, le personnage doit se concentrer et effectuer en action instantanée <strong>Résolution + Sang-froid</strong>, contesté par une réserve de <strong>10 − Volonté</strong>. Il ne peut entreprendre aucune autre action ce tour et n’applique pas sa Défense.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 285 — INSANE</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-insane",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 285,
+        "originalName": "INSANE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Hébété",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage se ferme au monde sous l’effet d’une terreur extrême ou d’un plaisir soudain. Il peut se recroqueviller, sursauter au moindre bruit ou fixer le vide.</p><p><strong>Effet :</strong> Le personnage ne peut entreprendre <strong>aucune action</strong> jusqu’à la fin du Tilt. Il peut toutefois appliquer sa Défense aux attaques reçues. S’il subit des dégâts d’une attaque, le choc le libère immédiatement de l’état.</p><p><strong>Cause :</strong> Plusieurs pouvoirs surnaturels peuvent plonger une victime dans une transe émotionnelle. Une quantité héroïque d’alcool ou un hallucinogène peut produire un effet similaire ; administrer une telle drogue est une attaque de <strong>Dextérité + Armes blanches</strong> à <strong>−1</strong> pour l’arme improvisée.</p><p><strong>Fin :</strong> Le Tilt disparaît à la fin de la scène. Avant cela, la victime peut dépenser <strong>1 Volonté</strong> pour agir normalement pendant un tour. Une attaque réussie met également fin au Tilt. Si le personnage a été rendu insensible par des drogues, ce Tilt est remplacé par <strong>Drogué</strong> lorsqu’il prend fin.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 285 — INSENSATE</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-insensate",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 285,
+        "originalName": "INSENSATE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Renversé",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Quelque chose projette le personnage au sol, soit par un choc puissant, soit en lui fauchant les jambes.</p><p><strong>Effet :</strong> Le personnage tombe. S’il n’a pas encore agi ce tour, il perd son action. Une fois au sol, il est considéré comme à terre. Il conserve sa Défense et peut attaquer depuis le sol avec <strong>−2</strong>.</p><p><strong>Cause :</strong> Une arme de mêlée avec un modificateur de dégâts de +2 ou davantage, ou une arme à feu à +3 ou davantage, peut servir à renverser par la force de l’impact. Une attaque de mêlée ou à mains nues peut aussi viser les jambes à <strong>−2</strong> : l’attaquant annonce qu’il cherche à renverser et divise les dégâts totaux par deux, arrondis à l’inférieur. Une attaque réussie renverse la cible.</p><p><strong>Fin :</strong> Se relever demande une action. Un personnage qui n’a pas encore agi peut à la place effectuer <strong>Dextérité + Athlétisme − modificateur de l’arme</strong>. En cas de succès, il évite entièrement les effets du Tilt ; en cas d’échec, il tombe et le Tilt s’applique normalement.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 285 — KNOCKED DOWN</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-knocked-down",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 285,
+        "originalName": "KNOCKED DOWN",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Jambe hors d’usage",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre jambe donne l’impression qu’elle va se briser à chaque mouvement ; à l’arrêt, une brûlure engourdie vous pousse à ne plus bouger.</p><p><strong>Effet :</strong> Si la jambe est brisée, foulée ou démise, divisez votre Vitesse par deux et subissez <strong>−2 aux jets Physiques nécessitant un déplacement</strong>, ainsi qu’à la Défense. Si les deux jambes sont affectées, vous tombez et subissez <strong>Renversé</strong>, sans pouvoir vous relever. Votre Vitesse devient 1 ; pour vous déplacer, vous devez renoncer à toute autre action, et les jets Physiques nécessitant un mouvement sont réduits à un <strong>dé de chance</strong>.</p><p><strong>Cause :</strong> Certains pouvoirs surnaturels peuvent estropier les jambes. Une attaque ciblée contre une jambe à <strong>−2</strong> inflige ce Tilt si elle cause plus de dégâts que la Vigueur du personnage.</p><p><strong>Fin :</strong> Si le Tilt résulte d’une attaque, marquez un X sous la case de Santé la plus à gauche affectée par cette attaque. Il prend fin lorsque les dégâts qui l’ont causé sont guéris. Si ces dégâts sont aggravés, le personnage perd définitivement l’usage de sa jambe.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 285 — LEG WRACK</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-leg-wrack",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 285,
+        "originalName": "LEG WRACK",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Empoisonné",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Du poison est dans votre organisme. Il vous dévore de l’intérieur, brûle comme de l’acide dans le ventre et vous fait tourner la tête.</p><p><strong>Effet :</strong> Ce Tilt représente le poison pendant un combat sans utiliser directement la Toxicité. Un poison est <strong>modéré</strong> ou <strong>grave</strong> : modéré, il inflige <strong>1 dégât contondant par tour</strong> ; grave, <strong>1 dégât létal par tour</strong>. Si les effets doivent se poursuivre hors combat, utilisez ensuite les règles normales des poisons et toxines.</p><p><strong>Cause :</strong> Le personnage peut ignorer qu’il a été empoisonné. En combat, injecter à un adversaire une seringue de produit toxique est une attaque de <strong>Dextérité + Armes blanches</strong> à <strong>−1</strong> pour l’arme improvisée.</p><p><strong>Fin :</strong> Sans soins médicaux immédiats, la victime ne peut que résister. Chaque tour d’empoisonnement, effectuez réflexivement <strong>Vigueur + Résolution</strong>. Si le personnage compte agir ce tour — c’est-à-dire effectuer une action non réflexive — ce jet subit <strong>−3</strong>. Un succès annule les dégâts pour ce tour uniquement.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 286 — POISONED</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-poisoned",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 286,
+        "originalName": "POISONED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Malade",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre estomac se retourne, vous êtes pris de nausées, de fièvre et de douleurs musculaires tandis qu’une maladie vous ronge.</p><p><strong>Effet :</strong> Une maladie <strong>modérée</strong> — rhume, asthme, grippe ou forte gueule de bois — impose <strong>−1 à toutes les actions en combat</strong>. Cette pénalité augmente de 1 tous les deux tours, jusqu’à un maximum de −5 au neuvième tour. Une maladie <strong>grave</strong> — pneumonie, intoxication aux métaux lourds, cancer agressif — impose les mêmes pénalités et, en plus, le stress physique du combat ou même de la défense inflige <strong>1 dégât contondant par tour</strong>.</p><p><strong>Cause :</strong> Rendre quelqu’un malade délibérément est difficile ; il faut généralement l’exposer à la maladie bien avant le combat. Certains êtres surnaturels disposent de pouvoirs capables d’infliger directement une maladie.</p><p><strong>Fin :</strong> Ce Tilt représente les effets de la maladie spécifiquement en combat. Dès que le personnage peut se reposer, les pénalités diminuent de <strong>1 point par tour</strong>, mais les dégâts restent jusqu’à leur guérison normale.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 286 — SICK</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-sick",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 286,
+        "originalName": "SICK",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Étourdi",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le personnage est sonné et incapable de réfléchir clairement. Sa vision peut se brouiller ; après un coup à la tête, il souffre probablement d’une commotion.</p><p><strong>Effet :</strong> Un personnage Étourdi <strong>perd sa prochaine action</strong> et sa Défense est <strong>divisée par deux</strong> jusqu’à ce qu’il puisse de nouveau agir.</p><p><strong>Cause :</strong> Toute attaque qui inflige en un seul coup au moins autant de dégâts que la Taille du personnage peut l’étourdir. Les armes avec la propriété <strong>Stun</strong> doublent leur modificateur d’arme uniquement pour déterminer si ce Tilt est infligé. Une attaque ciblée contre la tête fait compter la Taille de la cible comme inférieure de 1. Le Conteur peut aussi appliquer ce Tilt à la suite d’une explosion ou d’un choc similaire.</p><p><strong>Fin :</strong> Les effets durent normalement un seul tour. Le personnage peut mettre fin au Tilt pendant sa propre action en dépensant réflexivement <strong>1 Volonté</strong> pour reprendre ses esprits, mais toutes ses actions de ce tour subissent <strong>−3</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 286 — STUNNED</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-tilt-stunned",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 286,
+        "originalName": "STUNNED",
+        "contentVersion": "0.4.1"
+      }
+    }
+  }
+]

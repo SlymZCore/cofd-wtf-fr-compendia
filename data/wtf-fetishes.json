@@ -1,0 +1,848 @@
+[
+  {
+    "name": "Poupée de sorcière",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Poupée de sorcière est un talen faible mais courant parmi les meutes sauvages qui veulent piéger les intrus jusqu’à ce que les Uratha puissent réagir. Elle prend généralement la forme d’un petit charme ou d’une poupée ; une fois activée, elle est suspendue à un arbre ou un buisson.</p><p><strong>Effet :</strong> La première personne qui touche la Poupée de sorcière après son activation devient la victime de la Facette de Nature <strong>Chemins noués</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 147 — WITCH-POPPET</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Talen",
+      "magicClass": "•",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-witch-poppet",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 147,
+        "originalName": "WITCH-POPPET",
+        "contentVersion": "0.4.1",
+        "rating": 1,
+        "kind": "Talen"
+      }
+    }
+  },
+  {
+    "name": "Éclat de l’aube",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Porter un Éclat de l’aube est une bonne idée lorsqu’un Uratha veut traiter avec les esprits du soleil, aussi instables qu’imprévisibles.</p><p><strong>Effet :</strong> La première impression de tous les <strong>Hélions</strong> rencontrés par l’Uratha s’améliore d’un niveau tant qu’ils peuvent voir sur lui le fragment de miroir gravé de sigils.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 147 — DAWN SHARD</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Fetish",
+      "magicClass": "•",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-dawn-shard",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 147,
+        "originalName": "DAWN SHARD",
+        "contentVersion": "0.4.1",
+        "rating": 1,
+        "kind": "Fetish"
+      }
+    }
+  },
+  {
+    "name": "Lamentation du traqueur",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Lamentation du traqueur est un fétiche très populaire chez les Irraka, qui se retrouvent souvent loin de leur meute. Il prend généralement la forme d’un collier ou d’un ras-de-cou et s’éveille lorsque son porteur hurle.</p><p><strong>Effet :</strong> Quelle que soit la distance qui sépare l’Uratha de ses compagnons, tous les autres loups-garous de la meute entendent immédiatement et distinctement le hurlement et connaissent à la fois la <strong>direction</strong> et la <strong>distance</strong> qui les séparent de celui qui hurle. La Lamentation ne transmet aucune autre information ; elle sert souvent de signal d’urgence convenu à l’avance.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 147 — STALKER’S LAMENT</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Fetish",
+      "magicClass": "•",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-stalkers-lament",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 147,
+        "originalName": "STALKER’S LAMENT",
+        "contentVersion": "0.4.1",
+        "rating": 1,
+        "kind": "Fetish"
+      }
+    }
+  },
+  {
+    "name": "Lanterne du pisteur",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Lanterne du pisteur est une petite lampe ou torche très simple dont la lumière possède une étrange teinte violette.</p><p><strong>Effet :</strong> Partout où porte sa lumière, toutes les empreintes de mains et de pieds laissées au cours de la <strong>dernière heure</strong> se mettent à luire d’un éclat spectral.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 147 — TRACKER’S LANTERN</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Fetish",
+      "magicClass": "•",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-trackers-lantern",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 147,
+        "originalName": "TRACKER’S LANTERN",
+        "contentVersion": "0.4.1",
+        "rating": 1,
+        "kind": "Fetish"
+      }
+    }
+  },
+  {
+    "name": "Hochet de mort calciné",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les Hochets de mort calcinés sont courants parmi les Ombres d’Os. Ce sont de petits charmes d’os brûlé qui claquent et s’entrechoquent lorsqu’on les secoue.</p><p><strong>Effet :</strong> Le Hochet de mort est utilisé lors de l’activation de la Facette élémentaire <strong>Langue de flamme</strong> et ajoute <strong>+3</strong> à la réserve de l’Uratha pour l’<strong>Influence (Feu)</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 147 — CHARRED DEATH-RATTLE</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Fetish",
+      "magicClass": "••",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-charred-death-rattle",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 147,
+        "originalName": "CHARRED DEATH-RATTLE",
+        "contentVersion": "0.4.1",
+        "rating": 2,
+        "kind": "Fetish"
+      }
+    }
+  },
+  {
+    "name": "Croc du Dévoreur",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Un Croc du Dévoreur ressemble à une dent noueuse et tordue. Son utilisation est douloureuse : l’Uratha doit s’arracher l’une de ses propres dents et enfoncer le fétiche à sa place.</p><p><strong>Effet :</strong> Lorsque le loup-garou adopte l’une de ses formes hybrides, toute sa bouche se remplit de dents broyeuses capables de mâcher pratiquement n’importe quoi. Il peut désormais mâcher toute matière, y compris roche, béton ou métal, et tire de la nourriture de tout ce qu’il mange, quelle que soit sa valeur réelle comme aliment.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 148 — DEVOURER’S FANG</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Fetish",
+      "magicClass": "••",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-devourers-fang",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 148,
+        "originalName": "DEVOURER’S FANG",
+        "contentVersion": "0.4.1",
+        "rating": 2,
+        "kind": "Fetish"
+      }
+    }
+  },
+  {
+    "name": "Loup d’acier",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les Loups d’acier sont utilisés par quelques meutes modernes, en particulier celles qui comptent des Maîtres de Fer.</p><p><strong>Effet :</strong> Ces fétiches sont généralement des voitures ou camionnettes solidement construites. Les <strong>Ombres de route</strong> ne produisent aucun bruit lorsqu’elles sont activées : moteur et roues deviennent totalement silencieux. Les <strong>Peaux-de-fer</strong>, quant à elles, augmentent leur Solidité de <strong>+3 contre les attaquants</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 148 — STEEL WOLF</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Fetish",
+      "magicClass": "•••",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-steel-wolf",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 148,
+        "originalName": "STEEL WOLF",
+        "contentVersion": "0.4.1",
+        "rating": 3,
+        "kind": "Fetish"
+      }
+    }
+  },
+  {
+    "name": "Entraves aux serres rouillées",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les Entraves aux serres rouillées sont de lourdes menottes de chaîne couvertes d’une patine de corrosion rouge et brune.</p><p><strong>Effet :</strong> Toute personne liée par le fétiche subit <strong>1 dégât létal</strong> chaque fois qu’elle tente d’utiliser un pouvoir surnaturel. Elle doit ensuite réussir un <strong>Conflit de Volontés</strong> contre le fétiche, qui dispose d’une réserve de <strong>5 dés</strong>. La seule exception est la Facette de Force <strong>Déchaîné</strong>, qui fonctionne normalement. Tenter de briser ou crocheter les entraves avec un outil ou une arme inflige <strong>1 point de Structure</strong> à l’objet utilisé, en ignorant sa Solidité.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 148 — RUST-TALON BINDINGS</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Fetish",
+      "magicClass": "••",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-rust-talon-bindings",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 148,
+        "originalName": "RUST-TALON BINDINGS",
+        "contentVersion": "0.4.1",
+        "rating": 2,
+        "kind": "Fetish"
+      }
+    }
+  },
+  {
+    "name": "Bézoard Œuf de dragon",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Avaler un Bézoard Œuf de dragon à la surface rugueuse est douloureux, mais lorsqu’il atteint l’estomac, la masse commence à diffuser une chaleur revigorante.</p><p><strong>Effet :</strong> Consommer le bézoard active la Facette de Force <strong>Force primale</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 148 — DRAGON’S EGG BEZOAR</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Talen",
+      "magicClass": "••",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-dragons-egg-bezoar",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 148,
+        "originalName": "DRAGON’S EGG BEZOAR",
+        "contentVersion": "0.4.1",
+        "rating": 2,
+        "kind": "Talen"
+      }
+    }
+  },
+  {
+    "name": "Bouteille de saumure",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les Bouteilles de saumure sont utilisées par les loups-garous vivant sur les côtes.</p><p><strong>Effet :</strong> Un Uratha possédant la Facette élémentaire <strong>Cœur d’eau</strong> peut plonger dans l’eau de mer afin d’utiliser sa Facette d’une façon nouvelle. Au lieu d’utiliser Influence (Eau), il peut dépenser <strong>1 Essence</strong> et acquérir la capacité de <strong>respirer sous l’eau pendant toute la scène</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 148 — BRINE BOTTLE</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Fetish",
+      "magicClass": "•••",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-brine-bottle",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 148,
+        "originalName": "BRINE BOTTLE",
+        "contentVersion": "0.4.1",
+        "rating": 3,
+        "kind": "Fetish"
+      }
+    }
+  },
+  {
+    "name": "Puzzle d’embouteillage",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Un Puzzle d’embouteillage est un maillage d’anneaux et de carrés métalliques imbriqués.</p><p><strong>Effet :</strong> Un Uratha possédant la Facette de protection <strong>Toutes les portes verrouillées</strong> peut tirer, tordre et reconfigurer le puzzle pour libérer la Facette d’une manière entièrement différente. Au lieu de contrôler portes et fenêtres, il peut contrôler <strong>tous les feux de circulation et autres systèmes de régulation du trafic</strong> dans un rayon de <strong>100 yards × son Renom d’Honneur</strong>. Pour semer le chaos à l’heure de pointe, il lui suffit par exemple de faire passer tous les feux voisins au rouge.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 148 — GRIDLOCK PUZZLE</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Fetish",
+      "magicClass": "•••",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-gridlock-puzzle",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 148,
+        "originalName": "GRIDLOCK PUZZLE",
+        "contentVersion": "0.4.1",
+        "rating": 3,
+        "kind": "Fetish"
+      }
+    }
+  },
+  {
+    "name": "Couteau murmure",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Même s’il ne permet pas à son porteur de voir les êtres du Crépuscule, un Couteau murmure permet à un Uratha de les frapper avec son arme.</p><p><strong>Effet :</strong> Lorsqu’une attaque touche un être du Crépuscule, la lame murmure dans l’esprit de son utilisateur et lui révèle la <strong>nature de l’être qu’il vient de blesser</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 148 — WHISPER KNIFE</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Fetish",
+      "magicClass": "•••",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-whisper-knife",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 148,
+        "originalName": "WHISPER KNIFE",
+        "contentVersion": "0.4.1",
+        "rating": 3,
+        "kind": "Fetish"
+      }
+    }
+  },
+  {
+    "name": "Bobine de tempête",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Une Bobine de tempête ressemble généralement à une étrange petite lampe de cuivre ou de fer renfermant une bobine métallique.</p><p><strong>Effet :</strong> Le talen permet d’utiliser <strong>Influence (Électricité) •••</strong>. Les Bobines de tempête servent souvent à surcharger l’alimentation électrique d’un bâtiment ou, au contraire, à mettre à la terre un système sous tension afin qu’un Uratha puisse le manipuler sans danger.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 148 — STORM COIL</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Talen",
+      "magicClass": "•••",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-storm-coil",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 148,
+        "originalName": "STORM COIL",
+        "contentVersion": "0.4.1",
+        "rating": 3,
+        "kind": "Talen"
+      }
+    }
+  },
+  {
+    "name": "Falx cramoisie",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Une Falx cramoisie est une arme brutale dotée d’une lame courbe affûtée sur son tranchant intérieur — généralement une sorte de glaive ou de faucille. Ces armes se trouvent surtout entre les mains des Griffes de Sang et des Seigneurs des Tempêtes.</p><p><strong>Effet :</strong> Après activation, le <strong>premier ennemi touché par la Falx au cours d’une scène</strong> subit de façon permanente le Tilt <strong>Bras hors d’usage</strong> ou <strong>Jambe hors d’usage</strong>, au choix de l’attaquant, car l’arme sectionne complètement le membre.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 149 — CRIMSON FALX</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Fetish",
+      "magicClass": "••••",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-crimson-falx",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 149,
+        "originalName": "CRIMSON FALX",
+        "contentVersion": "0.4.1",
+        "rating": 4,
+        "kind": "Fetish"
+      }
+    }
+  },
+  {
+    "name": "Masque de nuage d’orage de l’Ombre",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les Masques de nuage d’orage de l’Ombre représentent avec férocité des Uratha grondants ou des êtres spirituels. Tant qu’il porte un tel masque, les esprits osent à peine employer contre lui des enchantements ou sorcelleries subtils.</p><p><strong>Effet :</strong> Un Uratha portant le masque ajoute sa <strong>Présence</strong> à toutes ses réserves de dés pour résister à une <strong>Influence, un Numen ou un Pouvoir d’effroi</strong> provenant d’un Claimed ou d’un esprit, à l’exception des attaques physiques proprement dites.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 149 — SHADOW THUNDERHEAD MASK</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Fetish",
+      "magicClass": "••••",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-shadow-thunderhead-mask",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 149,
+        "originalName": "SHADOW THUNDERHEAD MASK",
+        "contentVersion": "0.4.1",
+        "rating": 4,
+        "kind": "Fetish"
+      }
+    }
+  },
+  {
+    "name": "Breloque d’appel du ciel",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les Breloques d’appel du ciel sont des assemblages de plumes et d’os d’oiseaux, généralement emmêlés dans du fil aux couleurs vives.</p><p><strong>Effet :</strong> Ces talens permettent d’utiliser <strong>Influence (Oiseaux) ••••</strong>. Des Uratha entreprenants ont tiré un grand parti de la possibilité d’invoquer des oiseaux loyaux ou de contrôler des volées entières dans les environs.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 149 — SKY-CALLER TRINKET</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Talen",
+      "magicClass": "••••",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-sky-caller-trinket",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 149,
+        "originalName": "SKY-CALLER TRINKET",
+        "contentVersion": "0.4.1",
+        "rating": 4,
+        "kind": "Talen"
+      }
+    }
+  },
+  {
+    "name": "Cylindre cunéiforme",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les Cylindres cunéiformes sont imprimés de sigils griffés en Première Langue. Chacun raconte un puissant épisode de l’histoire des Forsaken et accorde une compréhension profonde.</p><p><strong>Effet :</strong> Lire la surface extérieure du cylindre d’argile active la Facette de Connaissance <strong>Cette histoire est vraie</strong>. Certains cylindres très rares et très anciens pourraient avoir été fabriqués par la Première Meute elle-même ; un tel talen produirait des effets encore plus importants s’il était libéré.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 149 — CUNEIFORM CYLINDER</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Talen",
+      "magicClass": "•••••",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-cuneiform-cylinder",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 149,
+        "originalName": "CUNEIFORM CYLINDER",
+        "contentVersion": "0.4.1",
+        "rating": 5,
+        "kind": "Talen"
+      }
+    }
+  },
+  {
+    "name": "Tambour des cieux",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le Tambour des cieux résonne à chaque frappe d’une note profonde et magnifique. Bien qu’il soit assez encombrant, sa musique est adorée des esprits.</p><p><strong>Effet :</strong> Pour chaque minute durant laquelle un esprit qui n’est pas franchement hostile écoute le Tambour, son impression envers le percussionniste s’améliore d’<strong>un niveau</strong>. Cela présente un revers : le propriétaire du fétiche risque d’être harcelé sans relâche par des esprits qui veulent simplement entendre les divins échos musicaux de la création elle-même.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 149 — DRUM OF THE HEAVENS</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "Fetish",
+      "magicClass": "•••••",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 1,
+      "structure": {
+        "value": 1,
+        "max": 1
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 1
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-fetish-drum-of-the-heavens",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 149,
+        "originalName": "DRUM OF THE HEAVENS",
+        "contentVersion": "0.4.1",
+        "rating": 5,
+        "kind": "Fetish"
+      }
+    }
+  }
+]

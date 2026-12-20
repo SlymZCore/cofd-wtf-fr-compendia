@@ -1,0 +1,1041 @@
+[
+  {
+    "name": "Regard de l’Ombre",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_mental.occult",
+          "werewolf_renown.wisdom"
+        ],
+        "macro": "",
+        "comment": "contre Résistance.",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Cette Facette force l’Ombre à révéler ses secrets sous le regard funeste de l’Ithaeur.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Durée :</strong> 1 scène.</p><p>L’Ithaeur ajoute son <strong>Renom de Sagesse</strong> à tous les jets d’<strong>Empathie</strong> effectués lorsqu’elle interagit avec des esprits et les Ridden. Regard de l’Ombre peut également être utilisé directement contre tout esprit que l’Ithaeur peut percevoir afin de révéler la vérité symbolique enfouie en son cœur. La deuxième utilisation et toutes les suivantes au cours de la même scène coûtent chacune <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Occultisme + Sagesse</strong> contre Résistance.</p><p><strong>Action :</strong> Instantanée, peut être contestée.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Ithaeur ne parvient pas à lire l’esprit, qui prend conscience de sa tentative.</p><p><strong>Échec :</strong> L’Ithaeur ne parvient pas à lire l’esprit.</p><p><strong>Succès :</strong> L’Ithaeur apprend l’<strong>interdit</strong> ou le <strong>fléau</strong> de l’esprit.</p><p><strong>Succès exceptionnel :</strong> L’Ithaeur apprend à la fois l’interdit et le fléau de l’esprit.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 115 — SHADOW GAZE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "moon",
+      "level": 1,
+      "gift": "Don de la Lune croissante"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-shadow-gaze",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 115,
+        "originalName": "SHADOW GAZE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Lune croissante",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Murmures des esprits",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.persuasion",
+          "werewolf_renown.wisdom"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Ithaeur peut murmurer un ordre qui réveille suffisamment les esprits endormis pour qu’ils livrent leurs secrets.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Présence + Persuasion + Sagesse</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p>L’Ithaeur peut employer Murmures des esprits sur un seul objet ou esprit dormant qu’elle peut percevoir et qui peut entendre ses paroles. Elle formule une question simple d’au plus une phrase. Cette Facette sert généralement à interroger l’esprit endormi d’un objet ordinaire — une porte, un feu de circulation, etc. — sur des informations liées à sa zone d’influence immédiate.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’esprit donne à l’Ithaeur une réponse ouvertement fausse ou trompeuse.</p><p><strong>Échec :</strong> L’esprit reste dormant et ne répond pas.</p><p><strong>Succès :</strong> L’esprit murmure une réponse brève d’une seule phrase. Il ne peut donner que des informations sur son environnement ou son influence immédiats : l’esprit endormi d’une porte peut connaître le code utilisé par les humains pour l’ouvrir et décrire ceux qui l’ont franchie récemment, mais rien de plus. « Je ne sais pas » est une réponse parfaitement valable.</p><p><strong>Succès exceptionnel :</strong> L’esprit fournit une réponse plus longue, qui n’est pas limitée à une seule phrase.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 115 — SPIRIT WHISPERS</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "moon",
+      "level": 2,
+      "gift": "Don de la Lune croissante"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-spirit-whispers",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 115,
+        "originalName": "SPIRIT WHISPERS",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Lune croissante",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Chasseur de l’Ombre",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "Aucun jet requis.",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Lorsque la meute hurle la Chasse, c’est l’Ithaeur qui mène la poursuite à travers l’Ombre et accule les proies spirituelles.</p><p>Cette Facette ne peut être activée que lorsque l’Ithaeur gagne la <strong>Condition Siskur-Dah</strong>.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> Aucun jet requis.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> Toute la durée du Siskur-Dah.</p><p>Pendant toute la durée de la Facette, tant qu’elle se trouve dans l’Ombre et agit pour poursuivre la proie du Siskur-Dah, l’Ithaeur ajoute son <strong>Renom de Sagesse</strong> aux réserves suivantes :</p><ul><li>jets de <strong>Perception</strong></li><li>jets pour résister aux <strong>Numina</strong> et <strong>Pouvoirs d’effroi</strong> des esprits</li><li>jets pour voyager ou mener une poursuite à travers l’Ombre</li></ul><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 116 — SHADOW HUNTER</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "Siskur-Dah",
+      "giftType": "moon",
+      "level": 3,
+      "gift": "Don de la Lune croissante"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-shadow-hunter",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 116,
+        "originalName": "SHADOW HUNTER",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Lune croissante",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Mascarade de l’Ombre",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.manipulation",
+          "skills_mental.occult",
+          "werewolf_renown.wisdom"
+        ],
+        "macro": "",
+        "comment": "contre Résistance.",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Ithaeur revêt l’Essence d’un esprit comme un masque et se mêle aux habitants de l’Ombre comme si elle était l’une des leurs.</p><p><strong>Coût :</strong> <strong>2 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Manipulation + Occultisme + Sagesse</strong> contre Résistance.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 heure par succès.</p><p>L’Ithaeur peut utiliser cette Facette contre un seul esprit qu’elle peut percevoir.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Ithaeur échoue à imiter l’esprit et gagne la <strong>Condition Interdit</strong>. L’interdit acquis correspond à celui de l’esprit.</p><p><strong>Échec :</strong> L’Ithaeur échoue à imiter l’esprit.</p><p><strong>Succès :</strong> L’Ithaeur copie un nombre de points d’<strong>Influence</strong> de l’esprit égal aux succès obtenus et acquiert également soit son interdit, soit son fléau. Elle emploie la réserve de dés de Mascarade de l’Ombre pour utiliser les Influences copiées. Aux yeux des autres esprits, l’Ithaeur semble être un esprit du même type que la cible tant qu’elle se comporte de manière appropriée. Si son comportement devient suspect, les autres esprits peuvent effectuer <strong>Finesse + Résistance</strong>, avec une pénalité égale au Rang de l’esprit imité, pour percer la tromperie. En cas de succès, Mascarade de l’Ombre prend immédiatement fin.</p><p><strong>Succès exceptionnel :</strong> Toute tentative d’un esprit pour percer l’illusion subit également une pénalité égale au <strong>Renom de Sagesse</strong> de l’Ithaeur.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 116 — SHADOW MASQUERADE</em></p></div>",
+      "cost": {
+        "value": 2,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 hour/success",
+      "giftType": "moon",
+      "level": 4,
+      "gift": "Don de la Lune croissante"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-shadow-masquerade",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 116,
+        "originalName": "SHADOW MASQUERADE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Lune croissante",
+        "renown": "Sagesse"
+      }
+    }
+  },
+  {
+    "name": "Panoptique",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.intelligence",
+          "skills_mental.occult",
+          "werewolf_renown.wisdom"
+        ],
+        "macro": "",
+        "comment": "Action étendue : 10 succès, un jet par minute.",
+        "ignoreUnskilled": false,
+        "extended": true,
+        "target_successes": 10
+      },
+      "effects": [
+        {
+          "name": "derivedTraits.perception",
+          "value": -3,
+          "overFive": true
+        }
+      ],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Ithaeur ouvre la source spirituelle de son Essence et étend sa conscience. Elle attache les habitants de l’Ombre à sa volonté afin qu’ils lui servent d’yeux et d’oreilles.</p><p><strong>Coût :</strong> Une quantité d’<strong>Essence égale au Rang maximal</strong> des esprits affectés.</p><p><strong>Réserve de dés :</strong> <strong>Intelligence + Occultisme + Sagesse</strong>.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet par minute.</p><p><strong>Durée :</strong> 1 scène ; peut être prolongée d’une scène pour <strong>1 Essence supplémentaire</strong>.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> Les sens de l’Ithaeur sont submergés et elle gagne la Condition <strong>Confus</strong>.</p><p><strong>Échec :</strong> L’Ithaeur n’accumule aucun succès et gagne la Condition <strong>Trébuché</strong>.</p><p><strong>Succès :</strong> L’Ithaeur accumule des succès. Une fois le seuil atteint, elle devient immédiatement consciente de tous les esprits d’un Rang inférieur ou égal au Rang maximal visé dans un rayon de <strong>Sagesse × 100 yards</strong>, mais subit <strong>−3 à ses propres jets de Perception</strong> pendant la Facette. Elle reçoit une impression générale de ce que perçoit chaque esprit, sait s’il combat, s’il est blessé, etc. Par une action instantanée, elle peut se concentrer sur un seul esprit et s’immerger complètement dans ses sens — ou s’en retirer. Cela bloque ses propres sens et ceux des autres esprits du panoptique. Elle perçoit alors tout ce que l’esprit perçoit avec une clarté parfaite et peut dépenser <strong>1 Essence</strong> pour imposer, pendant une scène, une pénalité égale à son <strong>Renom de Sagesse</strong> à tous les jets de Perception de cet esprit.</p><p><strong>Succès exceptionnel :</strong> L’Ithaeur ne subit aucune pénalité de Perception due à la Facette.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 117 — PANOPTICON</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": "par point du Rang maximal des esprits affectés"
+      },
+      "action": "Extended",
+      "duration": "1 scene",
+      "giftType": "moon",
+      "level": 5,
+      "gift": "Don de la Lune croissante"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-panopticon",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 117,
+        "originalName": "PANOPTICON",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la Lune croissante",
+        "renown": "Sagesse",
+        "automationNote": "Après un succès normal, activez les Effets de l’Item pour appliquer −3 à la Perception. Ne l’activez pas sur un succès exceptionnel."
+      }
+    }
+  },
+  {
+    "name": "Instinct meurtrier",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le Rahu est un tueur forgé par la Lune. Cette Facette fait remonter ses instincts mortels à la surface.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p><strong>Durée :</strong> 1 scène.</p><p>Pendant toute la scène, le Rahu bénéficie du <strong>8-again</strong> sur ses réserves de <strong>Bagarre</strong> et d’<strong>Armes blanches</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 117 — KILLER INSTINCT</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "1 scene",
+      "giftType": "moon",
+      "level": 1,
+      "gift": "Don de la pleine lune"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-killer-instinct",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 117,
+        "originalName": "KILLER INSTINCT",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la pleine lune",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Peau du guerrier",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [
+        {
+          "name": "derivedTraits.health",
+          "value": 0,
+          "overFive": true
+        }
+      ],
+      "effectsActive": true,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le combat est un creuset. Le Rahu doit être assez résistant pour encaisser ce que l’ennemi peut offrir de pire et lui rendre un coup fatal.</p><p><strong>Durée :</strong> Permanente.</p><p>Le Rahu ajoute son <strong>Renom de Pureté</strong> à sa Santé. Chaque fois que sa Pureté augmente, il gagne donc une case de Santé supplémentaire. Cette augmentation est permanente.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 117 — WARRIOR’S HIDE</em></p></div>",
+      "cost": {
+        "value": 0,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "Permanent",
+      "giftType": "moon",
+      "level": 2,
+      "gift": "Don de la pleine lune"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-warriors-hide",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 117,
+        "originalName": "WARRIOR’S HIDE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la pleine lune",
+        "renown": "Pureté",
+        "dynamicEffects": [
+          {
+            "name": "derivedTraits.health",
+            "source": "werewolf_renown.purity",
+            "overFive": true
+          }
+        ],
+        "automationNote": "Ajoute automatiquement la Pureté à la Santé lorsque la Facette est sur une fiche d’Uratha."
+      }
+    }
+  },
+  {
+    "name": "Chasseur aux mains sanglantes",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Un Rahu en chasse est terrifiant : silhouette éclaboussée de sang, entièrement vouée à la mise à mort. Malheur à l’imprudent qui se place sur son chemin.</p><p>Cette Facette ne peut être activée que lorsque le Rahu gagne la <strong>Condition Siskur-Dah</strong>.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> Toute la durée du Siskur-Dah.</p><p>Pendant la Facette, le Rahu ajoute son <strong>Renom de Pureté</strong> à ses jets d’attaque contre toute personne qui constitue un obstacle à la poursuite du Siskur-Dah. Il peut s’agir d’un allié de la proie qui cherche à le tuer ou simplement d’un humain gênant dont la bureaucratie lui barre la route. <strong>Chasseur aux mains sanglantes n’accorde pas ce bonus contre la proie de la Chasse elle-même.</strong></p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 117 — BLOODY-HANDED HUNTER</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "Siskur-Dah",
+      "giftType": "moon",
+      "level": 3,
+      "gift": "Don de la pleine lune"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-bloody-handed-hunter",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 117,
+        "originalName": "BLOODY-HANDED HUNTER",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la pleine lune",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Boucherie",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_physical.brawl",
+          "werewolf_renown.purity"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Armé de cette Facette, le Rahu exulte lorsqu’il se trouve face à de nombreux ennemis : l’occasion de repeindre la scène en rouge.</p><p><strong>Coût :</strong> <strong>2 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Bagarre + Pureté</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p><strong>Durée :</strong> 1 tour par succès.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> Le Rahu avide de sang se découvre trop. Sa <strong>Défense tombe à 0 pendant un tour</strong>, au cours duquel il ne peut entreprendre aucune action qui impliquerait d’abandonner sa Défense.</p><p><strong>Échec :</strong> La Facette n’a aucun effet.</p><p><strong>Succès :</strong> Pendant la durée de la Facette, tant que le Rahu affronte plus d’un ennemi, chaque fois qu’il touche un adversaire avec une attaque à mains nues — dents et griffes comprises — ou qu’un adversaire le touche, il peut lui appliquer l’un des Tilts suivants, que l’attaque inflige ou non des dégâts : <strong>Bras hors d’usage, Aveuglé, Assourdi, Renversé ou Jambe hors d’usage</strong>. Chaque fois qu’il met un ennemi hors de combat en le tuant ou en l’incapacitant, la durée de Boucherie est prolongée d’un tour.</p><p><strong>Succès exceptionnel :</strong> Le Rahu inflige <strong>trois</strong> de ces Tilts au premier ennemi qu’il frappe ou qui le frappe après l’activation de la Facette.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 117 — BUTCHERY</em></p></div>",
+      "cost": {
+        "value": 2,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "1 turn/success",
+      "giftType": "moon",
+      "level": 4,
+      "gift": "Don de la pleine lune"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-butchery",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 117,
+        "originalName": "BUTCHERY",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la pleine lune",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Spasme cramoisi",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_physical.stamina",
+          "skills_physical.survival",
+          "werewolf_renown.purity"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le Rahu laisse la Lunacie pleine et primitive de la Lune le remplir d’une rage de vif-argent. Sa chair se contracte, se déforme et convulse jusqu’à prendre une forme primale vouée à la destruction.</p><p><strong>Coût :</strong> <strong>1 Essence par tour</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Vigueur + Survie + Pureté</strong>.</p><p><strong>Action :</strong> Instantanée.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> Le Rahu perd le contrôle de la puissance lunaire brute qui l’envahit. Cela constitue un <strong>point de rupture vers l’Esprit</strong> et il se transforme involontairement dans une autre forme.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Chaque succès permet au Rahu de choisir l’un des bénéfices suivants : <strong>+2 points de Force</strong>, <strong>+2 points de Vigueur</strong>, <strong>+1 armure générale</strong>, ou <strong>+1 aux dégâts létaux de ses armes naturelles</strong>. Ces avantages se cumulent avec ceux des autres Facettes et formes. Le Spasme dure aussi longtemps que le Rahu l’alimente en payant 1 Essence à chaque tour. S’il l’utilise en Hishu ou Urhan, il provoque la <strong>Lunacie comme s’il était en Dalu</strong>.</p><p><strong>Succès exceptionnel :</strong> Chaque tour où il alimente le Spasme, le Rahu régénère également gratuitement <strong>1 dégât létal</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 117 — CRIMSON SPASM</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": "par tour"
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "moon",
+      "level": 5,
+      "gift": "Don de la pleine lune"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-crimson-spasm",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 117,
+        "originalName": "CRIMSON SPASM",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la pleine lune",
+        "renown": "Pureté"
+      }
+    }
+  },
+  {
+    "name": "Hurlement de guerre",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.expression",
+          "werewolf_renown.glory"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Cahalith hurle son défi et pousse sa meute à de nouveaux sommets de violence et de fureur.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Présence + Expression + Gloire</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 tour par succès.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> Un seul ennemi capable d’entendre le hurlement récupère <strong>1 point de Volonté dépensé</strong>.</p><p><strong>Échec :</strong> Le hurlement de la Cahalith ne parvient pas à inspirer sa meute.</p><p><strong>Succès :</strong> Tous les membres de la meute de la Cahalith qui peuvent entendre son hurlement gagnent <strong>+1L</strong> sur leurs attaques de Bagarre et d’Armes blanches pendant la durée de la Facette. Ce dégât supplémentaire est toujours létal, même si l’attaque inflige normalement des dégâts contondants.</p><p><strong>Succès exceptionnel :</strong> La Cahalith gagne la Condition <strong>Inspiré</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 118 — WAR HOWL</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 turn/success",
+      "giftType": "moon",
+      "level": 1,
+      "gift": "Don de la lune gibbeuse"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-war-howl",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 118,
+        "originalName": "WAR HOWL",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la lune gibbeuse",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Voix de gloire",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La voix de la Cahalith est puissante, rassurante et inspirante. Elle captive ceux qui l’écoutent, qu’il s’agisse de ses alliés ou de proies malheureuses qui ne comprennent pas la menace qu’elle représente.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 scène.</p><p>La Cahalith ajoute son <strong>Renom de Gloire</strong> à toutes ses réserves d’<strong>Expression</strong> et de <strong>Persuasion</strong>. Si elle utilise ce Don lors d’une première rencontre, elle améliore automatiquement sa <strong>première impression d’un niveau</strong>. Si elle cherche à inspirer ou provoquer la violence et l’agressivité, l’impression s’améliore encore d’un niveau supplémentaire.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 118 — VOICE OF GLORY</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "moon",
+      "level": 2,
+      "gift": "Don de la lune gibbeuse"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-voice-of-glory",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 118,
+        "originalName": "VOICE OF GLORY",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la lune gibbeuse",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Chasseur de rêves",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.manipulation",
+          "skills_social.empathy",
+          "werewolf_renown.glory"
+        ],
+        "macro": "",
+        "comment": "contre Sang-froid + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Peu importe que la proie se cache derrière des murs épais. Peu importe le nombre de gardes et de pièges placés entre elle et ses chasseurs. Lorsqu’elle dort, lorsqu’elle rêve, c’est alors que la Cahalith vient la chercher.</p><p>Cette Facette ne peut être activée que lorsque la Cahalith gagne la <strong>Condition Siskur-Dah</strong>.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> Lorsqu’elle envahit les rêves : <strong>Manipulation + Empathie + Gloire</strong> contre <strong>Sang-froid + Instinct primal</strong>.</p><p><strong>Action :</strong> Contestée.</p><p><strong>Durée :</strong> Toute la durée du Siskur-Dah.</p><p>En activant la Facette au début d’une chasse, la Cahalith s’accorde à l’état de veille de sa proie. Dès que celle-ci tombe dans un sommeil profond et rêve, la Cahalith le sait immédiatement. Elle peut s’endormir naturellement, méditer jusqu’au sommeil ou dépenser <strong>1 Essence</strong> pour sombrer immédiatement dans le sommeil. Son moi onirique suit alors l’esprit de la proie à travers le paysage de rêve éclairé par la lune.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> La Cahalith se perd dans d’étranges rêves étrangers de ciel et de lune et gagne la Condition <strong>Épuisé</strong> à son réveil.</p><p><strong>Échec :</strong> Elle ne parvient pas à retrouver les rêves de la proie et se réveille. Elle ne peut pas réessayer avant que la proie se soit réveillée puis rendormie.</p><p><strong>Succès :</strong> La Cahalith suit la piste onirique de la proie jusque dans son subconscient. La proie vit cela comme la présence terrifiante d’un loup qui traverse ses rêves et s’en souvient à son réveil. La Cahalith choisit l’un des effets suivants :<ul><li>Les rêves deviennent des cauchemars prédateurs qui réveillent la proie. Elle ne récupère aucune Volonté grâce au repos et gagne la Condition <strong>Épuisé</strong>.</li><li>La Cahalith maintient une présence distante mais inquiétante qui sème la peur ; au réveil, la proie gagne la Condition <strong>Paranoïaque</strong>.</li><li>Les rêves de la proie sont façonnés par l’Essence, la rendant accueillante pour les esprits ; elle gagne la Condition <strong>Open</strong>.</li><li>La Cahalith chasse dans le rêve des bêtes-pensées et des fragments afin d’apprendre l’un des éléments suivants : l’endroit approximatif où se trouve la proie dans le monde physique ; son Sang et son Os — ou Vertu/Vice ou équivalents ; les mesures qu’elle prend pour se protéger de la chasse ; une impression de son environnement immédiat.</li></ul></p><p><strong>Succès exceptionnel :</strong> La Cahalith se réveille reposée et revigorée et récupère <strong>1 point de Volonté dépensé</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 118 — DREAM HUNTER</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Contested",
+      "duration": "Siskur-Dah",
+      "giftType": "moon",
+      "level": 3,
+      "gift": "Don de la lune gibbeuse"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-dream-hunter",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 118,
+        "originalName": "DREAM HUNTER",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la lune gibbeuse",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Hurlement aux mille gorges",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.intimidation",
+          "werewolf_renown.glory"
+        ],
+        "macro": "",
+        "comment": "contre Résolution + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Cahalith rejette la tête en arrière et hurle. Mille voix crient avec elle, plongeant les proies dans la confusion et le désordre.</p><p><strong>Coût :</strong> <strong>2 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Présence + Intimidation + Gloire</strong> contre <strong>Résolution + Instinct primal</strong>.</p><p><strong>Action :</strong> Contestée.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> Le hurlement discordant de la Cahalith s’étrangle dans sa gorge et le poids de l’échec l’accable ; elle gagne la Condition <strong>Démoralisé</strong>.</p><p><strong>Échec :</strong> Le hurlement n’a aucun effet.</p><p><strong>Succès :</strong> Toute proie qui entend le hurlement et obtient moins de succès que la Cahalith gagne la Condition <strong>Démoralisé</strong>.</p><p><strong>Succès exceptionnel :</strong> Toutes les proies affectées par Démoralisé perdent également <strong>1 point de Volonté</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 118 — THOUSAND-THROAT HOWL</em></p></div>",
+      "cost": {
+        "value": 2,
+        "misc": ""
+      },
+      "action": "Contested",
+      "duration": "",
+      "giftType": "moon",
+      "level": 4,
+      "gift": "Don de la lune gibbeuse"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-thousand-throat-howl",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 118,
+        "originalName": "THOUSAND-THROAT HOWL",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la lune gibbeuse",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Fin de l’histoire",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.presence",
+          "skills_social.persuasion",
+          "werewolf_renown.glory"
+        ],
+        "macro": "",
+        "comment": "contre Sang-froid + Instinct primal de la proie.",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>La Cahalith sait quand l’histoire doit s’achever et quand la chasse doit trouver une conclusion brutale et satisfaisante. Que la proie soit d’accord ou non importe peu : elle est déjà condamnée.</p><p><strong>Coût :</strong> <strong>3 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Présence + Persuasion + Gloire</strong> contre <strong>Sang-froid + Instinct primal</strong> de la proie.</p><p><strong>Action :</strong> Contestée.</p><p><strong>Durée :</strong> 1 jour.</p><p>La Cahalith nomme la proie de la Facette tout en racontant à ses compagnons de meute le destin qui l’attend.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’histoire qui s’achève pourrait être celle de la Cahalith elle-même. Elle subit contre la proie une pénalité de Défense égale à son propre <strong>Renom de Gloire</strong> pendant un jour.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Le destin s’abat sur la proie. Si elle fuit ou se cache de l’Uratha ou de ses compagnons de meute, elle subit une pénalité à sa <strong>Vitesse, ses jets de poursuite et ses jets de Furtivité</strong> égale au Renom de Gloire de la Cahalith. Si elle l’affronte au combat, elle subit également ce Renom comme pénalité à son <strong>Initiative</strong> ainsi qu’à sa <strong>Défense contre les attaques de la Cahalith</strong>. La première fois de chaque scène que la proie inflige des dégâts à la Cahalith ou à l’un de ses compagnons, ces dégâts sont réduits du Renom de Gloire de la Cahalith.</p><p><strong>Succès exceptionnel :</strong> La Cahalith gagne la Condition <strong>Inspiré</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 119 — END OF STORY</em></p></div>",
+      "cost": {
+        "value": 3,
+        "misc": ""
+      },
+      "action": "Contested",
+      "duration": "1 day",
+      "giftType": "moon",
+      "level": 5,
+      "gift": "Don de la lune gibbeuse"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-end-of-story",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 119,
+        "originalName": "END OF STORY",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la lune gibbeuse",
+        "renown": "Gloire"
+      }
+    }
+  },
+  {
+    "name": "Sentir sous la surface",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_social.empathy",
+          "werewolf_renown.honor"
+        ],
+        "macro": "",
+        "comment": "contre Sang-froid + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les sens aiguisés de l’Elodoth séparent avec aisance la vérité de l’ivraie des mensonges.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Empathie + Honneur</strong> contre <strong>Sang-froid + Instinct primal</strong>.</p><p><strong>Action :</strong> Contestée.</p><p><strong>Durée :</strong> 1 scène.</p><p>L’Elodoth peut utiliser cette Facette après au moins un tour de conversation avec un autre personnage ou d’observation de celui-ci.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Elodoth croit comme vraie toute affirmation de la proie, quelle qu’elle soit.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> L’Elodoth perçoit si les paroles ou les actes de la cible sont trompeurs ou véridiques. Il distingue un mensonge franc d’une omission, d’une formulation volontairement trompeuse ou d’une dissimulation.</p><p><strong>Succès exceptionnel :</strong> La manière de manipuler la proie devient évidente. Pendant le reste de la scène, l’Elodoth ajoute son <strong>Renom d’Honneur</strong> à toutes les réserves fondées sur <strong>Manipulation</strong> dirigées contre cette proie.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 119 — SCENT BENEATH THE SURFACE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Contested",
+      "duration": "1 scene",
+      "giftType": "moon",
+      "level": 1,
+      "gift": "Don de la demi-lune"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-scent-beneath-the-surface",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 119,
+        "originalName": "SCENT BENEATH THE SURFACE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la demi-lune",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Serment contraignant",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.resolve",
+          "skills_social.persuasion",
+          "werewolf_renown.honor"
+        ],
+        "macro": "",
+        "comment": "contre Résolution + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le monde est un réseau de faveurs, de domination et de soumission. Grâce à cette Facette, l’Elodoth peut renforcer ces liens avec l’Essence.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Résolution + Persuasion + Honneur</strong> contre <strong>Résolution + Instinct primal</strong>.</p><p><strong>Action :</strong> Contestée.</p><p><strong>Durée :</strong> 1 mois.</p><p>L’Elodoth utilise cette Facette dans le cadre d’un serment liant un accord entre deux parties. Il peut être lui-même l’une des parties ou superviser le pacte conclu par d’autres. Sceller le serment exige un acte symbolique de ceux qui jurent — signer un document, se couper la paume puis se serrer la main, par exemple. Le serment est normalement volontaire ; si l’Elodoth tente de tromper quelqu’un pour lui faire accepter l’accord, la victime résiste inconsciemment au jet.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> La volonté de l’Elodoth ne suffit pas à lier le serment. La première partie qui le rompt récupère <strong>2 points de Volonté dépensés</strong>.</p><p><strong>Échec :</strong> L’Elodoth ne parvient pas à lier les parties.</p><p><strong>Succès :</strong> La volonté de l’Elodoth lie les deux parties. Toute action qui romprait le serment, même à l’insu de celui qui l’entreprend, subit une pénalité égale au <strong>Renom d’Honneur</strong> de l’Elodoth. Cette pénalité représente les circonstances qui conspirent contre le parjure et placent des obstacles sur son chemin.</p><p><strong>Succès exceptionnel :</strong> L’Elodoth sait immédiatement si le serment est rompu et par quelle partie.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 119 — BINDING OATH</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Contested",
+      "duration": "1 month",
+      "giftType": "moon",
+      "level": 2,
+      "gift": "Don de la demi-lune"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-binding-oath",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 119,
+        "originalName": "BINDING OATH",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la demi-lune",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Chasseur rusé",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Elodoth chasse avec un filet tissé non de cordes, mais de relations, de faveurs et d’alliés. Il est terriblement facile pour la proie de s’y prendre.</p><p>Cette Facette ne peut être activée que lorsque l’Elodoth gagne la <strong>Condition Siskur-Dah</strong>.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> Toute la durée du Siskur-Dah.</p><p>Pendant toute la durée de la Facette, tant qu’il agit pour poursuivre la proie du Siskur-Dah, l’Elodoth ajoute son <strong>Renom d’Honneur</strong> aux réserves suivantes :</p><ul><li>Actions faisant intervenir ses <strong>Alliés</strong> et <strong>Contacts</strong> pour retrouver la proie ou lui faire obstacle.</li><li>Jets sociaux visant à attaquer ou gêner les Atouts <strong>Alliés, Identité alternative, Contacts, Ressources</strong> et <strong>Statut</strong> de la proie.</li></ul><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 119 — SLY HUNTER</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "Siskur-Dah",
+      "giftType": "moon",
+      "level": 3,
+      "gift": "Don de la demi-lune"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-sly-hunter",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 119,
+        "originalName": "SLY HUNTER",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la demi-lune",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Liens de parole et de promesse",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.manipulation",
+          "skills_social.persuasion",
+          "werewolf_renown.honor"
+        ],
+        "macro": "",
+        "comment": "Action étendue : 10 succès, un jet par minute.",
+        "ignoreUnskilled": false,
+        "extended": true,
+        "target_successes": 10
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Elodoth n’a besoin que d’un peu de temps pour tirer sur les fils de sa toile. Quelques instants de promesses convaincantes et d’assurances suffisent.</p><p><strong>Coût :</strong> <strong>1 Essence par point d’Atout</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Manipulation + Persuasion + Honneur</strong>.</p><p><strong>Action :</strong> Étendue — <strong>10 succès</strong>, un jet par minute.</p><p><strong>Durée :</strong> 1 jour.</p><p>L’Elodoth choisit <strong>Alliés, Identité alternative, Contacts, Ressources</strong> ou <strong>Statut</strong>, et dépense 1 Essence par point du nouvel Atout qu’il souhaite acquérir. Le groupe concerné doit avoir avec lui, ou avec ses Alliés ou Contacts existants, une forme de lien amical. Il doit également contacter au moins un membre de ce groupe pour utiliser la Facette. Chercher à obtenir des points d’Atout auprès d’un groupe explicitement hostile impose <strong>−3</strong> au jet.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> L’Elodoth est repoussé ; le groupe ciblé tente de bloquer l’un de ses Atouts <strong>Allié</strong> ou <strong>Contact</strong> existants.</p><p><strong>Échec :</strong> L’Elodoth n’accumule aucun succès et gagne la Condition <strong>Trébuché</strong>.</p><p><strong>Succès :</strong> L’Elodoth accumule des succès. Si le seuil est atteint, il gagne l’Atout désiré pendant <strong>1 jour</strong>.</p><p><strong>Succès exceptionnel :</strong> L’Elodoth gagne l’Atout pendant <strong>1 semaine</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 120 — TIES OF WORD AND PROMISE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": "par point d’Atout"
+      },
+      "action": "Extended (10 successes; 1 minute/roll)",
+      "duration": "1 day",
+      "giftType": "moon",
+      "level": 4,
+      "gift": "Don de la demi-lune"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-ties-of-word-and-promise",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 120,
+        "originalName": "TIES OF WORD AND PROMISE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la demi-lune",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Liens de sang et d’os",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_physical.stamina",
+          "skills_social.empathy",
+          "werewolf_renown.honor"
+        ],
+        "macro": "",
+        "comment": "contre Vigueur + Instinct primal .",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Les liens les plus forts sont ceux qui unissent la meute. Cette Facette permet à l’Elodoth de tirer sur ces connexions à un niveau viscéral, échangeant sa place avec celle d’un compagnon dans un frisson de métamorphose de chair.</p><p><strong>Coût :</strong> <strong>3 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Vigueur + Empathie + Honneur</strong> contre <strong>Vigueur + Instinct primal</strong>.</p><p><strong>Action :</strong> Instantanée, peut être contestée.</p><p>L’Elodoth choisit un seul compagnon de meute situé à une distance maximale, en miles, égale à son <strong>Renom d’Honneur</strong>. Si ce compagnon souhaite résister, il le fait avec <strong>Résolution + Instinct primal</strong>. Si le compagnon se trouve hors de portée, la Facette échoue simplement.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> Le contrecoup de la puissance métamorphique inflige à l’Elodoth le Tilt <strong>Bras hors d’usage</strong> ou <strong>Jambe hors d’usage</strong>.</p><p><strong>Échec :</strong> La Facette ne fonctionne pas.</p><p><strong>Succès :</strong> Dans un instant de chair et d’os mouvants, l’Elodoth et son compagnon deviennent simplement l’un l’autre et <strong>échangent leurs positions</strong>. Tous deux conservent les vêtements et l’équipement qu’ils portaient. La Facette ne donne à l’Elodoth aucune connaissance préalable de l’état ou de la situation de son compagnon.</p><p><strong>Succès exceptionnel :</strong> L’Elodoth et son compagnon guérissent chacun <strong>2 dégâts létaux ou contondants</strong> pendant l’échange.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 120 — TIES OF BLOOD AND BONE</em></p></div>",
+      "cost": {
+        "value": 3,
+        "misc": ""
+      },
+      "action": "Instant / Contested",
+      "duration": "",
+      "giftType": "moon",
+      "level": 5,
+      "gift": "Don de la demi-lune"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-ties-of-blood-and-bone",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 120,
+        "originalName": "TIES OF BLOOD AND BONE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la demi-lune",
+        "renown": "Honneur"
+      }
+    }
+  },
+  {
+    "name": "Éviscérer",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Le premier coup de l’Irraka est souvent le dernier du combat.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Réflexive.</p><p>L’Irraka peut activer cette Facette dans le cadre d’une attaque de <strong>Bagarre</strong> ou d’<strong>Armes blanches</strong> contre un adversaire qui n’a pas conscience de sa présence ou qui est surpris. L’attaque devient une <strong>action routinière (Rote Action)</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 120 — EVISCERATE</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Reflexive",
+      "duration": "",
+      "giftType": "moon",
+      "level": 1,
+      "gift": "Don de la nouvelle lune"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-eviscerate",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 120,
+        "originalName": "EVISCERATE",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la nouvelle lune",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "S’éclipser",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Irraka peut employer cette Facette pour ne laisser derrière elle aucun souvenir de son passage.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> 1 scène.</p><p>Tout personnage qui perçoit l’Irraka ou interagit avec elle pendant que la Facette est active éprouve une extrême difficulté à se souvenir de sa présence. Si l’Irraka n’accomplit rien de mémorable envers lui — simple visage dans la foule, chien dans une ruelle, moitié d’une brève conversation — il écarte simplement tout souvenir d’elle. Si l’Irraka a été mémorable — elle a déclenché une bagarre, posé des questions extrêmement étranges ou agi de façon manifestement suspecte — ou si le témoin est poussé à examiner ses souvenirs de près, il subit une pénalité égale au <strong>Renom de Ruse</strong> de l’Irraka sur toute réserve visant à se souvenir d’elle, même s’il possède autrement une mémoire parfaite. Le témoin n’oublie pas nécessairement qu’il a combattu quelqu’un en gardant un bâtiment, mais peut oublier les détails de son adversaire ou ne se rappeler qu’une silhouette floue.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 120 — SLIP AWAY</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "1 scene",
+      "giftType": "moon",
+      "level": 2,
+      "gift": "Don de la nouvelle lune"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-slip-away",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 120,
+        "originalName": "SLIP AWAY",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la nouvelle lune",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Chasseur implacable",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Peu importe à quel point la proie pense s’être mise en sécurité : l’Irraka trouve toujours un chemin.</p><p>Cette Facette ne peut être activée que lorsque l’Irraka gagne la <strong>Condition Siskur-Dah</strong>.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Action :</strong> Instantanée.</p><p><strong>Durée :</strong> Toute la durée du Siskur-Dah.</p><p>Pendant toute la durée de la Facette, tant qu’elle agit pour poursuivre la proie du Siskur-Dah, l’Irraka ajoute son <strong>Renom de Ruse</strong> aux réserves suivantes :</p><ul><li>Jets de <strong>Furtivité</strong> contre la proie.</li><li>Tentatives de franchir les obstacles et mesures de sécurité placés entre la proie et le danger, comme des jets de <strong>Larcin</strong> pour entrer dans un bâtiment où elle se cache.</li><li>Jets visant à déterminer les points d’entrée d’une cache, les chemins alternatifs permettant d’atteindre la proie et les autres moyens de la rejoindre malgré ses efforts.</li></ul><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 120 — RELENTLESS HUNTER</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "Siskur-Dah",
+      "giftType": "moon",
+      "level": 3,
+      "gift": "Don de la nouvelle lune"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-relentless-hunter",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 120,
+        "originalName": "RELENTLESS HUNTER",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la nouvelle lune",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Diviser pour régner",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_social.manipulation",
+          "skills_social.subterfuge",
+          "werewolf_renown.cunning"
+        ],
+        "macro": "",
+        "comment": "contre Sang-froid + Instinct primal de la proie.",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Irraka ne voit aucune raison d’attaquer une proie lorsqu’elle est forte et nombreuse. Mieux vaut la désunir par des distractions et des leurres, puis éliminer ses membres un à un.</p><p><strong>Coût :</strong> <strong>1 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Manipulation + Subterfuge + Ruse</strong> contre <strong>Sang-froid + Instinct primal</strong> de la proie.</p><p><strong>Action :</strong> Contestée.</p><p>L’Irraka utilise la Facette sur un individu qu’elle peut voir et qui appartient à un groupe. Elle doit produire comme partie de la Facette une distraction, un mouvement ou un son ; celle-ci peut être incroyablement minime et, au départ, seul le sujet choisi la remarque.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> La proie devient craintive, gagne la Condition <strong>Effrayé</strong> et s’accroche désespérément à la compagnie de ses alliés.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> La proie gagne la Condition <strong>Leurré</strong>. Elle se sépare volontairement du groupe et quitte sa présence immédiate pour enquêter, malgré son instinct qui lui dit de ne pas le faire.</p><p><strong>Succès exceptionnel :</strong> La Facette affecte également un nombre d’autres membres du groupe égal au <strong>Renom de Ruse</strong> de l’Irraka. Tous gagnent Leurré et se dispersent à la poursuite de mirages fantomatiques.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 121 — DIVIDE AND CONQUER</em></p></div>",
+      "cost": {
+        "value": 1,
+        "misc": ""
+      },
+      "action": "Contested",
+      "duration": "",
+      "giftType": "moon",
+      "level": 4,
+      "gift": "Don de la nouvelle lune"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-divide-and-conquer",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 121,
+        "originalName": "DIVIDE AND CONQUER",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la nouvelle lune",
+        "renown": "Ruse"
+      }
+    }
+  },
+  {
+    "name": "Brèche",
+    "type": "facet",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/facet.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [
+          "attributes_mental.wits",
+          "skills_physical.stealth",
+          "werewolf_renown.cunning"
+        ],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Irraka glisse à travers le Voile comme une ombre entre les mondes.</p><p><strong>Coût :</strong> <strong>3 Essence</strong>.</p><p><strong>Réserve de dés :</strong> <strong>Astuce + Furtivité + Ruse</strong>.</p><p><strong>Action :</strong> Instantanée.</p><h3>Résultats du jet</h3><p><strong>Échec critique :</strong> La tentative de traverser le Voile est violemment repoussée. L’Irraka subit, au choix du joueur, le Tilt <strong>Bras hors d’usage</strong>, <strong>Jambe hors d’usage</strong> ou <strong>Étourdi</strong>.</p><p><strong>Échec :</strong> La Facette échoue et l’Irraka ne traverse pas le Voile.</p><p><strong>Succès :</strong> L’Irraka traverse le Voile et atteint l’autre côté au point correspondant dans la Chair ou l’Hisil. Elle <strong>n’a pas besoin de se trouver à un locus</strong>.</p><p><strong>Succès exceptionnel :</strong> La prochaine utilisation de Brèche par l’Irraka pendant cette scène ne coûte aucune Essence.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 121 — BREACH</em></p></div>",
+      "cost": {
+        "value": 3,
+        "misc": ""
+      },
+      "action": "Instant",
+      "duration": "",
+      "giftType": "moon",
+      "level": 5,
+      "gift": "Don de la nouvelle lune"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-facet-breach",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 121,
+        "originalName": "BREACH",
+        "contentVersion": "0.4.3",
+        "gift": "Don de la nouvelle lune",
+        "renown": "Ruse"
+      }
+    }
+  }
+]

@@ -1,0 +1,331 @@
+[
+  {
+    "name": "Utiliser et créer une tactique de meute",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les tactiques de meute combinent l’action de plusieurs membres autour d’un thème et d’un effet commun. La Nature de chasse détermine les tactiques qui peuvent être préparées ou improvisées. Pour créer une tactique, choisissez son effet, calculez son rang, choisissez ses thèmes, puis établissez son groupement de dés. Les p. 59–63 donnent les coûts et des exemples.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 59–63</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-rules-utiliser-et-creer-une-tactique-de-meute",
+        "sourceBook": "The Pack",
+        "sourcePage": 59,
+        "originalName": "Utiliser et créer une tactique de meute",
+        "contentVersion": "0.10.0",
+        "folderPath": "Tactiques",
+        "sourceEndPage": 63
+      }
+    }
+  },
+  {
+    "name": "Totems de meute",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un totem et sa meute tirent chacun des bénéfices de leur lien. Le supplément précise comment la meute améliore son totem et donne les profils de Szigblal, Glabna et Ushugudh. Les p. 64–65 détaillent leurs avantages, leurs interdits et leurs caractéristiques.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 63–65</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-rules-totems-de-meute",
+        "sourceBook": "The Pack",
+        "sourcePage": 63,
+        "originalName": "Totems de meute",
+        "contentVersion": "0.10.0",
+        "folderPath": "Totems",
+        "sourceEndPage": 65
+      }
+    }
+  },
+  {
+    "name": "Loge de Garm",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Totem : Garm the God-Killer. Les deux pages de cette notice présentent les conditions d’adhésion, le totem, les pratiques et les outils de la loge.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 82–83</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-rules-loge-de-garm",
+        "sourceBook": "The Pack",
+        "sourcePage": 82,
+        "originalName": "Loge de Garm",
+        "contentVersion": "0.10.0",
+        "folderPath": "Loges",
+        "sourceEndPage": 83
+      }
+    }
+  },
+  {
+    "name": "Les Mille Dents d’acier",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Totem : The Smoke Drinker. Les deux pages de cette notice présentent les conditions d’adhésion, le totem, les pratiques et les outils de la loge.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 84–85</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-rules-les-mille-dents-dacier",
+        "sourceBook": "The Pack",
+        "sourcePage": 84,
+        "originalName": "Les Mille Dents d’acier",
+        "contentVersion": "0.10.0",
+        "folderPath": "Loges",
+        "sourceEndPage": 85
+      }
+    }
+  },
+  {
+    "name": "Loge de la Lune hurlante",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Totem : Zakinsuzi. Les deux pages de cette notice présentent les conditions d’adhésion, le totem, les pratiques et les outils de la loge.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 86–87</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-rules-loge-de-la-lune-hurlante",
+        "sourceBook": "The Pack",
+        "sourcePage": 86,
+        "originalName": "Loge de la Lune hurlante",
+        "contentVersion": "0.10.0",
+        "folderPath": "Loges",
+        "sourceEndPage": 87
+      }
+    }
+  },
+  {
+    "name": "Temple d’Apollon",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Totem : Apollo the Sun Wolf. Les deux pages de cette notice présentent les conditions d’adhésion, le totem, les pratiques et les outils de la loge.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 88–89</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-rules-temple-dapollon",
+        "sourceBook": "The Pack",
+        "sourcePage": 88,
+        "originalName": "Temple d’Apollon",
+        "contentVersion": "0.10.0",
+        "folderPath": "Loges",
+        "sourceEndPage": 89
+      }
+    }
+  },
+  {
+    "name": "Les Mangeurs de morts",
+    "type": "equipment",
+    "img": "icons/svg/item-bag.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Totem : Isim-Ur. Les deux pages de cette notice présentent les conditions d’adhésion, le totem, les pratiques et les outils de la loge.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 90–91</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-rules-les-mangeurs-de-morts",
+        "sourceBook": "The Pack",
+        "sourcePage": 90,
+        "originalName": "Les Mangeurs de morts",
+        "contentVersion": "0.10.0",
+        "folderPath": "Loges",
+        "sourceEndPage": 91
+      }
+    }
+  }
+]

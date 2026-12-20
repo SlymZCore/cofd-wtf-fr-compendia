@@ -1,0 +1,299 @@
+[
+  {
+    "name": "Forme de Crépuscule",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>Si l’esprit entre dans le monde matériel, elle le fait dans le <strong>Crépuscule</strong>. Cet Effet ne coûte rien.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — TWILIGHT FORM</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-manifest-twilight-form",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 187,
+        "originalName": "TWILIGHT FORM",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Discorporation",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>En cas d’urgence, l’esprit peut volontairement se <strong>Discorporer</strong> comme si elle avait perdu tout son Corpus à cause de dégâts létaux — une manière douloureuse d’échapper à un esprit plus puissant qui menace de la tuer définitivement. Cet Effet ne coûte rien.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — DISCORPORATE</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-manifest-discorporate",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 187,
+        "originalName": "DISCORPORATE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Reach",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>En dépensant <strong>1 Essence</strong>, l’esprit s’applique la Condition <strong>Reaching</strong>. Le jet d’activation subit une pénalité égale à la Force locale du Voile.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — REACHING</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-manifest-reaching",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 187,
+        "originalName": "REACHING",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Brèche dans le Voile",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Résonant.</strong> En dépensant <strong>3 Essence</strong>, l’esprit se force à travers le Voile : il retourne dans le Hisil depuis le monde matériel, ou entre dans le monde matériel sous Forme de Crépuscule. Le jet d’activation subit une pénalité égale à la Force locale du Voile.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — GAUNTLET BREACH</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-manifest-gauntlet-breach",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 187,
+        "originalName": "GAUNTLET BREACH",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Portail vers le Hisil",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Esprit de Rang 3+ uniquement — nécessite la Condition Open.</strong> En dépensant une quantité d’Essence égale à la <strong>Force du Voile</strong>, l’esprit ouvre un portail vers le Hisil que lui-même et d’autres créatures peuvent emprunter, appliquant la Condition <strong>Shadow Gate</strong> au lieu. Le jet d’activation subit une pénalité égale à la Force locale du Voile.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — SHADOW GATEWAY</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-manifest-shadow-gateway",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 187,
+        "originalName": "SHADOW GATEWAY",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Image",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite une Condition Résonant.</strong> En dépensant <strong>1 Essence</strong>, l’esprit peut rendre sa Forme de Crépuscule visible aux êtres matériels pendant une scène.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — IMAGE</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-manifest-image",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 187,
+        "originalName": "IMAGE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Matérialisation",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Open.</strong> En dépensant <strong>3 Essence</strong>, l’esprit peut quitter sa Forme de Crépuscule et acquérir la Condition <strong>Materialized</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — MATERIALIZE</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-manifest-materialize",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 187,
+        "originalName": "MATERIALIZE",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Liaison",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Open.</strong> En dépensant <strong>2 Essence</strong>, l’esprit s’applique la Condition <strong>Fettered</strong>. Les êtres vivants ciblés contestent le jet avec <strong>Résolution + Sang-froid + Instinct primal</strong>. En cas de succès, ils acquièrent la Condition <strong>Urged</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — FETTER</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-manifest-fetter",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 187,
+        "originalName": "FETTER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Déliaison",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Fettered.</strong> En dépensant <strong>1 Essence</strong>, l’esprit suspend temporairement la Condition Fettered pour une scène, ce qui lui permet d’utiliser d’autres Manifestations ou de se déplacer dans le Crépuscule. À la fin de la scène, toutes les Manifestations utilisées pendant ce temps prennent immédiatement fin. Si l’esprit n’est pas revenue à portée de son Fetter lorsque l’effet se termine, elle tombe immédiatement en dormance.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — UNFETTER</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-manifest-unfetter",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 187,
+        "originalName": "UNFETTER",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Possession",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Open.</strong> En dépensant <strong>3 Essence</strong>, l’esprit prend temporairement le contrôle d’un objet, d’un cadavre ou d’une créature, appliquant la Condition <strong>Possessed</strong> à la cible. Les cibles vivantes contestent le jet avec <strong>Résolution + Sang-froid + Instinct primal</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — POSSESS</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-manifest-possess",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 187,
+        "originalName": "POSSESS",
+        "contentVersion": "0.4.1"
+      }
+    }
+  },
+  {
+    "name": "Prise permanente",
+    "type": "manifestation",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/manifestation.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Controlled.</strong> En dépensant <strong>5 Essence</strong>, l’esprit prend définitivement le contrôle d’un objet, d’une créature ou d’un cadavre, appliquant la Condition <strong>Claimed</strong>. Les cibles vivantes contestent le jet avec <strong>Résolution + Sang-froid + Instinct primal</strong>. L’esprit doit posséder les Manifestations <strong>Fetter</strong> et <strong>Possess</strong> pour pouvoir acquérir Claim.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — CLAIM</em></p></div>"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "wtf-manifest-claim",
+        "sourceBook": "Werewolf: The Forsaken 2e",
+        "sourcePage": 187,
+        "originalName": "CLAIM",
+        "contentVersion": "0.4.1"
+      }
+    }
+  }
+]

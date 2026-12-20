@@ -1,0 +1,829 @@
+[
+  {
+    "name": "Surmonter le sommeil diurne",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le Dragon n’est plus immobilisé par les lointains rayons du soleil levant, ni affaibli par le corps céleste. Tant qu’il bénéficie de la semblance de vie (p. 90), il n’est pas obligé de faire de jet pour résister au sommeil diurne et ne reçoit pas l’État Léthargique s’il reste actif le jour.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 156</em></p></div>",
+      "cost": "",
+      "discipline": "Coil of the Ascendant",
+      "level": 1,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-surmonter-le-sommeil-diurne",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 156,
+        "originalName": "Surmonter le sommeil diurne",
+        "contentVersion": "0.10.0",
+        "folderPath": "Anneaux/Ascendant"
+      }
+    }
+  },
+  {
+    "name": "Le visage chaleureux",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Avant de résister au soleil, un Dragon doit d’abord reprendre l’aspect qu’il avait lorsqu’il déambulait en plein jour. La semblance de vie dure désormais 24 heures au lieu d’une seule scène.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 156</em></p></div>",
+      "cost": "",
+      "discipline": "Coil of the Ascendant",
+      "level": 2,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-le-visage-chaleureux",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 156,
+        "originalName": "Le visage chaleureux",
+        "contentVersion": "0.10.0",
+        "folderPath": "Anneaux/Ascendant"
+      }
+    }
+  },
+  {
+    "name": "Surmonter la peur rouge",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Les non-initiés peuvent craindre la lumière, mais pas le Dragon. Celui qui a appris cet Anneau ne risque plus la frénésie à cause du feu ou du soleil (p. 103). Il peut rester debout près d’un feu de joie ou fixer l’astre du jour sans perdre son sang-froid (même s’il risque de souffrir dans le second cas).</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 156</em></p></div>",
+      "cost": "",
+      "discipline": "Coil of the Ascendant",
+      "level": 3,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-surmonter-la-peur-rouge",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 156,
+        "originalName": "Surmonter la peur rouge",
+        "contentVersion": "0.10.0",
+        "folderPath": "Anneaux/Ascendant"
+      }
+    }
+  },
+  {
+    "name": "Paix avec la flamme",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>S’affranchir du fléau du feu est l’une des victoires les plus significatives qu’un Dragon puisse remporter sur la voie de l’ascension. Tant qu’il bénéficie de la semblance de vie, le feu ne lui inflige que des dégâts létaux et non aggravés. S’il dispose également de points dans la Discipline Résilience (p. 141), son endurance s’accroît encore : chaque point convertit 1 point de dégât létal en dégât contondant.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 156</em></p></div>",
+      "cost": "",
+      "discipline": "Coil of the Ascendant",
+      "level": 4,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-paix-avec-la-flamme",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 156,
+        "originalName": "Paix avec la flamme",
+        "contentVersion": "0.10.0",
+        "folderPath": "Anneaux/Ascendant"
+      }
+    }
+  },
+  {
+    "name": "Baiser oublié du soleil",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Rien dans le Mystère de l’Ascendant ne s’approche plus de la prouesse de Dracula triomphant du soleil que cet Anneau. Lorsqu’il active la semblance de vie, le Dragon peut dépenser un surplus de Vitae. Pour chaque point supplémentaire, le Dragon réduit de 1 sa Puissance de sang (jusqu’à un minimum de 1) lorsqu’il détermine à quelle fréquence le soleil le blesse (p. 102).</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 156</em></p></div>",
+      "cost": "",
+      "discipline": "Coil of the Ascendant",
+      "level": 5,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-baiser-oublie-du-soleil",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 156,
+        "originalName": "Baiser oublié du soleil",
+        "contentVersion": "0.10.0",
+        "folderPath": "Anneaux/Ascendant"
+      }
+    }
+  },
+  {
+    "name": "Bain de protection épidermique",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Anneau requis : Baiser oublié du soleil</p><p>Procédure : le Dragon remplit un grand récipient, généralement une baignoire, d’un mélange alchimique de sang, de sel, de graisse humaine réduite en bouillie et d’autres ingrédients occultes. Un sujet Damné est ensuite entièrement immergé dans le bain, dans lequel il doit rester une heure complète tandis que le Dragon répand peu à peu de la Vitae dans le mélange. Cette dernière étape peut être effectuée par le Dragon s’il est son propre sujet. Résultat : pour chaque point de Vitae répandu dans le bain, l’Humanité effective du sujet augmente de 1 lorsqu’il s’agit de calculer les dégâts du soleil (p. 102). Cet avantage perdure 24 heures à partir du moment où le sujet émerge.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 156</em></p></div>",
+      "cost": "",
+      "discipline": "Scale",
+      "level": 1,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-bain-de-protection-epidermique",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 156,
+        "originalName": "Bain de protection épidermique",
+        "contentVersion": "0.10.0",
+        "folderPath": "Écailles/Ascendant"
+      }
+    }
+  },
+  {
+    "name": "Conditionnement diurne",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Anneau requis : Surmonter le sommeil diurne</p><p>Procédure : le sujet, un Vampire, doit résister au sommeil diurne jusqu’à ce que les malus issus de l’État Léthargique (p. 306) réduisent son jet de résistance à un dé de chance. Il peut ensuite dormir, mais uniquement au crépuscule, dans une chambre bien éclairée, traditionnellement grâce à quantité de bougies, mais les expérimentateurs récents ont découvert que de puissantes lampes à incandescence convenaient tout aussi bien. Résultat : le cycle de sommeil du sujet s’inverse. Il se réveille à l’aube au lieu du crépuscule et dort de nuit plutôt que de jour. Cet état persiste indéfiniment tant qu’il continue à dormir dans un lieu à l’éclairage vif chaque nuit. S’il ne le fait pas pendant deux jours d’affilée, l’effet de l’Écaille s’estompe.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 156</em></p></div>",
+      "cost": "",
+      "discipline": "Scale",
+      "level": 1,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-conditionnement-diurne",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 156,
+        "originalName": "Conditionnement diurne",
+        "contentVersion": "0.10.0",
+        "folderPath": "Écailles/Ascendant"
+      }
+    }
+  },
+  {
+    "name": "Greffe de chair",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Anneau requis : Paix avec la flamme</p><p>Procédure : via des greffes de peau et des transfusions de sang de mortel, le Dragon confère à la chair morte un semblant de vie qui permet une guérison rapide des blessures graves. Les fragments de peau sont préparés 24 heures à l’avance et macèrent dans du sang humain frais. Le traitement consiste à bander les régions endommagées avec la peau, puis à y injecter du sang humain prélevé au maximum une minute plus tôt. Résultat : la chair du sujet reprend brièvement vie. Un Damné sera capable de guérir ses dégâts aggravés avec de la Vitae comme s’il s’agissait de dégâts létaux (p. 91). Les mortels pourront soigner leurs dégâts létaux grâce à la Vitae. Comme ils n’en possèdent pas naturellement, le Dragon doit l’inclure dans l’injection. Dans ce cas, l’Écaille suscite un lien de sang de deuxième stade (p. 100) chez le sujet, et le procédé peut être utilisé pour créer une goule. On considère généralement le vampirisme comme une malédiction, une affliction surnaturelle du corps et de l’âme. Les initiés du Ver méprisent cette opinion. Selon leur doctrine, le Requiem est une bénédiction. Cela dit, malgré tout son pouvoir, la Bête reste sauvage et prompte à la panique. Le Mystère du Ver a pour but d’y remédier, de raffiner la Bête et de la soumettre au bon vouloir du Dragon. Les Écailles du Ver sont barbares, même selon les critères de l’Ordre : les sujets sont disséqués ou ravagés par la frénésie. Ces expériences visent à diriger la Bête et à accroître les capacités naturelles du Vampire.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 156–157</em></p></div>",
+      "cost": "",
+      "discipline": "Scale",
+      "level": 1,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-greffe-de-chair",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 156,
+        "originalName": "Greffe de chair",
+        "contentVersion": "0.10.0",
+        "folderPath": "Écailles/Ascendant",
+        "sourceEndPage": 157
+      }
+    }
+  },
+  {
+    "name": "Attiser la Bête",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Avant de pouvoir l’apprivoiser, le Dragon doit savoir comment réveiller la Bête. Pour 1 point de Volonté, il peut entrer en frénésie sans stimulus. Il choisit alors une cible ou un but limité à quelques mots, qui devient l’objectif de sa frénésie. Il n’a pas plus de contrôle sur ses actes que lors d’une frénésie involontaire (p. 103), et tout jet effectué pour y échapper avant que l’objectif mentionné ne soit atteint subit un malus de -2 dés. Quand il n’est plus urgent ou possible d’atteindre le but fixé, la frénésie s’achève. Attiser la Bête est une action réflexe et peut être utilisé pour outrepasser une frénésie involontaire.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 157</em></p></div>",
+      "cost": "",
+      "discipline": "Coil of the Wyrm",
+      "level": 1,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-attiser-la-bete",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 157,
+        "originalName": "Attiser la Bête",
+        "contentVersion": "0.10.0",
+        "folderPath": "Anneaux/Ver"
+      }
+    }
+  },
+  {
+    "name": "Faim bestiale",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La Bête octroie aux Damnés tous les instruments dont ils ont besoin pour occuper le sommet de la chaîne alimentaire ; il suffit au Dragon de savoir comment puiser dans cette réserve. Dès qu’il entre en frénésie (volontairement ou non), les points d’Anneau du Ver du Dragon s’ajoutent à sa Puissance de sang pour déterminer l’acuité de ses sens de Damné (p. 90) et l’intensité de son aura prédatrice (p. 91).</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 157</em></p></div>",
+      "cost": "",
+      "discipline": "Coil of the Wyrm",
+      "level": 2,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-faim-bestiale",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 157,
+        "originalName": "Faim bestiale",
+        "contentVersion": "0.10.0",
+        "folderPath": "Anneaux/Ver"
+      }
+    }
+  },
+  {
+    "name": "Dresser la Bête",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>À mesure qu’il apprend à connaître la Bête, et vice versa, le Dragon parvient à mieux la diriger. Toute tentative pour chevaucher la vague (p. 105) ne lui coûte plus de Volonté, et il y ajoute ses points d’Anneau du Ver en tant que dés supplémentaires.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 157</em></p></div>",
+      "cost": "",
+      "discipline": "Coil of the Wyrm",
+      "level": 3,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-dresser-la-bete",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 157,
+        "originalName": "Dresser la Bête",
+        "contentVersion": "0.10.0",
+        "folderPath": "Anneaux/Ver"
+      }
+    }
+  },
+  {
+    "name": "Puissance bestiale",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>La Bête est une source de puissance brute illimitée, que seules retiennent la couardise et l’inhibition propres aux mortels. Le Dragon peut s’affranchir de ces entraves, libérant ainsi la Bête. Quand il entre en frénésie, le Dragon peut renoncer à toute résistance et sombrer dans un état qui ne cessera qu’une fois la Bête rassasiée (il reste capable de chevaucher la vague). Dans ce cas, le Dragon ajoute sa Puissance de sang à sa Défense, sa Santé et sa Vitesse jusqu’à la fin de la frénésie.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 157</em></p></div>",
+      "cost": "",
+      "discipline": "Coil of the Wyrm",
+      "level": 4,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-puissance-bestiale",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 157,
+        "originalName": "Puissance bestiale",
+        "contentVersion": "0.10.0",
+        "folderPath": "Anneaux/Ver"
+      }
+    }
+  },
+  {
+    "name": "Frénésie éternelle",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>À ce stade, le Dragon et sa Bête sont bien près de fusionner. Le Dragon bouillonne d’énergie et utilise le monstre qui l’habite comme une arme contre tous ceux qui le défient. Tant qu’il est en frénésie, le Dragon ne peut sombrer dans la torpeur, même si tous ses niveaux de Santé sont remplis de dégâts létaux. Dans ce cas, la torpeur se déclenche toutefois immédiatement au terme de la frénésie. Heureusement, il peut désormais la prolonger au-delà de la fin de la scène, chevauchant la vague d’élan en élan jusqu’à ce qu’il soit détruit ou que le sommeil le prenne. (Il peut également choisir de mettre un terme à sa frénésie à la fin de n’importe quelle scène.)</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 157</em></p></div>",
+      "cost": "",
+      "discipline": "Coil of the Wyrm",
+      "level": 5,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-frenesie-eternelle",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 157,
+        "originalName": "Frénésie éternelle",
+        "contentVersion": "0.10.0",
+        "folderPath": "Anneaux/Ver"
+      }
+    }
+  },
+  {
+    "name": "Ablation du cœur",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Anneau requis : Frénésie éternelle</p><p>Procédure : en un procédé prenant environ six heures, le Dragon procède sur un sujet Damné à l’ablation du cœur (généralement stocké ensuite dans une boîte en onyx) et relie les veines en une parodie de leur agencement d’origine. Ce processus à la fois risqué et éprouvant requiert un jet d’Intelligence + Médecine avec un objectif de 10 succès et un intervalle d’une heure. En cas de succès, le processus peut être inversé au moyen d’un jet de dés identique.</p><p>Échec critique : le cœur du sujet est détruit lors de l’opération. Le choc est si brutal que le sujet entre immédiatement dans un état de frénésie dément avant de connaître la Mort Ultime à la fin de la scène.</p><p>Échec : le cœur du sujet a mal été retiré. Il sombre immédiatement dans la torpeur comme si on venait de le lui percer et ne s’en remettra pas tant que l’organe n’aura pas été remis en place.</p><p>Succès : sans cœur, le sujet ne peut pas être tué par un pieu. Il ne peut pas non plus recevoir de Vitae lorsqu’il se nourrit, mais peut dépenser celle qu’il a déjà en réserve ou obtient par des rites de Sorcellerie sanguine. Si son corps est détruit, le sujet se régénère à partir du cœur après une période de torpeur normale. Si le cœur est détruit, il meurt aussitôt.</p><p>Succès exceptionnel : tous les avantages normaux d’un succès exceptionnel lors d’un jet étendu, mais rien de plus.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 157</em></p></div>",
+      "cost": "",
+      "discipline": "Scale",
+      "level": 1,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-ablation-du-cur",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 157,
+        "originalName": "Ablation du cœur",
+        "contentVersion": "0.10.0",
+        "folderPath": "Écailles/Ver"
+      }
+    }
+  },
+  {
+    "name": "Gratification des sens vampiriques",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Anneau requis : Faim bestiale</p><p>Procédure : le Dragon prépare un mélange d’os et de sang, qu’il fait bouillir et distille deux heures durant jusqu’à obtenir une infecte bourbe brûlée. Cette substance est ensuite appliquée sur les yeux et le nez du sujet, qui doit absorber le reste, avant de le vomir peu après au terme de ce répugnant processus. Résultat : le sujet est écœuré mais dispose désormais de la capacité de voir et de sentir le sang comme un Vampire doté de 2 points de Puissance de sang (p. 89). Il acquiert également un appétit de sang humain similaire à celui d’un Vampire venant de subir l’Étreinte, mais en boire ne risque que de le rendre affreusement malade et de lui faire perdre de l’Intégrité. Ces effets durent environ 24 heures.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 157–158</em></p></div>",
+      "cost": "",
+      "discipline": "Scale",
+      "level": 1,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-gratification-des-sens-vampiriques",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 157,
+        "originalName": "Gratification des sens vampiriques",
+        "contentVersion": "0.10.0",
+        "folderPath": "Écailles/Ver",
+        "sourceEndPage": 158
+      }
+    }
+  },
+  {
+    "name": "Infusion de Vitae améliorée",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Anneau requis : Puissance bestiale</p><p>Procédure : pour recourir à cette Écaille, il est nécessaire d’acquérir des aiguilles, des tubes de verre et un récipient étanche nettoyés au moyen d’une solution alchimique. Une fois prêt, le Dragon introduit les aiguilles dans les principales veines de son torse, de ses bras et de ses jambes. Il utilise ensuite une action pour faire couler son sang, comme dans le cas de Renforcement physique (p. 91).</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 158</em></p></div>",
+      "cost": "",
+      "discipline": "Scale",
+      "level": 1,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-infusion-de-vitae-amelioree",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 158,
+        "originalName": "Infusion de Vitae améliorée",
+        "contentVersion": "0.10.0",
+        "folderPath": "Écailles/Ver"
+      }
+    }
+  },
+  {
+    "name": "Goût de féauté",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Pour ses premiers pas vers le statut de roi, un Dragon forge des chaînes de sang pour asservir autrui. Sa Vitae devient bien plus addictive, chaque point comptant pour deux dans le cadre des règles d’addiction à la Vitae (p. 99). En outre, ceux qui deviennent accros à son sang perdent le goût pour tous les autres. Ils ne peuvent résoudre l’État En manque (p. 304) résultant d’une addiction au sang qu’en buvant la Vitae d’un individu doté de cet Anneau.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 158</em></p></div>",
+      "cost": "",
+      "discipline": "Coil of the Voivode",
+      "level": 1,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-gout-de-feaute",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 158,
+        "originalName": "Goût de féauté",
+        "contentVersion": "0.10.0",
+        "folderPath": "Anneaux/Voïvode"
+      }
+    }
+  },
+  {
+    "name": "Inclusion",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Un sujet devrait entretenir un lien quasi familial avec son maître. Le Dragon développe une résonance sanguine (p. 98) avec ceux qui lui sont liés par le sang, et vice versa. Un lien de Résultat : le Dragon ne perd aucune de ses capacités physiques, mais la Vitae coule dans les tubes et va remplir le récipient, où elle demeure active un nombre d’heures égal à sa Puissance de sang. Si un mortel la boit pendant cette période, la Vitae accroît ses Attributs Physiques comme elle l’aurait fait pour le Dragon. La Vitae circule toutefois plus longtemps chez un hôte humain et améliore ses capacités pendant une scène entière. Le processus a toutefois des effets secondaires. La solution est extrêmement toxique, et les améliorations se révèlent dangereuses pour le bien-être du mortel. À la fin de la scène, le sujet s’écroule et subit un nombre de dégâts contondants égal au double de la Vitae investie dans l’Écaille. Il développe également une addiction au sang (p. 99).</p><p>sang de premier stade est considéré comme une résonance au quatrième degré ; au troisième degré pour le deuxième stade et au deuxième degré pour le troisième stade. Si le Dragon est déjà parent du sujet, on utilise la résonance la plus proche lorsqu’on calcule les bonus.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 158</em></p></div>",
+      "cost": "",
+      "discipline": "Coil of the Voivode",
+      "level": 2,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-inclusion",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 158,
+        "originalName": "Inclusion",
+        "contentVersion": "0.10.0",
+        "folderPath": "Anneaux/Voïvode"
+      }
+    }
+  },
+  {
+    "name": "Servitude accélérée",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>En tant que futur roi, le Dragon n’a pas de temps à perdre à enjôler ceux qui le côtoient pour les lier par le sang. Ils doivent éprouver l’envie de le suivre, et immédiatement. Quand il établit un lien de sang (p. 99), le dragon peut dépenser un excédent de Vitae pour accélérer le processus. 3 Vitae suffisent à instaurer aussitôt un lien de deuxième stade, et 5 le font passer au troisième stade en une seule gorgée. Cette Vitae doit être transmise en quelques minutes au plus, mais n’est pas soumise aux limites de dépense de Vitae par tour.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 158</em></p></div>",
+      "cost": "",
+      "discipline": "Coil of the Voivode",
+      "level": 3,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-servitude-acceleree",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 158,
+        "originalName": "Servitude accélérée",
+        "contentVersion": "0.10.0",
+        "folderPath": "Anneaux/Voïvode"
+      }
+    }
+  },
+  {
+    "name": "Voïvode incontesté",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Le voïvode est au-dessus de tout le monde, nul ne le soumet ni ne lui impose d’ordres. Ceux qui lui sont liés par résonance sanguine n’obtiennent aucun bonus aux Disciplines contre lui. De plus, il ajoute son bonus de résonance sanguine aux jets effectués pour résister aux liens de sang et pour s’opposer à l’aura prédatrice (p. 91) de ceux qu’il a liés à lui.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 158</em></p></div>",
+      "cost": "",
+      "discipline": "Coil of the Voivode",
+      "level": 4,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-voivode-inconteste",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 158,
+        "originalName": "Voïvode incontesté",
+        "contentVersion": "0.10.0",
+        "folderPath": "Anneaux/Voïvode"
+      }
+    }
+  },
+  {
+    "name": "Dynastie étendue",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Pour un Vampire normal, l’Étreinte est un acte dangereux qui érode peu à peu l’Humanité. Mais un roi a besoin de proches capables de veiller sur son royaume pendant son sommeil. Cet Anneau annule la perte d’Humanité liée à l’Étreinte d’un mortel. L’Étreinte constitue à la place un point de rupture d’Humanité 3. Le Dragon ajoute 1 dé en plus de tous les autres modificateurs au jet destiné à éviter le détachement.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 158</em></p></div>",
+      "cost": "",
+      "discipline": "Coil of the Voivode",
+      "level": 5,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-dynastie-etendue",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 158,
+        "originalName": "Dynastie étendue",
+        "contentVersion": "0.10.0",
+        "folderPath": "Anneaux/Voïvode"
+      }
+    }
+  },
+  {
+    "name": "Étreinte de masse",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Anneau requis : Dynastie étendue</p><p>Procédure : en premier lieu, le Dragon doit localiser et rassembler un groupe de mortels qu’il cherche à Étreindre. Compte tenu des risques liés à cette Écaille et à l’état de faiblesse qui en résulte, il est conseillé de s’adjoindre une certaine aide. Les sujets sont disposés dans un espace concave capable de contenir de grandes quantités de liquide (en l’occurrence, du sang). Le Dragon commence par répandre toute sa Vitae sur le sol. Il passe ensuite d’un sujet au suivant pour les vider de leur sang puis répandre le fluide ingéré dans la mare collective. Enfin, il doit boire à cette réserve et réinjecter le sang dans les veines des sujets morts. Ensuite, bien qu’il ne s’agisse pas d’une étape formelle de l’Écaille, il ferait mieux de filer se mettre à l’abri. Résultat : les sujets sont Étreints et se relèvent avec une Puissance de sang de 1 et 1 point de Vitae. Lancez un dé de chance pour chacun d’entre eux. Ceux qui obtiennent un succès se réveillent en pleine possession de leurs moyens, mais ceux qui échouent entrent immédiatement en frénésie. Les malheureux qui obtiennent un échec critique se relèvent en tant que draugr. L’opération coûte 1 point d’Humanité, comme s’il s’agissait d’une seule Étreinte en temps normal.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 159</em></p></div>",
+      "cost": "",
+      "discipline": "Scale",
+      "level": 1,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-etreinte-de-masse",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 159,
+        "originalName": "Étreinte de masse",
+        "contentVersion": "0.10.0",
+        "folderPath": "Écailles/Voïvode"
+      }
+    }
+  },
+  {
+    "name": "Féauté récompensée",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Anneau requis : Servitude accélérée</p><p>Procédure : cette Écaille ne fonctionne que sur un sujet mortel lié au Dragon par un lien de troisième stade. Celui-ci boit le sang du sujet jusqu’à ce que toutes les cases de ce dernier soient remplies de dégâts létaux, à l’exception de la dernière. Le Dragon entaille alors ses propres poignets et reverse le sang ingéré dans un récipient. Le sujet doit alors boire la Vitae et se reposer 48 heures. Résultat : quand le sujet se réveille, il est devenu une goule (p. 100) remplie à bloc de Vitae. Il reste dans cet état pendant un an au lieu d’un mois seulement, et le Dragon est le seul à pouvoir le prolonger en dépensant de la Vitae selon les règles habituelles. Si cet état cesse, la goule meurt aussitôt et se relève en tant que draugr à la prochaine nouvelle lune.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 159</em></p></div>",
+      "cost": "",
+      "discipline": "Scale",
+      "level": 1,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-feaute-recompensee",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 159,
+        "originalName": "Féauté récompensée",
+        "contentVersion": "0.10.0",
+        "folderPath": "Écailles/Voïvode"
+      }
+    }
+  },
+  {
+    "name": "Invigoration sanguine",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Anneau requis : Inclusion</p><p>Procédure : au moyen d’une grande seringue, le Dragon extrait sa Vitae et la mélange à des ingrédients occultes. Au bout de dix minutes de préparation, cette mixture doit être injectée dans un réceptacle vivant, humain ou animal, sans quoi elle perd ses propriétés. 1 point de Vitae suffit. Résultat : bien que ce qui lui est injecté constitue un poison dangereux, le sujet ne risque pas la mort, le lien de sang ou l’addiction à la Vitae. Au contraire, il est revigoré et hyperactif comme s’il venait de faire une cure de stimulant. Il ressent des impressions partagées, un peu secoué, mais empli d’un élan de vitalité semblable à celui d’une goule. Pour lui, l’effet s’arrête là, mais l’Écaille offre bien plus au Vampire. La Puissance de sang de ce dernier est considérée comme inférieure de 4 points lorsqu’il s’agit de déterminer s’il peut ou non boire le sang du sujet, et supérieure de 4 points pour calculer la distance à laquelle il peut sentir son sang. L’invigoration dure une semaine, mais les effets secondaires peuvent disparaître un peu plus tôt. Les effets de cette Écaille impliquent que même des anciens dotés d’une Puissance de sang élevée peuvent se nourrir du sujet. Toutefois, comme ils devraient alors consommer le sang du Dragon en même temps, ils courent le risque de subir une addiction ou un lien de sang avec lui. D’un autre côté, ceux qui sont déjà accros à son sang trouveront le sang du sujet tout aussi satisfaisant à boire que celui du Dragon.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 159</em></p></div>",
+      "cost": "",
+      "discipline": "Scale",
+      "level": 1,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-invigoration-sanguine",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 159,
+        "originalName": "Invigoration sanguine",
+        "contentVersion": "0.10.0",
+        "folderPath": "Écailles/Voïvode"
+      }
+    }
+  },
+  {
+    "name": "Rituel de purification du sang",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Anneau requis : Goût de féauté</p><p>Procédure : le Dragon prépare une mixture de sang et de viscères d’animaux, à laquelle il ajoute quelques mesures de sa Vitae. Il l’utilise ensuite pour procéder à une « purification » en la déversant à plusieurs reprises dans le nez et la bouche du sujet. Comme cette méthode frise la torture, les sujets sont généralement attachés. Résultat : ce processus est répété pour chaque point de Vitae que le Dragon investit dans la solution. Chaque fois, si la victime a un lien de sang avec un autre Vampire, lancez un nombre de dés égal à la Puissance de sang du Dragon moins celle du créateur du lien en question. Un succès rompt le lien de façon permanente. La Vitae du Dragon incluse dans la solution ne crée, quant à elle, aucun lien.</p><hr><p class=\"cofd-fr-source\"><em>Vampire : le Requiem 2e, p. 159</em></p></div>",
+      "cost": "",
+      "discipline": "Scale",
+      "level": 1,
+      "action": "",
+      "duration": "",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-dragon-rituel-de-purification-du-sang",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 159,
+        "originalName": "Rituel de purification du sang",
+        "contentVersion": "0.10.0",
+        "folderPath": "Écailles/Voïvode"
+      }
+    }
+  }
+]
