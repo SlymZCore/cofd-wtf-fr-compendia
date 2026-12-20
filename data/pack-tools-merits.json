@@ -29,5 +29,155 @@
         "meritCategory": "Surnaturels"
       }
     }
+  },
+  {
+    "name": "Lodge Armory",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Lodge Armory (••• or •••••)</strong></p><p><strong>Effect:</strong> Your character has access to a substantial armory maintained by the Lodge. The armory contains a selection of legal weapons and a small number that are not legal under local law. At •••, the armory includes weapons made from strange or rare materials, including at least one silver weapon. At •••••, choose three fetish weapons each of up to •••. At any one time, the character may borrow a single one of these from the armory.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 81</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-tools-merits-lodge-armory",
+        "sourceBook": "The Pack",
+        "sourcePage": 81,
+        "originalName": "Lodge Armory",
+        "contentVersion": "0.11.0",
+        "folderPath": "Loges",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Lodge Connections",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Lodge Connections (• to •••••)</strong></p><p><strong>Effect:</strong> Your character can access the substantial support network of the Lodge. Once per session, she may benefit from any of the following merits of a dot rating up to her rating in Lodge Connections: Allies, Mentor, Resources, or Retainer.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 81</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-tools-merits-lodge-connections",
+        "sourceBook": "The Pack",
+        "sourcePage": 81,
+        "originalName": "Lodge Connections",
+        "contentVersion": "0.11.0",
+        "folderPath": "Loges",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Lodge Lorehouse",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Lodge Lorehouse (• to •••••)</strong></p><p><strong>Effect:</strong> Your character can make use of a repository of lore and knowledge that the Lodge has gathered. For each dot, choose a specific topic or narrow subject that the lorehouse contains information on, such as Spirits of Death, Local Family Genealogies, or Rites. When researching on that topic in the lorehouse, she gains the rote quality on her rolls, and research time is halved. If she uses the Sift the Sands Facet of the Knowledge Gift in the lorehouse, she needs only five successes and each roll takes one turn.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 81</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-tools-merits-lodge-lorehouse",
+        "sourceBook": "The Pack",
+        "sourcePage": 81,
+        "originalName": "Lodge Lorehouse",
+        "contentVersion": "0.11.0",
+        "folderPath": "Loges",
+        "meritCategory": "Mentaux"
+      }
+    }
+  },
+  {
+    "name": "Lodge Sorcery",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Lodge Sorcery (••• or •••••)</strong></p><p><strong>Effect:</strong> Your character can draw upon the spiritual bond of his totem to wield its Influences as his own. At •••, he gains a single Influence that the Lodge totem possesses at ••. At •••••, he gains a second Influence from the totem’s list at ••, and once per story he can use one of the Influences at ••••. Using an Influence costs Essence as if he was a spirit, and uses a dice pool of Presence + Wits.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 81</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-tools-merits-lodge-sorcery",
+        "sourceBook": "The Pack",
+        "sourcePage": 81,
+        "originalName": "Lodge Sorcery",
+        "contentVersion": "0.11.0",
+        "folderPath": "Loges",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Lodge Stronghold",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Lodge Stronghold (•• or ••••)</strong></p><p><strong>Effect:</strong> Your character belongs to a Lodge that maintains a well-defended outpost in the area. The stronghold offers the benefits of Safe Place ••••• to any Lodge member taking refuge within it. At ••••, the stronghold also features considerable supernatural defenses tailored to the Lodge’s nature (such as wards forcing spirits to spend Willpower to cross or Bane-laden traps). Strongholds also come with the potential aid of fellow Lodge members present in them.</p><p><strong>Drawback:</strong> Abuse of a communal Lodge stronghold will lead to censure from the Lodge. Using its defenses against an enemy who is not an enemy of the wider Lodge requires justification to other adherents, or the Merit’s benefits are withdrawn until the Lodge is satisfied. You may also be called upon to defend the stronghold.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 81</em></p></div>",
+      "rating": 2,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-tools-merits-lodge-stronghold",
+        "sourceBook": "The Pack",
+        "sourcePage": 81,
+        "originalName": "Lodge Stronghold",
+        "contentVersion": "0.11.0",
+        "folderPath": "Loges",
+        "meritCategory": "Sociaux"
+      }
+    }
   }
 ]

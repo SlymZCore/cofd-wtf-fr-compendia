@@ -4108,5 +4108,95 @@
         "meritCategory": "Surnaturels"
       }
     }
+  },
+  {
+    "name": "Taille d’organisation",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Faire partie d’un groupe violent ; ne peut pas s’appliquer à un personnage isolé (• à •••••).</p><p><strong>Effet :</strong> Chaque point reflète le nombre de membres mobilisables par le groupe (d’une dizaine à • jusqu’à une organisation internationale à •••••).</p><p>Chaque point ajoute 1 Porte lorsqu’une personne extérieure tente de manipuler un membre via une manœuvre sociale. Lors d’un jet de groupe (pression sur un juge, fabrication d’une bombe…), chaque point ajoute 1 succès automatique à l’acteur principal (sur le premier jet d’une action étendue). Si un membre appelle à l’aide, chaque point représente 2 membres moyens disponibles rapidement (ou jusqu’à 5 pour un plan à long terme).</p><p><strong>Inconvénient :</strong> Le groupe attend la même réactivité de votre personnage lorsqu’un autre membre demande de l’aide.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 31 — Organization Size</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-merit-organization-size",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 31,
+        "originalName": "Organization Size",
+        "contentVersion": "0.11.0",
+        "folderPath": "Mérites généraux",
+        "meritCategory": "Sociaux"
+      }
+    }
+  },
+  {
+    "name": "Discipline de tir",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Astuce ••, Armes à feu ••</p><p><strong>Effet :</strong> Choisissez une catégorie d’armes lors de l’achat de cet Atout : Pistolet, Fusil à pompe, Fusil/Carabine, Armes de jet, Armes lourdes. Entre vos mains, la capacité effective de l’arme augmente d’un niveau (pour les armes déjà à grande capacité, cela autorise une rafale longue supplémentaire). Cet Atout peut être acheté plusieurs fois pour des catégories différentes.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 143 — Trigger Discipline</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-merit-trigger-discipline",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 143,
+        "originalName": "Trigger Discipline",
+        "contentVersion": "0.11.0",
+        "folderPath": "Mérites de combat individuels",
+        "meritCategory": "Physiques"
+      }
+    }
+  },
+  {
+    "name": "Armé jusqu’aux dents",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prérequis :</strong> Athlétisme •, Survie • (• ou ••)</p><p><strong>Effet :</strong> Lorsque vous anticipez des ennuis, vous êtes toujours préparé (munitions supplémentaires, bombes artisanales, bandoulière de grenades…). À •, vous obtenez un rechargement gratuit supplémentaire d’une arme (y compris à un coup) pendant la scène. À ••, vous obtenez deux rechargements gratuits après épuisement des munitions (que ce soit suite à un échec critique ou un tir en rafale).</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 143 — Loaded for Bear</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "hl-merit-loaded-for-bear",
+        "sourceBook": "Hurt Locker",
+        "sourcePage": 143,
+        "originalName": "Loaded for Bear",
+        "contentVersion": "0.11.0",
+        "folderPath": "Mérites de combat individuels",
+        "meritCategory": "Physiques"
+      }
+    }
   }
 ]

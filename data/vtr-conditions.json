@@ -897,5 +897,104 @@
         "contentVersion": "0.6.0"
       }
     }
+  },
+  {
+    "name": "Meurtri",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Variante optionnelle : des États à la place de la Santé. Votre personnage est un peu malmené. Rien de grave ; il subit un malus de -1 à l’Initiative et de -1 dé à toute action instantanée. Cet État ne rapporte pas de Battement à sa résolution.</p><p><strong>Sources possibles :</strong> Blessure.</p><p><strong>Résolution :</strong> Un Vampire doit dépenser 1 point de Vitae ; un mortel doit attendre une demi-heure. Si l’État est Persistant, un Vampire doit dépenser 5 points de Vitae et un mortel doit attendre 2 jours.</p><p><strong>Battement :</strong> S/O</p><hr><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 277 — Bruised</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-meurtri",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 277,
+        "originalName": "Bruised",
+        "contentVersion": "0.11.0",
+        "folderPath": "",
+        "originalFrenchHeading": "MEURTRI",
+        "category": "vampire-condition"
+      }
+    }
+  },
+  {
+    "name": "Invalide",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Variante optionnelle : des États à la place de la Santé. Votre personnage a subi une blessure critique. Si c’est un Vampire, il tombe en torpeur ; toute autre blessure causera sa Mort Ultime. Si c’est un mortel, il doit réussir un jet de Vigueur chaque tour ou tomber inconscient.</p><p><strong>Sources possibles :</strong> Blessure.</p><p><strong>Résolution :</strong> Un Vampire doit dépenser 2 points de Vitae ; un mortel doit attendre 1 semaine. Si l’État est Persistant, un Vampire doit dépenser 10 points de Vitae et un mortel doit attendre 2 semaines.</p><p><strong>Battement :</strong> S/O</p><hr><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 277 — Incapacitated</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-invalide",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 277,
+        "originalName": "Incapacitated",
+        "contentVersion": "0.11.0",
+        "folderPath": "",
+        "originalFrenchHeading": "INVALIDE",
+        "category": "vampire-condition"
+      }
+    }
+  },
+  {
+    "name": "Mourant",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Variante optionnelle : des États à la place de la Santé. Ne s’applique qu’aux mortels. Votre personnage est à l’agonie. Faute de soins d’urgence, il ne va pas tarder à expirer. Pour chaque minute qui passe sans recevoir de soins, il doit réussir un jet de Vigueur ou mourir.</p><p><strong>Sources possibles :</strong> Blessure.</p><p><strong>Résolution :</strong> Soins.</p><p><strong>Battement :</strong> S/O</p><hr><p class=\"cofd-fr-source\"><em>Source : Vampire : le Requiem 2e, p. 277 — Dying</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "vtr-condition-mourant",
+        "sourceBook": "Vampire : le Requiem 2e",
+        "sourcePage": 277,
+        "originalName": "Dying",
+        "contentVersion": "0.11.0",
+        "folderPath": "",
+        "originalFrenchHeading": "MOURANT",
+        "category": "vampire-condition"
+      }
+    }
   }
 ]

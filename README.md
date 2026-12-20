@@ -126,3 +126,15 @@ node Data/modules/cofd-wtf-fr-compendia/scripts/audit-catalog.mjs
 node Data/modules/cofd-wtf-fr-compendia/scripts/audit-catalog.mjs --tsv
 ```
 
+## v0.11.0 — compléments d’audit CofD 2e
+
+Ajout de **80 entrées** manquantes identifiées lors de l’audit complet des PDF *Chronicles of Darkness 2e* (hors *Agazine* HS 0/1 et livres nWoD 1e), pour un total de **2 128 entrées** dans les fichiers sources :
+
+- **Shadow Bestiary** : 20 Fétiches (`data/shadow-bestiary-fetishes.json`) et 1 Numen (`Pollute Essence`, `data/shadow-bestiary-numina.json`).
+- **Dark Eras Companion** : 2 Atouts (`Ritual Sorcerer`, `Sorcerous Knowledge`), 5 rites fermés *Parangelía Seth* + le rite de meute `Shackled Lightning` (`data/dark-rites.json`), 9 reliques/*Bane Relics*/*Seba* dont `Celestial Assembly` (`data/dark-relics.json`), la variante Pure de `Siskur-Dah` (`data/dark-conditions.json`) et les 5 pouvoirs de la Discipline `Cachexy` (`data/dark-disciplines.json`).
+- **The Pack** : 5 Atouts de Loge (`Lodge Armory`, `Lodge Connections`, `Lodge Lorehouse`, `Lodge Sorcery`, `Lodge Stronghold`), le Fétiche `Predator’s Doom` et le Tilt `Essence Bleed` (`data/pack-tilts.json`).
+- **Night Horrors: Shunned by the Moon** : 2 Atouts (`Shadow Occultism`, `Shadow Perception`) et 6 pouvoirs *Bale Hound* (`Channel Darkness`, `Pack Blindness`, `Subvert Power`, `Thy Master’s Pleasure`, `Living Wound`, `Waystone`).
+- **Hurt Locker** : 3 Atouts autonomes en français (`Taille d’organisation`, `Discipline de tir`, `Armé jusqu’aux dents`).
+- **Chronicles of Darkness Core** : 5 Conditions (`Fragile`, `Instable`, `Ancre`, `Infrastructure`, `Porte de l’Outre-Monde`) et 10 profils de véhicules d’exemple.
+- **Vampire : le Requiem 2e** : 3 États de Santé optionnels (`Meurtri`, `Invalide`, `Mourant`).
+

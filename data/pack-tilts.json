@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Essence Bleed",
+    "type": "tilt",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effect:</strong> While suffering Essence Bleed, the prey automatically expends all remaining Essence per turn that he can at the end of his turn, bleeding it away into nothing.</p><p><strong>Causing the Tilt:</strong> Inflicted by the 4-dot maneuver of the Uma Suguthkuth fighting style (Lodge of Garm) via a Brawl attack to the victim’s head or through the Weaken the Prey ability of the Urshul form.</p><p><strong>Ending the Tilt:</strong> Lasts for three turns.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 83</em></p></div>",
+      "isEnvironmental": false,
+      "statusVisibility": "All"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-tilt-essence-bleed",
+        "sourceBook": "The Pack",
+        "sourcePage": 83,
+        "originalName": "Essence Bleed",
+        "contentVersion": "0.11.0",
+        "folderPath": ""
+      }
+    }
+  }
+]

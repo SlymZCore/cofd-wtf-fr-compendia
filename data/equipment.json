@@ -4590,5 +4590,475 @@
         "contentVersion": "0.4.1"
       }
     }
+  },
+  {
+    "name": "Moto (Véhicule)",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Modificateur de dés :</strong> -1 | <strong>Taille :</strong> 7 | <strong>Solidité/Structure :</strong> 2/9 | <strong>Vitesse de croisière :</strong> 100</p><p>Haute accélération (10 Vitesse/tour).</p><p>Au-dessus de la Vitesse de croisière (jusqu’à 1,5×), le modificateur de dés s’applique en malus supplémentaire et tout échec de manœuvre est un échec critique.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 98–99 — Motorcycle</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 9,
+        "max": 9
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": -1,
+      "size": 7,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-vehicle-motorcycle",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 98,
+        "originalName": "Motorcycle",
+        "contentVersion": "0.11.0",
+        "folderPath": "",
+        "sourceEndPage": 99
+      }
+    }
+  },
+  {
+    "name": "Citadine (Véhicule)",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Modificateur de dés :</strong> -2 | <strong>Taille :</strong> 8 | <strong>Solidité/Structure :</strong> 3/11 | <strong>Vitesse de croisière :</strong> 90</p><p>Accélération standard : 5 Vitesse/tour (+5 par succès sur Dextérité + Conduite).</p><p>Au-dessus de la Vitesse de croisière (jusqu’à 1,5×), le modificateur de dés s’applique en malus supplémentaire et tout échec de manœuvre est un échec critique.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 98–99 — Compact Car</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 3,
+      "structure": {
+        "value": 11,
+        "max": 11
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": -2,
+      "size": 8,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-vehicle-compact-car",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 98,
+        "originalName": "Compact Car",
+        "contentVersion": "0.11.0",
+        "folderPath": "",
+        "sourceEndPage": 99
+      }
+    }
+  },
+  {
+    "name": "Berline familiale (Véhicule)",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Modificateur de dés :</strong> -3 | <strong>Taille :</strong> 12 | <strong>Solidité/Structure :</strong> 3/15 | <strong>Vitesse de croisière :</strong> 80</p><p>Accélération standard : 5 Vitesse/tour (+5 par succès sur Dextérité + Conduite).</p><p>Au-dessus de la Vitesse de croisière (jusqu’à 1,5×), le modificateur de dés s’applique en malus supplémentaire et tout échec de manœuvre est un échec critique.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 98–99 — Family Car</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 3,
+      "structure": {
+        "value": 15,
+        "max": 15
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": -3,
+      "size": 12,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-vehicle-family-car",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 98,
+        "originalName": "Family Car",
+        "contentVersion": "0.11.0",
+        "folderPath": "",
+        "sourceEndPage": 99
+      }
+    }
+  },
+  {
+    "name": "Voiture de sport (Véhicule)",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Modificateur de dés :</strong> -1 | <strong>Taille :</strong> 10 | <strong>Solidité/Structure :</strong> 2/12 | <strong>Vitesse de croisière :</strong> 140</p><p>Haute accélération (10 Vitesse/tour).</p><p>Au-dessus de la Vitesse de croisière (jusqu’à 1,5×), le modificateur de dés s’applique en malus supplémentaire et tout échec de manœuvre est un échec critique.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 98–99 — Sports Car</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 12,
+        "max": 12
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": -1,
+      "size": 10,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-vehicle-sports-car",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 98,
+        "originalName": "Sports Car",
+        "contentVersion": "0.11.0",
+        "folderPath": "",
+        "sourceEndPage": 99
+      }
+    }
+  },
+  {
+    "name": "Limousine (Véhicule)",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Modificateur de dés :</strong> -4 | <strong>Taille :</strong> 20 | <strong>Solidité/Structure :</strong> 3/18 | <strong>Vitesse de croisière :</strong> 60</p><p>Accélération standard : 5 Vitesse/tour (+5 par succès sur Dextérité + Conduite).</p><p>Au-dessus de la Vitesse de croisière (jusqu’à 1,5×), le modificateur de dés s’applique en malus supplémentaire et tout échec de manœuvre est un échec critique.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 98–99 — Limousine</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 3,
+      "structure": {
+        "value": 18,
+        "max": 18
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": -4,
+      "size": 20,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-vehicle-limousine",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 98,
+        "originalName": "Limousine",
+        "contentVersion": "0.11.0",
+        "folderPath": "",
+        "sourceEndPage": 99
+      }
+    }
+  },
+  {
+    "name": "Fourgonnette (Véhicule)",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Modificateur de dés :</strong> -3 | <strong>Taille :</strong> 18 | <strong>Solidité/Structure :</strong> 3/21 | <strong>Vitesse de croisière :</strong> 80</p><p>Accélération lente (aucun bonus de jet pour accélérer).</p><p>Au-dessus de la Vitesse de croisière (jusqu’à 1,5×), le modificateur de dés s’applique en malus supplémentaire et tout échec de manœuvre est un échec critique.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 98–99 — Van</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 3,
+      "structure": {
+        "value": 21,
+        "max": 21
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": -3,
+      "size": 18,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-vehicle-van",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 98,
+        "originalName": "Van",
+        "contentVersion": "0.11.0",
+        "folderPath": "",
+        "sourceEndPage": 99
+      }
+    }
+  },
+  {
+    "name": "Pick-up (Véhicule)",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Modificateur de dés :</strong> -2 | <strong>Taille :</strong> 15 | <strong>Solidité/Structure :</strong> 4/19 | <strong>Vitesse de croisière :</strong> 80</p><p>Accélération lente (aucun bonus de jet pour accélérer).</p><p>Au-dessus de la Vitesse de croisière (jusqu’à 1,5×), le modificateur de dés s’applique en malus supplémentaire et tout échec de manœuvre est un échec critique.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 98–99 — Pickup Truck</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 4,
+      "structure": {
+        "value": 19,
+        "max": 19
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": -2,
+      "size": 15,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-vehicle-pickup-truck",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 98,
+        "originalName": "Pickup Truck",
+        "contentVersion": "0.11.0",
+        "folderPath": "",
+        "sourceEndPage": 99
+      }
+    }
+  },
+  {
+    "name": "SUV (Véhicule)",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Modificateur de dés :</strong> -2 | <strong>Taille :</strong> 15 | <strong>Solidité/Structure :</strong> 4/19 | <strong>Vitesse de croisière :</strong> 100</p><p>Accélération standard : 5 Vitesse/tour (+5 par succès sur Dextérité + Conduite).</p><p>Au-dessus de la Vitesse de croisière (jusqu’à 1,5×), le modificateur de dés s’applique en malus supplémentaire et tout échec de manœuvre est un échec critique.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 98–99 — SUV</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 4,
+      "structure": {
+        "value": 19,
+        "max": 19
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": -2,
+      "size": 15,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-vehicle-suv",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 98,
+        "originalName": "SUV",
+        "contentVersion": "0.11.0",
+        "folderPath": "",
+        "sourceEndPage": 99
+      }
+    }
+  },
+  {
+    "name": "Bateau à moteur (Véhicule)",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Modificateur de dés :</strong> -2 | <strong>Taille :</strong> 10 | <strong>Solidité/Structure :</strong> 2/12 | <strong>Vitesse de croisière :</strong> 60</p><p>Accélération standard : 5 Vitesse/tour (+5 par succès sur Dextérité + Conduite).</p><p>Au-dessus de la Vitesse de croisière (jusqu’à 1,5×), le modificateur de dés s’applique en malus supplémentaire et tout échec de manœuvre est un échec critique.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 98–99 — Motorboat</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 2,
+      "structure": {
+        "value": 12,
+        "max": 12
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": -2,
+      "size": 10,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-vehicle-motorboat",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 98,
+        "originalName": "Motorboat",
+        "contentVersion": "0.11.0",
+        "folderPath": "",
+        "sourceEndPage": 99
+      }
+    }
+  },
+  {
+    "name": "Cheval (Véhicule)",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Taille :</strong> 8 | <strong>Santé :</strong> 12 | <strong>Vitesse :</strong> 20</p><p>12 Santé (au lieu de Structure). Utilise Animaux avec la Condition Lié, sinon -3.</p><p>Au-dessus de la Vitesse de croisière (jusqu’à 1,5×), le modificateur de dés s’applique en malus supplémentaire et tout échec de manœuvre est un échec critique.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 98–99 — Horse</em></p></div>",
+      "availability": 0,
+      "equipped": false,
+      "isMagical": false,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 12,
+        "max": 12
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 8,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "equipment-vehicle-horse",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 98,
+        "originalName": "Horse",
+        "contentVersion": "0.11.0",
+        "folderPath": "",
+        "sourceEndPage": 99
+      }
+    }
   }
 ]

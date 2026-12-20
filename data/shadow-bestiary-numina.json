@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Pollute Essence",
+    "type": "numen",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p>The spirit’s own pollution ripples out and infects another’s essence. The spirit spends 2 essence or more and rolls to hit a target. If it hits, essence expended enters the targeted entity’s essence pool even if it’s full. When the entity expends these polluted essence points it takes 1 lethal damage per essence spent. Once all polluted essence is expended in this way the entity is no longer polluted.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 15</em></p></div>",
+      "reaching": false,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-numen-pollute-essence",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 15,
+        "originalName": "Pollute Essence",
+        "contentVersion": "0.11.0",
+        "folderPath": ""
+      }
+    }
+  }
+]

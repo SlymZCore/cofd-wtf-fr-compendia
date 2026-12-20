@@ -388,5 +388,65 @@
         "meritCategory": "Surnaturels"
       }
     }
+  },
+  {
+    "name": "Shadow Occultism",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Shadow Occultism (Supernatural Merit ••••)</strong></p><p><strong>Prerequisites:</strong> Human only, must have previously been possessed, Ridden, or Claimed by a spirit and received transgression through Essence from a spirit. The character must have endured at least one Breaking Point in pursuit of this merit.</p><p><strong>Effect:</strong> The occultist can perceive her patrons in Twilight, gains an Essence pool (Stamina + Resolve, no per-turn spend limit), can learn and lead Pack Rites even without a pack, and gains the ability to hold Influences from her patrons. She begins with 3 dots in a single Influence possessed by the spirit who fed her Essence during the initiation, rolling Presence + Wits for all Influence dice pools. She regains 1 Essence/day in contact with the Resonance of her initial Influence, 1 Essence/week per taboo avoided, and can extract Essence from loci.</p><p><strong>Drawback:</strong> The occultist gains her patron’s Bane and a taboo. She gains the Madness Condition whenever her Essence total is greater than her Resolve, and gains the Sick Tilt in combat if her Essence total is greater than her Stamina.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 138</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-merits-shadow-occultism",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 138,
+        "originalName": "Shadow Occultism",
+        "contentVersion": "0.11.0",
+        "folderPath": "Shadow Occultists",
+        "meritCategory": "Surnaturels"
+      }
+    }
+  },
+  {
+    "name": "Shadow Perception",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Shadow Perception (Supernatural Merit •••)</strong></p><p><strong>Prerequisites:</strong> Shadow Occultism. The character must have endured at least one further Breaking Point in pursuit of this merit.</p><p><strong>Effect:</strong> The occultist can see spirits in Twilight, can understand First Tongue, and can sense whether a location, person, or object touched is Resonant to any Influence she currently possesses. She can sense a locus within its area of influence, though she must be carried by a willing spirit through the locus to cross into the Shadow.</p><p><strong>Drawback:</strong> The occultist can’t stop seeing spirits in Twilight and stands out more to spirits in this state, who can see her clearly and may seek to interact with her.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 138</em></p></div>",
+      "rating": 3,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-merits-shadow-perception",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 138,
+        "originalName": "Shadow Perception",
+        "contentVersion": "0.11.0",
+        "folderPath": "Shadow Occultists",
+        "meritCategory": "Surnaturels"
+      }
+    }
   }
 ]

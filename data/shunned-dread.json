@@ -214,5 +214,221 @@
         "folderPath": ""
       }
     }
+  },
+  {
+    "name": "Channel Darkness",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Corrupted Bale Hound Power</strong></p><p>When using a Gift or other power that uses her chosen Renown, the Asah Gadar may double the Essence cost and channel her Maeljin. This infests the surrounding area (a building/room indoors, up to 100 yards outdoors) with Resonance pleasing to the Maeljin for the remainder of the scene, granting one of the following effects:</p><p><strong>Consumption:</strong> Non-Bale Hound Uratha must spend 1 additional Essence when spending Essence in the area, or the effect fails.</p><p><strong>Destruction:</strong> Objects and structures in the area reduce Durability by half the Bale Hound’s applicable Renown (rounded up).</p><p><strong>Disharmony:</strong> Non-Bale Hound Uratha suffer a penalty equal to half the applicable Renown (rounded up) on breaking points leading away from balance.</p><p><strong>Exposure:</strong> Humans suffering a Lunacy breaking point achieve exceptional success on 3 successes instead of 5.</p><p><strong>Invasion:</strong> Defenses/wards suffer half the applicable Renown (rounded up) as a penalty to detect intruders, or characters gain that bonus to detect/avoid the danger.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 38</em></p></div>",
+      "rating": 2,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-bale-channel-darkness",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 38,
+        "originalName": "Channel Darkness",
+        "contentVersion": "0.11.0",
+        "folderPath": "Bale Hounds"
+      }
+    }
+  },
+  {
+    "name": "Pack Blindness",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Corrupted Bale Hound Power</strong></p><p>While the Bale Hound is under the effect of the Siskur-Dah — including those led by others — everyone bound by the Sacred Hunt suffers a penalty equal to the Bale Hound’s highest Maeljin-dedicated Renown to any rolls or powers designed to discover or track her as the source of any of her misdeeds. If she is caught red-handed she instead gains the same amount as bonus dice to explaining away or justifying her actions to the pack.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 38</em></p></div>",
+      "rating": 2,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-bale-pack-blindness",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 38,
+        "originalName": "Pack Blindness",
+        "contentVersion": "0.11.0",
+        "folderPath": "Bale Hounds"
+      }
+    }
+  },
+  {
+    "name": "Subvert Power",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Corrupted Bale Hound Power</strong></p><p>When a power associated with the Bale Hound’s chosen Renown is used within (Primal Urge × 10) yards, or the Bale Hound is the direct target of a power regardless of Renown, she may spend the same amount of Essence as the power’s cost to generate a Clash of Wills (WtF 2e, p. 115). If she wins, she may: (1) cancel the power so no effect manifests (Essence lost); (2) redirect the target to anyone in sight, including herself or the originator; or (3) channel the Maeljin’s domain through the power by spending 1 additional Essence.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 39</em></p></div>",
+      "rating": 3,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-bale-subvert-power",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 39,
+        "originalName": "Subvert Power",
+        "contentVersion": "0.11.0",
+        "folderPath": "Bale Hounds"
+      }
+    }
+  },
+  {
+    "name": "Thy Master’s Pleasure",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Corrupted Bale Hound Power</strong></p><p>When in the presence of activities compatible with their Maeljin, or areas subject to an appropriate Resonance, the Corrupted Bale Hound doubles her chosen Renown when building dice pools.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 39</em></p></div>",
+      "rating": 2,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-bale-thy-masters-pleasure",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 39,
+        "originalName": "Thy Master’s Pleasure",
+        "contentVersion": "0.11.0",
+        "folderPath": "Bale Hounds"
+      }
+    }
+  },
+  {
+    "name": "Living Wound",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Defiled Bale Hound Power</strong></p><p>If the Defiled lingers in a single area of the Shadow for more than a day, a nascent Wound tears through, growing rapidly while she remains and continuing to fester if she leaves. Even while in the physical world, staying in a location for days equal to its Gauntlet rating causes a Wound to flower nearby in the Shadow.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 39</em></p></div>",
+      "rating": 4,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-bale-living-wound",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 39,
+        "originalName": "Living Wound",
+        "contentVersion": "0.11.0",
+        "folderPath": "Bale Hounds"
+      }
+    }
+  },
+  {
+    "name": "Waystone",
+    "type": "dreadPower",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
+    "system": {
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": [],
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Defiled Bale Hound Power</strong></p><p>If the Defiled is within a Wound, or within a physical area roughly corresponding with the Wound’s location in the Hisil, she becomes a Waystone as per the Wolf-Blooded Tell of the same name (Werewolf: The Forsaken, p. 304).</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 39</em></p></div>",
+      "rating": 4,
+      "isWeapon": false,
+      "damage": 0,
+      "initiativeMod": 0,
+      "penetration": 0,
+      "noSuccessesToDamage": false,
+      "applyDefense": false,
+      "damageType": "lethal"
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shunned-bale-waystone",
+        "sourceBook": "Night Horrors: Shunned by the Moon",
+        "sourcePage": 39,
+        "originalName": "Waystone",
+        "contentVersion": "0.11.0",
+        "folderPath": "Bale Hounds"
+      }
+    }
   }
 ]

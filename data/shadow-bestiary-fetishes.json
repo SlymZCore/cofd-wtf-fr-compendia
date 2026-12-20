@@ -1,0 +1,964 @@
+[
+  {
+    "name": "Surf the Web",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Surf the Web (Fetish ••)</strong></p><p>The world is more connected than before, and this allows information to filter to the Uratha with greater ease.</p><p>Effect: When activating Read the World’s Loom this fetish allows you to ask about one additional topic.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 7</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-surf-the-web",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 7,
+        "originalName": "Surf the Web",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits artificiels",
+        "kind": "Fetish",
+        "rating": 2
+      }
+    }
+  },
+  {
+    "name": "Road Rager",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Road Rager (Fetish •••)</strong></p><p>A variant of Steel Wolf (WtF 2e 148) used for Sacred Hunts.</p><p>Effect: The Rager treats its size as 2 higher for the purposes of hitting light and heavy objects.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 8</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-road-rager",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 8,
+        "originalName": "Road Rager",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits artificiels",
+        "kind": "Fetish",
+        "rating": 3
+      }
+    }
+  },
+  {
+    "name": "Pack’s Strength",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Pack’s Strength (Fetish •••)</strong></p><p>A single band wrapped around the arm of the wielder containing fragments of the Lone Soldier’s original metal.</p><p>Effect: An Uratha with Primal Strength may wrap their arms in this Fetish and pack members equal to Wisdom benefit from adding the wearer’s Purity to strength once in a scene.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 9</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-packs-strength",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 9,
+        "originalName": "Pack’s Strength",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits artificiels",
+        "kind": "Fetish",
+        "rating": 3
+      }
+    }
+  },
+  {
+    "name": "Carver’s Joy",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Carver’s Joy (Fetish •)</strong></p><p>A simple kitchen knife whose edge never seems to dull.</p><p>Effect: This knife provides a free crafts specialty in cooking whilst it’s being used and can cut through bone without dulling.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 9</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-carvers-joy",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 9,
+        "originalName": "Carver’s Joy",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits artificiels",
+        "kind": "Fetish",
+        "rating": 1
+      }
+    }
+  },
+  {
+    "name": "Fastest Byway",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Fastest Byway (Fetish ••)</strong></p><p>This scrawled compass on a map helps provide the fastest way to the closest exit.</p><p>Effect: When activated this Fetish provides the edge to the Uratha and they can easily direct the flow of the chase.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 9–10</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-fastest-byway",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 9,
+        "originalName": "Fastest Byway",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits artificiels",
+        "sourceEndPage": 10,
+        "kind": "Fetish",
+        "rating": 2
+      }
+    }
+  },
+  {
+    "name": "Bounty’s Infusion",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Bounty’s Infusion (Fetish ••)</strong></p><p>A thick, heavy syringe and needle is placed into a velvet lined box. It’s perfect, almost new and carrying a full vial of Essence that burns when entering the bloodstream.</p><p>Effect: This needle can hold up to three points worth of Essence that must be injected into a target all at once. The Essence may be drawn from a locus, spirit, or Uratha dealing 2 bashing per point of essence for both withdrawing the essence and injecting it.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 11</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-bountys-infusion",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 11,
+        "originalName": "Bounty’s Infusion",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits conceptuels",
+        "kind": "Fetish",
+        "rating": 2
+      }
+    }
+  },
+  {
+    "name": "Compact Agony",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Compact Agony (Fetish ••)</strong></p><p>A small compact mirror with chipped edges, potentially broken glass that juts out.</p><p>Effect: For a werewolf with the Pain Mirror facet this increases the first instance of damage dealt by this gift to 1 point of lethal damage.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 11</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-compact-agony",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 11,
+        "originalName": "Compact Agony",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits conceptuels",
+        "kind": "Fetish",
+        "rating": 2
+      }
+    }
+  },
+  {
+    "name": "The Second Page",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>The Second Page (Fetish ••)</strong></p><p>A small fountain tip pen that writes only in blue ink and always sits comfortably in the hand of the user.</p><p>Effect: When filling out any state or national paperwork form you only have to enter your information onto the form once as the ink copies the information perfectly into its next necessary portion of the form.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 12</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-the-second-page",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 12,
+        "originalName": "The Second Page",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits conceptuels",
+        "kind": "Fetish",
+        "rating": 2
+      }
+    }
+  },
+  {
+    "name": "Prepare the Way",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Prepare the Way (Fetish ••)</strong></p><p>A powerful and beautiful piece of cloth, often worn as a tie, pocket square, or scarf.</p><p>Effect: The character may gain an exceptional success at three successes when using Expression to inspire or manipulate a group.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 12</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-prepare-the-way",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 12,
+        "originalName": "Prepare the Way",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits conceptuels",
+        "kind": "Fetish",
+        "rating": 2
+      }
+    }
+  },
+  {
+    "name": "Slaughtering Wrath",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Slaughtering Wrath (Fetish ••)</strong></p><p>A broken knife handle that hangs by the belt of the Uratha yet contains a malicious energy.</p><p>Effect: When successfully using Incite Fury, the Uratha also adds the Atavism condition to the target.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 13</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-slaughtering-wrath",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 13,
+        "originalName": "Slaughtering Wrath",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits conceptuels",
+        "kind": "Fetish",
+        "rating": 2
+      }
+    }
+  },
+  {
+    "name": "Hot Magazine",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Hot Magazine (Fetish •)</strong></p><p>When this magazine is fully loaded it heats up and prepares the rounds to burn through all defenses.</p><p>Effect: When firing and using this magazine all rounds fired gain armor piercing 1. Only one magazine can be used in a scene, or the barrel of the firearm will start to melt.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 14</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-hot-magazine",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 14,
+        "originalName": "Hot Magazine",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits élémentaires",
+        "kind": "Fetish",
+        "rating": 1
+      }
+    }
+  },
+  {
+    "name": "Frozen Tear",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Frozen Tear (Fetish •)</strong></p><p>A small ice colored crystal that is hung on a werewolf.</p><p>Effect: The wearer is immune to the Extreme Cold Environmental tilt once per day.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 14</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-frozen-tear",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 14,
+        "originalName": "Frozen Tear",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits élémentaires",
+        "kind": "Fetish",
+        "rating": 1
+      }
+    }
+  },
+  {
+    "name": "Blightfowl Touch",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Blightfowl Touch (Fetish •••)</strong></p><p>A small broach of interwoven feathers bound in fishing line.</p><p>Effect: A Werewolf with this item may alter the Supplication rite. It still improves the social impressions of the pack, but it also spreads the news of this rite to related umia providing +3 to the next social role with those related umia such as elementals, nature, or artificial spirits.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 15</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-blightfowl-touch",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 15,
+        "originalName": "Blightfowl Touch",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits élémentaires",
+        "kind": "Fetish",
+        "rating": 3
+      }
+    }
+  },
+  {
+    "name": "Earth’s Binding",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Earth’s Binding (Fetish ••)</strong></p><p>An oddity in the fetish world, earth’s binding is a small potted plant that sits next to a Locus.</p><p>Effect: A Uratha that uses this fetish in the presence of a Locus may benefit from two dots of influence related to the Locus’s focal item for the remainder of the scene.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 15–16</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-earths-binding",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 15,
+        "originalName": "Earth’s Binding",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits élémentaires",
+        "sourceEndPage": 16,
+        "kind": "Fetish",
+        "rating": 2
+      }
+    }
+  },
+  {
+    "name": "Invader’s Breath",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Invader’s Breath (Fetish ••)</strong></p><p>The sensitivity of the Swift Waters can be an important tool for a Pack to determine when their territory has been blasphemed against.</p><p>Effect: This dowsing rod-like implement can be pointed in any direction and informs the Uratha that there is an invader in their territory within that direction.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 16</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-invaders-breath",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 16,
+        "originalName": "Invader’s Breath",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits élémentaires",
+        "kind": "Fetish",
+        "rating": 2
+      }
+    }
+  },
+  {
+    "name": "Cat’s Eye",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Cat’s Eye (Fetish ••)</strong></p><p>The Cat’s eye is a small stone polished to look like a slitted eye looking out into the world.</p><p>Effect: The Cats Eye functions like a buttonhole camera recording a scene’s worth of information that the Uratha can review by staring into the eye.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 17</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-cats-eye",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 17,
+        "originalName": "Cat’s Eye",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits naturels",
+        "kind": "Fetish",
+        "rating": 2
+      }
+    }
+  },
+  {
+    "name": "Withering Bite",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Withering Bite (Fetish ••)</strong></p><p>Used by Hunters in Darkness when hunting enemies that can discorporate, when they can get their hands on them. These charms blacken the talons of the Uratha for the duration of the hunt.</p><p>Effect: If the Uratha with this strikes a killing blow it transfers the moderate Poisoned Tilt to the discorporating entities.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 18</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-withering-bite",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 18,
+        "originalName": "Withering Bite",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits naturels",
+        "kind": "Fetish",
+        "rating": 2
+      }
+    }
+  },
+  {
+    "name": "Thorn Keeper’s Cloak",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Thorn Keeper’s Cloak (Fetish ••)</strong></p><p>A cloak or jacket studded and twisted with the wooden toggles of a hawthorn. The Fruiting Fence Spirit is bound into the cloak.</p><p>Effect: When activated this cloak provides 1/1 armor and deals 1 lethal damage to anyone who grapples the wearer.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 18</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-thorn-keepers-cloak",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 18,
+        "originalName": "Thorn Keeper’s Cloak",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits naturels",
+        "kind": "Fetish",
+        "rating": 2
+      }
+    }
+  },
+  {
+    "name": "Fluttering Wings",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Fluttering Wings (Fetish •)</strong></p><p>Carrying this small, feathered talisman provides clarity and focus against the effects of Death Rage.</p><p>Effect: When others fall into Basu-im this Fetish provides the wearer an additional turn before needing to roll to enter Kuruth, buying necessary escape time.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 18</em></p></div>",
+      "availability": 1,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-fluttering-wings",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 18,
+        "originalName": "Fluttering Wings",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits naturels",
+        "kind": "Fetish",
+        "rating": 1
+      }
+    }
+  },
+  {
+    "name": "Brother’s Wrath",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Brother’s Wrath (Fetish ••)</strong></p><p>A long knife carved with the shape of a wolf, uncommonly held as few Wolf Brothers wish to be bound into fetishes.</p><p>Effect: The knife may be drawn and the spirit of the Wolf Brother within sharpens the Werewolf’s natural weapons, adding +1 Lethal rating to natural weapons.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 19</em></p></div>",
+      "availability": 2,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "shadow-bestiary-fetish-brothers-wrath",
+        "sourceBook": "Shadow Bestiary",
+        "sourcePage": 19,
+        "originalName": "Brother’s Wrath",
+        "contentVersion": "0.11.0",
+        "folderPath": "Esprits naturels",
+        "kind": "Fetish",
+        "rating": 2
+      }
+    }
+  }
+]

@@ -119,5 +119,66 @@
         "meritCategory": "Surnaturels"
       }
     }
+  },
+  {
+    "name": "Ritual Sorcerer",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Mental Merit: Ritual Sorcerer (••••)</strong></p><p>Your character has studied the magical secrets of the world, knows of rituals to evoke them, and, with time and effort, can learn them.</p><p><strong>Prerequisite:</strong> Must be truly alive, and not Lifeless, Deathless, a ghost, or undead. Must have witnessed something ordinarily inexplicable, such as a mummy unleashing an Utterance, or a ritual successfully performed by other sorcerers; possess two of Intelligence, Wits, or Resolve at a rating of 4 or higher; possess three Mental Skills at a rating of 4 or higher, one of which must be Occult; have two Specializations in Mental Skills, one of which must be applied to Occult.</p><p><strong>Effect:</strong> The Merit grants Sorcerous Rite slots equal to the character’s Resolve. You may fill one slot with an Open Rite Mastery (gaining +1 to a Mental or Social Attribute while performing an Open Rite and +1 to rolls related to an Open Rite) or use it to teach the character a Closed Rite. Other slots are “open,” waiting to be filled with rites the character encounters during play. Filling a slot during play has no cost, but it is impossible to swap a known rite for a new one. The player can also purchase the Sorcerous Knowledge Merit to acquire additional slots. Note that your character may not invent new Sorcerous Rites without purchasing them with the Merit: Sorcerous Knowledge. He must fill his initial slots by learning rites that have already been invented by others.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 28–29</em></p></div>",
+      "rating": 4,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dark-merits-ritual-sorcerer",
+        "sourceBook": "Dark Eras Companion",
+        "sourcePage": 28,
+        "originalName": "Ritual Sorcerer",
+        "contentVersion": "0.11.0",
+        "folderPath": "Sorcellerie égyptienne",
+        "meritCategory": "Mentaux",
+        "sourceEndPage": 29
+      }
+    }
+  },
+  {
+    "name": "Sorcerous Knowledge",
+    "type": "merit",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Mental Merit: Sorcerous Knowledge (•)</strong></p><p>Your character intensifies her study of sorcery, learning more hidden rituals and secret names. The character can even devise new Closed Rites.</p><p><strong>Prerequisite:</strong> Ritual Sorcerer</p><p><strong>Effect:</strong> Your character acquires a new slot beyond those granted by her Attribute. The slot may be filled with an Open Rite Mastery or Closed Rite. With the Storyteller’s permission, you may invent a new Closed Rite to fill this slot. Slots gained this way are automatically filled, since they represent such specific studies.</p><p><strong>Drawback:</strong> You may purchase this Merit multiple times, up to the number of Occult dots (not counting specialties) your character possesses.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 29</em></p></div>",
+      "rating": 1,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dark-merits-sorcerous-knowledge",
+        "sourceBook": "Dark Eras Companion",
+        "sourcePage": 29,
+        "originalName": "Sorcerous Knowledge",
+        "contentVersion": "0.11.0",
+        "folderPath": "Sorcellerie égyptienne",
+        "meritCategory": "Mentaux"
+      }
+    }
   }
 ]

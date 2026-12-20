@@ -2,7 +2,7 @@ import { auditItem, configuredEffects } from "./mechanics.mjs";
 import { registerRuleHooks, spendItemCost } from "./sheet-rules.mjs";
 
 const MODULE_ID = "cofd-wtf-fr-compendia";
-const CONTENT_VERSION = "0.10.0-audit.1";
+const CONTENT_VERSION = "0.11.0";
 let synchronization = Promise.resolve();
 
 // Cette version ne supprime aucun Item des six compendiums par livre :
@@ -65,7 +65,10 @@ const PACKS = [
       {path: "data/pack-tools-merits.json", section: "The Pack/Atouts"},
       {path: "data/pack-tools-rites.json", section: "The Pack/Rites"},
       {path: "data/pack-tools-fetishes.json", section: "The Pack/Fétiches"},
-      {path: "data/pack-rules.json", section: "The Pack"}
+      {path: "data/pack-rules.json", section: "The Pack"},
+      {path: "data/pack-tilts.json", section: "The Pack/Tilts"},
+      {path: "data/shadow-bestiary-fetishes.json", section: "Shadow Bestiary/Fétiches"},
+      {path: "data/shadow-bestiary-numina.json", section: "Shadow Bestiary/Numina"}
     ]
   },
   {
@@ -199,7 +202,11 @@ const PACKS = [
     label: "Dark Eras Companion",
     sources: [
       {path: "data/dark-merits.json", section: "Atouts"},
-      {path: "data/dark-rules.json", section: "Règles"}
+      {path: "data/dark-rules.json", section: "Règles"},
+      {path: "data/dark-rites.json", section: "Rites"},
+      {path: "data/dark-relics.json", section: "Reliques"},
+      {path: "data/dark-conditions.json", section: "Conditions"},
+      {path: "data/dark-disciplines.json", section: "Disciplines"}
     ]
   }
 ];

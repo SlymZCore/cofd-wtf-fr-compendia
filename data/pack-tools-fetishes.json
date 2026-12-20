@@ -184,5 +184,53 @@
         "sourceEndPage": 90
       }
     }
+  },
+  {
+    "name": "Predator’s Doom",
+    "type": "equipment",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Predator’s Doom (Fetish •••)</strong></p><p>A Lodge of Garm-made fetish weapon, usually in the form of an axe, glaive, or spear.</p><p><strong>Effect:</strong> Uma Suguthkuth can normally only be used with unarmed attacks or natural weapons. A Predator’s Doom is an exception to this, allowing its wielder to use the Uma Suguthkuth fighting style with that weapon.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 83</em></p></div>",
+      "availability": 3,
+      "equipped": false,
+      "isMagical": true,
+      "magicType": "",
+      "magicClass": "",
+      "unlockAttribute": "",
+      "quantity": 1,
+      "durability": 0,
+      "structure": {
+        "value": 0,
+        "max": 0
+      },
+      "mana": {
+        "value": 0,
+        "max": 0
+      },
+      "diceBonus": 0,
+      "size": 0,
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "pack-tools-fetishes-predators-doom",
+        "sourceBook": "The Pack",
+        "sourcePage": 83,
+        "originalName": "Predator’s Doom",
+        "contentVersion": "0.11.0",
+        "folderPath": "Loge de Garm",
+        "kind": "Fetish",
+        "rating": 3
+      }
+    }
   }
 ]

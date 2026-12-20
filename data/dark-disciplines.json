@@ -1,0 +1,167 @@
+[
+  {
+    "name": "Diagnose",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Cachexy is the hallmark of the Morbus bloodline. This power detects disease in any person or animal present (including asymptomatic carriers and Kindred carrying a disease). Against a vampire using Obfuscate, resolve with a Clash of Wills (VtR 2e, p. 125).</p><p><strong>Cost:</strong> None | <strong>Dice Pool:</strong> Intelligence + Medicine + Cachexy | <strong>Action:</strong> Instant</p><p><strong>Dramatic Failure:</strong> Receive a completely false or misleading impression of surroundings.</p><p><strong>Failure:</strong> Receive no impression at all.</p><p><strong>Success:</strong> For one scene, sense who in line of sight harbors an infection.</p><p><strong>Exceptional Success:</strong> As above, and identify which diseases are present in surroundings.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 112</em></p></div>",
+      "cost": "None",
+      "discipline": "Cachexy",
+      "level": 1,
+      "action": "Instant",
+      "duration": "One scene",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dark-discipline-cachexy-diagnose",
+        "sourceBook": "Dark Eras Companion",
+        "sourcePage": 112,
+        "originalName": "Diagnose",
+        "contentVersion": "0.11.0",
+        "folderPath": "Cachexy"
+      }
+    }
+  },
+  {
+    "name": "Contaminate",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Supernaturally contaminate any small object or area (no greater than a square yard) by spilling blood upon it.</p><p><strong>Cost:</strong> 1 Vitae | <strong>Dice Pool:</strong> None | <strong>Action:</strong> Instant | <strong>Duration:</strong> One night</p><p><strong>Effects:</strong> Anyone who touches the object or area with bare skin risks infection. Make a reflexive Stamina roll: failure indicates infection, success indicates resistance. Exceptional success renders the victim immune to supernatural attempts to inflict the same disease. Vampires suffer no symptoms but can act as carriers.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 112</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Cachexy",
+      "level": 2,
+      "action": "Instant",
+      "duration": "One night",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dark-discipline-cachexy-contaminate",
+        "sourceBook": "Dark Eras Companion",
+        "sourcePage": 112,
+        "originalName": "Contaminate",
+        "contentVersion": "0.11.0",
+        "folderPath": "Cachexy"
+      }
+    }
+  },
+  {
+    "name": "Inflame",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Exacerbates an existing illness in a mortal (supernatural or pre-existing). Cannot be used on a single victim more than once at a time.</p><p><strong>Cost:</strong> 1 Vitae | <strong>Dice Pool:</strong> Wits + Survival + Cachexy – target’s Stamina | <strong>Action:</strong> Instant</p><p><strong>Dramatic Failure:</strong> Cures the target’s disease or sends it into remission for the rest of the story.</p><p><strong>Failure:</strong> No effect.</p><p><strong>Success:</strong> Symptoms become unbearable. In addition to any Tilt, the target takes a -2 modifier to all rolls for a number of turns equal to successes rolled.</p><p><strong>Exceptional Success:</strong> As above, and the victim collapses on the first turn, unable to act or defend himself.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 112</em></p></div>",
+      "cost": "1 Vitae",
+      "discipline": "Cachexy",
+      "level": 3,
+      "action": "Instant",
+      "duration": "Successes turns",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dark-discipline-cachexy-inflame",
+        "sourceBook": "Dark Eras Companion",
+        "sourcePage": 112,
+        "originalName": "Inflame",
+        "contentVersion": "0.11.0",
+        "folderPath": "Cachexy"
+      }
+    }
+  },
+  {
+    "name": "Plague-Bearer",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Strategic use of this power can bring a city to its knees.</p><p><strong>Cost:</strong> 1 Vitae per turn | <strong>Dice Pool:</strong> Intelligence + Medicine + Cachexy | <strong>Action:</strong> Instant</p><p><strong>Dramatic Failure:</strong> Infects no one; cannot use any Cachexy powers until next sunset.</p><p><strong>Failure:</strong> Infects no one; cannot use Plague-Bearer again until next sunset.</p><p><strong>Success:</strong> Infect up to three mortals or one vampire with a chosen disease per success rolled, within 10 yards per dot of Stamina. On subsequent turns, continue infecting the same number of new victims while moving up to Speed (cannot speak or take complex actions).</p><p><strong>Exceptional Success:</strong> No additional effect beyond infecting a staggering number of targets.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 112</em></p></div>",
+      "cost": "1 Vitae per turn",
+      "discipline": "Cachexy",
+      "level": 4,
+      "action": "Instant",
+      "duration": "Maintained",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dark-discipline-cachexy-plague-bearer",
+        "sourceBook": "Dark Eras Companion",
+        "sourcePage": 112,
+        "originalName": "Plague-Bearer",
+        "contentVersion": "0.11.0",
+        "folderPath": "Cachexy"
+      }
+    }
+  },
+  {
+    "name": "Accelerate Disease",
+    "type": "discipline_power",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p>Calls out to the infected blood of a mortal victim and powers it with magic, potentially killing him in minutes. Does not work on Kindred.</p><p><strong>Cost:</strong> 1 Willpower | <strong>Dice Pool:</strong> Wits + Survival + Cachexy – target’s Stamina | <strong>Action:</strong> Instant</p><p><strong>Dramatic Failure:</strong> Cures the target’s disease or sends it into remission for the rest of the story.</p><p><strong>Failure:</strong> No effect.</p><p><strong>Success:</strong> The victim takes 1 point of lethal damage per success rolled.</p><p><strong>Exceptional Success:</strong> As above, and the victim collapses in the first turn, unable to take any actions or defend themselves.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 113</em></p></div>",
+      "cost": "1 Willpower",
+      "discipline": "Cachexy",
+      "level": 5,
+      "action": "Instant",
+      "duration": "Instant",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "dark-discipline-cachexy-accelerate-disease",
+        "sourceBook": "Dark Eras Companion",
+        "sourcePage": 113,
+        "originalName": "Accelerate Disease",
+        "contentVersion": "0.11.0",
+        "folderPath": "Cachexy"
+      }
+    }
+  }
+]

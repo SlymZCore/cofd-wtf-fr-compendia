@@ -658,5 +658,160 @@
         "contentVersion": "0.4.1"
       }
     }
+  },
+  {
+    "name": "Fragile",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Condition d’équipement :</strong> L’équipement conçu pour vous aider ne tiendra pas longtemps (bricolage de fortune, données informatiques corrompues, plan aux communications précaires). Il devient inutilisable après un nombre d’utilisations égal au niveau du créateur dans la Compétence utilisée pour le fabriquer.</p><p><strong>Sources possibles :</strong> Échec lors d’un jet de fabrication d’équipement (<em>Build Equipment</em>).</p><p><strong>Résolution :</strong> L’équipement se brise ou s’effondre d’une manière ou d’une autre. Pour un plan, chaque joueur impliqué reçoit 1 Battement à la résolution.</p><hr><p class=\"cofd-fr-source\"><em>Chronicles of Darkness, p. 102</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-fragile",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 102,
+        "originalName": "Fragile",
+        "contentVersion": "0.11.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Instable",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Condition d’équipement :</strong> L’équipement est prêt à exploser ou à dérailler à tout instant. Tout échec obtenu en bénéficiant de cet équipement devient automatiquement un échec critique. S’il survit à la résolution, son bonus d’équipement est réduit de 2 dés (pouvant devenir un malus).</p><p><strong>Sources possibles :</strong> Échec lors d’un jet de fabrication d’équipement (<em>Build Equipment</em>).</p><p><strong>Résolution :</strong> Le personnage subit un échec critique en utilisant l’équipement. Pour un plan, chaque joueur impliqué reçoit 1 Battement à la résolution.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 102 — Volatile</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-volatile",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 102,
+        "originalName": "Volatile",
+        "contentVersion": "0.11.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Ancre",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Condition éphémère :</strong> Le sujet (généralement un lieu ou un objet, plus rarement une personne) se trouve dans la sphère d’influence d’un fantôme. Un fantôme à une distance maximale de (Rang × 3) mètres de son Ancre ne subit pas d’hémorragie d’Essence.</p><p><strong>Sources possibles :</strong> Création naturelle d’un fantôme, rituel d’invocation ou Influence (Créer) d’un fantôme de Rang élevé.</p><p><strong>Résolution :</strong> Destruction du sujet ou résolution des affaires inachevées qu’il représente. Une abjuration supprime temporairement la Condition. Sans Ancre, le fantôme perd son Essence jusqu’à la dormance et est renvoyé vers l’Outre-Monde.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 133 — Anchor</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-anchor",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 133,
+        "originalName": "Anchor",
+        "contentVersion": "0.11.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Infrastructure",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Condition éphémère :</strong> Le sujet se trouve dans la sphère d’influence d’un ange. Contrairement à Ancre et Résonant, l’Infrastructure n’apparaît jamais naturellement : elle est bâtie par la Machine-Dieu, ses cultistes ou ses agents. Les personnages dotés de l’Atout Destinée subissent toujours cette Condition.</p><p><strong>Sources possibles :</strong> Actions étendues de cultistes, pions involontaires, anges, ou Influence (Créer) d’un ange de Rang élevé.</p><p><strong>Résolution :</strong> Plusieurs actions étendues s’étalant sur des histoires entières, généralement contrées par l’ange lui-même.</p><hr><p class=\"cofd-fr-source\"><em>Chronicles of Darkness, p. 133</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-infrastructure",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 133,
+        "originalName": "Infrastructure",
+        "contentVersion": "0.11.0",
+        "folderPath": ""
+      }
+    }
+  },
+  {
+    "name": "Porte de l’Outre-Monde",
+    "type": "condition",
+    "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
+    "system": {
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Condition éphémère :</strong> Le lieu possède un portail ouvert vers l’Outre-Monde. Tous les fantômes présents regagnent 1 Essence par scène, et les fantômes sans Ancre peuvent l’emprunter pour revenir dans le monde matériel.</p><p><strong>Sources possibles :</strong> Manifestation <em>Avernian Gateway</em> sur une Condition Ouverte, ou rituel mortel utilisant la clé appropriée d’un lieu résonant avec la Mort.</p><p><strong>Résolution :</strong> Se dissipe à la fin de la scène, ou plus tôt via un exorcisme dirigé contre le portail.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 134 — Underworld Gate</em></p></div>",
+      "isPersistent": false,
+      "isClarity": false,
+      "statusVisibility": "Owner",
+      "dicePool": {
+        "value": 0,
+        "attributes": [],
+        "macro": "",
+        "comment": "",
+        "ignoreUnskilled": false
+      },
+      "effects": [],
+      "effectsActive": false,
+      "specialEffects": []
+    },
+    "flags": {
+      "cofd-wtf-fr-compendia": {
+        "key": "cofd-condition-underworld-gate",
+        "sourceBook": "Chronicles of Darkness",
+        "sourcePage": 134,
+        "originalName": "Underworld Gate",
+        "contentVersion": "0.11.0",
+        "folderPath": ""
+      }
+    }
   }
 ]
