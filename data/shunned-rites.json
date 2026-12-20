@@ -1,6 +1,6 @@
 [
   {
-    "name": "Flay Auspice",
+    "name": "Écorcher l’Auspice",
     "type": "werewolf_rite",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
     "system": {
@@ -14,10 +14,10 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Most notorious of the dark rites of the Pure, this rite is a pact with the hateful totem spirits who rule over the Anshega. This rite is only taught to Pure werewolves.</p><p>Symbols: Silver, blood, cutting or excision, purification</p><p>Action: Extended (10 successes; each roll represents 5 minutes)</p><p>Success: Flay Auspice can only be performed on a willing werewolf. Upon completion, the rite permanently tears the auspice away from the werewolf’s spirit, depriving them of its benefits and leaving them with the greater vulnerability to silver of the Pure. Other rites are said to exist that allow a ritemaster to make further use of the energies of the flayed auspice.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 20</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Le plus infâme des rites sombres des Purs, réservé aux loups-garous Purs.</p><p><strong>Symboles :</strong> Argent, sang, incision ou excision, purification.</p><p><strong>Action :</strong> Étendue (10 succès ; un jet toutes les 5 minutes).</p><p><strong>Succès :</strong> Uniquement sur un loup-garou consentant. Arrache définitivement son Auspice de son esprit, le privant de ses avantages et lui infligeant la vulnérabilité accrue des Purs à l’argent.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 20 — Flay Auspice</em></p></div>",
       "level": 3,
-      "riteType": "Wolf Rite",
-      "action": "Extended"
+      "riteType": "Rite de loup",
+      "action": "Étendue"
     },
     "flags": {
       "cofd-wtf-fr-compendia": {
@@ -25,13 +25,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 20,
         "originalName": "Flay Auspice",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Purs"
       }
     }
   },
   {
-    "name": "Infest Locus",
+    "name": "Infester un Locus",
     "type": "werewolf_rite",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
     "system": {
@@ -45,10 +45,10 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>This horrible curse infects a Locus with Rabid Wolf’s vile Essence. Only Fire-Touched can lead this rite.</p><p>Symbols: Disease, fire, envy, hunger</p><p>Action: Extended (3 successes per dot of the Locus; each roll represents half an hour)</p><p>Duration: 1 month</p><p>Success: This rite must be performed at a Locus. Upon completion, it infects the Locus. Any character who draws Essence from the Locus suffers the grave Sick Tilt until they have emptied their Essence pool completely.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 20</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Imprègne un Locus de l’Essence infecte de Loup Enragé. Réservé aux Touchés-par-le-Feu.</p><p><strong>Symboles :</strong> Maladie, feu, envie, faim.</p><p><strong>Action :</strong> Étendue (3 succès par point du Locus ; un jet toutes les 30 minutes).</p><p><strong>Durée :</strong> 1 mois.</p><p><strong>Succès :</strong> Quiconque puise de l’Essence dans ce Locus subit le Tilt <em>Malade</em> (grave) jusqu’à avoir entièrement vidé sa réserve d’Essence.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 20 — Infest Locus</em></p></div>",
       "level": 2,
-      "riteType": "Wolf Rite",
-      "action": "Extended"
+      "riteType": "Rite de loup",
+      "action": "Étendue"
     },
     "flags": {
       "cofd-wtf-fr-compendia": {
@@ -56,13 +56,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 20,
         "originalName": "Infest Locus",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Purs"
       }
     }
   },
   {
-    "name": "Shadow Bridge",
+    "name": "Pont d’Ombre",
     "type": "werewolf_rite",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
     "system": {
@@ -76,10 +76,10 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Through sacrifice to the Shadow, this rite tears new paths through its fabric. Only Fire-Touched can lead this rite.</p><p>Symbols: Blood, air, travel, mazes</p><p>Action: Extended (3 successes per dot of the Locus; each roll represents half an hour)</p><p>Duration: 1 week</p><p>Success: This rite must be performed at a Locus and re quires a human sacrifice. By placing the head of the sacrifice in another Locus that is within the first Locus’s dot rating in miles, a bridge forms between the two Loci; instead of cross ing over between Flesh and Shadow, anyone entering the first Locus can instead cross to the second as an Instant action for as long as the head lies there. As soon as the head is removed, the bridge closes, but the head retains its enchantment for the rite’s duration.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 20</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Déchire de nouveaux chemins dans la trame de l’Ombre. Réservé aux Touchés-par-le-Feu.</p><p><strong>Symboles :</strong> Sang, air, voyage, labyrinthes.</p><p><strong>Action :</strong> Étendue (3 succès par point du Locus ; un jet toutes les 30 minutes).</p><p><strong>Durée :</strong> 1 semaine.</p><p><strong>Succès :</strong> Nécessite un sacrifice humain. En plaçant la tête de la victime dans un second Locus situé à une distance maximale en miles égale au score du premier Locus, un pont s’ouvre entre les deux Locus : entrer dans le premier permet d’atteindre le second par action instantanée tant que la tête y demeure.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 20 — Shadow Bridge</em></p></div>",
       "level": 4,
-      "riteType": "Wolf Rite",
-      "action": "Extended"
+      "riteType": "Rite de loup",
+      "action": "Étendue"
     },
     "flags": {
       "cofd-wtf-fr-compendia": {
@@ -87,13 +87,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 20,
         "originalName": "Shadow Bridge",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Purs"
       }
     }
   },
   {
-    "name": "Shadow Distortion",
+    "name": "Distorsion de l’Ombre",
     "type": "werewolf_rite",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
     "system": {
@@ -107,10 +107,10 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>This rite distorts the Shadow, twisting it to the ritemas ter’s will. Only Fire-Touched can lead this rite.</p><p>Symbols: Dominance, servitude, deception, truth</p><p>Action: Extended (15 successes; each roll represents 1 minute)</p><p>Cost: 10 Essence</p><p>Duration: 1 month</p><p>Success: Shadow Distortion affects the pack’s sanctified territory, warping and twisting its very fabric in disorientating fashion. For the rite’s duration, characters other than pack members in the affected Shadow suffer a −3 penalty to Initiative, Speed, and perception rolls. A pack member can change which direction the Shadow considers to be ‘down’ for her with a re flexive action. Ranged attacks against pack members are treated as being at twice the distance they actually are; supernatural abilities used against pack members at any range beyond touch suffer a −3 penalty.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 20</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Déforme l’Ombre selon la volonté du maître du rite. Réservé aux Touchés-par-le-Feu.</p><p><strong>Symboles :</strong> Domination, servitude, tromperie, vérité.</p><p><strong>Action :</strong> Étendue (15 succès ; un jet par minute).</p><p><strong>Coût :</strong> 10 Essence.</p><p><strong>Durée :</strong> 1 mois.</p><p><strong>Succès :</strong> Affecte le territoire sanctifié de la meute. Les étrangers subissent -3 en Initiative, Vitesse et aux jets de perception. Les membres de la meute peuvent inverser la gravité locale par action réflexe. Les attaques à distance contre eux voient leur portée doublée, et les pouvoirs surnaturels au-delà du toucher subissent -3.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 20 — Shadow Distortion</em></p></div>",
       "level": 5,
-      "riteType": "Pack Rite",
-      "action": "Extended"
+      "riteType": "Rite de meute",
+      "action": "Étendue"
     },
     "flags": {
       "cofd-wtf-fr-compendia": {
@@ -118,13 +118,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 20,
         "originalName": "Shadow Distortion",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Purs"
       }
     }
   },
   {
-    "name": "Unleash Shadow",
+    "name": "Déchaîner l’Ombre",
     "type": "werewolf_rite",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
     "system": {
@@ -138,10 +138,10 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>This rite sets the Shadow in dominance over the Flesh. Only Fire-Touched can lead this rite.</p><p>Symbols: Chains, doors, water, revelation</p><p>Action: Extended (15 successes; each roll represents half an hour)</p><p>Duration: 1 month</p><p>Success: Unleash Shadow affects the pack’s sanctified terri tory. For the rite’s duration, the cost of any Manifestation used in the area is reduced to 1 Essence, and a spirit loses Essence in the Flesh at half the usual rate. Any supernatural dice pool to bind, control, or reshape a spirit by a character not of the pack suffers twice the spirit’s Rank as a penalty, with failures automatically worsened to dramatic failures.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 20</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Établit la domination de l’Ombre sur la Chair. Réservé aux Touchés-par-le-Feu.</p><p><strong>Symboles :</strong> Chaînes, portes, eau, révélation.</p><p><strong>Action :</strong> Étendue (15 succès ; un jet toutes les 30 minutes).</p><p><strong>Durée :</strong> 1 mois.</p><p><strong>Succès :</strong> Sur le territoire sanctifié de la meute, le coût de toute Manifestation est réduit à 1 Essence et les esprits perdent de l’Essence dans la Chair deux fois moins vite. Tout jet surnaturel d’un étranger visant à lier, contrôler ou façonner un esprit subit un malus égal au double du Rang de l’esprit (et tout échec devient un échec critique).</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 20 — Unleash Shadow</em></p></div>",
       "level": 5,
-      "riteType": "Pack Rite",
-      "action": "Extended"
+      "riteType": "Rite de meute",
+      "action": "Étendue"
     },
     "flags": {
       "cofd-wtf-fr-compendia": {
@@ -149,13 +149,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 20,
         "originalName": "Unleash Shadow",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Purs"
       }
     }
   },
   {
-    "name": "Rite Of The Shroud",
+    "name": "Rite du Linceul",
     "type": "werewolf_rite",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
     "system": {
@@ -169,10 +169,10 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The first rite taught to any Bale Hound, Soulless Wolf instructs how to conceal their existence from others, to mask the tarnish on their brands by the sins they conduct in their master’s cursed name. This rite is only taught to Bale Hounds.</p><p>Symbols: Corruption, the Maeljin, oaths, witnessing of sin</p><p>Sample Rite: A new Bale Hound performs the rite in a Wound before Soulless Wolf. She names eight people close to her and swears she will kill them all before her own death. She promises to destroy Luna and the Uratha, and to praise the Maeljin. After swearing her vow, she breaks a fang from Soulless Wolf’s mouth and consumes it, taking corruption into her being.</p><p>Action: Extended (10 successes; each roll represents 1 minute)</p><p>Duration: One year</p><p>Success: The tarnish clears from the Bale Hound’s Auspice and Renown markings, wiping away any signs of Maeljin corrup tion. Supernatural powers specifically designed to see through such camouflage generate a Clash of Wills with the opponent suffering a penalty equal to the Bale Hound’s highest Renown.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 39</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Premier rite enseigné aux Chiens des Ténèbres pour dissimuler la souillure de leurs marques spirituelles.</p><p><strong>Symboles :</strong> Corruption, Maeljin, serments, témoins du péché.</p><p><strong>Exemple de rite :</strong> Dans une Plaie, devant Loup Sans Âme, le Chien des Ténèbres nomme huit proches qu’il jure de tuer avant sa mort, puis brise et avale un croc du totem.</p><p><strong>Action :</strong> Étendue (10 succès ; un jet par minute).</p><p><strong>Durée :</strong> 1 an.</p><p><strong>Succès :</strong> Efface toute trace visible de corruption du Maeljin sur les marques d’Auspice et de Renom. Les pouvoirs surnaturels tentant de percer ce camouflage déclenchent une Confrontation de volontés avec un malus égal au plus haut Renom du Chien des Ténèbres.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 39 — Rite Of The Shroud</em></p></div>",
       "level": 2,
-      "riteType": "Wolf Rite",
-      "action": "Extended"
+      "riteType": "Rite de loup",
+      "action": "Étendue"
     },
     "flags": {
       "cofd-wtf-fr-compendia": {
@@ -180,13 +180,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 39,
         "originalName": "Rite Of The Shroud",
-        "contentVersion": "0.10.0",
-        "folderPath": "Bale Hounds"
+        "contentVersion": "0.12.0",
+        "folderPath": "Chiens des Ténèbres"
       }
     }
   },
   {
-    "name": "Rite Of Absolution",
+    "name": "Rite d’absolution",
     "type": "werewolf_rite",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
     "system": {
@@ -200,10 +200,10 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Messenger, deceiver, master, or slave, Soulless Wolf masks the sins of the Asah Gadar, helping them stay hidden and pro longing their usefulness to the Maeljin. Maintaining balanced Harmony is difficult for any werewolf, more so for the Bale Hounds and their obligation to bring the world to darkness.</p><p>Symbols: Consumption, death, gathra, mutilation</p><p>Sample Rite: The Bale Hound prepares a sacrifice of hu man, wolf, or werewolf in honor of Soulless Wolf. She blinds the sacrifice and tears out his tongue, pierces his eardrums and removes his fingers. He will bear no witness to the Bale Hound’s sins, nor communicate them to anyone. She dedicates his flesh to her Maeljin, slaughtering him in a manner suitable to her master’s interests. She consumes all his flesh, leaving nothing to waste. Covered in gore and viscera, she tithes the Essence from the sacrifice to Soulless Wolf, slicing at her flesh to release the energy through her blood.</p><p>Action: Extended (10 successes, each roll represents one hour)</p><p>Duration: One month</p><p>Success: The Bale Hound gains a pool of dice equal to the sum of both her Maeljin-dedicated Renown. Over the next month, if the Bale Hound suffers a breaking point performing an action in service of her Maeljin master she may choose to draw upon these dice to supplement her dice pool. Dice used this way are consumed until she next enacts the rite.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 39</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Permet aux Asah Gadar de préserver leur équilibre apparent malgré les atrocités exigées par leur Maeljin.</p><p><strong>Symboles :</strong> Consommation, mort, gathra, mutilation.</p><p><strong>Exemple de rite :</strong> Sacrifice mutilé d’un humain, loup ou loup-garou dont toute la chair est dévorée et l’Essence offerte en dîme à Loup Sans Âme.</p><p><strong>Action :</strong> Étendue (10 succès ; un jet par heure).</p><p><strong>Durée :</strong> 1 mois.</p><p><strong>Succès :</strong> Confère une réserve de dés égale à la somme des deux Renoms dédiés au Maeljin, utilisable durant le mois pour renforcer les jets de point de rupture accomplis au service du Maeljin (chaque dé utilisé est consommé).</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 39 — Rite Of Absolution</em></p></div>",
       "level": 3,
-      "riteType": "Wolf Rite",
-      "action": "Extended"
+      "riteType": "Rite de loup",
+      "action": "Étendue"
     },
     "flags": {
       "cofd-wtf-fr-compendia": {
@@ -211,8 +211,8 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 39,
         "originalName": "Rite Of Absolution",
-        "contentVersion": "0.10.0",
-        "folderPath": "Bale Hounds"
+        "contentVersion": "0.12.0",
+        "folderPath": "Chiens des Ténèbres"
       }
     }
   },
@@ -231,10 +231,10 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Faith invokes the wolf gods and sends them against the enemies of the Church.</p><p>Symbols: Werewolves, the target’s spoor, faith, blood</p><p>Sample Rite: The faithful gather, surrounded by the representations of the divinely chosen. The priestess leads them in prayer and gives thanks to the hunters, the moon, and the wolf. She gives a sermon of the enemies besieging the faithful and presents the shirt of one of these enemies that a parishioner has stolen. The faithful mark it with their blood before the priestess burns it as offering to the gods, naming those that might protect their worshipers and deliver them from persecution. (Presence + Occult)</p><p>Action: Extended (5 successes, +5 for each werewolf included; each roll represents 10 minutes)</p><p>Success: The ritemaster nominates werewolves to be bound by this rite. She doesn’t have to know their actual identities, but she must be able to describe individuals or use names the congregation recognizes. At least one participant in the rite must have witnessed proof that the individual is a werewolf — mere suspicion is insufficient. Uratha need not belong to the same pack, or even know each other. The rite imposes the Siskur-Dah Condition on the Uratha against the prey chosen by the church. This cancels any existing Sacred Hunt Condition and prevents the character from gaining another. The rite can only affect Uratha within 100 miles per participant in the rite. Bound Uratha feel compelled to hunt the church’s prey and can’t voluntarily break off the hunt. They don’t know precisely who or what the prey is, but catch enough traces of its scent to start tracking regardless of distance. The Uratha will positively identify the prey as such when they see it. Characters must spend a point of Willpower and succeed in a Resolve + Composure roll to take actions that don’t work towards resolving the hunt. Gaining an exceptional success means a character is free from this compulsion for the remain der of the scene, dramatic failure means the character can no longer attempt to resist the compulsion. While under this effect, an Uratha loses his connection to his packmates and can’t use pack-specific Gifts on them. They’re not protected from his Kuruth, though he remains immune to theirs. Uratha bound by a working of this rite consider each other to be pack for the purposes of Kuruth or Gifts. Characters with the Apocalypsis fidei Merit can’t be nom inated as prey.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 134–135</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>La foi invoque les dieux-loups et les lance contre les ennemis de l’Église.</p><p><strong>Symboles :</strong> Loups-garous, piste de la cible, foi, sang.</p><p><strong>Exemple de rite :</strong> Les fidèles marquent de leur sang un objet appartenant à l’ennemi avant que la prêtresse ne le brûle en offrande. (Présence + Occultisme)</p><p><strong>Action :</strong> Étendue (5 succès, +5 par loup-garou visé ; un jet toutes les 10 minutes).</p><p><strong>Succès :</strong> Impose la Condition <em>Siskur-Dah</em> à des Uratha désignés (situés à moins de 100 miles par participant) contre la proie de l’Église, annulant toute Chasse sacrée antérieure. Les Uratha liés doivent dépenser 1 Volonté et réussir Résolution + Calme pour agir autrement qu’en poursuivant la cible (échec critique : impossible de résister davantage ; succès exceptionnel : libre pour la scène). Les Uratha affectés perdent le bénéfice de leurs liens de meute d’origine et se considèrent mutuellement comme une meute. Les porteurs d’<em>Apocalypsis Fidei</em> ne peuvent pas être désignés comme proies.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 134–135 — Lupus Venandi</em></p></div>",
       "level": 4,
-      "riteType": "Pack Rite",
-      "action": "Extended"
+      "riteType": "Rite de meute",
+      "action": "Étendue"
     },
     "flags": {
       "cofd-wtf-fr-compendia": {
@@ -242,8 +242,8 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 134,
         "originalName": "Lupus Venandi",
-        "contentVersion": "0.10.0",
-        "folderPath": "Church of the Wolf",
+        "contentVersion": "0.12.0",
+        "folderPath": "Église du Loup",
         "sourceEndPage": 135
       }
     }

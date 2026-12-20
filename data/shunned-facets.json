@@ -14,7 +14,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Ruse</p><p>Beset with pain, the prey falters and weakens as the hunt draws on. Slashing talon and brushing fingertip alike can scrape the nerves to sing with agony.</p><p>Cost: 1 Essence</p><p>Action: Reflexive</p><p>Duration: 1 day The Uratha may activate this Facet upon successfully striking prey with a Brawl attack, or upon merely touching prey that is unaware or unresisting. The victim suffers the werewolf’s Cunning Renown as a penalty to all dice pools for tracking and foot-chases, whether as pursuers or prey, and to any dice rolls to resist torture or pain.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 15 — Wrack</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Ruse</p><p>Assaillie par la douleur, la proie faiblit à mesure que la chasse se prolonge.</p><p><strong>Coût :</strong> 1 Essence<br/><strong>Action :</strong> Réflexe<br/><strong>Durée :</strong> 1 jour</p><p><strong>Effet :</strong> Activée en touchant une proie inconsciente ou sans défense, ou en réussissant une attaque de Bagarre. La victime subit la Ruse de l’Uratha en malus sur tous ses jets de pistage, de poursuite à pied (chasseur ou proie) et pour résister à la torture ou à la douleur.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 15 — Wrack</em></p></div>",
       "cost": {
         "value": 1,
         "misc": "1 Essence"
@@ -31,7 +31,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 15,
         "originalName": "Wrack",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de l’Agonie",
         "gift": "Don de l’Agonie",
         "renown": "Ruse"
@@ -53,7 +53,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Gloire</p><p>When pain is no longer an enemy, any hardship is surmountable.</p><p>Cost: 1 Essence</p><p>Action: Reflexive</p><p>Duration: 1 + Glory Renown turns The Uratha ignores all dice penalties from damage, pain, distraction, and other such physical sources for the Facet’s duration.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 15 — Stoicism</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Gloire</p><p>Quand la douleur n’est plus un ennemi, toute épreuve devient surmontable.</p><p><strong>Coût :</strong> 1 Essence<br/><strong>Action :</strong> Réflexe<br/><strong>Durée :</strong> 1 + Gloire tours</p><p><strong>Effet :</strong> L’Uratha ignore tous les malus de dés dus aux blessures, à la douleur, aux distractions et aux autres sources physiques similaires.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 15 — Stoicism</em></p></div>",
       "cost": {
         "value": 1,
         "misc": "1 Essence"
@@ -70,7 +70,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 15,
         "originalName": "Stoicism",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de l’Agonie",
         "gift": "Don de l’Agonie",
         "renown": "Gloire"
@@ -92,7 +92,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Honneur</p><p>Twist the flesh, snap the bone, and feel the pain flow out.</p><p>Cost: 2 Essence</p><p>Dice Pool: Empathy + Composure + Honor</p><p>Action: Instant</p><p>Duration: 1 scene When using this Facet, the werewolf targets up to her Honor Renown in prey she can perceive. Roll Results</p><p>Dramatic Failure: The tide of pain flows back into the werewolf, dealing bashing damage equal to the number of targets.</p><p>Failure: The Facet fails.</p><p>Success: The werewolf forges a link with each prey whose Composure is equal to or less than successes rolled. While the Facet lasts, each linked victim suffers 1 point of bashing damage whenever the werewolf suffers lethal or aggravated damage. When the werewolf suffers a physical Tilt, she can copy its effects onto a single linked prey as well, afflicting them for turns equal to her Honor Renown.</p><p>Exceptional Success: The activation of Pain Mirror be comes reflexive rather than instant.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 15 — Pain Mirror</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Honneur</p><p><strong>Coût :</strong> 2 Essence<br/><strong>Groupement de dés :</strong> Empathie + Calme + Honneur<br/><strong>Action :</strong> Instantanée<br/><strong>Durée :</strong> 1 scène</p><p>Cible jusqu’à <strong>Honneur</strong> proies en vue.</p><p><strong>Échec critique :</strong> La vague de douleur revient vers l’Uratha, lui infligeant autant de dégâts contondants que de cibles.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Crée un lien avec chaque proie dont le Calme est inférieur ou égal aux succès obtenus. Chaque fois que l’Uratha subit des dégâts létaux ou aggravés, chaque victime liée subit 1 dégât contondant. Lorsqu’il subit un Tilt physique, il peut en copier les effets sur une proie liée pendant <strong>Honneur</strong> tours.</p><p><strong>Succès exceptionnel :</strong> L’activation devient réflexe.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 15 — Pain Mirror</em></p></div>",
       "cost": {
         "value": 2,
         "misc": "2 Essence"
@@ -109,7 +109,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 15,
         "originalName": "Pain Mirror",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de l’Agonie",
         "gift": "Don de l’Agonie",
         "renown": "Honneur"
@@ -131,7 +131,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Pureté</p><p>This Facet brings the werewolf into harmony with her suffering, releasing agony into strength.</p><p>Cost: None</p><p>Duration: Permanent When the Uratha spends Willpower in the same turn as she has suffered lethal or aggravated damage, she increases the bonus to the dice pool or Resistance trait that the Willpower point is enhancing by her Purity Renown.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 15</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Pureté</p><p><strong>Coût :</strong> Aucun<br/><strong>Durée :</strong> Permanente</p><p><strong>Effet :</strong> Lorsque l’Uratha dépense de la Volonté durant le même tour où il a subi des dégâts létaux ou aggravés, il augmente le bonus accordé par cette dépense de Volonté d’un montant égal à sa Pureté.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 15 — Catharsis</em></p></div>",
       "cost": {
         "value": 0,
         "misc": "None"
@@ -148,7 +148,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 15,
         "originalName": "Catharsis",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de l’Agonie",
         "gift": "Don de l’Agonie",
         "renown": "Pureté"
@@ -170,7 +170,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Sagesse</p><p>The Uratha scours away the shackles that would bind her mind and spirit, drawing clarity from her torment.</p><p>Cost: 2 Essence</p><p>Action: Instant The Uratha suppresses a single Condition or Tilt that affects her mind or soul for a number of days equal to her Wisdom Renown. She is still able to meet any resolution requirements during that time in order to end the Tilt or Condition fully.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 15 — Scourge</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Sagesse</p><p><strong>Coût :</strong> 2 Essence<br/><strong>Action :</strong> Instantanée</p><p><strong>Effet :</strong> L’Uratha réprime une unique Condition ou un Tilt affectant son esprit ou son âme pendant un nombre de jours égal à sa Sagesse (tout en pouvant continuer à remplir les conditions de résolution pour y mettre fin définitivement).</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 15 — Scourge</em></p></div>",
       "cost": {
         "value": 2,
         "misc": "2 Essence"
@@ -187,7 +187,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 15,
         "originalName": "Scourge",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de l’Agonie",
         "gift": "Don de l’Agonie",
         "renown": "Sagesse"
@@ -209,7 +209,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Ruse</p><p>This Facet bathes the prey in a nightmare of blood.</p><p>Cost: 2 Essence</p><p>Action: Instant</p><p>Duration: 1 scene This Facet affects a building or area that the Uratha is touching or within, reaching no further than her Cunning Renown x 25 yards in radius. Within the area, everything seeps blood: walls and ceilings bleed, gore bubbles up from the ground, and viscera pulses behind facades or under bark. Panicked prey fumble with crimson-wet hands at door handles or weaponry. The blood-slick surfaces inflict a penalty to Athletics-based dice pools equal to the Uratha’s Cunning Renown; reflexive interactions with items and objects require an instant action instead, and those that would normally require an instant action require two instant actions. The stench of the blood overwhelms all other smells in the area. At the Facet’s end, the gore sinks back into the surroundings, apart from any blood clinging to the prey.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 16 — Seep</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Ruse</p><p><strong>Coût :</strong> 2 Essence<br/><strong>Action :</strong> Instantanée<br/><strong>Durée :</strong> 1 scène</p><p><strong>Effet :</strong> Imprègne un bâtiment ou une zone dans un rayon de <strong>Ruse × 25 mètres</strong> : murs, sols et plafonds suintent de sang. Les surfaces glissantes infligent un malus égal à la Ruse aux jets de Sports ; les interactions réflexes avec des objets deviennent instantanées, et les actions instantanées en requièrent deux. L’odeur du sang couvre toute autre odeur.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 16 — Seep</em></p></div>",
       "cost": {
         "value": 2,
         "misc": "2 Essence"
@@ -226,9 +226,9 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 16,
         "originalName": "Seep",
-        "contentVersion": "0.10.0",
-        "folderPath": "Don de du Sang",
-        "gift": "Don de du Sang",
+        "contentVersion": "0.12.0",
+        "folderPath": "Don du Sang",
+        "gift": "Don du Sang",
         "renown": "Ruse"
       }
     }
@@ -248,7 +248,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Gloire</p><p>This Facet cleanses the body of foulness and corruption. Blood wells up from the eyes and flesh spasms open to force out poisons, parasites and alien matter.</p><p>Cost: 1 Essence</p><p>Action: Reflexive The Uratha can use this Facet on herself or on another character she touches. The Toxicity rating of any poisons or drugs the subject is suffering are reduced by the Uratha’s Glory Renown, cleansing them entirely if reduced to Toxicity 0. Addictions are purged, ending the Addiction Condition and granting a Clash of Wills with the rote quality against super natural dependencies. Poisoned or Sick Tilts are removed for the remainder of the scene, although may return later if their sources remain. Foreign bodies and parasites are forced out. The Uratha can use this Facet when another character directly consumes her flesh or drinks her blood, rolling her Strength + Empathy + Glory versus the target’s Stamina + Primal Urge; success transfers a single poison, drug, addiction, Tilt, or parasite afflicting her into the prey.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 16</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Gloire</p><p><strong>Coût :</strong> 1 Essence<br/><strong>Action :</strong> Réflexe</p><p><strong>Effet :</strong> Utilisable sur soi ou sur une cible touchée. Réduit la Toxicité des poisons et drogues de la Gloire de l’Uratha (purgés à 0). Met fin à la Condition <em>Dépendance</em> (qualité de routine en Confrontation de volontés contre les dépendances surnaturelles). Retire les Tilts <em>Empoisonné</em> et <em>Malade</em> pour la scène et expulse corps étrangers et parasites. Si quelqu’un consomme sa chair ou son sang, l’Uratha peut lancer Force + Empathie + Gloire contre Vigueur + Instinct primal pour transférer un poison, drogue, dépendance, Tilt ou parasite à l’agresseur.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 16 — Purge</em></p></div>",
       "cost": {
         "value": 1,
         "misc": "1 Essence"
@@ -265,9 +265,9 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 16,
         "originalName": "Purge",
-        "contentVersion": "0.10.0",
-        "folderPath": "Don de du Sang",
-        "gift": "Don de du Sang",
+        "contentVersion": "0.12.0",
+        "folderPath": "Don du Sang",
+        "gift": "Don du Sang",
         "renown": "Gloire"
       }
     }
@@ -287,7 +287,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Honneur</p><p>Blood calls out to blood, and the hunter follows.</p><p>Cost: 5 Essence</p><p>Action: Reflexive This Facet can be used to augment another Facet that would normally require the Uratha to perceive, touch, or strike the prey. Bind allows the werewolf to ignore these requirements and target the prey regardless of distance or perception. In order to use Bind, the Uratha must drink the prey’s blood at the moment of activating the Facet, or that of someone directly blood-related to the prey in the first degree. The blood lingering from biting the prey is enough for a use of Bind, but otherwise the Facet requires a full mouthful of fresh blood — enough to deal a point of lethal damage on a victim being bled to fuel Bind’s use. The blood is consumed in the process and cannot be reused.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 16 — Bind</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Honneur</p><p><strong>Coût :</strong> 5 Essence<br/><strong>Action :</strong> Réflexe</p><p><strong>Effet :</strong> Augmente une autre Facette exigeant de percevoir, toucher ou frapper la proie afin d’ignorer ces conditions, quelle que soit la distance. L’Uratha doit boire le sang frais de la proie (ou d’un parent de sang au premier degré) lors de l’activation — suffisant pour infliger 1 dégât létal lors d’une prise de sang.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 16 — Bind</em></p></div>",
       "cost": {
         "value": 5,
         "misc": "5 Essence"
@@ -304,9 +304,9 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 16,
         "originalName": "Bind",
-        "contentVersion": "0.10.0",
-        "folderPath": "Don de du Sang",
-        "gift": "Don de du Sang",
+        "contentVersion": "0.12.0",
+        "folderPath": "Don du Sang",
+        "gift": "Don du Sang",
         "renown": "Honneur"
       }
     }
@@ -326,7 +326,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Pureté</p><p>The heart of the hunt is the spilling of blood, a crimson blossom marking the predator’s triumph.</p><p>Cost: 1 Essence</p><p>Dice Pool: Strength + Brawl + Purity versus Stamina + Primal Urge</p><p>Action: Reflexive</p><p>Duration: 1 day The Uratha can use this Facet when inflicting damage while in the Gauru, Urshul or Urhan forms. Roll Results</p><p>Dramatic Failure: The Uratha gains the Ban Condition; she must drink the blood of another at least once a day.</p><p>Failure: The Facet fails.</p><p>Success: Blood cascades from the victim’s wounds, stream ing from even the mildest cut. At the end of each turn in which the prey has suffered any amount of lethal or aggravated damage, they suffer an additional point of lethal damage from blood loss. In addition, any Medicine rolls to treat their wounds suffer a penalty equal to the Uratha’s Purity Renown.</p><p>Exceptional Success: Any Medicine rolls made to treat the victim’s wounds that fail become dramatic failures instead.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 16 — Bleed</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Pureté</p><p><strong>Coût :</strong> 1 Essence<br/><strong>Groupement de dés :</strong> Force + Bagarre + Pureté contre Vigueur + Instinct primal<br/><strong>Action :</strong> Réflexe<br/><strong>Durée :</strong> 1 jour</p><p>Activée en infligeant des dégâts sous forme <em>Gauru</em>, <em>Urshul</em> ou <em>Urhan</em>.</p><p><strong>Échec critique :</strong> L’Uratha subit la Condition <em>Interdit</em> (doit boire du sang au moins une fois par jour).</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> À la fin de chaque tour où la proie subit des dégâts létaux ou aggravés, elle subit 1 dégât létal supplémentaire d’hémorragie. Tous les jets de Médecine pour la soigner subissent un malus égal à la Pureté de l’Uratha.</p><p><strong>Succès exceptionnel :</strong> Tout jet de Médecine raté pour soigner la victime devient un échec critique.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 16 — Bleed</em></p></div>",
       "cost": {
         "value": 1,
         "misc": "1 Essence"
@@ -343,9 +343,9 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 16,
         "originalName": "Bleed",
-        "contentVersion": "0.10.0",
-        "folderPath": "Don de du Sang",
-        "gift": "Don de du Sang",
+        "contentVersion": "0.12.0",
+        "folderPath": "Don du Sang",
+        "gift": "Don du Sang",
         "renown": "Pureté"
       }
     }
@@ -365,7 +365,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Sagesse</p><p>This Facet staunches the flow of blood and hastens the mending of ruined flesh.</p><p>Cost: 1 Essence</p><p>Action: Instant</p><p>Duration: 1 day For the Facet’s duration, the Uratha speeds the rate of her long-term healing of lethal and aggravated damage. The werewolf adds her Wisdom Renown to the amount of lethal damage healed every fifteen minutes, and to the amount of aggravated damage healed every four days. This does not affect the rate of bashing or lethal damage regenerated on a turn-by-turn basis.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 16 — Clot</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Sagesse</p><p><strong>Coût :</strong> 1 Essence<br/><strong>Action :</strong> Instantanée<br/><strong>Durée :</strong> 1 jour</p><p><strong>Effet :</strong> Accélère la guérison à long terme : ajoute la Sagesse au nombre de dégâts létaux guéris toutes les 15 minutes et au nombre de dégâts aggravés guéris tous les 4 jours. Ne modifie pas la régénération tour par tour.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 16 — Clot</em></p></div>",
       "cost": {
         "value": 1,
         "misc": "1 Essence"
@@ -382,9 +382,9 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 16,
         "originalName": "Clot",
-        "contentVersion": "0.10.0",
-        "folderPath": "Don de du Sang",
-        "gift": "Don de du Sang",
+        "contentVersion": "0.12.0",
+        "folderPath": "Don du Sang",
+        "gift": "Don du Sang",
         "renown": "Sagesse"
       }
     }
@@ -404,7 +404,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Ruse</p><p>When wounds suppurate and flesh sickens, the prey finds neither solace nor respite upon escaping the hunter.</p><p>Cost: 1 Essence</p><p>Dice Pool: Strength + Survival + Cunning versus Stamina + Primal Urge</p><p>Action: Reflexive</p><p>Duration: 1 week The Uratha can use this Facet when she successfully inflicts damage to prey with her bite. Roll Results</p><p>Dramatic Failure: The werewolf suffers the moderate Poisoned Tilt until the end of the scene.</p><p>Failure: The Facet fails.</p><p>Success: The prey’s flesh is infected with toxic Essence for the Facet’s duration, crippling their ability to recover from wounds. The time it takes for the prey to naturally heal damage doubles, and supernatural attempts to restore health must suc ceed in a Clash of Wills against Festering Bite or dramatically fail. Werewolf regeneration takes twice as long; rather than regaining bashing or lethal damage every turn, it instead restores health once every two turns. Only the incredible regenerative abilities of the Gauru form are unaffected by Festering Bite.</p><p>Exceptional Success: The Uratha gains the rote quality on Festering Bite’s Clash of Wills dice pool.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 16–17 — Festering Bite</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Ruse</p><p><strong>Coût :</strong> 1 Essence<br/><strong>Groupement de dés :</strong> Force + Survie + Ruse contre Vigueur + Instinct primal<br/><strong>Action :</strong> Réflexe<br/><strong>Durée :</strong> 1 semaine</p><p>Activée en infligeant des dégâts par morsure.</p><p><strong>Échec critique :</strong> L’Uratha subit le Tilt <em>Empoisonné</em> (modéré) jusqu’à la fin de la scène.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Double le temps de guérison naturelle de la proie. Toute tentative surnaturelle de soin doit remporter une Confrontation de volontés contre la Facette ou subir un échec critique. La régénération des loups-garous est divisée par deux (1 point tous les 2 tours), sauf en forme <em>Gauru</em>.</p><p><strong>Succès exceptionnel :</strong> Qualité de routine sur la Confrontation de volontés.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 16–17 — Festering Bite</em></p></div>",
       "cost": {
         "value": 1,
         "misc": "1 Essence"
@@ -421,7 +421,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 16,
         "originalName": "Festering Bite",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de la Maladie",
         "sourceEndPage": 17,
         "gift": "Don de la Maladie",
@@ -444,7 +444,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Gloire</p><p>The werewolf’s jaws drip with venomous slime, and her breath is a billowing miasma of pestilential mist and fat, buzzing flies.</p><p>Cost: 2 Essence</p><p>Action: Instant The werewolf can use this Facet as a ranged attack, vomiting a spray of ichor and vapor onto her enemies. The spray uses Dexterity + Athletics to attack and the prey does not benefit from their Defense; it has a range of 20 yards, a damage rating of 1, an Initiative modifier of 0, and the Autofire trait. Prey struck must succeed at a roll of Stamina + Primal Urge – the Uratha’s Glory Renown or suffer the moderate Poisoned Tilt until the end of the scene. For one turn after using Rancid Maw, ranged attacks against the Uratha suffer a -2 penalty due to the haze of flies and smog spilling from her maw.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 17 — Rancid Maw</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Gloire</p><p><strong>Coût :</strong> 2 Essence<br/><strong>Action :</strong> Instantanée</p><p><strong>Effet :</strong> Attaque à distance projetant un jet d’ichor et de miasmes (<strong>Dextérité + Sports</strong>, ignore la Défense, portée 20 m, dégâts 1, Initiative 0, trait <em>Rafale</em> / Autofire). Les cibles touchées doivent réussir <strong>Vigueur + Instinct primal − Gloire</strong> ou subir le Tilt <em>Empoisonné</em> (modéré) pour la scène. Pendant un tour, les attaques à distance contre l’Uratha subissent -2 à cause du nuage de mouches et de vapeur.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 17 — Rancid Maw</em></p></div>",
       "cost": {
         "value": 2,
         "misc": "2 Essence"
@@ -461,7 +461,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 17,
         "originalName": "Rancid Maw",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de la Maladie",
         "gift": "Don de la Maladie",
         "renown": "Gloire"
@@ -483,7 +483,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Honneur</p><p>The scent of sickness hangs heavy on the diseased, driving them apart from a society that fears the touch of their contagion.</p><p>Cost: 1 Essence</p><p>Dice Pool: Manipulation + Medicine + Honor versus Stamina + Primal Urge</p><p>Action: Instant</p><p>Duration: 1 week This Facet can be used against a single prey whom the Uratha can perceive. Roll Results</p><p>Dramatic Failure: The Uratha suffers the Ban Condition. She must bedeck herself with bells or other clamoring objects and use them to create noise when she moves.</p><p>Failure: The Facet fails.</p><p>Success: The victim is struck by a curse that befouls their presence, stirs sickness in their veins and drives others from their company in revulsion or fear. For the Facet’s duration, the severity of any disease the prey suffers is increased by the Uratha’s Honor Renown. Furthermore, the prey suffers a pen alty to social rolls based on Presence or Manipulation made in person equal to the werewolf’s Honor Renown, except for uses of the Intimidation skill, and loses any benefit from the Striking Looks merit.</p><p>Exceptional Success: The first Social roll the prey fails while affected by Leper’s Bell becomes a dramatic failure.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 17 — Leper’S Bell</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Honneur</p><p><strong>Coût :</strong> 1 Essence<br/><strong>Groupement de dés :</strong> Manipulation + Médecine + Honneur contre Vigueur + Instinct primal<br/><strong>Action :</strong> Instantanée<br/><strong>Durée :</strong> 1 semaine</p><p><strong>Échec critique :</strong> L’Uratha subit la Condition <em>Interdit</em> (doit porter des clochettes bruyantes).</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> La gravité de toute maladie dont souffre la cible augmente de l’Honneur de l’Uratha. La cible subit un malus égal à l’Honneur sur tous ses jets Sociaux en personne basés sur Présence ou Manipulation (hors Intimidation) et perd les bénéfices de l’Atout <em>Beauté saisissante</em>.</p><p><strong>Succès exceptionnel :</strong> Le premier jet Social raté par la proie devient un échec critique.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 17 — Leper’S Bell</em></p></div>",
       "cost": {
         "value": 1,
         "misc": "1 Essence"
@@ -500,7 +500,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 17,
         "originalName": "Leper’S Bell",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de la Maladie",
         "gift": "Don de la Maladie",
         "renown": "Honneur"
@@ -522,7 +522,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Pureté</p><p>Fire stirs in the werewolf’s veins and mind, afflicting her with feverish energy. The disease in her Essence burns through lesser sicknesses that would plague her flesh.</p><p>Duration: Permanent The Uratha adds her Purity Renown to dice rolls to resist or stave off disease. Additionally, she adds her Purity Renown to her Initiative modifier.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 18 — Rabid Fever</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Pureté</p><p><strong>Durée :</strong> Permanente</p><p><strong>Effet :</strong> L’Uratha ajoute sa Pureté à ses jets pour résister aux maladies ainsi qu’à son modificateur d’Initiative.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 18 — Rabid Fever</em></p></div>",
       "cost": {
         "value": 0,
         "misc": ""
@@ -539,7 +539,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 18,
         "originalName": "Rabid Fever",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de la Maladie",
         "gift": "Don de la Maladie",
         "renown": "Pureté"
@@ -561,7 +561,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Sagesse</p><p>This Facet turns the Uratha’s own body into a cauldron of churning, diseased Essence, vomiting forth new and ghastly infections.</p><p>Cost: 1 Essence</p><p>Action: Instant The Uratha can use this Facet to generate a disease within her own body, tailored to her desires. The disease begins with a basic severity equal to the Uratha’s Wisdom Renown; inflicts bashing damage equal to Wisdom Renown every week; enters remission after 3 successful resistance rolls; and is spread by the werewolf’s bite. For each point by which the Uratha reduces severity or damage, she can choose one of the following:</p><p>• Cause the disease to inflict lethal damage instead of bashing damage.</p><p>• Reduce the interval of damage to every day.</p><p>• Add one to the number of rolls required to force the disease into remission.</p><p>• Change the transmission vector to blood-borne, air, or water.</p><p>• Add a unique supernatural effect agreed upon with the Storyteller.</p><p>The corrupt Essence that fuels the disease remains in the werewolf for a week, or until the werewolf first transmits the disease to another character. Once free and in the wild, the werewolf has no further control over how the disease spreads.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 18 — Pox Cauldron</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Sagesse</p><p><strong>Coût :</strong> 1 Essence<br/><strong>Action :</strong> Instantanée</p><p><strong>Effet :</strong> Génère une maladie sur mesure dans le corps de l’Uratha (gravité initiale = Sagesse, inflige Sagesse dégâts contondants/semaine, rémission après 3 jets réussis, transmise par morsure). Pour chaque point retiré à la gravité ou aux dégâts, choisissez une amélioration : dégâts létaux, intervalle quotidien, +1 jet pour rémission, transmission par sang/air/eau, ou effet surnaturel unique validé par le Conteur. Dure 1 semaine ou jusqu’à la première transmission.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 18 — Pox Cauldron</em></p></div>",
       "cost": {
         "value": 1,
         "misc": "1 Essence"
@@ -578,7 +578,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 18,
         "originalName": "Pox Cauldron",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de la Maladie",
         "gift": "Don de la Maladie",
         "renown": "Sagesse"
@@ -600,7 +600,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Ruse</p><p>This Facet tears at the foundations of faith and certainty.</p><p>Cost: 1 Essence</p><p>Dice Pool: Manipulation + Subterfuge + Cunning versus Resolve + Primal Urge</p><p>Action: Instant</p><p>Duration: 1 day per success The Uratha may use this Facet against an individual who she can perceive and who can hear her utter a challenge to their faith or cause. Roll Results</p><p>Dramatic Failure: The werewolf finds only empty plati tudes within her own heart, and suffers the Guilty Condition.</p><p>Failure: The Facet fails.</p><p>Success: The prey’s beliefs falter and their determination is torn by uncertainty. Resting does not restore Willpower to the prey for the Facet’s duration. The Uratha gains her Cunning Renown as a bonus to Social dice pools for the purpose of undermining the prey’s beliefs, and the prey suffers the same as a penalty to any dice pools for participating in or leading ceremonies, rituals, and other formalized expressions of their ideology — including enacting any of a supernatural nature.</p><p>Exceptional Success: The prey immediately loses a Willpower point.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 18 — Crisis Of Faith</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Ruse</p><p><strong>Coût :</strong> 1 Essence<br/><strong>Groupement de dés :</strong> Manipulation + Subterfuge + Ruse contre Résolution + Instinct primal<br/><strong>Action :</strong> Instantanée<br/><strong>Durée :</strong> 1 jour par succès</p><p><strong>Échec critique :</strong> L’Uratha subit la Condition <em>Coupable</em>.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Le repos ne restaure plus la Volonté de la cible. L’Uratha gagne sa Ruse en bonus sur les jets Sociaux sapant ses croyances ; la cible subit sa Ruse en malus lorsqu’elle mène ou participe à des cérémonies ou rituels (y compris surnaturels).</p><p><strong>Succès exceptionnel :</strong> La cible perd immédiatement 1 point de Volonté.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 18 — Crisis Of Faith</em></p></div>",
       "cost": {
         "value": 1,
         "misc": "1 Essence"
@@ -617,7 +617,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 18,
         "originalName": "Crisis Of Faith",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de la Ferveur",
         "gift": "Don de la Ferveur",
         "renown": "Ruse"
@@ -639,7 +639,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Gloire</p><p>The fires of fervor divide the righteous from the wicked. The pure must array themselves against those of the outside.</p><p>Cost: 1 Essence</p><p>Dice Pool: Presence + Socialize + Glory – highest Resolve of the prey</p><p>Action: Instant</p><p>Duration: 1 day per success The Uratha can use this Facet against a community, ingroup, or local faith of which she can perceive a meeting or gathering. It influences a maximum of 100 x Glory Renown individuals at a time. Roll Results</p><p>Dramatic Failure: The Uratha gains the Ban Condition; she cannot speak ill of another.</p><p>Failure: The Facet fails.</p><p>Success: The human community is struck by a wave of fervor that reinforces internal bonds and weakens those with outsiders. Community members add the Uratha’s Glory Renown to their Doors when dealing socially with outsiders and suffer the same as a penalty to their Integrity breaking point rolls. At the end of any scene in which they cause harm to an outsider or cause the community to benefit at the expense of those who are not part of it, affected characters regain a point of Willpower.</p><p>Exceptional Success: Even if a member of the affected community wishes to offer any aid or assistance to an outsider, they must first spend a point of Willpower to be able to do so.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 18 — Fanaticism</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Gloire</p><p><strong>Coût :</strong> 1 Essence<br/><strong>Groupement de dés :</strong> Présence + Entregent + Gloire − plus haute Résolution de la proie<br/><strong>Action :</strong> Instantanée<br/><strong>Durée :</strong> 1 jour par succès</p><p>Cible une communauté ou congrégation jusqu’à <strong>100 × Gloire</strong> individus.</p><p><strong>Échec critique :</strong> L’Uratha subit la Condition <em>Interdit</em> (ne peut pas médire d’autrui).</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Les membres ajoutent la Gloire de l’Uratha à leurs Portes face aux étrangers et la subissent en malus sur leurs points de rupture d’Intégrité. Ils regagnent 1 Volonté à la fin de chaque scène où ils nuisent à un étranger ou favorisent la communauté aux dépens de l’extérieur.</p><p><strong>Succès exceptionnel :</strong> Un membre doit dépenser 1 Volonté pour simplement aider un étranger.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 18 — Fanaticism</em></p></div>",
       "cost": {
         "value": 1,
         "misc": "1 Essence"
@@ -656,7 +656,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 18,
         "originalName": "Fanaticism",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de la Ferveur",
         "gift": "Don de la Ferveur",
         "renown": "Gloire"
@@ -678,7 +678,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Honneur</p><p>Shared devotion binds the faithful together.</p><p>Action: Reflexive</p><p>Duration: Permanent By touching another character, the Uratha may transfer one of her unspent Willpower points to them; however, she cannot transfer more than her Honor Renown in points this way each scene. If a character to whom she has transferred Willpower then indulges their Blood or Bone (or Vice or Virtue, or other equivalent traits) in the same scene, the werewolf also regains 1 point of Willpower. Furthermore, after granting a point of Willpower to another character, the werewolf adds her Honor Renown to dice pools to reassure, comfort, or calm that character.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 18</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Honneur</p><p><strong>Action :</strong> Réflexe<br/><strong>Durée :</strong> Permanente</p><p><strong>Effet :</strong> En touchant un autre personnage, l’Uratha peut lui transférer 1 de ses points de Volonté non dépensés (maximum <strong>Honneur</strong> points par scène). Si le bénéficiaire cède ensuite à son Sang/Os (ou Vertu/Vice) dans la même scène, l’Uratha regagne 1 Volonté. L’Uratha ajoute son Honneur aux jets pour rassurer, réconforter ou calmer ce personnage.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 18 — Affirmation</em></p></div>",
       "cost": {
         "value": 0,
         "misc": ""
@@ -695,7 +695,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 18,
         "originalName": "Affirmation",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de la Ferveur",
         "gift": "Don de la Ferveur",
         "renown": "Honneur"
@@ -717,7 +717,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Pureté</p><p>With this Facet, the werewolf’s fervor is stoked into a blazing fire of determination.</p><p>Duration: Permanent The Uratha adds her Purity Renown to her Willpower, which also raises the number of Willpower points she can possess. Zeal allows a werewolf’s Willpower to go above 10.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 19 — Zeal</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Pureté</p><p><strong>Durée :</strong> Permanente</p><p><strong>Effet :</strong> L’Uratha ajoute sa Pureté à son score maximal et actuel de Volonté (permettant de dépasser 10).</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 19 — Zeal</em></p></div>",
       "cost": {
         "value": 0,
         "misc": ""
@@ -734,7 +734,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 19,
         "originalName": "Zeal",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de la Ferveur",
         "gift": "Don de la Ferveur",
         "renown": "Pureté"
@@ -756,7 +756,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Sagesse</p><p>With a touch or a whisper, the werewolf bestows a sense of dark purpose that consumes all other concerns.</p><p>Cost: 5 Essence</p><p>Dice Pool: Persuasion + Manipulation + Wisdom – prey’s Resolve</p><p>Action: Instant</p><p>Duration: 1 month or until the Obsession Condition resolves, whichever comes first The Uratha can use this Facet on a human or Wolf-Blooded she touches or speaks to. Roll Results</p><p>Dramatic Failure: The Uratha suffers the Ban Condition. She must burn something each scene.</p><p>Failure: The Facet fails.</p><p>Success: The prey receives a brief ecstatic or terrifying vision of the mission the Uratha wishes to implant, dressed in whatever religious or sacred overtones are familiar to them. The task might be to kill someone, spread a message or faith, or any other sort of mission that the werewolf desires, but the Facet cannot deliver much in the way of nuance or detail beyond its overriding drive. The prey suffers the persistent Obsession Condition regarding carrying that mission out.</p><p>Exceptional Success: The Facet will last up to 1 year or until the Obsession Condition resolves, whichever comes first.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 19 — Fervid Mission</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Sagesse</p><p><strong>Coût :</strong> 5 Essence<br/><strong>Groupement de dés :</strong> Persuasion + Manipulation + Sagesse − Résolution de la proie<br/><strong>Action :</strong> Instantanée<br/><strong>Durée :</strong> 1 mois (ou résolution d’Obsession)</p><p>Cible un humain ou Sang-de-Loup touché ou interpellé.</p><p><strong>Échec critique :</strong> L’Uratha subit la Condition <em>Interdit</em> (doit brûler quelque chose chaque scène).</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Implante une mission obsessionnelle à résonance sacrée : la cible subit la Condition persistante <em>Obsession</em>.</p><p><strong>Succès exceptionnel :</strong> La durée passe jusqu’à 1 an.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 19 — Fervid Mission</em></p></div>",
       "cost": {
         "value": 5,
         "misc": "5 Essence"
@@ -773,7 +773,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 19,
         "originalName": "Fervid Mission",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de la Ferveur",
         "gift": "Don de la Ferveur",
         "renown": "Sagesse"
@@ -795,7 +795,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Ruse</p><p>There are hungers that cannot be sated with flesh and blood and bone. Tear open the prey’s name and gorge on the secrets that lie within.</p><p>Cost: 1 Essence</p><p>Action: Reflexive</p><p>Duration: 1 day, or 1 year for dead prey This Facet is used when consuming the flesh of the prey. The werewolf chooses up to her Cunning Renown in dots of social merits or of rites (or equivalent eldritch capabilities for other supernatural beings), preventing the prey from drawing upon these dots for the Facet’s duration. Eater of Names can also be used when consuming a dead body; this imposes the Uratha’s Cunning Renown as a penalty on all human attempts to remember or investigate the dead individual at all—although werewolves and other supernatural beings are unaffected—and to the dice pools for supernatural attempts to locate or acquire knowledge relating to the victim. A character can only be un der the effect of a single instance of Eater of Names at a time.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 19 — Eater Of Names</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Ruse</p><p><strong>Coût :</strong> 1 Essence<br/><strong>Action :</strong> Réflexe<br/><strong>Durée :</strong> 1 jour (1 an sur un cadavre)</p><p><strong>Effet :</strong> Utilisée en dévorant la chair de la proie. L’Uratha choisit jusqu’à sa Ruse en points d’Atouts Sociaux ou de rites (ou capacités équivalentes) que la proie ne peut plus utiliser pendant la durée de la Facette. Sur un cadavre, inflige la Ruse en malus à toute tentative humaine de se souvenir ou d’enquêter sur le défunt, et à tout pouvoir surnaturel visant à le localiser ou obtenir des informations sur lui.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 19 — Eater Of Names</em></p></div>",
       "cost": {
         "value": 1,
         "misc": "1 Essence"
@@ -812,7 +812,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 19,
         "originalName": "Eater Of Names",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de la Faim",
         "gift": "Don de la Faim",
         "renown": "Ruse"
@@ -834,7 +834,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Gloire</p><p>The werewolf unleashes an apocalyptic howl, and the crying winds carry her hunger forth to plague the land.</p><p>Cost: 5 Essence</p><p>Dice Pool: Presence + Survival + Glory</p><p>Action: Instant</p><p>Duration: 1 week Roll Results</p><p>Dramatic Failure: The Uratha suffers the Essence Overload Condition.</p><p>Failure: The Facet fails.</p><p>Success: Across an area with a radius of up to the Uratha’s Glory Renown in miles, famine sets in. Crops wither, food rots or spoils, potable water turns foul, and livestock sicken and die. Canned or preserved food is not spared from the famine howl’s hunger. Vermin and pests throng in starving hordes, eating what they can. The eldritch thirsts of supernatural beings are also starved; whenever a character would gain a point of Essence, Vitae, Mana, or similar pooled power trait within the affected area, it is immediately drained away. Once the char acter has lost a number of points equal to the Uratha’s Glory Renown, they can gain power normally until the following day, whereupon the Facet’s hunger must be fed once more. Spirits are unaffected by this Facet’s draining effects.</p><p>Exceptional Success: Whenever a human perishes from starvation within the affected area under the Facet’s duration, the Uratha gains 1 point of Essence.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 19 — Famine Howl</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Gloire</p><p><strong>Coût :</strong> 5 Essence<br/><strong>Groupement de dés :</strong> Présence + Survie + Gloire<br/><strong>Action :</strong> Instantanée<br/><strong>Durée :</strong> 1 semaine</p><p><strong>Échec critique :</strong> L’Uratha subit la Condition <em>Surcharge d’Essence</em>.</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> La famine frappe dans un rayon de <strong>Gloire miles (×1,6 km)</strong> : récoltes flétries, aliments pourris, eau souillée, bétail malade. De plus, chaque fois qu’un personnage surnaturel (hors esprits) devrait gagner un point d’Essence, Vitae, Mana ou ressource similaire dans la zone, il est drainé jusqu’à atteindre le score de Gloire par jour.</p><p><strong>Succès exceptionnel :</strong> Chaque mort humaine par famine dans la zone rapporte 1 point d’Essence à l’Uratha.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 19 — Famine Howl</em></p></div>",
       "cost": {
         "value": 5,
         "misc": "5 Essence"
@@ -851,7 +851,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 19,
         "originalName": "Famine Howl",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de la Faim",
         "gift": "Don de la Faim",
         "renown": "Gloire"
@@ -873,7 +873,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Honneur</p><p>All things yearn with hunger, a craving that can be stirred into ravening overdrive.</p><p>Cost: 1 Essence</p><p>Dice Pool: Strength + Persuasion + Honor – prey’s Composure</p><p>Action: Instant</p><p>Duration: 1 day This Facet targets a single character or object that the Uratha can perceive. Roll Results</p><p>Dramatic Failure: The Uratha gains the Ban Condition; she must consume something every scene.</p><p>Failure: The Facet fails.</p><p>Success: Hunger grips the prey, causing them to consume to excess—whether that hunger is biological or metaphorical. A human must consume a huge heap of food to satisfy their body’s needs; a gun devours multiple bullets to fire but a sin gle shot; a car guzzles through fuel at a greatly increased rate. Gluttony increases the amount the target must consume by a factor of the Uratha’s Honor Renown, so an Uratha with Honor 2 could curse a human to need three times as much food for nourishment or a fire to burn through fuel three times as fast.</p><p>Exceptional Success: Once the target consumes the en tirety of its immediately available sustenance, whether all the food devoured, the clip emptied, or the batteries run down, the werewolf may immediately use Gluttony again on another target as a reflexive action at no cost in Essence.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 19–20 — Gluttony</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Honneur</p><p><strong>Coût :</strong> 1 Essence<br/><strong>Groupement de dés :</strong> Force + Persuasion + Honneur − Calme de la proie<br/><strong>Action :</strong> Instantanée<br/><strong>Durée :</strong> 1 jour</p><p><strong>Échec critique :</strong> L’Uratha subit la Condition <em>Interdit</em> (doit consommer quelque chose chaque scène).</p><p><strong>Échec :</strong> La Facette échoue.</p><p><strong>Succès :</strong> Multiplie la consommation requise par la cible (nourriture, balles, carburant…) par un facteur égal à <strong>1 + Honneur</strong> (ex. Honneur 2 = triple consommation).</p><p><strong>Succès exceptionnel :</strong> Dès que la cible épuise toute sa réserve immédiate, l’Uratha peut relancer <em>Gloutonnerie</em> sur une nouvelle cible par action réflexe et gratuitement.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 19–20 — Gluttony</em></p></div>",
       "cost": {
         "value": 1,
         "misc": "1 Essence"
@@ -890,7 +890,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 19,
         "originalName": "Gluttony",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de la Faim",
         "sourceEndPage": 20,
         "gift": "Don de la Faim",
@@ -913,7 +913,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Pureté</p><p>The wolf is a walking symbol of predation, the ultimate emblem of fundamental hungers that drive the world.</p><p>Duration: Permanent The Uratha gains additional points of Essence equal to her Purity Renown at the end of any scene in which she has acquired Essence from consuming flesh or from a spirit caught in the Sacred Hunt.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 20 — Wolf-Hunger</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Pureté</p><p><strong>Durée :</strong> Permanente</p><p><strong>Effet :</strong> L’Uratha gagne des points d’Essence supplémentaires égaux à sa Pureté à la fin de toute scène durant laquelle il a obtenu de l’Essence en dévorant de la chair ou un esprit capturé lors de la Chasse sacrée.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 20 — Wolf-Hunger</em></p></div>",
       "cost": {
         "value": 0,
         "misc": ""
@@ -930,7 +930,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 20,
         "originalName": "Wolf-Hunger",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de la Faim",
         "gift": "Don de la Faim",
         "renown": "Pureté"
@@ -952,7 +952,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Renom : Sagesse</p><p>The werewolf’s jaw cracks and blossoms open into a hun gering embrace; hooks of bone and coiling tongues draw the prey to their doom.</p><p>Cost: 1 Essence</p><p>Action: Reflexive This Facet can only be used in Dalu, Gauru, or Urshul forms. It augments a grapple attempt, allowing the werewolf to make the grapple at a range equal to 5 x Wisdom Renown in yards. If the grapple succeeds then, in addition to picking a move to inflict, the werewolf may choose to drag the target into a position adjacent to her, unless other obstacles would prevent this.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 20 — Ravenous Maw</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Renom :</strong> Sagesse</p><p><strong>Coût :</strong> 1 Essence<br/><strong>Action :</strong> Réflexe</p><p><strong>Effet :</strong> Utilisable uniquement sous formes <em>Dalu</em>, <em>Gauru</em> ou <em>Urshul</em>. Permet de tenter une prise (<em>grapple</em>) à une portée égale à <strong>5 × Sagesse mètres</strong>. En cas de succès, outre la manœuvre de prise choisie, l’Uratha peut attirer la cible jusqu’à une case adjacente.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 20 — Ravenous Maw</em></p></div>",
       "cost": {
         "value": 1,
         "misc": "1 Essence"
@@ -969,7 +969,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 20,
         "originalName": "Ravenous Maw",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Don de la Faim",
         "gift": "Don de la Faim",
         "renown": "Sagesse"

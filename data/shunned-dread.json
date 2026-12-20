@@ -1,6 +1,6 @@
 [
   {
-    "name": "Forge Undead",
+    "name": "Forger un mort-vivant",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -14,7 +14,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The idigam holds power over life itself. It can resurrect any corpse it can perceive, regardless of decay or the state of the body, by spending two Essence per point of Health the idigam chooses to invest in the dead flesh, up to the creature’s usual maximum Health. The total invested dictates the creature’s new maximum Health for the duration of the resurrection. Of course, this isn’t true life, but merely an extension of the idigam’s power — the revived being cannot resist his master’s will, and the idigam can withdraw that life at any time. A res urrected creature has their former personalities and abilities, but cannot restore Willpower through any means except con suming human flesh; devouring the meat of a single human corpse restores all expended Willpower points.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 142</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>L’idigam peut ressusciter n’importe quel cadavre qu’il perçoit, quel que soit son état de décomposition, en dépensant 2 points d’Essence par point de Santé investi (jusqu’au maximum habituel de la créature). Ce total devient la Santé maximale de la créature ressuscitée.</p><p>L’être relevé ne peut résister à la volonté de son maître et l’idigam peut révoquer cette vie à tout moment. Il conserve ses souvenirs et capacités, mais ne peut regagner de Volonté qu’en dévorant de la chair humaine (un cadavre humain entier restaure toute sa Volonté).</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 142 — Forge Undead</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -30,13 +30,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 142,
         "originalName": "Forge Undead",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Reliquary",
+    "name": "Reliquaire",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -50,7 +50,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The idigam invests a small portion of its being into an object. It places a Numen, Dread Power, or Essence Shaping power into the item, along with a single point of Corpus; anyone holding the item can use the power within, using the idigam’s dice pool as appropriate. The idigam pays up to half the Essence cost of the power, while the user pays the remain der; characters without an Essence pool must spend a point of Willpower to use the reliquary at all, but the idigam has to pay the full Essence cost in such circumstances. As an instant action costing 10 Essence, the idigam can immediately travel to the location of one of its reliquaries, regardless of distance or being in a different realm of existence. It can destroy a reliquary with a touch; when a reliquary is destroyed, by the idigam or an outside force, the idigam regains the invested point of Corpus. If destroyed by an outside force, however, the idigam also suffers a point of aggravated damage.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 142</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>L’idigam investit une fraction de son être dans un objet : il y place un Numen, un Pouvoir d’effroi ou un pouvoir de Façonnage d’Essence ainsi qu’1 point de Corpus. Quiconque tient l’objet peut utiliser ce pouvoir avec la réserve de dés de l’idigam (l’idigam paie jusqu’à la moitié du coût en Essence, l’utilisateur le reste ; sans réserve d’Essence, l’utilisateur dépense 1 Volonté et l’idigam paie tout le coût).</p><p>Par action instantanée coûtant 10 Essence, l’idigam peut se téléporter instantanément auprès d’un de ses reliquaires, quel que soit le plan d’existence. Il peut détruire un reliquaire d’un simple toucher (récupérant son point de Corpus ; si un tiers le détruit, l’idigam subit en plus 1 dégât aggravé).</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 142 — Reliquary</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -66,13 +66,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 142,
         "originalName": "Reliquary",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Render Spirit",
+    "name": "Désagréger un esprit",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -86,7 +86,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The idigam can unmake spirits to release their pure Essence. The prey must be incapacitated or unresisting, and the idigam must spend a point of Willpower to initiate the process. The spirit quickly dissolves into Essence points equal to its Rank + total value of its Attributes + its current Essence pool. This Essence lingers in the location for a scene, and can be accessed in the same way as a locus.</p><p>The idigam possess many strange and monstrous Dread Powers, including the new abilities possessed by the Moon- Banished and Earth-Bound detailed in this chapter.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 142</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>L’idigam peut défaire un esprit neutralisé ou sans défense pour libérer son Essence pure, en dépensant 1 point de Volonté. L’esprit se dissout en un nombre de points d’Essence égal à son <strong>Rang + total de ses Attributs + sa réserve d’Essence actuelle</strong>. Cette Essence persiste pendant une scène et peut être puisée comme un Locus.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 142 — Render Spirit</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -102,13 +102,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 142,
         "originalName": "Render Spirit",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Gauntlet Grab",
+    "name": "Empoignade à travers le Voile",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -122,7 +122,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The idigam reaches across the Gauntlet and snatches a victim across from the other side. This is treated as a grappling attempt and costs the idigam Essence points equal to the local Gauntlet strength. Should the idigam be successful, the prey immediately moves to the idigam’s side of the Gauntlet and the grapple continues as normal.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 142</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>L’idigam tend la main à travers le Voile pour saisir une victime de l’autre côté. Traité comme une tentative de prise (<em>grapple</em>) coûtant autant d’Essence que la force locale du Voile. En cas de succès, la proie est immédiatement traînée du côté du Voile de l’idigam et la prise continue normalement.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 142 — Gauntlet Grab</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -138,13 +138,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 142,
         "originalName": "Gauntlet Grab",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Gauntlet Stasis",
+    "name": "Stase du Voile",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -158,7 +158,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The idigam forces the victim into an oubliette within the Gauntlet itself. With a successful Power + Finesse roll opposed by the prey’s Resolve + Primal Urge or Resistance, the idigam traps the victim within the Gauntlet for a number of days equal to the idigam’s Rank; the idigam must touch the victim and spend 5 points of Essence to activate the power. The victim is held in stasis, aware but unable to act and unaf fected by the passage of time. The idigam suffers a cumulative -1 penalty each time it uses this Dread Power on the same prey within a month.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 142</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>En touchant la victime et en dépensant 5 points d’Essence, l’idigam lance <strong>Pouvoir + Finesse</strong> opposé à <strong>Résolution + Instinct primal ou Résistance</strong>. En cas de succès, la cible est emprisonnée en stase à l’intérieur même du Voile pendant un nombre de jours égal au Rang de l’idigam (consciente mais figée hors du temps). Malus cumulatif de -1 par nouvelle utilisation sur la même proie dans le même mois.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 142 — Gauntlet Stasis</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -174,13 +174,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 142,
         "originalName": "Gauntlet Stasis",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Mass Manipulation",
+    "name": "Manipulation de masse",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -194,7 +194,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The idigam can subtly sway the minds of those around it. As an Instant action, the idigam spends three points of Essence and rolls its Power + Finesse; any human in the scene whose Composure is equal to or less than the number of successes rolled has their Doors reduced by two for the purposes of social maneuvers against them that further the idigam’s agenda. These social maneuvers do not need to be performed by the idigam itself. The effects of Mass Manipulation last for a month.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 142</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Action instantanée coûtant 3 points d’Essence : l’idigam lance <strong>Pouvoir + Finesse</strong>. Tout humain présent dans la scène dont le Calme est inférieur ou égal aux succès obtenus perd 2 Portes face aux manœuvres sociales servant les objectifs de l’idigam (même menées par des tiers). L’effet dure un mois.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 142 — Mass Manipulation</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -210,13 +210,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 142,
         "originalName": "Mass Manipulation",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Channel Darkness",
+    "name": "Canaliser les ténèbres",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -230,7 +230,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Corrupted Bale Hound Power</strong></p><p>When using a Gift or other power that uses her chosen Renown, the Asah Gadar may double the Essence cost and channel her Maeljin. This infests the surrounding area (a building/room indoors, up to 100 yards outdoors) with Resonance pleasing to the Maeljin for the remainder of the scene, granting one of the following effects:</p><p><strong>Consumption:</strong> Non-Bale Hound Uratha must spend 1 additional Essence when spending Essence in the area, or the effect fails.</p><p><strong>Destruction:</strong> Objects and structures in the area reduce Durability by half the Bale Hound’s applicable Renown (rounded up).</p><p><strong>Disharmony:</strong> Non-Bale Hound Uratha suffer a penalty equal to half the applicable Renown (rounded up) on breaking points leading away from balance.</p><p><strong>Exposure:</strong> Humans suffering a Lunacy breaking point achieve exceptional success on 3 successes instead of 5.</p><p><strong>Invasion:</strong> Defenses/wards suffer half the applicable Renown (rounded up) as a penalty to detect intruders, or characters gain that bonus to detect/avoid the danger.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 38</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Pouvoir de Chien des Ténèbres corrompu</strong></p><p>En utilisant un Don ou pouvoir lié à son Renom choisi, l’Asah Gadar peut doubler le coût en Essence pour canaliser son Maeljin. La zone environnante (une pièce ou bâtiment en intérieur, jusqu’à 100 m en extérieur) est imprégnée de Résonance néfaste pour la scène, accordant l’un des effets suivants :</p><p><strong>Consommation :</strong> Les Uratha non-Chiens des Ténèbres doivent dépenser 1 Essence supplémentaire lorsqu’ils en dépensent dans la zone, sinon l’effet échoue.</p><p><strong>Destruction :</strong> Les objets et structures réduisent leur Solidité de la moitié du Renom applicable (arrondi au supérieur).</p><p><strong>Disharmonie :</strong> Les Uratha non-Chiens des Ténèbres subissent un malus égal à la moitié du Renom applicable (arrondi au supérieur) sur les points de rupture éloignant de l’équilibre.</p><p><strong>Exposition :</strong> Les humains subissant un point de rupture lié à la Folie lunaire obtiennent un succès exceptionnel à 3 succès au lieu de 5.</p><p><strong>Invasion :</strong> Les défenses et protections subissent un malus égal à la moitié du Renom applicable (arrondi au supérieur) pour détecter les intrus (ou les personnages gagnent ce bonus pour les éviter).</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 38 — Channel Darkness</em></p></div>",
       "rating": 2,
       "isWeapon": false,
       "damage": 0,
@@ -246,13 +246,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 38,
         "originalName": "Channel Darkness",
-        "contentVersion": "0.11.0",
-        "folderPath": "Bale Hounds"
+        "contentVersion": "0.12.0",
+        "folderPath": "Chiens des Ténèbres"
       }
     }
   },
   {
-    "name": "Pack Blindness",
+    "name": "Aveuglement de meute",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -266,7 +266,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Corrupted Bale Hound Power</strong></p><p>While the Bale Hound is under the effect of the Siskur-Dah — including those led by others — everyone bound by the Sacred Hunt suffers a penalty equal to the Bale Hound’s highest Maeljin-dedicated Renown to any rolls or powers designed to discover or track her as the source of any of her misdeeds. If she is caught red-handed she instead gains the same amount as bonus dice to explaining away or justifying her actions to the pack.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 38</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Pouvoir de Chien des Ténèbres corrompu</strong></p><p>Tant que le Chien des Ténèbres est sous l’effet du <em>Siskur-Dah</em> (y compris mené par d’autres), toute personne liée à la Chasse sacrée subit un malus égal au plus haut Renom dédié au Maeljin sur les jets ou pouvoirs visant à découvrir ou pister ses méfaits. S’il est pris sur le fait, il gagne ce même montant en dés bonus pour justifier ses actes auprès de la meute.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 38 — Pack Blindness</em></p></div>",
       "rating": 2,
       "isWeapon": false,
       "damage": 0,
@@ -282,13 +282,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 38,
         "originalName": "Pack Blindness",
-        "contentVersion": "0.11.0",
-        "folderPath": "Bale Hounds"
+        "contentVersion": "0.12.0",
+        "folderPath": "Chiens des Ténèbres"
       }
     }
   },
   {
-    "name": "Subvert Power",
+    "name": "Subvertir le pouvoir",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -302,7 +302,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Corrupted Bale Hound Power</strong></p><p>When a power associated with the Bale Hound’s chosen Renown is used within (Primal Urge × 10) yards, or the Bale Hound is the direct target of a power regardless of Renown, she may spend the same amount of Essence as the power’s cost to generate a Clash of Wills (WtF 2e, p. 115). If she wins, she may: (1) cancel the power so no effect manifests (Essence lost); (2) redirect the target to anyone in sight, including herself or the originator; or (3) channel the Maeljin’s domain through the power by spending 1 additional Essence.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 39</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Pouvoir de Chien des Ténèbres corrompu</strong></p><p>Lorsqu’un pouvoir associé au Renom choisi est utilisé dans un rayon de <strong>Instinct primal × 10 mètres</strong> (ou cible directement le Chien des Ténèbres, quel que soit le Renom), celui-ci peut dépenser le même coût en Essence pour déclencher une Confrontation de volontés (WtF 2e, p. 115).</p><p>En cas de victoire, il peut : (1) annuler le pouvoir (Essence perdue) ; (2) rediriger la cible vers n’importe qui en vue, y compris lui-même ou le lanceur ; ou (3) canaliser le domaine de son Maeljin à travers le pouvoir contre 1 Essence supplémentaire.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 39 — Subvert Power</em></p></div>",
       "rating": 3,
       "isWeapon": false,
       "damage": 0,
@@ -318,13 +318,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 39,
         "originalName": "Subvert Power",
-        "contentVersion": "0.11.0",
-        "folderPath": "Bale Hounds"
+        "contentVersion": "0.12.0",
+        "folderPath": "Chiens des Ténèbres"
       }
     }
   },
   {
-    "name": "Thy Master’s Pleasure",
+    "name": "Le bon plaisir du maître",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -338,7 +338,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Corrupted Bale Hound Power</strong></p><p>When in the presence of activities compatible with their Maeljin, or areas subject to an appropriate Resonance, the Corrupted Bale Hound doubles her chosen Renown when building dice pools.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 39</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Pouvoir de Chien des Ténèbres corrompu</strong></p><p>En présence d’activités compatibles avec son Maeljin ou dans une zone soumise à une Résonance appropriée, le Chien des Ténèbres corrompu double son Renom choisi lors de la constitution de ses groupements de dés.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 39 — Thy Master’s Pleasure</em></p></div>",
       "rating": 2,
       "isWeapon": false,
       "damage": 0,
@@ -354,13 +354,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 39,
         "originalName": "Thy Master’s Pleasure",
-        "contentVersion": "0.11.0",
-        "folderPath": "Bale Hounds"
+        "contentVersion": "0.12.0",
+        "folderPath": "Chiens des Ténèbres"
       }
     }
   },
   {
-    "name": "Living Wound",
+    "name": "Plaie vivante",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -374,7 +374,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Defiled Bale Hound Power</strong></p><p>If the Defiled lingers in a single area of the Shadow for more than a day, a nascent Wound tears through, growing rapidly while she remains and continuing to fester if she leaves. Even while in the physical world, staying in a location for days equal to its Gauntlet rating causes a Wound to flower nearby in the Shadow.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 39</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Pouvoir de Chien des Ténèbres souillé</strong></p><p>Si le Souillé demeure plus d’un jour dans une même zone de l’Ombre, une Plaie (<em>Wound</em>) naissante s’ouvre et continue de s’étendre même après son départ. Même dans le monde matériel, rester dans un lieu un nombre de jours égal à la force du Voile fait éclore une Plaie toute proche dans l’Ombre.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 39 — Living Wound</em></p></div>",
       "rating": 4,
       "isWeapon": false,
       "damage": 0,
@@ -390,13 +390,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 39,
         "originalName": "Living Wound",
-        "contentVersion": "0.11.0",
-        "folderPath": "Bale Hounds"
+        "contentVersion": "0.12.0",
+        "folderPath": "Chiens des Ténèbres"
       }
     }
   },
   {
-    "name": "Waystone",
+    "name": "Borne de passage",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -410,7 +410,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Defiled Bale Hound Power</strong></p><p>If the Defiled is within a Wound, or within a physical area roughly corresponding with the Wound’s location in the Hisil, she becomes a Waystone as per the Wolf-Blooded Tell of the same name (Werewolf: The Forsaken, p. 304).</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 39</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Pouvoir de Chien des Ténèbres souillé</strong></p><p>Si le Souillé se trouve dans une Plaie, ou dans le lieu physique correspondant approximativement à l’emplacement d’une Plaie dans le Hisil, il devient une Borne de passage (<em>Waystone</em>) selon le Tell de Sang-de-Loup du même nom (WtF 2e, p. 304).</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 39 — Waystone</em></p></div>",
       "rating": 4,
       "isWeapon": false,
       "damage": 0,
@@ -426,8 +426,8 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 39,
         "originalName": "Waystone",
-        "contentVersion": "0.11.0",
-        "folderPath": "Bale Hounds"
+        "contentVersion": "0.12.0",
+        "folderPath": "Chiens des Ténèbres"
       }
     }
   }

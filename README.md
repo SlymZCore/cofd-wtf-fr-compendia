@@ -138,3 +138,10 @@ Ajout de **80 entrées** manquantes identifiées lors de l’audit complet des P
 - **Chronicles of Darkness Core** : 5 Conditions (`Fragile`, `Instable`, `Ancre`, `Infrastructure`, `Porte de l’Outre-Monde`) et 10 profils de véhicules d’exemple.
 - **Vampire : le Requiem 2e** : 3 États de Santé optionnels (`Meurtri`, `Invalide`, `Mourant`).
 
+## v0.12.0 — traduction française intégrale et alignement terminologique
+
+- Traduction française complète des **188 entrées** encore en anglais (réparties sur 24 fichiers : *Shadow Bestiary*, *Dark Eras Companion*, *The Pack*, *Night Horrors: Conquering Heroes*, *Night Horrors: Shunned by the Moon*, pouvoirs d’Idigam et Conditions de grossesse), avec conservation des `originalName`, `key`, sources et métadonnées.
+- Nettoyage des paragraphes de lore parasites hérités de l’extraction initiale sur `Roadkiller`, `Glorious Lyre`, `Banshee Howl` et `Uma Suguthkuth`, complétion de la Condition `Encerclé` (*Surrounded*) et correction du nom de dossier `Don de du Sang` → `Don du Sang`.
+- Harmonisation de la terminologie officielle française (*Chronicles of Darkness 2e* / Agate RPG) sur l’ensemble des **74 fichiers JSON** (**2 128 entrées**) : `Calme` (au lieu de `Sang-froid`), `Sports` (au lieu de `Athlétisme`), `Animaux` (au lieu de `Dressage`), `Furtivité` (au lieu de `Discrétion` en Compétence) et `Atout`/`Atouts` (au lieu de `Mérite`/`Mérites`).
+- Traduction des libellés de dossiers racines dans `scripts/main.js` (`Encodages`, `Exploits`, `Forme démoniaque`).
+

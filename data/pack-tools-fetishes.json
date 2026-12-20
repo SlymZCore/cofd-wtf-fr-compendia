@@ -1,10 +1,10 @@
 [
   {
-    "name": "Iron Leviathan Harpoon",
+    "name": "Harpon du Léviathan de fer",
     "type": "equipment",
     "img": "icons/svg/item-bag.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>IRON LEVIATHAN HARPOON (FETISH ••)</p><p>The barbed head of an iron leviathan harpoon will punch through the hide of any road-prey.</p><p>Effect: When thrown at a moving vehicle, this fetish weapon ignores the prey’s Durability entirely. A vehicle with an iron leviathan harpoon stuck in it suffers a -2 penalty to all Drive rolls.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 85</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Fétiche ••</strong></p><p>La pointe barbelée d’un harpon du Léviathan de fer transperce la carapace de n’importe quelle proie routière.</p><p><strong>Effet :</strong> Lancé contre un véhicule en mouvement, ce Fétiche ignore intégralement sa Solidité. Un véhicule portant ce harpon fiché en lui subit un malus de -2 à tous ses jets de Conduite.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 85 — Iron Leviathan Harpoon</em></p></div>",
       "availability": 0,
       "equipped": false,
       "isMagical": true,
@@ -40,17 +40,17 @@
         "sourceBook": "The Pack",
         "sourcePage": 85,
         "originalName": "Iron Leviathan Harpoon",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Nomad Chain",
+    "name": "Chaîne nomade",
     "type": "equipment",
     "img": "icons/svg/item-bag.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>NOMAD CHAIN (FETISH •••)</p><p>Just a small trinket or talisman, but it marks the steed as having an owner.</p><p>Effect: An Uratha with the Ward the Wolf’s Den Warding Facet can settle into the driver’s seat of the vehicle and use the Facet for a modified result, targeting the vehicle itself. For the rest of the month the vehicle is warded — the fetish adds the werewolf’s Glory Renown to dice pools and values to contest, resist or withstand supernatural effects from anyone other than the wielder. If an effect outright destroys or incapacitates the vehicle, the wielder may spend one point of Essence and suffer one point of aggravated damage to nullify it entirely.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 85</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Fétiche •••</strong></p><p>Un simple talisman ou gri-gri, mais qui marque la monture d’acier comme propriété de son maître.</p><p><strong>Effet :</strong> Un Uratha possédant la Facette <em>Protéger la tanière du loup</em> (<em>Ward the Wolf’s Den</em>) peut s’installer au volant d’un véhicule et l’appliquer directement à celui-ci. Pour le reste du mois, le véhicule est protégé : le Fétiche ajoute le Renom de Gloire du loup-garou aux jets et valeurs servant à contester ou résister aux effets surnaturels émanant d’autres que son porteur. Si un effet détruit ou immobilise le véhicule, le porteur peut dépenser 1 Essence et subir 1 dégât aggravé pour annuler entièrement cet effet.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 85 — Nomad Chain</em></p></div>",
       "availability": 0,
       "equipped": false,
       "isMagical": true,
@@ -86,17 +86,17 @@
         "sourceBook": "The Pack",
         "sourcePage": 85,
         "originalName": "Nomad Chain",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Roadkiller",
+    "name": "Tueur de la route",
     "type": "equipment",
     "img": "icons/svg/item-bag.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>ROADKILLER (FETISH ••••)</p><p>Roadkillers are hungry, angry vehicles whose headlights glare in the night.</p><p>Effect: A Roadkiller is a vehicle fetish that inflicts twice the normal damage from hitting characters or objects. If a Roadkiller wrecks another vehicle by ramming it, the fetish regenerates any Structure that it has lost. Who’s afraid of the big bad wolf, a voice croons through the darkness. The woman’s head twists round impossibly on her neck, long black hair hanging wet with her victim’s blood; lips peel back from savage teeth and she hisses at the shape moving through the gloom. Something’s wrong, the mortal doesn’t whimper or recoil; he just laughs. What, you’re gonna scare me to death? Let me show you real fear. The Lodge of the Screaming Moon seek to master fear itself. Fear is weakness, and weakness is unacceptable. The true predator does not hesitate before even the most awful of prey. Adherents work to purge themselves of fear, to turn themselves into apex predators beneath whom all other horrors of the night must quiver and shake. Screaming Moon banshees take creatures of fear and terror as their sacred prey. Fear-spirits and their Claimed, sadistic serial killers, phantasms that literally scare people to death and other such horrors are all holy quarry for the Lodge. Hunting and slaying these beings is proof that the banshee is an apex predator and that her will is stronger than the hor ror that the prey wields. A disturbing amount of Screaming Moon cultists also take a deep pleasure in bringing down such prey, often terrorizing the victim as much as possible in a gleeful act of retribution. The Screaming Moon recruits most of its cultists from the Bone Shadows and Storm Lords. Some adherents have been terrified or traumatized by abusers or horrors of the night and sworn to never be a victim again. Others crave to be apex predators feared by the very monsters that terrorize others so easily. The bulk of the Lodge is made up of Cahalith, already disposed to being nightmarish hunters. The Forsaken admire the fearlessness of Screaming Moon cultists, but even werewolves can be unsettled by the Lodge’s grotesque terror tactics and cruel playfulness. The Screaming Moon adherent doesn’t want to just bring the prey down — she wants it to feel the same terror it would inflict on others. An initiate into the Lodge undergoes ghastly, charnel rituals to harden her stomach and stiffen her spine. She’s brought into the practice of the kilisu-zithu, girding herself with grim trophies and frightening adornments. The Lodge regularly declares hunts on its own members — banshee Cahalith assault the mind of the sleeping adherent, testing her resolve and dredging up her deepest fears. Those fears are brought before the Lodge to be studied and understood, then given to summoned fear spirits that the banshee can tear asunder in a symbolic defeat of her weakness. The Lodge of the Screaming Moon pays particular heed to dreams. The prepon derance of Cahalith in its ranks leaves the Lodge uncannily prescient; in some regions, banshees gain respect more for being a com munity of prophets and diviners than they do for their talents at the hunt. The Lodge also maintains considerable knowledge of dream-beasts, nightmare plagues, and other phenomena of the realm of sleep.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 85–86</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Fétiche ••••</strong></p><p>Les <em>Roadkillers</em> sont des véhicules affamés et furieux dont les phares percent la nuit.</p><p><strong>Effet :</strong> Un véhicule-Fétiche qui inflige le double des dégâts normaux lorsqu’il percute des personnages ou des objets. S’il détruit un autre véhicule en le percutant, il régénère immédiatement toute la Structure qu’il avait perdue.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 85–86 — Roadkiller</em></p></div>",
       "availability": 0,
       "equipped": false,
       "isMagical": true,
@@ -132,18 +132,18 @@
         "sourceBook": "The Pack",
         "sourcePage": 85,
         "originalName": "Roadkiller",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "",
         "sourceEndPage": 86
       }
     }
   },
   {
-    "name": "Glorious Lyre",
+    "name": "Lyre glorieuse",
     "type": "equipment",
     "img": "icons/svg/item-bag.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>GLORIOUS LYRE (FETISH •••)</p><p>A Glorious Lyre is a work of art simply to look upon; its strings gleam iridescently and always seems slightly aquiver.</p><p>Effect: When the Glorious Lyre is played, anyone other than the musician and Lodge members has their Doors reduced by one against any social maneuvering during the scene. Playing the Glorious Lyre also allows the musician to reflexively engage in a Clash of Wills against any mind-influ encing supernatural powers that affect any listeners who can hear the music, using a dice pool of her Primal Urge + Glory + Expression to counter the effects. Blood on the wind. The hunter sniffs the air and shows her teeth; the prey isn’t far now. She lopes on over the ridge, a dark expanse spilling ahead of her beneath Ay Ata’s silver light, and there it is, hunched amidst a darker smear of flattened grasses. She creeps closer, her approach easily masked by the ghoul’s hungry grunting and slurping. The smell of all that meat stirs the hunter’s own appetite, but she knows she’ll eat soon. It finally senses her too late, when she’s almost on top of it. The thing grins widely in hungry glee. It thinks one lone Ghost Wolf is a meal. She feels no fear; it’s the ghoul who’s about to be dinner. She doesn’t hunt alone any more. The Eaters of the Dead are a young Lodge of Ghost Wolves that has erupted into prominence over the last decade. The Lodge has many adherents across Central Asia, but as the years pass its call spreads farther afield. The Eaters of the Dead promise Ghost Wolves a new brotherhood, a new Tribe, one that will embrace the werewolves cast off or ignored or spat upon by the eight elder Tribes. The Eaters of the Dead are both proud and humble, believing in their sacred and ordained role beneath Asena and Ay Ata — Mother Wolf and Father Moon. The Eaters of the Dead gain shamanic power through transgressing against their sacred nature as predators, consuming carrion and carcasses; the Lodge emphasizes making the most of every kill, leaving nothing to waste. Yet the Eaters of the Dead are still hunters at heart, and take as their sacred prey the hungry dead that would defy the cycle of life and death. The Lodge chase down cannibal horrors, blood-drinking vampires, and other such necromantic fiends, purifying the world of their taint. An Eater of the Dead also hunts prey that other werewolves would feel more comfortable with, but tries to avoid killing humans lest she be forced to eat the prey to meet her Ban. This perversely has given the Lodge a reputation for cruelty, because the erboru maim and cripple human prey to ensure they are no longer a threat. The Lodge was founded by an elder Mongolian Rahu named Dorj Tserendjav, who stumbled upon a trove of ancient relics that he claimed dated back to Pangaea and held evidence of other Firstborn, children of the Great Predator now forgotten. According to Dorj, traces of one of these lost Firstborn existed somewhere on the steppes, a ravening wolf-spirit that would welcome followers. For a long time, the ‘Lodge’ was nothing more than a loose collection of like-minded Ghost Wolves under the guidance of Dorj, but in 2004 an excavation in a remote area of Mongolia unearthed what the Lodge had been searching for — what the Eaters of the Dead claim to be Ravening Wolf. Now, the Lodge is bound under the spirit’s totemic patronage, and it welcomes all Ghost Wolves to its banner.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 89–90</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Fétiche •••</strong></p><p>Véritable œuvre d’art dont les cordes iridescentes vibrent perpétuellement.</p><p><strong>Effet :</strong> Lorsque la Lyre est jouée, quiconque (hors musicien et membres de la Loge) perd 1 Porte face aux manœuvres sociales durant la scène. Jouer de la Lyre permet aussi d’engager par action réflexe une Confrontation de volontés contre tout pouvoir surnaturel affectant l’esprit d’un auditeur, avec un groupement d’Instinct primal + Gloire + Expression.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 89–90 — Glorious Lyre</em></p></div>",
       "availability": 0,
       "equipped": false,
       "isMagical": true,
@@ -179,18 +179,18 @@
         "sourceBook": "The Pack",
         "sourcePage": 89,
         "originalName": "Glorious Lyre",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "",
         "sourceEndPage": 90
       }
     }
   },
   {
-    "name": "Predator’s Doom",
+    "name": "Perte du prédateur",
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/fetish.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Predator’s Doom (Fetish •••)</strong></p><p>A Lodge of Garm-made fetish weapon, usually in the form of an axe, glaive, or spear.</p><p><strong>Effect:</strong> Uma Suguthkuth can normally only be used with unarmed attacks or natural weapons. A Predator’s Doom is an exception to this, allowing its wielder to use the Uma Suguthkuth fighting style with that weapon.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 83</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Fétiche •••</strong></p><p>Une arme-Fétiche forgée par la Loge de Garm, prenant généralement la forme d’une hache, d’un glaive ou d’une lance.</p><p><strong>Effet :</strong> Le style de combat <em>Uma Suguthkuth</em> ne s’applique normalement qu’aux attaques à mains nues ou aux armes naturelles. Une <em>Perte du prédateur</em> fait exception et permet à son porteur d’employer ce style avec cette arme.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 83 — Predator’s Doom</em></p></div>",
       "availability": 3,
       "equipped": false,
       "isMagical": true,
@@ -226,7 +226,7 @@
         "sourceBook": "The Pack",
         "sourcePage": 83,
         "originalName": "Predator’s Doom",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Loge de Garm",
         "kind": "Fetish",
         "rating": 3

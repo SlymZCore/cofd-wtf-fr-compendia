@@ -1,15 +1,15 @@
 [
   {
-    "name": "Diagnose",
+    "name": "Diagnostic",
     "type": "discipline_power",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Cachexy is the hallmark of the Morbus bloodline. This power detects disease in any person or animal present (including asymptomatic carriers and Kindred carrying a disease). Against a vampire using Obfuscate, resolve with a Clash of Wills (VtR 2e, p. 125).</p><p><strong>Cost:</strong> None | <strong>Dice Pool:</strong> Intelligence + Medicine + Cachexy | <strong>Action:</strong> Instant</p><p><strong>Dramatic Failure:</strong> Receive a completely false or misleading impression of surroundings.</p><p><strong>Failure:</strong> Receive no impression at all.</p><p><strong>Success:</strong> For one scene, sense who in line of sight harbors an infection.</p><p><strong>Exceptional Success:</strong> As above, and identify which diseases are present in surroundings.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 112</em></p></div>",
-      "cost": "None",
-      "discipline": "Cachexy",
+      "description": "<div class=\"cofd-fr-entry\"><p>La Cachexie est la marque de la lignée des Morbus. Ce pouvoir détecte les maladies chez toute personne ou animal présent (y compris les porteurs sains et les vampires contaminés). Contre un vampire dissimulé par Occultation, résolvez par une Confrontation de volontés (VtR 2e, p. 125).</p><p><strong>Coût :</strong> Aucun</p><p><strong>Groupement de dés :</strong> Intelligence + Médecine + Cachexie</p><p><strong>Action :</strong> Instantanée</p><p><strong>Échec critique :</strong> Vous recevez une impression totalement fausse ou trompeuse de votre environnement.</p><p><strong>Échec :</strong> Vous ne percevez rien de particulier.</p><p><strong>Succès :</strong> Pendant une scène, vous savez qui, dans votre champ de vision, porte une infection.</p><p><strong>Succès exceptionnel :</strong> Comme ci-dessus, et vous identifiez précisément quelles maladies sont présentes autour de vous.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 112 — Diagnose</em></p></div>",
+      "cost": "Aucun",
+      "discipline": "Cachexie",
       "level": 1,
-      "action": "Instant",
-      "duration": "One scene",
+      "action": "Instantanée",
+      "duration": "Une scène",
       "dicePool": {
         "value": 0,
         "attributes": [],
@@ -27,22 +27,22 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 112,
         "originalName": "Diagnose",
-        "contentVersion": "0.11.0",
-        "folderPath": "Cachexy"
+        "contentVersion": "0.12.0",
+        "folderPath": "Cachexie"
       }
     }
   },
   {
-    "name": "Contaminate",
+    "name": "Contamination",
     "type": "discipline_power",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Supernaturally contaminate any small object or area (no greater than a square yard) by spilling blood upon it.</p><p><strong>Cost:</strong> 1 Vitae | <strong>Dice Pool:</strong> None | <strong>Action:</strong> Instant | <strong>Duration:</strong> One night</p><p><strong>Effects:</strong> Anyone who touches the object or area with bare skin risks infection. Make a reflexive Stamina roll: failure indicates infection, success indicates resistance. Exceptional success renders the victim immune to supernatural attempts to inflict the same disease. Vampires suffer no symptoms but can act as carriers.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 112</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Permet de contaminer surnaturellement un petit objet ou une surface (maximum 1 m²) en y répandant son sang.</p><p><strong>Coût :</strong> 1 Vitae</p><p><strong>Groupement de dés :</strong> Aucun</p><p><strong>Action :</strong> Instantanée</p><p><strong>Durée :</strong> Une nuit</p><p><strong>Effet :</strong> Quiconque touche l’objet ou la zone à peau nue risque d’être infecté et doit effectuer un jet réflexe de Vigueur : un échec entraîne la contamination, un succès la résistance. Un succès exceptionnel immunise la victime contre toute tentative surnaturelle de lui infliger cette même maladie. Les vampires ne subissent aucun symptôme mais deviennent porteurs.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 112 — Contaminate</em></p></div>",
       "cost": "1 Vitae",
-      "discipline": "Cachexy",
+      "discipline": "Cachexie",
       "level": 2,
-      "action": "Instant",
-      "duration": "One night",
+      "action": "Instantanée",
+      "duration": "Une nuit",
       "dicePool": {
         "value": 0,
         "attributes": [],
@@ -60,22 +60,22 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 112,
         "originalName": "Contaminate",
-        "contentVersion": "0.11.0",
-        "folderPath": "Cachexy"
+        "contentVersion": "0.12.0",
+        "folderPath": "Cachexie"
       }
     }
   },
   {
-    "name": "Inflame",
+    "name": "Inflammation",
     "type": "discipline_power",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Exacerbates an existing illness in a mortal (supernatural or pre-existing). Cannot be used on a single victim more than once at a time.</p><p><strong>Cost:</strong> 1 Vitae | <strong>Dice Pool:</strong> Wits + Survival + Cachexy – target’s Stamina | <strong>Action:</strong> Instant</p><p><strong>Dramatic Failure:</strong> Cures the target’s disease or sends it into remission for the rest of the story.</p><p><strong>Failure:</strong> No effect.</p><p><strong>Success:</strong> Symptoms become unbearable. In addition to any Tilt, the target takes a -2 modifier to all rolls for a number of turns equal to successes rolled.</p><p><strong>Exceptional Success:</strong> As above, and the victim collapses on the first turn, unable to act or defend himself.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 112</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Exacerbe une maladie existante (surnaturelle ou préalable) chez un mortel. Ne peut pas être utilisé plusieurs fois simultanément sur la même victime.</p><p><strong>Coût :</strong> 1 Vitae</p><p><strong>Groupement de dés :</strong> Astuce + Survie + Cachexie − Vigueur de la cible</p><p><strong>Action :</strong> Instantanée</p><p><strong>Échec critique :</strong> Le Morbus guérit la maladie de la cible ou la met en rémission pour le reste de l’histoire.</p><p><strong>Échec :</strong> Aucun effet.</p><p><strong>Succès :</strong> Les symptômes deviennent insupportables. En plus de tout Tilt éventuel, la cible subit un malus de -2 à tous ses jets pendant un nombre de tours égal aux succès obtenus.</p><p><strong>Succès exceptionnel :</strong> Comme ci-dessus, et la victime s’effondre dès le premier tour, incapable d’agir ou de se défendre.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 112 — Inflame</em></p></div>",
       "cost": "1 Vitae",
-      "discipline": "Cachexy",
+      "discipline": "Cachexie",
       "level": 3,
-      "action": "Instant",
-      "duration": "Successes turns",
+      "action": "Instantanée",
+      "duration": "Succès tours",
       "dicePool": {
         "value": 0,
         "attributes": [],
@@ -93,22 +93,22 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 112,
         "originalName": "Inflame",
-        "contentVersion": "0.11.0",
-        "folderPath": "Cachexy"
+        "contentVersion": "0.12.0",
+        "folderPath": "Cachexie"
       }
     }
   },
   {
-    "name": "Plague-Bearer",
+    "name": "Porteur de peste",
     "type": "discipline_power",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Strategic use of this power can bring a city to its knees.</p><p><strong>Cost:</strong> 1 Vitae per turn | <strong>Dice Pool:</strong> Intelligence + Medicine + Cachexy | <strong>Action:</strong> Instant</p><p><strong>Dramatic Failure:</strong> Infects no one; cannot use any Cachexy powers until next sunset.</p><p><strong>Failure:</strong> Infects no one; cannot use Plague-Bearer again until next sunset.</p><p><strong>Success:</strong> Infect up to three mortals or one vampire with a chosen disease per success rolled, within 10 yards per dot of Stamina. On subsequent turns, continue infecting the same number of new victims while moving up to Speed (cannot speak or take complex actions).</p><p><strong>Exceptional Success:</strong> No additional effect beyond infecting a staggering number of targets.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 112</em></p></div>",
-      "cost": "1 Vitae per turn",
-      "discipline": "Cachexy",
+      "description": "<div class=\"cofd-fr-entry\"><p>L’usage stratégique de ce pouvoir peut mettre une ville entière à genoux.</p><p><strong>Coût :</strong> 1 Vitae par tour</p><p><strong>Groupement de dés :</strong> Intelligence + Médecine + Cachexie</p><p><strong>Action :</strong> Instantanée</p><p><strong>Échec critique :</strong> N’infecte personne et interdit l’usage de tout pouvoir de Cachexie jusqu’au prochain coucher de soleil.</p><p><strong>Échec :</strong> N’infecte personne et interdit de réutiliser <em>Porteur de peste</em> jusqu’au prochain coucher de soleil.</p><p><strong>Succès :</strong> Infecte jusqu’à 3 mortels ou 1 vampire par succès obtenu avec une maladie choisie, dans un rayon de 10 mètres par point de Vigueur. Aux tours suivants, continue d’infecter le même nombre de nouvelles victimes tout en pouvant marcher jusqu’à sa Vitesse (sans parler ni accomplir d’action complexe).</p><p><strong>Succès exceptionnel :</strong> Aucun effet supplémentaire au-delà du nombre considérable de victimes.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 112 — Plague-Bearer</em></p></div>",
+      "cost": "1 Vitae par tour",
+      "discipline": "Cachexie",
       "level": 4,
-      "action": "Instant",
-      "duration": "Maintained",
+      "action": "Instantanée",
+      "duration": "Maintenue",
       "dicePool": {
         "value": 0,
         "attributes": [],
@@ -126,22 +126,22 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 112,
         "originalName": "Plague-Bearer",
-        "contentVersion": "0.11.0",
-        "folderPath": "Cachexy"
+        "contentVersion": "0.12.0",
+        "folderPath": "Cachexie"
       }
     }
   },
   {
-    "name": "Accelerate Disease",
+    "name": "Accélérer la maladie",
     "type": "discipline_power",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/discipline.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Calls out to the infected blood of a mortal victim and powers it with magic, potentially killing him in minutes. Does not work on Kindred.</p><p><strong>Cost:</strong> 1 Willpower | <strong>Dice Pool:</strong> Wits + Survival + Cachexy – target’s Stamina | <strong>Action:</strong> Instant</p><p><strong>Dramatic Failure:</strong> Cures the target’s disease or sends it into remission for the rest of the story.</p><p><strong>Failure:</strong> No effect.</p><p><strong>Success:</strong> The victim takes 1 point of lethal damage per success rolled.</p><p><strong>Exceptional Success:</strong> As above, and the victim collapses in the first turn, unable to take any actions or defend themselves.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 113</em></p></div>",
-      "cost": "1 Willpower",
-      "discipline": "Cachexy",
+      "description": "<div class=\"cofd-fr-entry\"><p>Invoque le sang infecté d’une victime mortelle et l’alimente par la magie du sang, risquant de la tuer en quelques minutes. Sans effet sur les vampires.</p><p><strong>Coût :</strong> 1 Volonté</p><p><strong>Groupement de dés :</strong> Astuce + Survie + Cachexie − Vigueur de la cible</p><p><strong>Action :</strong> Instantanée</p><p><strong>Échec critique :</strong> Le Morbus guérit la maladie de la cible ou la met en rémission pour le reste de l’histoire.</p><p><strong>Échec :</strong> Aucun effet.</p><p><strong>Succès :</strong> La victime subit 1 dégât létal par succès obtenu.</p><p><strong>Succès exceptionnel :</strong> Comme ci-dessus, et la victime s’effondre dès le premier tour, incapable d’agir ou de se défendre.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 113 — Accelerate Disease</em></p></div>",
+      "cost": "1 Volonté",
+      "discipline": "Cachexie",
       "level": 5,
-      "action": "Instant",
-      "duration": "Instant",
+      "action": "Instantanée",
+      "duration": "Instantanée",
       "dicePool": {
         "value": 0,
         "attributes": [],
@@ -159,8 +159,8 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 113,
         "originalName": "Accelerate Disease",
-        "contentVersion": "0.11.0",
-        "folderPath": "Cachexy"
+        "contentVersion": "0.12.0",
+        "folderPath": "Cachexie"
       }
     }
   }

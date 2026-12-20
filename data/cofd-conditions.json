@@ -94,7 +94,7 @@
     "type": "condition",
     "img": "icons/svg/aura.svg",
     "system": {
-      "description": "<p>Votre personnage a établi un lien profond avec un animal. Elle bénéficie de <strong>+2 à tous les jets visant à influencer ou persuader cet animal</strong>. En présence de votre personnage, l’animal peut ajouter le score de <strong>Dressage</strong> de celui-ci à ses jets pour résister à la coercition ou à la peur. L’animal peut également ajouter une fois le score de Dressage de votre personnage à un jet de dés.</p><p><strong>Compétence exemple :</strong> Dressage.</p><p><strong>Résolution :</strong> L’animal lié meurt.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 288 — BONDED</em></p>",
+      "description": "<p>Votre personnage a établi un lien profond avec un animal. Elle bénéficie de <strong>+2 à tous les jets visant à influencer ou persuader cet animal</strong>. En présence de votre personnage, l’animal peut ajouter le score de <strong>Animaux</strong> de celui-ci à ses jets pour résister à la coercition ou à la peur. L’animal peut également ajouter une fois le score d’Animaux de votre personnage à un jet de dés.</p><p><strong>Compétence exemple :</strong> Animaux.</p><p><strong>Résolution :</strong> L’animal lié meurt.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 288 — BONDED</em></p>",
       "isPersistent": false,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -184,7 +184,7 @@
     "type": "condition",
     "img": "icons/svg/aura.svg",
     "system": {
-      "description": "<p>Votre personnage souffre d’une dépendance. Privée de ce dont elle dépend, elle ne parvient ni à se concentrer ni à se maîtriser. Retirez <strong>un dé</strong> de ses réserves basées sur la <strong>Vigueur, la Résolution et le Sang-froid</strong>. Cela n’affecte pas les Traits dérivés ; seuls les jets utilisant ces Attributs sont concernés.</p><p>Un personnage souffrant d’une addiction peut prendre cette Condition comme Condition persistante.</p><p><strong>Résolution :</strong> S’abandonner au Vice dont le personnage est privé ; suivre une thérapie.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 288 — DEPRIVED</em></p>",
+      "description": "<p>Votre personnage souffre d’une dépendance. Privée de ce dont elle dépend, elle ne parvient ni à se concentrer ni à se maîtriser. Retirez <strong>un dé</strong> de ses réserves basées sur la <strong>Vigueur, la Résolution et le Calme</strong>. Cela n’affecte pas les Traits dérivés ; seuls les jets utilisant ces Attributs sont concernés.</p><p>Un personnage souffrant d’une addiction peut prendre cette Condition comme Condition persistante.</p><p><strong>Résolution :</strong> S’abandonner au Vice dont le personnage est privé ; suivre une thérapie.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 288 — DEPRIVED</em></p>",
       "isPersistent": false,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -244,7 +244,7 @@
     "type": "condition",
     "img": "icons/svg/aura.svg",
     "system": {
-      "description": "<p>Quelque chose de terrible s’est produit et, plutôt que de l’affronter ou de le laisser vous briser, votre esprit l’a rejeté. Vous êtes sujet à des pertes de connaissance et à des périodes de temps manquantes.</p><p>Chaque fois que les circonstances ressemblent trop à la situation qui a provoqué cette Condition, le joueur effectue un jet de <strong>Résolution + Sang-froid</strong>. En cas d’échec, le Conteur contrôle votre personnage pendant la scène suivante ; livré à lui-même, celui-ci cherche à éviter le conflit et à quitter les lieux.</p><p><strong>Résolution :</strong> Vous subissez les effets de cette Condition. Si vous regagnez un point d’Intégrité, perdez un autre point d’Intégrité ou obtenez un succès exceptionnel à un point de rupture, vous pouvez vous débarrasser de cette Condition.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 289 — FUGUE</em></p>",
+      "description": "<p>Quelque chose de terrible s’est produit et, plutôt que de l’affronter ou de le laisser vous briser, votre esprit l’a rejeté. Vous êtes sujet à des pertes de connaissance et à des périodes de temps manquantes.</p><p>Chaque fois que les circonstances ressemblent trop à la situation qui a provoqué cette Condition, le joueur effectue un jet de <strong>Résolution + Calme</strong>. En cas d’échec, le Conteur contrôle votre personnage pendant la scène suivante ; livré à lui-même, celui-ci cherche à éviter le conflit et à quitter les lieux.</p><p><strong>Résolution :</strong> Vous subissez les effets de cette Condition. Si vous regagnez un point d’Intégrité, perdez un autre point d’Intégrité ou obtenez un succès exceptionnel à un point de rupture, vous pouvez vous débarrasser de cette Condition.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 289 — FUGUE</em></p>",
       "isPersistent": true,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -274,7 +274,7 @@
     "type": "condition",
     "img": "icons/svg/aura.svg",
     "system": {
-      "description": "<p>Votre personnage éprouve un sentiment profond de culpabilité et de remords. Cette Condition apparaît couramment après un jet de point de rupture réussi.</p><p>Tant qu’elle l’affecte, il subit <strong>−2 aux jets de Résolution ou de Sang-froid</strong> effectués pour se défendre contre des jets de <strong>Subterfuge, Empathie ou Intimidation</strong>.</p><p><strong>Résolution :</strong> Le personnage répare ce qu’il a fait ; il avoue ses crimes.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 289 — GUILTY</em></p>",
+      "description": "<p>Votre personnage éprouve un sentiment profond de culpabilité et de remords. Cette Condition apparaît couramment après un jet de point de rupture réussi.</p><p>Tant qu’elle l’affecte, il subit <strong>−2 aux jets de Résolution ou de Calme</strong> effectués pour se défendre contre des jets de <strong>Subterfuge, Empathie ou Intimidation</strong>.</p><p><strong>Résolution :</strong> Le personnage répare ce qu’il a fait ; il avoue ses crimes.</p><hr><p class=\"cofd-fr-source\"><em>Source : Chronicles of Darkness, p. 289 — GUILTY</em></p>",
       "isPersistent": false,
       "isClarity": false,
       "statusVisibility": "Owner",

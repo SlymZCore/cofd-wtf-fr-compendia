@@ -1,10 +1,10 @@
 [
   {
-    "name": "Rite of Delusion",
+    "name": "Rite de l’illusion",
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Closed Rite — Parangelía Seth</strong></p><p>The sorcerers take a material resembling something of value — whether crystals, iron pyrite, or similar — and crush it to powder. The powder is imbibed when mixed with waters from the Blue Nile, with no food or other liquids passing the drinkers’ lips until three sunrises have come and gone.</p><p>The sorcerers can then present items of the same material to non-cult members, and gain 2 dots in Manipulation when attempting to convince others of the material’s veracity. Arisen intervention in the ritual typically takes the form of donating Ren, making the item physically change in appearance to undeniably be called “gold,” “diamonds,” or whatever is sought. Ren also grants the sorcerers an additional point of Manipulation. The effects of the rite last until a further three sunrises have passed.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 34–35</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Rite fermé — Parangelía Seth</strong></p><p>Les sorciers réduisent en poudre un matériau ressemblant à une matière précieuse (cristaux, pyrite de fer ou équivalent). La poudre est mélangée à l’eau du Nil Bleu et bue sans absorber aucun autre aliment ni liquide pendant trois levers de soleil.</p><p>Les sorciers peuvent alors présenter des objets faits du même matériau à des personnes étrangères au culte et bénéficient de +2 points en Manipulation pour les convaincre de leur authenticité. Si un Éternel donne 1 point de <em>Ren</em>, l’objet change physiquement d’apparence pour devenir indiscutablement de l’or, du diamant ou la matière recherchée, et confère +1 point de Manipulation supplémentaire. L’effet dure jusqu’aux trois levers de soleil suivants.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 34–35 — Rite of Delusion</em></p></div>",
       "availability": 0,
       "equipped": false,
       "isMagical": true,
@@ -40,18 +40,18 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 34,
         "originalName": "Rite of Delusion",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Parangelía Seth",
         "sourceEndPage": 35
       }
     }
   },
   {
-    "name": "Rite of Piety",
+    "name": "Rite de piété",
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Closed Rite — Parangelía Seth</strong></p><p>From the fall of a moonless night until dawn, the sorcerer prostrates himself before an image of one of the Arisen, or one of the Deathless themselves. Once the sun’s disk separates from the horizon, the sorcerer bleeds himself (for 1 lethal damage) into a receptacle, and offers it to the image or mummy.</p><p>In return, the sorcerer is immune to the effects of Sybaris for the next lunar month, but cannot acquire Sybaritic Omens (Mummy: The Curse, pp. 149–150). If one of the Arisen contributes a point of Ba, the sorcerer can do so, and recovers all spent Willpower as well.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 35</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Rite fermé — Parangelía Seth</strong></p><p>De la tombée d’une nuit sans lune jusqu’à l’aube, le sorcier se prosterne devant l’effigie d’un Éternel ou devant une momie en personne. Dès que le disque solaire quitte l’horizon, il se saigne (1 dégât létal) dans un récipient qu’il offre à l’image ou à la momie.</p><p>En retour, le sorcier est immunisé contre les effets du <em>Sybaris</em> pour le mois lunaire à venir, mais ne peut plus recevoir de Présages sybaritiques (<em>Mummy: The Curse</em>, p. 149–150). Si un Éternel contribue 1 point de <em>Ba</em>, le sorcier conserve la possibilité d’en recevoir et récupère en outre toute sa Volonté dépensée.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 35 — Rite of Piety</em></p></div>",
       "availability": 0,
       "equipped": false,
       "isMagical": true,
@@ -87,17 +87,17 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 35,
         "originalName": "Rite of Piety",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Parangelía Seth"
       }
     }
   },
   {
-    "name": "Rite of the Sacred Flood",
+    "name": "Rite de la crue sacrée",
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Closed Rite — Parangelía Seth</strong></p><p>The Parangelía Seth’s version requires the sacrifice of a man who has fathered children. Officiants castrate the victim, drown him in an urn bearing the image of Osiris, and drink the bloody, death-fouled water.</p><p>This confers the ability to channel Pillar points from a Vestige or other inanimate object with Pillar ratings into a rite, or from a mummy who willingly allows them to be channeled, whether or not she knows the intentions of the rite into which it will be channeled. The benefit lasts until the next full moon. If one of the Arisen contributes a point of Ren, the sorcerer can channel two Pillar points to replace two elements from a rite upon one other rite cast while the Sacred Flood remains in effect (at most one per month).</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 35</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Rite fermé — Parangelía Seth</strong></p><p>La version de la Parangelía Seth exige le sacrifice d’un homme ayant engendré des enfants. Les officiants émasculent la victime, la noient dans une urne portant l’effigie d’Osiris et boivent l’eau sanglante souillée par la mort.</p><p>Ce rite permet de canaliser des points de Pilier depuis un Vestige, un objet inanimé doté d’un score de Pilier, ou une momie consentante, vers un autre rite. Le bénéfice dure jusqu’à la prochaine pleine lune. Si un Éternel contribue 1 point de <em>Ren</em>, le sorcier peut canaliser deux points de Pilier pour remplacer deux éléments d’un autre rite accompli pendant la durée d’effet (au maximum une fois par mois), sans augmenter autrement sa puissance.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 35 — Rite of the Sacred Flood</em></p></div>",
       "availability": 0,
       "equipped": false,
       "isMagical": true,
@@ -133,17 +133,17 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 35,
         "originalName": "Rite of the Sacred Flood",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Parangelía Seth"
       }
     }
   },
   {
-    "name": "Rite of Seeding",
+    "name": "Rite des semailles",
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Closed Rite — Parangelía Seth</strong></p><p>A storm must be raging as a priest or holy man caught by the cult is held in place on the banks of the Nile by sorcerers. Pieces of the priest are dismembered, and used to lure crocodiles to his location. Prior to death by being devoured, the priest must be drowned in Nile water; the only segment of him which needs to be retained is his penis, which is mummified and buried on the eastern slopes of a hill.</p><p>Providing a male and female copulate over the burial spot at sunrise, their chances of conception are increased. If a mummy intervenes in the ritual by lending a point of Ab, conception is guaranteed, and often produces multiple offspring; an additional dot of Presence is granted to the children.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 35–36</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Rite fermé — Parangelía Seth</strong></p><p>Alors qu’une tempête fait rage, un prêtre ou un homme saint capturé est maintenu sur les rives du Nil. Des morceaux de son corps sont découpés pour attirer les crocodiles. Avant d’être dévoré, il doit être noyé dans l’eau du Nil ; seul son pénis est conservé, momifié et enterré sur le versant est d’une colline.</p><p>Si un homme et une femme s’unissent sur la sépulture au lever du soleil, leurs chances de conception augmentent nettement. Si une momie intervient en prêtant 1 point d’<em>Ab</em>, la conception est garantie, produit souvent des naissances multiples et confère +1 point de Présence aux enfants ainsi engendrés.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 35–36 — Rite of Seeding</em></p></div>",
       "availability": 0,
       "equipped": false,
       "isMagical": true,
@@ -179,18 +179,18 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 35,
         "originalName": "Rite of Seeding",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Parangelía Seth",
         "sourceEndPage": 36
       }
     }
   },
   {
-    "name": "Rite of Sovereignty",
+    "name": "Rite de souveraineté",
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Closed Rite — Parangelía Seth</strong></p><p>At the commencement of a solar eclipse, two partaking sorcerers must do battle with one another in a place without cover — such as a hilltop or open field. The contest is fought with bladed weapons or bare hands, the combatants attempting to cut their opposition three times without causing death. As the solar eclipse concludes, one sorcerer must open the throat of the opponent, letting blood in the direction of the revealed sun.</p><p>The victor gains 2 dots of Presence and 2 dots of Intimidation until the next eclipse — which can take months or years to occur. When Arisen oversee this ritual and contribute a point of Ab, the benefits conveyed by the ritual become permanent, and the sorcerer gains an additional dot of Presence. The benefits of this rite do not stack, if performed multiple times.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 36</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Rite fermé — Parangelía Seth</strong></p><p>Au début d’une éclipse solaire, deux sorciers participants doivent s’affronter en un lieu à découvert (sommet de colline ou plaine). Le combat se déroule à l’arme blanche ou à mains nues, chacun tentant de blesser l’autre trois fois sans le tuer. À la fin de l’éclipse, l’un des sorciers doit trancher la gorge de son adversaire en dirigeant le jet de sang vers le soleil retrouvé.</p><p>Le vainqueur gagne +2 points en Présence et +2 points en Intimidation jusqu’à la prochaine éclipse (des mois ou des années plus tard). Si un Éternel supervise le rite et contribue 1 point d’<em>Ab</em>, les gains deviennent permanents et le sorcier reçoit +1 point de Présence supplémentaire. Les effets ne se cumulent pas.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 36 — Rite of Sovereignty</em></p></div>",
       "availability": 0,
       "equipped": false,
       "isMagical": true,
@@ -226,13 +226,13 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 36,
         "originalName": "Rite of Sovereignty",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Parangelía Seth"
       }
     }
   },
   {
-    "name": "Shackled Lightning",
+    "name": "Foudre enchaînée",
     "type": "werewolf_rite",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/rite.svg",
     "system": {
@@ -246,10 +246,10 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Adapted from the ancient Teresh Rite, the ritemaster summons Sangghullu to contain his fury. These ethereal lightning spirits manifest around the legion’s Aquila.</p><p><strong>Symbols:</strong> Aquilae, Mars, thunder, spears</p><p><strong>Sample Rite:</strong> On the night before a battle, Marisi centurions anoint their faces in wolf-fat and lead their troops in a chant to Mars and their Aquila. As the soldiers beat their spears on their shields they are filled with supernatural calm and unshakable will. (Presence + Occult)</p><p><strong>Cost:</strong> 1 Essence per 10 warded men.</p><p><strong>Action:</strong> Extended (10 successes; one roll per five minutes)</p><p><strong>Success:</strong> The ritemaster is unable to enter Rage or spend Essence. While they remain silent and work together, all troops gain the Indomitable Merit. When he releases the Sangghallu, the troops suffer the Berserk Condition (Werewolf: The Forsaken Second Edition p. 306), and the ritemaster immediately enters Basu-Im.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 80</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Adapté de l’ancien rite des Teresh, ce rite permet au maître du rite d’invoquer des <em>Sangghullu</em> pour contenir sa fureur. Ces esprits éthérés de foudre se manifestent autour de l’Aigle (<em>Aquila</em>) de la légion.</p><p><strong>Symboles :</strong> Aigles légionnaires, Mars, tonnerre, lances.</p><p><strong>Exemple de rite :</strong> La veille d’une bataille, les centurions marisi s’oignent le visage de graisse de loup et guident leurs troupes dans un chant à Mars et à leur Aquila. Tandis que les soldats frappent leurs lances contre leurs boucliers, une sérénité surnaturelle les envahit. (Présence + Occultisme)</p><p><strong>Coût :</strong> 1 Essence pour 10 hommes protégés.</p><p><strong>Action :</strong> Étendue (10 succès ; un jet toutes les 5 minutes).</p><p><strong>Succès :</strong> Le maître du rite ne peut ni entrer en Rage ni dépenser d’Essence. Tant que les troupes restent silencieuses et unies, elles gagnent l’Atout <em>Indomptable</em>. Lorsqu’il libère les <em>Sangghullu</em>, les troupes subissent la Condition <em>Berserk</em> (WtF 2e, p. 306) et le maître du rite entre immédiatement en <em>Basu-Im</em>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 80 — Shackled Lightning</em></p></div>",
       "level": 2,
-      "riteType": "Pack Rite",
-      "action": "Extended"
+      "riteType": "Rite de meute",
+      "action": "Étendue"
     },
     "flags": {
       "cofd-wtf-fr-compendia": {
@@ -257,8 +257,8 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 80,
         "originalName": "Shackled Lightning",
-        "contentVersion": "0.11.0",
-        "folderPath": "Forsaken by Rome"
+        "contentVersion": "0.12.0",
+        "folderPath": "Déchus de Rome"
       }
     }
   }

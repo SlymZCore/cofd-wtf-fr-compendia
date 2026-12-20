@@ -203,7 +203,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Open.</strong> En dépensant <strong>2 Essence</strong>, l’esprit s’applique la Condition <strong>Fettered</strong>. Les êtres vivants ciblés contestent le jet avec <strong>Résolution + Sang-froid + Instinct primal</strong>. En cas de succès, ils acquièrent la Condition <strong>Urged</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — FETTER</em></p></div>"
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Open.</strong> En dépensant <strong>2 Essence</strong>, l’esprit s’applique la Condition <strong>Fettered</strong>. Les êtres vivants ciblés contestent le jet avec <strong>Résolution + Calme + Instinct primal</strong>. En cas de succès, ils acquièrent la Condition <strong>Urged</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — FETTER</em></p></div>"
     },
     "flags": {
       "cofd-wtf-fr-compendia": {
@@ -257,7 +257,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Open.</strong> En dépensant <strong>3 Essence</strong>, l’esprit prend temporairement le contrôle d’un objet, d’un cadavre ou d’une créature, appliquant la Condition <strong>Possessed</strong> à la cible. Les cibles vivantes contestent le jet avec <strong>Résolution + Sang-froid + Instinct primal</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — POSSESS</em></p></div>"
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Open.</strong> En dépensant <strong>3 Essence</strong>, l’esprit prend temporairement le contrôle d’un objet, d’un cadavre ou d’une créature, appliquant la Condition <strong>Possessed</strong> à la cible. Les cibles vivantes contestent le jet avec <strong>Résolution + Calme + Instinct primal</strong>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — POSSESS</em></p></div>"
     },
     "flags": {
       "cofd-wtf-fr-compendia": {
@@ -284,7 +284,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Controlled.</strong> En dépensant <strong>5 Essence</strong>, l’esprit prend définitivement le contrôle d’un objet, d’une créature ou d’un cadavre, appliquant la Condition <strong>Claimed</strong>. Les cibles vivantes contestent le jet avec <strong>Résolution + Sang-froid + Instinct primal</strong>. L’esprit doit posséder les Manifestations <strong>Fetter</strong> et <strong>Possess</strong> pour pouvoir acquérir Claim.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — CLAIM</em></p></div>"
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Nécessite la Condition Controlled.</strong> En dépensant <strong>5 Essence</strong>, l’esprit prend définitivement le contrôle d’un objet, d’une créature ou d’un cadavre, appliquant la Condition <strong>Claimed</strong>. Les cibles vivantes contestent le jet avec <strong>Résolution + Calme + Instinct primal</strong>. L’esprit doit posséder les Manifestations <strong>Fetter</strong> et <strong>Possess</strong> pour pouvoir acquérir Claim.</p><hr><p class=\"cofd-fr-source\"><em>Source : Werewolf: The Forsaken 2e, p. 187 — CLAIM</em></p></div>"
     },
     "flags": {
       "cofd-wtf-fr-compendia": {

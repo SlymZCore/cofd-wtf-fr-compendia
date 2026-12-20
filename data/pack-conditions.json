@@ -1,10 +1,10 @@
 [
   {
-    "name": "Hunting Nature: Human",
+    "name": "Nature de chasse : Humaine",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>The pack values preparation and practice over blind in stinct. It relishes the thrill of a well-executed scheme, where everyone performs their roles as rehearsed, and the prey is overwhelmed and brought low exactly as planned. The pack can spend Experiences to learn, develop, and use Pack Tactics of any dot rating. The pack gains a pool of Willpower points equal to the number of Uratha in the pack each lunar cycle. Any packmate in Hishu or Dalu can spend from this pool instead of their own.</p><p>Possible Sources: Hunting Natures</p><p>Resolution: The pack’s actions and behavior cause a shift in hunting nature at the turn of the next lunar cycle.</p><p>Beat: The pack can sometimes have difficulty with actions that rely on instinct more than reason. When rolling a dice pool using Physical Skills, a character may choose to suffer -2 dice to the roll. If the character fails this roll, she gains a Beat.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 104</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>La meute privilégie la préparation et l’entraînement plutôt que l’instinct aveugle. Elle savoure un plan bien exécuté où chacun joue son rôle comme prévu. La meute peut dépenser de l’Expérience pour apprendre, développer et utiliser des Tactiques de meute de n’importe quel niveau.</p><p>À chaque cycle lunaire, la meute gagne une réserve de Volonté égale au nombre d’Uratha qui la composent. Tout membre sous forme <em>Hishu</em> ou <em>Dalu</em> peut puiser dans cette réserve à la place de la sienne.</p><p><strong>Sources possibles :</strong> Nature de chasse.</p><p><strong>Résolution :</strong> Les actions et le comportement de la meute provoquent un changement de nature de chasse au début du cycle lunaire suivant.</p><p><strong>Battement :</strong> La meute peine parfois avec les actions purement instinctives. Lors d’un jet utilisant une Compétence Physique, un personnage peut choisir de subir -2 dés ; en cas d’échec, il gagne 1 Battement.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 104 — Hunting Nature: Human</em></p></div>",
       "isPersistent": true,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -25,17 +25,17 @@
         "sourceBook": "The Pack",
         "sourcePage": 104,
         "originalName": "Hunting Nature: Human",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Hunting Nature: Wolf",
+    "name": "Nature de chasse : Louve",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>The pack values instinct over reason, the thrill of the chase, and the freedom of acting without the constant need for thought. Every member of the pack knows what to do and when to do it. The pack can use spontaneous Pack Tactics, and create and use tactics up to three dots. The pack gains a pool of Willpower points equal to the number of Uratha in the pack each lunar cycle. Any packmate in Urshul or Urhan can spend from this pool. The pack can’t use tactics greater than three dots even if previously purchased with Experiences; they’ve lost the connection between complex, rehearsed plans and action.</p><p>Possible Sources: Hunting Natures</p><p>Resolution: The pack’s actions and behavior causes a shift in hunting nature at the turn of the next lunar cycle.</p><p>Beat: The pack can sometimes have difficulty with actions that rely on reason more than instinct. When rolling a dice pool using Mental Skills, a character may choose to suffer -2 dice to the roll. If the character fails this roll, he gains a Beat.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 104</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>La meute privilégie l’instinct sur la raison, le frisson de la poursuite et la liberté d’agir sans réfléchir. Elle peut utiliser des Tactiques de meute spontanées et créer ou utiliser des tactiques jusqu’à 3 points. Elle ne peut plus employer les tactiques de 4 ou 5 points, même si elles ont été achetées avec de l’Expérience.</p><p>À chaque cycle lunaire, la meute gagne une réserve de Volonté égale au nombre d’Uratha qui la composent, utilisable par tout membre sous forme <em>Urshul</em> ou <em>Urhan</em>.</p><p><strong>Sources possibles :</strong> Nature de chasse.</p><p><strong>Résolution :</strong> Les actions et le comportement de la meute provoquent un changement de nature de chasse au début du cycle lunaire suivant.</p><p><strong>Battement :</strong> La meute peine parfois avec les actions fondées sur la raison. Lors d’un jet utilisant une Compétence Mentale, un personnage peut choisir de subir -2 dés ; en cas d’échec, il gagne 1 Battement.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 104 — Hunting Nature: Wolf</em></p></div>",
       "isPersistent": true,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -56,17 +56,17 @@
         "sourceBook": "The Pack",
         "sourcePage": 104,
         "originalName": "Hunting Nature: Wolf",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Hunting Nature: Werewolf",
+    "name": "Nature de chasse : Loup-garou",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>The pack has incorporated the strengths of both wolf and human into its hunting. It relishes the thrill of instinctive free action, as much as the joy of a well-executed scheme. The pack can spend Experiences to learn, develop, and use tactics of any dot rating, but can also spontaneously use tactics with out spending time to develop them. The pack gains a pool of Willpower points equal to the number of Uratha in the pack, which refreshes at each lunar cycle. Any packmate can spend from this pool regardless of form. The pool also gains a point each time a packmate enters Basu-Im, to a maximum of the number of Uratha in the pack. The pack suffers none of the limitations of packs imbal anced towards either human or wolf hunting natures. Prey can sense the predatory nature of these monsters; the pack gains 2 dice to Intimidation rolls.</p><p>Possible Sources: Hunting Natures</p><p>Resolution: The pack’s actions and behavior cause a shift in hunting nature at the turn of the next lunar cycle.</p><p>Beat: The pack’s predatory nature can sit very close to the surface, at times causing unease in those nearby. When rolling a dice pool using a Social Skill (except Intimidate), a character may choose to suffer -2 dice to the roll. If the char acter fails this roll, she gains a Beat.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 104</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>La meute combine les forces du loup et de l’humain. Elle peut acheter et développer des Tactiques de meute de tout niveau avec de l’Expérience, mais aussi les improviser spontanément. Elle ne subit aucune des limitations des natures humaine ou louve.</p><p>À chaque cycle lunaire, la meute gagne une réserve de Volonté égale au nombre d’Uratha qui la composent, utilisable sous n’importe quelle forme. Cette réserve regagne 1 point chaque fois qu’un membre entre en <em>Basu-Im</em> (jusqu’au maximum égal au nombre d’Uratha). Les proies sentent la nature prédatrice de la meute : +2 dés aux jets d’Intimidation.</p><p><strong>Sources possibles :</strong> Nature de chasse.</p><p><strong>Résolution :</strong> Les actions et le comportement de la meute provoquent un changement de nature de chasse au début du cycle lunaire suivant.</p><p><strong>Battement :</strong> La nature prédatrice affleure sans cesse. Lors d’un jet utilisant une Compétence Sociale (hors Intimidation), un personnage peut choisir de subir -2 dés ; en cas d’échec, il gagne 1 Battement.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 104 — Hunting Nature: Werewolf</em></p></div>",
       "isPersistent": true,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -87,17 +87,17 @@
         "sourceBook": "The Pack",
         "sourcePage": 104,
         "originalName": "Hunting Nature: Werewolf",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Lost Cohesion",
+    "name": "Cohésion perdue",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>The packmates just can’t seem to communicate properly, or understand each other’s intentions. While suffering this Condition, any dice roll made in the presence of another pack mate suffers a 2-dice penalty. Additionally, actions intended to directly assist other pack members (such as in tactics) suffer a further -2 dice to the roll (for a total of -4).</p><p>Possible Sources: A pack rolling Dramatic Failure when trying to use a pack tactic, or a wolf- or werewolf-Hunting Nature pack failing to spontaneously use a pack tactic</p><p>Resolution: The pack succeeds in using a Pack Tactic.</p><p>Beat: n/a</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 105</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Les membres de la meute ne parviennent plus à communiquer efficacement ni à comprendre leurs intentions mutuelles. Tout jet effectué en présence d’un autre membre de la meute subit un malus de -2 dés. Les actions visant directement à assister un camarade (comme une Tactique de meute) subissent un malus supplémentaire de -2 dés (-4 au total).</p><p><strong>Sources possibles :</strong> Échec critique lors d’une Tactique de meute, ou échec d’utilisation spontanée d’une tactique pour une meute à nature Louve ou Loup-garou.</p><p><strong>Résolution :</strong> La meute réussit à utiliser une Tactique de meute.</p><p><strong>Battement :</strong> S/O.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 105 — Lost Cohesion</em></p></div>",
       "isPersistent": false,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -118,17 +118,17 @@
         "sourceBook": "The Pack",
         "sourcePage": 105,
         "originalName": "Lost Cohesion",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Lost Hunters",
+    "name": "Chasseurs perdus",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>The pack has somehow lost touch with its instincts, feeling out-of-touch with both the wolf and human aspects of its nature. Until a member of the pack exemplifies what the pack stands for, or Luna’s light inspires the pack, every mem ber suffers -2 dice to any roll involving the hunt, protecting territory, or seeking prey.</p><p>Possible Sources: Dramatically failing a Hunting Natures roll.</p><p>Resolution: A pack member achieves an Exceptional Success despite the -2 dice penalty, or the pack’s lunar cycle resets. If this Condition resolves due to Luna’s influence, the pack loses any Hunting Nature for that month.</p><p>Beat: n/a</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 105</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>La meute a perdu le contact avec ses instincts, à la fois loups et humains. Tant qu’un membre n’incarne pas l’idéal de la meute ou que la lumière de Luna ne l’inspire pas, chaque membre subit -2 dés à tout jet lié à la chasse, à la protection du territoire ou à la recherche de proies.</p><p><strong>Sources possibles :</strong> Échec critique sur un jet de Nature de chasse.</p><p><strong>Résolution :</strong> Un membre de la meute réussit un succès exceptionnel malgré le malus de -2 dés, ou le cycle lunaire se réinitialise (dans ce cas, la meute perd toute Nature de chasse pour le mois).</p><p><strong>Battement :</strong> S/O.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 105 — Lost Hunters</em></p></div>",
       "isPersistent": false,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -149,7 +149,7 @@
         "sourceBook": "The Pack",
         "sourcePage": 105,
         "originalName": "Lost Hunters",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }

@@ -14,7 +14,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>By spending 1 Essence and succeeding in a Power + Finesse - Resolve roll, the Maeltinet makes it impossible for the victim to communicate coherently. No matter what method she tries, the victim is unintelligible. Her words are random syllables, her writing or drawing meaningless scribble, and her mimes confusing flailing of limbs. This lasts for the rest of the scene.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 85</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>En dépensant 1 Essence et en réussissant un jet de <strong>Pouvoir + Finesse − Résolution</strong>, le Maeltinet empêche sa victime de communiquer de façon cohérente pour le reste de la scène : paroles réduites à des syllabes incohérentes, écrits illisibles et gestes confus.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 85 — Babel</em></p></div>",
       "reaching": false,
       "isWeapon": false,
       "damage": 0,
@@ -30,13 +30,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 85,
         "originalName": "Babel",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Corrupted Vessel",
+    "name": "Réceptacle corrompu",
     "type": "numen",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
     "system": {
@@ -50,7 +50,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>If a victim suffers Integrity loss within the Maeltinet’s view, the spirit can attempt to possess her as if it used the Possess Manifestation, regardless of whether it normally has that ability. This possession can last longer than a single scene, but ends when the sun next rises or sets. This power has no effect on creatures that follow a Morality other than Integrity.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 85</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Si une victime perd de l’Intégrité en vue du Maeltinet, l’esprit peut tenter de la posséder comme via la Manifestation <em>Possession</em> (même s’il ne la possède pas normalement). Cette possession peut durer au-delà d’une scène mais prend fin au prochain lever ou coucher du soleil. Sans effet sur les créatures n’utilisant pas l’Intégrité.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 85 — Corrupted Vessel</em></p></div>",
       "reaching": false,
       "isWeapon": false,
       "damage": 0,
@@ -66,13 +66,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 85,
         "originalName": "Corrupted Vessel",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Dark Power",
+    "name": "Pouvoir sombre",
     "type": "numen",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
     "system": {
@@ -86,7 +86,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The Maeltinet can offer additional power to any victim within sight, as per the Bale Hound ability of the same name (p. XX).</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 85</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Le Maeltinet peut offrir une puissance corrompue à toute victime en vue, selon la capacité de Chien des Ténèbres du même nom (<em>Shunned by the Moon</em>, p. 38).</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 85 — Dark Power</em></p></div>",
       "reaching": false,
       "isWeapon": false,
       "damage": 0,
@@ -102,13 +102,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 85,
         "originalName": "Dark Power",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Glimpse Of Hell",
+    "name": "Aperçu de l’Enfer",
     "type": "numen",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
     "system": {
@@ -122,7 +122,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The Maeltinet channels nightmares from the collective human psyche to craft a grotesque and horrifying form that imposes a reaction much like Lunacy. Humans exposed to this form must roll Wits + Composure - spirit’s Rank. Roll Results</p><p>Dramatic Failure: The victim suffers -4 on all actions for the remainder of the scene and gains the Atavism, Delusion, or Reception Conditions. The victim is likely to blindly flee or break down before the spirit.</p><p>Failure: The victim suffers -2 on all actions for the remainder of the scene and gains the Guilty, Shaken, or Spooked Condition.</p><p>Success: The victim suffers -2 on all actions for the re mainder of the scene.</p><p>Exceptional Success: The victim suffers no ill effects and may act normally.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 85</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Le Maeltinet façonne une forme grotesque évoquant la Folie lunaire. Les humains exposés lancent <strong>Astuce + Calme − Rang de l’esprit</strong>.</p><p><strong>Échec critique :</strong> -4 à toutes les actions pour la scène et subit la Condition <em>Atavisme</em>, <em>Délire</em> ou <em>Réception</em>.</p><p><strong>Échec :</strong> -2 à toutes les actions pour la scène et subit la Condition <em>Coupable</em>, <em>Ébranlé</em> ou <em>Effrayé</em>.</p><p><strong>Succès :</strong> -2 à toutes les actions pour la scène.</p><p><strong>Succès exceptionnel :</strong> Aucun effet négatif.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 85 — Glimpse Of Hell</em></p></div>",
       "reaching": false,
       "isWeapon": false,
       "damage": 0,
@@ -138,13 +138,13 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 85,
         "originalName": "Glimpse Of Hell",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Perfect Lie",
+    "name": "Mensonge parfait",
     "type": "numen",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
     "system": {
@@ -158,7 +158,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The Maeltinet can convince its victim of any untruth no matter how fanciful, as long as it isn’t directly contradicted by evidence immediately before the victim, or the victim’s own true knowledge. A victim could be convinced that he accidentally shot his wife if he fired a gun into a random crowd without knowing who was present, but not if his wife was standing before him unharmed, or if he hadn’t fired a gun since the last time he had seen his wife. The Maeltinet spends 1 Essence and rolls Power + Finesse - victim’s Composure; success forces the victim to believe the spirit’s untruths for the remainder of the scene.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 85</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>En dépensant 1 Essence et en réussissant <strong>Pouvoir + Finesse − Calme de la victime</strong>, le Maeltinet convainc sa cible de n’importe quelle fausseté (tant qu’elle n’est pas immédiatement contredite par des preuves directes ou son savoir certain) pour le reste de la scène.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 85 — Perfect Lie</em></p></div>",
       "reaching": false,
       "isWeapon": false,
       "damage": 0,
@@ -174,7 +174,7 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 85,
         "originalName": "Perfect Lie",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }

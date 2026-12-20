@@ -1,10 +1,10 @@
 [
   {
-    "name": "Siskur-Dah (Pure)",
+    "name": "Siskur-Dah (Purs)",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Siskur-Dah (Persistent)</strong> — Supplements Werewolf: The Forsaken 2e, p. 310 for Sacred Hunts led by a Pure tribe.</p><p>Your character is on the Siskur-Dah, the Sacred Hunt. She gains a specific benefit depending on the ritemaster’s tribe.</p><p><strong>Fire-Touched:</strong> Spirits gain a bonus equal to the Uratha’s effective spirit Rank whenever they follow the werewolf’s direct instructions, or when they target the prey in combat or with their powers.</p><p><strong>Ivory Claws:</strong> Sense the familial or community relationships anyone encountered has with the prey. Direct blood relations suffer a penalty equal to the Uratha’s Primal Urge when attempting to block, hinder, or refuse information to the werewolf.</p><p><strong>Predator Kings:</strong> Gain Influence over the natural world equal to effective spirit Rank. Spend Essence to use Influence Effects as a spirit (WtF 2e, p. 186–187), rolling Strength + Primal Urge in place of Power + Finesse.</p><p><strong>Possible Sources:</strong> The Sacred Hunt rite, or being personally blessed by a Firstborn.</p><p><strong>Resolution:</strong> The prey is brought down (a kill is not necessary) or the pack breaks off the Siskur-Dah by taking significant actions towards ends other than the hunt.</p><p><strong>Beat:</strong> Your character achieves an exceptional success on an action involving the prey.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 79</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Siskur-Dah (Persistante)</strong> — Complète <em>Werewolf: The Forsaken 2e</em>, p. 310 pour les Chasses sacrées menées par une tribu des Purs.</p><p>Votre personnage participe au <em>Siskur-Dah</em>, la Chasse sacrée. Il gagne un bénéfice spécifique selon la tribu du maître du rite.</p><p><strong>Touchés-par-le-Feu (<em>Fire-Touched</em>) :</strong> Les esprits gagnent un bonus égal au Rang spirituel effectif de l’Uratha lorsqu’ils suivent ses ordres directs ou ciblent la proie au combat ou avec leurs pouvoirs.</p><p><strong>Griffes d’Ivoire (<em>Ivory Claws</em>) :</strong> Permet de sentir les liens familiaux ou communautaires unissant quiconque rencontré à la proie. Les parents de sang directs subissent un malus égal à l’Instinct primal de l’Uratha lorsqu’ils tentent de l’entraver ou de lui refuser des informations.</p><p><strong>Rois Prédateurs (<em>Predator Kings</em>) :</strong> Confère une Influence sur le monde naturel égale au Rang spirituel effectif. Permet de dépenser de l’Essence pour utiliser des effets d’Influence comme un esprit (WtF 2e, p. 186–187), en lançant Force + Instinct primal à la place de Pouvoir + Finesse.</p><p><strong>Sources possibles :</strong> Rite de la Chasse sacrée, ou bénédiction directe d’un Premier-Né.</p><p><strong>Résolution :</strong> La proie est abattue (la tuer n’est pas indispensable) ou la meute abandonne la chasse pour se consacrer à d’autres objectifs majeurs.</p><p><strong>Battement :</strong> Votre personnage obtient un succès exceptionnel sur une action impliquant la proie.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 79 — Siskur-Dah (Pure)</em></p></div>",
       "isPersistent": true,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -25,8 +25,8 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 79,
         "originalName": "Siskur-Dah (Pure)",
-        "contentVersion": "0.11.0",
-        "folderPath": "Forsaken by Rome"
+        "contentVersion": "0.12.0",
+        "folderPath": "Déchus de Rome"
       }
     }
   }

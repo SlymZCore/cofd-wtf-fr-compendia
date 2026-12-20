@@ -4,7 +4,7 @@
     "type": "merit",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Svikiro (•••)</p><p>Prerequisite: Resolve •••, Composure •••, Awakened or Sleepwalker</p><p>Effect: Your character is a medium among the Shona. He cannot suffer the Claimed Condition, and you may purchase Social Merits to represent the relationships he has forged with ephemeral entities. Choose wamasikati or wedzinza when you purchase this Merit. A wamasikati has successfully attracted the attention of one or more shavi or foreign varoyi. She has the Resonant or Anchor Condition when interacting with any ephemeral entity and can sense the presence of these beings if they are within five yards. The wamasikati can spend a point of Willpower to gain the Open Condition with regards to an ephemeral entity within five yards. This Condition lasts until she ends it by spending a point of Willpower. A wedzinza has been chosen by one or more of his ancestors to convey their will to the living. He has the Open Condition when interacting with the ghost of anyone from his mutupo. The wedzinza may spend a point of Willpower to reduce this to the Anchor or Resonant Condition until she spends another point of Willpower to end this effect. The wedzinza can sense his ancestors and other ghosts of his mutupo within five yards. By spending a point of Willpower, he can communicate with these ghosts even if they are in Twilight.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 123–124</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Svikiro (•••)</strong></p><p><strong>Prérequis :</strong> Résolution •••, Calme •••, Éveillé ou Somnambule</p><p><strong>Effet :</strong> Votre personnage est un médium parmi les Shona. Il ne peut pas subir la Condition <em>Possédé définitivement</em> (<em>Claimed</em>) et vous pouvez acheter des Atouts Sociaux pour représenter les relations qu’il a tissées avec des entités éphémères. Choisissez <em>wamasikati</em> ou <em>wedzinza</em> à l’achat de cet Atout.</p><p>Un <em>wamasikati</em> a attiré l’attention d’un ou plusieurs <em>shavi</em> ou <em>varoyi</em> étrangers. Il bénéficie de la Condition <em>Résonant</em> ou <em>Ancre</em> lorsqu’il interagit avec toute entité éphémère et peut percevoir la présence de ces êtres dans un rayon de 5 mètres. En dépensant 1 point de Volonté, il acquiert la Condition <em>Ouvert</em> vis-à-vis d’une entité éphémère située à moins de 5 mètres, jusqu’à ce qu’il y mette fin en dépensant 1 point de Volonté.</p><p>Un <em>wedzinza</em> a été choisi par un ou plusieurs ancêtres pour transmettre leur volonté aux vivants. Il possède la Condition <em>Ouvert</em> lorsqu’il interagit avec le fantôme de quiconque appartient à son <em>mutupo</em>. Il peut dépenser 1 point de Volonté pour ramener cet état à <em>Ancre</em> ou <em>Résonant</em> jusqu’à une nouvelle dépense de Volonté. Il perçoit ses ancêtres et les fantômes de son <em>mutupo</em> à moins de 5 mètres et peut, contre 1 point de Volonté, communiquer avec eux même s’ils sont dans le Crépuscule.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 123–124 — Svikiro</em></p></div>",
       "rating": 3,
       "dicePool": {
         "value": 0,
@@ -23,7 +23,7 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 123,
         "originalName": "Svikiro",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Mwenemutapa",
         "sourceEndPage": 124,
         "meritCategory": "Surnaturels"
@@ -31,11 +31,11 @@
     }
   },
   {
-    "name": "Svikiro Channel",
+    "name": "Canal Svikiro",
     "type": "merit",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Svikiro Channel (• or •••)</p><p>Prerequisite: Svikiro Merit</p><p>Effect: When the svikiro is Fettered, he can communicate with the entity fettered to him. He can also permit the in habiting entity to use its Numina and Influences on a target of his choosing within five yards of him, but this does not compel the entity to do so. At three dots, the svikiro may compel the entity to use one of its Numina or Influences as if they were his own by spending a point of Willpower and defeating the entity on a Resolve + Composure roll contested by its Rank + Resistance. He cannot force the being to violate its Ban or approach its Bane.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 124</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Canal Svikiro (• ou •••)</strong></p><p><strong>Prérequis :</strong> Atout Svikiro</p><p><strong>Effet :</strong> Lorsque le svikiro est <em>Entravé</em> (<em>Fettered</em>), il peut communiquer avec l’entité liée à lui. Il peut aussi l’autoriser à utiliser ses Numina et ses Influences sur une cible de son choix à moins de 5 mètres, sans toutefois pouvoir l’y obliger.</p><p>À •••, le svikiro peut contraindre l’entité à employer l’un de ses Numina ou l’une de ses Influences comme s’il s’agissait des siens en dépensant 1 point de Volonté et en remportant un jet contesté de Résolution + Calme contre Rang + Résistance de l’entité. Il ne peut pas la forcer à violer son Interdit ni à s’approcher de son Fléau.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 124 — Svikiro Channel</em></p></div>",
       "rating": 1,
       "dicePool": {
         "value": 0,
@@ -54,18 +54,18 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 124,
         "originalName": "Svikiro Channel",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Mwenemutapa",
         "meritCategory": "Surnaturels"
       }
     }
   },
   {
-    "name": "Svikiro Ridden",
+    "name": "Chevauché Svikiro",
     "type": "merit",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Svikiro Ridden (• or •••)</p><p>Prerequisite: Svikiro Merit</p><p>Effect: The svikiro remains aware of events while she is Possessed and can communicate telepathically with the entity possessing her, whether to negotiate with the entity or assist it. If she chooses to cooperate with the entity, it does not suffer the usual penalties to actions it takes with her body. With three dots, the svikiro can exert some control over the actions of an ephemeral entity that has possessed him. By spending a point of Willpower and succeeding on a Resolve + Composure roll contested by the possessing entity’s Rank + Resistance, the svikiro can control it as if their roles were reversed. This lasts until the end of the scene unless the ephem eral entity successfully uses the Possession Manifestation on the svikiro or the medium comes into contact with the entity’s Bane. The svikiro cannot force the entity to act in a way that is inimi cal to it, including approaching its Bane or disobeying its Ban.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 124</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Chevauché Svikiro (• ou •••)</strong></p><p><strong>Prérequis :</strong> Atout Svikiro</p><p><strong>Effet :</strong> Le svikiro reste conscient des événements pendant qu’il est <em>Possédé</em> et peut communiquer par télépathie avec l’entité qui le possède, pour négocier ou l’assister. S’il choisit de coopérer, l’entité ne subit pas les malus habituels sur les actions qu’elle entreprend avec son corps.</p><p>À •••, il peut prendre partiellement le contrôle de l’entité qui le possède en dépensant 1 point de Volonté et en remportant un jet contesté de Résolution + Calme contre Rang + Résistance de l’entité. L’effet dure jusqu’à la fin de la scène, sauf si l’entité réutilise avec succès la Manifestation <em>Possession</em> sur lui ou si le médium entre en contact avec le Fléau de l’entité. Il ne peut pas l’obliger à agir contre sa nature, à s’approcher de son Fléau ni à enfreindre son Interdit.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 124 — Svikiro Ridden</em></p></div>",
       "rating": 1,
       "dicePool": {
         "value": 0,
@@ -84,7 +84,7 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 124,
         "originalName": "Svikiro Ridden",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Mwenemutapa",
         "meritCategory": "Surnaturels"
       }
@@ -95,7 +95,7 @@
     "type": "merit",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Svikiro Nganga (••)</p><p>Prerequisite: Svikiro Merit</p><p>Effect: The svikiro enjoys the benefits of both wamasikati and wedzinza.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 124</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Svikiro Nganga (••)</strong></p><p><strong>Prérequis :</strong> Atout Svikiro</p><p><strong>Effet :</strong> Le svikiro bénéficie à la fois des avantages du <em>wamasikati</em> et du <em>wedzinza</em>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 124 — Svikiro Nganga</em></p></div>",
       "rating": 2,
       "dicePool": {
         "value": 0,
@@ -114,18 +114,18 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 124,
         "originalName": "Svikiro Nganga",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Mwenemutapa",
         "meritCategory": "Surnaturels"
       }
     }
   },
   {
-    "name": "Ritual Sorcerer",
+    "name": "Sorcier rituel",
     "type": "merit",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Mental Merit: Ritual Sorcerer (••••)</strong></p><p>Your character has studied the magical secrets of the world, knows of rituals to evoke them, and, with time and effort, can learn them.</p><p><strong>Prerequisite:</strong> Must be truly alive, and not Lifeless, Deathless, a ghost, or undead. Must have witnessed something ordinarily inexplicable, such as a mummy unleashing an Utterance, or a ritual successfully performed by other sorcerers; possess two of Intelligence, Wits, or Resolve at a rating of 4 or higher; possess three Mental Skills at a rating of 4 or higher, one of which must be Occult; have two Specializations in Mental Skills, one of which must be applied to Occult.</p><p><strong>Effect:</strong> The Merit grants Sorcerous Rite slots equal to the character’s Resolve. You may fill one slot with an Open Rite Mastery (gaining +1 to a Mental or Social Attribute while performing an Open Rite and +1 to rolls related to an Open Rite) or use it to teach the character a Closed Rite. Other slots are “open,” waiting to be filled with rites the character encounters during play. Filling a slot during play has no cost, but it is impossible to swap a known rite for a new one. The player can also purchase the Sorcerous Knowledge Merit to acquire additional slots. Note that your character may not invent new Sorcerous Rites without purchasing them with the Merit: Sorcerous Knowledge. He must fill his initial slots by learning rites that have already been invented by others.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 28–29</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Atout Mental : Sorcier rituel (••••)</strong></p><p>Votre personnage a étudié les secrets magiques du monde, connaît des rituels permettant de les invoquer et peut en apprendre de nouveaux avec du temps et des efforts.</p><p><strong>Prérequis :</strong> Être véritablement vivant (ni Sans-vie, ni Éternel, ni fantôme, ni mort-vivant). Avoir été témoin d’un phénomène normalement inexplicable (comme une Déclamation de momie ou un rituel accompli par d’autres sorciers) ; posséder au moins deux Attributs parmi Intelligence, Astuce et Résolution à 4 ou plus ; posséder trois Compétences Mentales à 4 ou plus, dont Occultisme ; avoir deux Spécialités dans des Compétences Mentales, dont une en Occultisme.</p><p><strong>Effet :</strong> Cet Atout octroie un nombre d’emplacements de Rites sorciers égal à la Résolution du personnage. Vous pouvez remplir un emplacement par une <em>Maîtrise de Rite ouvert</em> (+1 à un Attribut Mental ou Social pendant la réalisation d’un Rite ouvert et +1 aux jets liés à ce rite) ou y apprendre un Rite fermé. Les autres emplacements restent « ouverts » et peuvent être comblés gratuitement en jeu lorsqu’un rite est découvert (un rite appris ne peut pas être remplacé). Vous ne pouvez inventer de nouveaux Rites sorciers qu’en achetant l’Atout <em>Connaissance sorcière</em>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 28–29 — Ritual Sorcerer</em></p></div>",
       "rating": 4,
       "dicePool": {
         "value": 0,
@@ -144,7 +144,7 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 28,
         "originalName": "Ritual Sorcerer",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Sorcellerie égyptienne",
         "meritCategory": "Mentaux",
         "sourceEndPage": 29
@@ -152,11 +152,11 @@
     }
   },
   {
-    "name": "Sorcerous Knowledge",
+    "name": "Connaissance sorcière",
     "type": "merit",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Mental Merit: Sorcerous Knowledge (•)</strong></p><p>Your character intensifies her study of sorcery, learning more hidden rituals and secret names. The character can even devise new Closed Rites.</p><p><strong>Prerequisite:</strong> Ritual Sorcerer</p><p><strong>Effect:</strong> Your character acquires a new slot beyond those granted by her Attribute. The slot may be filled with an Open Rite Mastery or Closed Rite. With the Storyteller’s permission, you may invent a new Closed Rite to fill this slot. Slots gained this way are automatically filled, since they represent such specific studies.</p><p><strong>Drawback:</strong> You may purchase this Merit multiple times, up to the number of Occult dots (not counting specialties) your character possesses.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 29</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Atout Mental : Connaissance sorcière (•)</strong></p><p>Votre personnage approfondit son étude de la sorcellerie, découvrant davantage de rituels cachés et de noms secrets, jusqu’à pouvoir concevoir ses propres Rites fermés.</p><p><strong>Prérequis :</strong> Sorcier rituel</p><p><strong>Effet :</strong> Votre personnage gagne un emplacement supplémentaire au-delà de ceux accordés par sa Résolution. Cet emplacement peut être rempli par une <em>Maîtrise de Rite ouvert</em> ou un Rite fermé. Avec l’accord du Conteur, vous pouvez inventer un nouveau Rite fermé pour occuper cet emplacement, qui est immédiatement rempli.</p><p><strong>Inconvénient :</strong> Cet Atout peut être acheté plusieurs fois, dans la limite de votre score d’Occultisme (hors Spécialités).</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 29 — Sorcerous Knowledge</em></p></div>",
       "rating": 1,
       "dicePool": {
         "value": 0,
@@ -175,7 +175,7 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 29,
         "originalName": "Sorcerous Knowledge",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Sorcellerie égyptienne",
         "meritCategory": "Mentaux"
       }

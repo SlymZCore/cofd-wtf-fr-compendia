@@ -1,10 +1,10 @@
 [
   {
-    "name": "The Sha Crown",
+    "name": "La Couronne de Sha",
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>The Sha Crown (Effigy ••)</strong> — Durability 3, Size 2, Structure 5</p><p>The grand achievement of Muthis, a member of the Parangelía Seth sorcerer cult who died shortly after completion of the relic, the Sha Crown is in the style of a Lower Egypt Deshret and made from copper, reeds, leather, and cloth. This red headwear comes with a black, leather mask, bearing the visage of the Set animal.</p><p><strong>Power:</strong> The wearer of the Crown must grasp a mortal with bare hands, and look upon the same mortal through the eyes of the mask. The effigy imparts great heat into the body of the mortal, boiling the victim from the inside out (four points of damage for every turn the mortal remains grappled). Screams, steam, and smoke pour from the victim, adding two dice to any Intimidation rolls made by the Crown’s wearer.</p><p><strong>Curse:</strong> The Arisen continues to radiate intense heat for the next 24 hours after using the relic. Upon contact, a mummy will burn paper or dry wood, damage complex machinery beyond repair, and inflict one point of damage through burning for every turn touching a living creature. The Tef-Aabhi are immune to this penalty.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 36</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>La Couronne de Sha (Effigie ••)</strong> — Solidité 3, Taille 2, Structure 5</p><p>Chef-d’œuvre de Muthis, membre de la Parangelía Seth mort peu après son achèvement, cette couronne rouge de style Deshret (Basse-Égypte) est faite de cuivre, de roseaux, de cuir et de tissu. Elle s’accompagne d’un masque de cuir noir représentant l’animal de Seth.</p><p><strong>Pouvoir :</strong> Le porteur doit saisir un mortel à mains nues et le fixer à travers les yeux du masque. L’effigie insuffle une chaleur intense dans le corps de la victime, la faisant bouillir de l’intérieur (4 points de dégâts par tour tant qu’elle reste agrippée). Les cris, la vapeur et la fumée confèrent +2 dés à tous les jets d’Intimidation du porteur.</p><p><strong>Malédiction :</strong> L’Éternel continue de rayonner une chaleur extrême pendant 24 heures après utilisation. Au contact, il enflamme le papier ou le bois sec, détruit les mécanismes complexes et inflige 1 point de dégât de brûlure par tour à toute créature vivante touchée. Les Tef-Aabhi sont immunisés.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 36 — The Sha Crown</em></p></div>",
       "availability": 2,
       "equipped": false,
       "isMagical": true,
@@ -40,17 +40,17 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 36,
         "originalName": "The Sha Crown",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Reliques"
       }
     }
   },
   {
-    "name": "The Eunuch’s Fertile Lunula",
+    "name": "La Lunule fertile de l’Eunuque",
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>The Eunuch’s Fertile Lunula (Amulet •••)</strong> — Durability 4, Size 2, Structure 6</p><p>This crescent moon shaped pendant is sized to fit a young woman’s or child’s neck, and is marked with multiple vulva engravings around its circumference. Formed of solid gold, it is suspected to originate with the Maa-Kep of Macedonia in the 3rd century BCE.</p><p><strong>Power:</strong> The Lunula must be worn around the neck for the power to work. If the amulet is removed, its effects cease. The user develops the power of fertility transference: if an Arisen wearer has sex with a mortal while wearing the Lunula, the mortal will either be incredibly likely to impregnate or conceive the next time they have sex, or will be guaranteed not to impregnate or conceive for a full year. A baby born via the Lunula bears the features of an ethnic Paionian.</p><p><strong>Curse:</strong> Any but Maa-Kep who use the Lunula run the risk of passing a degenerative sickness (leading to sterility) on to their sexual partner, and guarantee it will be passed to any baby born to their union.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 36–37</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>La Lunule fertile de l’Eunuque (Amulette •••)</strong> — Solidité 4, Taille 2, Structure 6</p><p>Pendentif en or massif en forme de croissant de lune, gravé sur son pourtour de motifs de vulves, probablement créé par les Maa-Kep de Macédoine au IIIe siècle av. J.-C.</p><p><strong>Pouvoir :</strong> Tant qu’elle est portée autour du cou, la Lunule octroie le transfert de fertilité. Si un porteur Éternel s’unit à un mortel, celui-ci devient soit extrêmement susceptible de concevoir/engendrer lors de sa prochaine relation, soit garanti stérile pendant une année complète (au choix du porteur). Tout enfant né grâce à la Lunule présente les traits ethniques païoniens.</p><p><strong>Malédiction :</strong> Quiconque utilise la Lunule sans appartenir aux Maa-Kep risque de transmettre à son partenaire une maladie dégénérative menant à la stérilité, garantie d’être transmise à tout enfant issu de cette union.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 36–37 — The Eunuch’s Fertile Lunula</em></p></div>",
       "availability": 3,
       "equipped": false,
       "isMagical": true,
@@ -86,18 +86,18 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 36,
         "originalName": "The Eunuch’s Fertile Lunula",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Reliques",
         "sourceEndPage": 37
       }
     }
   },
   {
-    "name": "The Isireion Prophecies",
+    "name": "Les Prophéties d’Isireion",
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>The Isireion Prophecies (Text •••••)</strong> — Durability 4, Size 3, Structure 7</p><p>Seventeen papyrus scrolls marked with hieroglyphics telling how the Iremite goddess Esit will manifest in the body of the last pharaoh, and bear a child who shall become Azar in mortal form.</p><p><strong>Power:</strong> When reading every scroll to its conclusion, the reader must succeed on a Resolve + Occult roll, and gains a single point of Sekhem for each success. A single success also moves the consciousness of the reader elsewhere — a dark “future” where the weight of the Judges is lifted. Sekhem gained through reading the Prophecies is only usable in this future with no risk of penalty, and any relics acquired there can be brought back. No mummy can use this relic more than once a month.</p><p><strong>Curse:</strong> The reader is compelled to work towards the Prophecies’ conclusion or subversion (Willpower roll required to resist impulsive action). Resisting the urge to reread them each month takes a Resolve + Composure roll; each extra reading costs 1 dot of Memory upon return. Sesha-Hebsu are immune to all negative aspects.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 37</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Les Prophéties d’Isireion (Texte •••••)</strong> — Solidité 4, Taille 3, Structure 7</p><p>Dix-sept rouleaux de papyrus couverts de hiéroglyphes annonçant comment la déesse irémite Esit se manifestera dans le corps du dernier pharaon pour enfanter Azar sous forme mortelle.</p><p><strong>Pouvoir :</strong> En lisant tous les rouleaux jusqu’au bout, le lecteur effectue un jet de Résolution + Occultisme et gagne 1 point de <em>Sekhem</em> par succès. Un simple succès projette également sa conscience dans un « futur » sombre où le joug des Juges est levé. Le Sekhem acquis ne peut être dépensé que dans ce futur, sans risque de pénalité, et toute relique obtenue là-bas peut être rapportée. Utilisable au maximum une fois par mois.</p><p><strong>Malédiction :</strong> Le lecteur se sent contraint d’œuvrer à l’accomplissement ou au sabotage des Prophéties (jet de Volonté requis pour résister à une action impulsive). Résister à l’envie de relire les rouleaux chaque mois exige un jet de Résolution + Calme ; chaque relecture coûte 1 point de Mémoire au retour. Les Sesha-Hebsu sont immunisés.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 37 — The Isireion Prophecies</em></p></div>",
       "availability": 5,
       "equipped": false,
       "isMagical": true,
@@ -133,17 +133,17 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 37,
         "originalName": "The Isireion Prophecies",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Reliques"
       }
     }
   },
   {
-    "name": "Cerumen of Neb-Imkhu",
+    "name": "Cérumen de Neb-Imkhu",
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Cerumen of Neb-Imkhu (Regia ••)</strong> — Durability 0 (liquid), Size 1, Structure N/A (liquid)</p><p>An adhesive brown substance in a replenishing cask containing six measures. The cask does not refill until bearers consume all six measures.</p><p><strong>Power:</strong> Users activate the Cerumen after consuming it with a Stamina roll to avoid rejecting it. Success grants 9-again on all rolls attempting to convince someone of disloyalty, betrayal, or untrustworthiness. The target of the drinker’s campaign gains the Notoriety Condition (Chronicles of Darkness, p. 290). Failure causes the Cerumen to crawl out on sticky tendrils. Dramatic failure reverses the effect (-2 penalty to convince loyal allies of the truth). Exceptional success grants the Inspired Condition.</p><p><strong>Curse:</strong> Mummies who pronounced their decree before Neb-Imkhu see users as anathematic (Resolve roll to avoid attacking). Drinkers suffer a -3 penalty to Investigation rolls attempting to discover true information regarding an individual. Shuankhsen are unaffected by the curse.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 38</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Cérumen de Neb-Imkhu (Regia ••)</strong> — Solidité 0 (liquide), Taille 1, Structure S/O (liquide)</p><p>Substance brune et visqueuse contenue dans un tonneau qui se régénère une fois ses six doses entièrement consommées.</p><p><strong>Pouvoir :</strong> Après ingestion, le joueur réussit un jet de Vigueur pour éviter le rejet. En cas de succès, il bénéficie du 9-encore sur tous ses jets visant à convaincre quelqu’un d’une déloyauté, d’une trahison ou d’un manque de fiabilité ; la cible visée subit la Condition <em>Mauvaise réputation</em> (<em>Notoriety</em>, CofD, p. 290). En cas d’échec, le cérumen s’échappe en vrilles collantes. Un échec critique inverse l’effet (-2 aux jets pour convaincre ses propres alliés de la vérité). Un succès exceptionnel confère la Condition <em>Inspiré</em>.</p><p><strong>Malédiction :</strong> Les momies ayant prononcé leur décret devant Neb-Imkhu considèrent tout porteur comme un anathème (jet de Résolution pour ne pas attaquer). Les buveurs subissent -3 aux jets d’Investigation visant à découvrir la vérité sur un individu. Les Shuankhsen sont immunisés.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 38 — Cerumen of Neb-Imkhu</em></p></div>",
       "availability": 2,
       "equipped": false,
       "isMagical": true,
@@ -179,17 +179,17 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 38,
         "originalName": "Cerumen of Neb-Imkhu",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Reliques funestes"
       }
     }
   },
   {
-    "name": "Ikhtil’s Carapace",
+    "name": "Carapace d’Ikhtil",
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Ikhtil’s Carapace (Uter ••••)</strong> — Durability 2, Size 14, Structure 16</p><p>The colossal shell of Ikhtil, reclaimed by the Devourer and gifted to the Shuankhsen. Presently rests inside a tomb beneath Alexandria.</p><p><strong>Power:</strong> Static relic activated by spending at least 3 Willpower by three separate users and rolling Manipulation + Occult (6 successes total). Users gain 1 point in Mental Merits for each success after the fifth. If a conflict resulting in over a dozen deaths occurred in Alexandria since the last use, each user also gains 1 point in Physical Merits. These Merits last a number of days equal to total successes divided by the number of users. Exceptional success grants the Inspired Condition; dramatic failure triggers the curse with no benefits.</p><p><strong>Curse:</strong> Mortal users automatically gain the Soulless Condition; Arisen cannot use their Ba and Ka Pillars until descending and awakening again. Shuankhsen are unaffected. Gross murder sprees (72 deaths during the Cleopatran Era, increasing with each use) waive both curses.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 38–39</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Carapace d’Ikhtil (Uter ••••)</strong> — Solidité 2, Taille 14, Structure 16</p><p>Carapace colossale de la créature Ikhtil, récupérée par le Dévoreur et offerte aux Shuankhsen. Repose actuellement dans une tombe sous Alexandrie.</p><p><strong>Pouvoir :</strong> Relique statique activée par la dépense d’au moins 3 points de Volonté par trois utilisateurs distincts, suivie d’un jet de Manipulation + Occultisme (6 succès cumulés). Chaque utilisateur gagne 1 point d’Atouts Mentaux par succès au-delà du cinquième. Si un conflit causant plus d’une douzaine de morts a eu lieu à Alexandrie depuis la dernière utilisation, chacun gagne aussi 1 point d’Atouts Physiques. Ces Atouts durent un nombre de jours égal au total de succès divisé par le nombre d’utilisateurs. Un succès exceptionnel accorde la Condition <em>Inspiré</em> ; un échec critique inflige la malédiction sans aucun bénéfice.</p><p><strong>Malédiction :</strong> Les utilisateurs mortels subissent automatiquement la Condition <em>Sans âme</em> (<em>Soulless</em>) ; les Éternels ne peuvent plus utiliser leurs Piliers Ba et Ka avant leur prochaine Descente et réveil. Les Shuankhsen sont immunisés. Un bain de sang massif (72 morts à l’époque de Cléopâtre, augmentant à chaque usage) annule les deux malédictions.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 38–39 — Ikhtil’s Carapace</em></p></div>",
       "availability": 4,
       "equipped": false,
       "isMagical": true,
@@ -225,18 +225,18 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 38,
         "originalName": "Ikhtil’s Carapace",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Reliques funestes",
         "sourceEndPage": 39
       }
     }
   },
   {
-    "name": "Bleed the Pretender",
+    "name": "Saigner le Prétendant",
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Bleed the Pretender (Seba •)</strong></p><p><strong>Powers:</strong> A mummy bound to this seba finds all offensive Utterances and Affinities unconsciously target sorcerers, no matter their attitude to the mummy. Any time a dice pool is rolled for damage on a power targeting an area or group of people, any damage that would be caused to mundane mortals is instead channeled to any sorcerers in their midst. If the bearer is a sorcerer, they are not targeted.</p><p><strong>Curse:</strong> Carriers appear graceful and kind to mortals (+1 to social rolls with regular mortals), and near-demonic to sorcerers (-2 to social rolls with sorcerers, who instinctively recoil or take aggressive action).</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 39</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Saigner le Prétendant (Seba •)</strong></p><p><strong>Pouvoirs :</strong> Les Déclamations et Affinités offensives de la momie liée à cette seba ciblent inconsciemment les sorciers, quelle que soit son attitude envers eux. Lorsqu’un pouvoir de zone inflige des dégâts, ceux qui auraient dû toucher des mortels ordinaires sont redirigés vers tout sorcier présent au milieu d’eux. Si le porteur est lui-même sorcier, il n’est pas ciblé.</p><p><strong>Malédiction :</strong> Le porteur paraît bienveillant et gracieux aux mortels (+1 aux jets sociaux envers les mortels ordinaires), mais quasi démoniaque aux sorciers (-2 aux jets sociaux envers eux, qui reculent ou attaquent instinctivement).</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 39 — Bleed the Pretender</em></p></div>",
       "availability": 1,
       "equipped": false,
       "isMagical": true,
@@ -272,17 +272,17 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 39,
         "originalName": "Bleed the Pretender",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Seba"
       }
     }
   },
   {
-    "name": "The Sahu Without",
+    "name": "Le Sahu extérieur",
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>The Sahu Without (Seba ••)</strong></p><p><strong>Powers:</strong> Once per session, a mummy or sorcerer linked to this seba may — upon sleeping in a sarcophagus — emerge in a different humanoid body. The previous form remains as a hollowed husk filled with viscous fluid. The new form uses the same number of points as the previous body’s Social Attributes, rearranged into any combination.</p><p><strong>Curse:</strong> Each time the user abandons a husk, she loses 1 dot from any Skill or Attribute, which may only be recovered with future Experiences. Lost abilities linger in Twilight as dim reflections of the user.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 39</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Le Sahu extérieur (Seba ••)</strong></p><p><strong>Pouvoirs :</strong> Une fois par session, une momie ou un sorcier lié à cette seba peut — en dormant dans un sarcophage — émerger dans un corps humanoïde différent. L’ancienne enveloppe subsiste comme une coquille creuse emplie de fluide visqueux. La nouvelle forme possède le même total de points d’Attributs Sociaux, librement redistribués.</p><p><strong>Malédiction :</strong> Chaque fois que le porteur abandonne une enveloppe, il perd 1 point dans une Compétence ou un Attribut au choix (récupérable uniquement avec de l’Expérience). Les capacités perdues subsistent dans le Crépuscule sous forme de pâles reflets de l’utilisateur.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 39 — The Sahu Without</em></p></div>",
       "availability": 2,
       "equipped": false,
       "isMagical": true,
@@ -318,17 +318,17 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 39,
         "originalName": "The Sahu Without",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Seba"
       }
     }
   },
   {
-    "name": "The Unraveling",
+    "name": "Le Démêlage",
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>The Unraveling (Seba •••)</strong></p><p><strong>Powers:</strong> The user must carve her True Name into a mortal, who must survive the mutilation. Whatever Fate had planned for the mummy instead visits the mortal — mundane or magical — until the mortal’s death or until the bearer flays the mortal’s skin and consumes it.</p><p><strong>Curse:</strong> The bearer cannot issue Utterances without access to her True Name. The temakh rages and forces a Memory roll of only two dice once recovered. Fate tends to balance the scales in short order.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 39–40</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Le Démêlage (Seba •••)</strong></p><p><strong>Pouvoirs :</strong> L’utilisateur doit graver son Nom véritable sur un mortel qui doit survivre à la mutilation. Tout ce que le Destin réservait à la momie (favorable ou funeste) s’abat à la place sur le mortel, jusqu’à la mort de celui-ci ou jusqu’à ce que le porteur écorche et consomme sa peau.</p><p><strong>Malédiction :</strong> Le porteur ne peut plus prononcer de Déclamations tant qu’il est séparé de son Nom véritable. Le <em>temakh</em> entre en rage et impose un jet de Mémoire réduit à 2 dés une fois le Nom récupéré. Le Destin tend rapidement à rééquilibrer la balance.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 39–40 — The Unraveling</em></p></div>",
       "availability": 3,
       "equipped": false,
       "isMagical": true,
@@ -364,18 +364,18 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 39,
         "originalName": "The Unraveling",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Seba",
         "sourceEndPage": 40
       }
     }
   },
   {
-    "name": "Celestial Assembly",
+    "name": "Assemblée céleste",
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Celestial Assembly (Seba ••••)</strong></p><p><strong>Powers:</strong> The mummy’s eyes swim with stars. If she looks into the night sky while reciting an established prophecy, the celestial bodies swirl and reveal the direction Fate will take the divination. The future relating to the prophecy becomes completely visible to the seba’s user.</p><p><strong>Curse:</strong> The bearer gains the persistent Obsession Condition (Chronicles of Darkness, p. 290), focused exclusively on analyzing probability, predictions, and omens. She suffers -2 to all rolls to gain information unrelated to omens, all social rolls related to present-day events, and attempts to avoid unforeseen surprise.</p><hr><p class=\"cofd-fr-source\"><em>Dark Eras Companion, p. 40</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Assemblée céleste (Seba ••••)</strong></p><p><strong>Pouvoirs :</strong> Les yeux du porteur scintillent d’étoiles. S’il contemple le ciel nocturne tout en récitant une prophétie établie, les astres tournoient et illustrent exactement la direction que prendra le Destin. L’avenir lié à la prophétie lui apparaît intégralement.</p><p><strong>Malédiction :</strong> Le porteur subit la Condition persistante <em>Obsession</em> (CofD, p. 290), entièrement tournée vers l’analyse des probabilités, prédictions et présages. Il subit -2 à tous les jets de recherche d’informations sans lien avec les présages, aux jets sociaux liés aux événements du présent et pour éviter une surprise imprévue.</p><hr><p class=\"cofd-fr-source\"><em>Source : Dark Eras Companion, p. 40 — Celestial Assembly</em></p></div>",
       "availability": 4,
       "equipped": false,
       "isMagical": true,
@@ -411,7 +411,7 @@
         "sourceBook": "Dark Eras Companion",
         "sourcePage": 40,
         "originalName": "Celestial Assembly",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Seba"
       }
     }

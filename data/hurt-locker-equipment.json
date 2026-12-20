@@ -650,7 +650,7 @@
     "type": "firearm",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/firearm.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><table class=\"cofd-fr-stats\"><tbody><tr><th>Dégâts</th><td>+2</td></tr><tr><th>Portée</th><td>Moyenne</td></tr><tr><th>Capacité</th><td>Basse</td></tr><tr><th>Initiative</th><td>-3</td></tr><tr><th>Force</th><td>2</td></tr><tr><th>Taille</th><td>3</td></tr><tr><th>Disponibilité</th><td>••</td></tr></tbody></table><p><strong>Arc :</strong> les attaques utilisent <strong>Dextérité + Athlétisme ou Armes à feu</strong>, au choix. Les dégâts d’un arc sont égaux au plus faible entre sa Force minimale et la Force de l’archer. Les malus pour Force insuffisante sont doublés. Un arc peut planter un pieu dans le cœur avec <strong>−3</strong> et 5 dégâts requis. Un arc à poulies gagne une bande de portée.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 133 — Short Bow</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><table class=\"cofd-fr-stats\"><tbody><tr><th>Dégâts</th><td>+2</td></tr><tr><th>Portée</th><td>Moyenne</td></tr><tr><th>Capacité</th><td>Basse</td></tr><tr><th>Initiative</th><td>-3</td></tr><tr><th>Force</th><td>2</td></tr><tr><th>Taille</th><td>3</td></tr><tr><th>Disponibilité</th><td>••</td></tr></tbody></table><p><strong>Arc :</strong> les attaques utilisent <strong>Dextérité + Sports ou Armes à feu</strong>, au choix. Les dégâts d’un arc sont égaux au plus faible entre sa Force minimale et la Force de l’archer. Les malus pour Force insuffisante sont doublés. Un arc peut planter un pieu dans le cœur avec <strong>−3</strong> et 5 dégâts requis. Un arc à poulies gagne une bande de portée.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 133 — Short Bow</em></p></div>",
       "availability": 2,
       "equipped": false,
       "isMagical": false,
@@ -714,7 +714,7 @@
     "type": "firearm",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/firearm.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><table class=\"cofd-fr-stats\"><tbody><tr><th>Dégâts</th><td>+3</td></tr><tr><th>Portée</th><td>Moyenne</td></tr><tr><th>Capacité</th><td>Basse</td></tr><tr><th>Initiative</th><td>-4</td></tr><tr><th>Force</th><td>3</td></tr><tr><th>Taille</th><td>4</td></tr><tr><th>Disponibilité</th><td>••</td></tr></tbody></table><p><strong>Arc :</strong> les attaques utilisent <strong>Dextérité + Athlétisme ou Armes à feu</strong>, au choix. Les dégâts d’un arc sont égaux au plus faible entre sa Force minimale et la Force de l’archer. Les malus pour Force insuffisante sont doublés. Un arc peut planter un pieu dans le cœur avec <strong>−3</strong> et 5 dégâts requis. Un arc à poulies gagne une bande de portée.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 133 — Long Bow</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><table class=\"cofd-fr-stats\"><tbody><tr><th>Dégâts</th><td>+3</td></tr><tr><th>Portée</th><td>Moyenne</td></tr><tr><th>Capacité</th><td>Basse</td></tr><tr><th>Initiative</th><td>-4</td></tr><tr><th>Force</th><td>3</td></tr><tr><th>Taille</th><td>4</td></tr><tr><th>Disponibilité</th><td>••</td></tr></tbody></table><p><strong>Arc :</strong> les attaques utilisent <strong>Dextérité + Sports ou Armes à feu</strong>, au choix. Les dégâts d’un arc sont égaux au plus faible entre sa Force minimale et la Force de l’archer. Les malus pour Force insuffisante sont doublés. Un arc peut planter un pieu dans le cœur avec <strong>−3</strong> et 5 dégâts requis. Un arc à poulies gagne une bande de portée.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 133 — Long Bow</em></p></div>",
       "availability": 2,
       "equipped": false,
       "isMagical": false,
@@ -5264,7 +5264,7 @@
     "type": "equipment",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/equipment.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Petit appareil audio dissimulable transmettant jusqu’à environ <strong>402 m</strong>. Le placer demande <strong>Astuce + Larcin</strong>. Le retrouver est un jet contesté d’<strong>Astuce + Investigation (ou Sang-froid, le plus élevé)</strong> contre le jet du poseur. Des modèles plus petits sont Disponibilité ••• et imposent −1 à la Perception pour les trouver.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 145 — Bugs (Listening Devices)</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Petit appareil audio dissimulable transmettant jusqu’à environ <strong>402 m</strong>. Le placer demande <strong>Astuce + Larcin</strong>. Le retrouver est un jet contesté d’<strong>Astuce + Investigation (ou Calme, le plus élevé)</strong> contre le jet du poseur. Des modèles plus petits sont Disponibilité ••• et imposent −1 à la Perception pour les trouver.</p><hr><p class=\"cofd-fr-source\"><em>Source : Hurt Locker, p. 145 — Bugs (Listening Devices)</em></p></div>",
       "availability": 2,
       "equipped": false,
       "isMagical": false,

@@ -1,6 +1,6 @@
 [
   {
-    "name": "Essence Bleed",
+    "name": "Hémorragie d’Essence",
     "type": "tilt",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/tilt.svg",
     "system": {
@@ -14,7 +14,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effect:</strong> While suffering Essence Bleed, the prey automatically expends all remaining Essence per turn that he can at the end of his turn, bleeding it away into nothing.</p><p><strong>Causing the Tilt:</strong> Inflicted by the 4-dot maneuver of the Uma Suguthkuth fighting style (Lodge of Garm) via a Brawl attack to the victim’s head or through the Weaken the Prey ability of the Urshul form.</p><p><strong>Ending the Tilt:</strong> Lasts for three turns.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 83</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Effet :</strong> Tant qu’elle subit ce Tilt, la proie dépense automatiquement toute l’Essence qu’elle peut encore dépenser à la fin de chacun de ses tours, la laissant se vider dans le néant.</p><p><strong>Cause :</strong> Infligé par la manœuvre à 4 points du style de combat <em>Uma Suguthkuth</em> (Loge de Garm) lors d’une attaque de Bagarre visant la tête, ou via la capacité <em>Affaiblir la proie</em> de la forme <em>Urshul</em>.</p><p><strong>Fin du Tilt :</strong> Dure 3 tours.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 83 — Essence Bleed</em></p></div>",
       "isEnvironmental": false,
       "statusVisibility": "All"
     },
@@ -24,7 +24,7 @@
         "sourceBook": "The Pack",
         "sourcePage": 83,
         "originalName": "Essence Bleed",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }

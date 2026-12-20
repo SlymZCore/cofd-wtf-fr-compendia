@@ -1,10 +1,10 @@
 [
   {
-    "name": "Den",
+    "name": "Tanière",
     "type": "merit",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Effect: Most packs have a place where they come together to feel safe and relax. Packs with a Den take this a step further. A pack’s Den is the heart of its territory, a stronghold against outsiders, and an easy path to the Hisil. The Den must be a mostly enclosed physical location. An apartment, warehouse, or even a cave is suitable, but an open clearing in a copse of trees would not be. Regardless of a Den’s physical appearance, the pack knows how to best use the layout to their advantage. Add the Den’s merit dots to the Defense ratings of any packmates within the Den. This bonus does not apply against members of the pack, or enemies led by these traitors. Though Dens aren’t necessarily loci, their resonance attunes with that of the pack. Packmates capable of Reaching may do so within the Den, with an effective Gauntlet strength of 2. This resonance interferes with the Reach of non-pack mates — Gauntlet strength is 5 for these individuals. The Den can also be a Safe Place, and house a Dedicated Locus (Werewolf: The Forsaken pages. 112 and 106, respec tively), if characters purchase those merits separately.</p><p>Drawback: It’s difficult to hide a Den’s location from outsiders. Though a Den is difficult to assault, the comings and goings of the pack and the scent of so many Uratha makes it easy for enemies to find. Any attempts to discover the Den’s location add its dots to the dice pool.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 29–30</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Atout de meute : Tanière (• à •••••)</strong></p><p><strong>Effet :</strong> La Tanière est le cœur du territoire de la meute, un lieu majoritairement clos (appartement, entrepôt, grotte…). Ajoutez les points de cet Atout à la Défense de tout membre de la meute à l’intérieur (sauf contre les membres de la meute ou des ennemis guidés par des traîtres). Les membres capables de <em>Traverser le Voile</em> (<em>Reaching</em>) le font dans la Tanière avec une force effective du Voile de 2 (et 5 pour les intrus). Peut aussi servir de Refuge (<em>Safe Place</em>) et abriter un Locus dédié s’ils sont achetés séparément.</p><p><strong>Inconvénient :</strong> Les allées et venues et l’odeur des Uratha rendent le lieu difficile à dissimuler : toute tentative pour localiser la Tanière ajoute son niveau en dés bonus.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 29–30 — Den</em></p></div>",
       "rating": 1,
       "dicePool": {
         "value": 0,
@@ -23,7 +23,7 @@
         "sourceBook": "The Pack",
         "sourcePage": 29,
         "originalName": "Den",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "",
         "sourceEndPage": 30,
         "meritCategory": "Surnaturels"
@@ -31,11 +31,11 @@
     }
   },
   {
-    "name": "Directed Rage",
+    "name": "Rage dirigée",
     "type": "merit",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Effect: No matter how much Uratha care for their packmates, the risk of Kuruth is always present. Werewolves in Basu-Im will tear their packmates limb from limb without hesitation, and regret their actions afterwards. Packs with this merit have somehow found a way to help their Ragefilled members direct their anger at foes rather than friends. How this works depends on the pack — intense meditation and hypnotherapy may work for one, negatively-reinforced scent-aversion techniques may work for another. At three dots, packmates suffering Wasu-Im act as if they were one step closer to Harmony 5 for the purpose of deter mining the time period they may maintain may control. They may also spend Willpower to extend this period, but the effect diminishes with use — the first Willpower point spent gives a period of control based on the character’s true Harmony, and each additional Willpower point moves her control a step further from Harmony 5. Example: Ivy encounters a trigger and enters Wasu-Im. Her Harmony is 7, which normally gives her one minute of control. With Directed Rage she has five minutes of control, as if she was at Harmony 6. After five minutes Ivy is still too close to people she wishes to protect; she spends a point of Willpower, gaining an additional minute of control, as per Harmony 7. If she spends another point of Willpower, she will only gain 30 seconds of control, as per Harmony 8. At four dots, characters in Basu-Im may roll Resolve + Composure to prioritize attacking non-packmates before pack members, even if those packmates are closer, or easier targets. At five dots, characters won’t target or pursue packmates as long as they’re no threat to the rampaging Gauru, and can roll Resolve + Composure each turn to ignore innocents and non-combatants while searching for foes to attack.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 30</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Atout de meute : Rage dirigée (•••, •••• ou •••••)</strong></p><p><strong>Effet :</strong> La meute a appris à canaliser sa fureur contre ses ennemis plutôt que ses alliés.</p><p>À •••, les membres en <em>Wasu-Im</em> agissent comme s’ils étaient un cran plus près d’Harmonie 5 pour déterminer la durée de contrôle. Ils peuvent dépenser de la Volonté pour prolonger cette durée, mais avec rendement décroissant (la première dépense utilise la véritable Harmonie, chaque dépense suivante s’éloigne d’un cran d’Harmonie 5).</p><p>À ••••, un personnage en <em>Basu-Im</em> peut lancer Résolution + Calme pour attaquer en priorité les non-membres de la meute, même si ses camarades sont plus proches.</p><p>À •••••, il ne cible ni ne poursuit jamais ses camarades tant qu’ils ne le menacent pas, et peut lancer Résolution + Calme chaque tour pour ignorer les innocents et non-combattants.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 30 — Directed Rage</em></p></div>",
       "rating": 3,
       "dicePool": {
         "value": 0,
@@ -54,18 +54,18 @@
         "sourceBook": "The Pack",
         "sourcePage": 30,
         "originalName": "Directed Rage",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "",
         "meritCategory": "Surnaturels"
       }
     }
   },
   {
-    "name": "Magnanimous Totem",
+    "name": "Totem magnanime",
     "type": "merit",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Effect: The totem embraces the entire pack and spiritually connects werewolves, Wolf-Blooded, and humans. Despite this, it usually only deals directly with the Uratha, who take primary responsibility for its wellbeing. Packs with this merit spread the load more evenly. At two dots, the pack’s Wolf-Blooded members may purchase as many dots of the Totem merit (Werewolf: The Forsaken p. 108) as desired. (Wolf-Blooded are normally restricted to a single dot.) At three dots, human packmates may take a single dot to the Totem merit, while at four dots they may also purchase as many dots as they choose.</p><p>Drawback: Packs with this merit tend to attract larger, more powerful totems who require additional attention and gratitude for their patronage. In addition to fulfilling the requirements of the Totem merit, characters must spend a number of hours per week equal to their dots in the Totem merit giving chiminage to the totem. Other packmates can make up a character’s shortfall for one week only, after which the totem takes offense and expresses its displeasure in an appropriate way.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 30–31</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Atout de meute : Totem magnanime (Sang-de-Loup ••, Humains ••• ou ••••)</strong></p><p><strong>Effet :</strong> Le totem accueille plus généreusement les membres non-Uratha de la meute. À ••, les Sang-de-Loup peuvent acheter autant de points de l’Atout <em>Totem</em> qu’ils le souhaitent (au lieu d’un seul). À •••, les humains de la meute peuvent acheter 1 point de Totem, et à •••• autant qu’ils le souhaitent.</p><p><strong>Inconvénient :</strong> En plus des obligations habituelles du Totem, chaque personnage doit consacrer un nombre d’heures par semaine égal à ses points de Totem à offrir un tribut (<em>chiminage</em>). Les autres membres ne peuvent compenser un oubli qu’une seule semaine.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 30–31 — Magnanimous Totem</em></p></div>",
       "rating": 2,
       "dicePool": {
         "value": 0,
@@ -84,7 +84,7 @@
         "sourceBook": "The Pack",
         "sourcePage": 30,
         "originalName": "Magnanimous Totem",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "",
         "sourceEndPage": 31,
         "meritCategory": "Surnaturels"
@@ -92,11 +92,11 @@
     }
   },
   {
-    "name": "Moon’s Grace",
+    "name": "Grâce de la Lune",
     "type": "merit",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Effect: Luna’s choices and decisions are inscrutable, or as the Pure would contend, insane. The Goddess reserves many blessings for her Uratha children alone. Though she some times smiles on Wolf-Blooded and humans who ape werewolf behavior, she still doesn’t share her secrets with them. Packs with Moon’s Grace are the exceptions to this rule, gaining access to Uratha-only perks. At three dots, the pack may learn and use Pack Tactics (p. 58) as if they were Uratha. At four dots, any member of the pack may learn and lead Wolf Rites as if she were a werewolf. At five dots, pack members may gain Renown and receive Shadow and Wolf Gifts from spirits, spending Willpower in place of Essence where required. Not every Gift (or Facet) is usable by non-werewolves; the Storyteller has final decision on what the characters can use. Note that Luna’s favor doesn’t automatically translate into the same from lesser spirits. They can see Her blessing on the pack, but how each spirit engages with the pack depends on the individual. Only packs without Uratha can take Moon’s Grace.</p><p>Drawback: Luna’s blessings are double-edged. The pack is edgy and more easily agitated when the full moon is in the sky. Packmates who can see the full moon, or who bathe in her moonlight, enter a modified form of Wasu-Im. They must succeed in a Resolve + Composure roll to perform any actions other than attacking an opponent. These need not be physical attacks; scathing social barbs or humiliating displays of intellectual superiority are also acceptable. An exceptional success on this roll allows that character to overcome the effect for the remainder of the night. This effect doesn’t require a character to shift into any non-human shape, and doesn’t impart any shapeshifting ability on characters without multiple forms.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 31</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Atout de meute : Grâce de la Lune (•••, •••• ou •••••, meutes de Sang-de-Loup et d’humains uniquement)</strong></p><p><strong>Effet :</strong> À •••, la meute peut apprendre et utiliser des Tactiques de meute comme des Uratha. À ••••, tout membre peut apprendre et mener des Rites de loup. À •••••, les membres peuvent gagner du Renom et recevoir des Dons d’Ombre et du Loup auprès des esprits, en dépensant de la Volonté à la place de l’Essence si nécessaire (l’arbitrage final appartient au Conteur).</p><p><strong>Inconvénient :</strong> Sous la pleine lune, les membres exposés entrent dans une forme atténuée de <em>Wasu-Im</em> : ils doivent réussir Résolution + Calme pour accomplir toute action autre qu’attaquer (physiquement, socialement ou intellectuellement). Un succès exceptionnel lève l’effet pour le reste de la nuit.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 31 — Moon’S Grace</em></p></div>",
       "rating": 3,
       "dicePool": {
         "value": 0,
@@ -115,18 +115,18 @@
         "sourceBook": "The Pack",
         "sourcePage": 31,
         "originalName": "Moon’S Grace",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "",
         "meritCategory": "Surnaturels"
       }
     }
   },
   {
-    "name": "Territorial Advantage",
+    "name": "Avantage territorial",
     "type": "merit",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/merit-wolf.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Effect: All packs have territory. Packs with this merit know their territory intimately, and the best ways to use every inch of that territory to their benefit. Pack members may take advantage of this familiarity to inflict Conditions on intruders to the territory (or Tilts, if in combat). The packmate rolls a dice pool equal to relevant Attribute + Skill + Merit dots. The player and Storyteller work together to decide which characteristics are appropriate to the situation, and chosen Condition. The intruder resists with a Resistance Attribute + the same Skill. If the characters succeed, the intruder suf fers the chosen Condition. On an Exceptional Success, the intruder suffers an additional Condition. The pack may attempt to inflict Conditions this way once per merit dot per Chapter, regardless of which actual character carried out the attempt.</p><hr><p class=\"cofd-fr-source\"><em>The Pack, p. 31</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Atout de meute : Avantage territorial (• à •••••)</strong></p><p><strong>Effet :</strong> La meute connaît chaque recoin de son territoire et peut l’exploiter pour infliger des Conditions (ou des Tilts en combat) aux intrus. Un membre lance Attribut pertinent + Compétence + points de l’Atout, résisté par l’Attribut de Résistance + la même Compétence chez l’intrus. En cas de succès, l’intrus subit la Condition choisie (une supplémentaire sur un succès exceptionnel). Utilisable une fois par point de l’Atout et par Chapitre pour l’ensemble de la meute.</p><hr><p class=\"cofd-fr-source\"><em>Source : The Pack, p. 31 — Territorial Advantage</em></p></div>",
       "rating": 1,
       "dicePool": {
         "value": 0,
@@ -145,7 +145,7 @@
         "sourceBook": "The Pack",
         "sourcePage": 31,
         "originalName": "Territorial Advantage",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "",
         "meritCategory": "Surnaturels"
       }

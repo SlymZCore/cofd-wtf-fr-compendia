@@ -2,7 +2,7 @@ import { auditItem, configuredEffects } from "./mechanics.mjs";
 import { registerRuleHooks, spendItemCost } from "./sheet-rules.mjs";
 
 const MODULE_ID = "cofd-wtf-fr-compendia";
-const CONTENT_VERSION = "0.11.0";
+const CONTENT_VERSION = "0.12.0";
 let synchronization = Promise.resolve();
 
 // Cette version ne supprime aucun Item des six compendiums par livre :
@@ -168,7 +168,7 @@ const PACKS = [
       },
       {
         path: "data/dtd-embeds.json",
-        section: "Embed",
+        section: "Encodages",
         folderReplacements: {
           "Encodages Cacophoniques": "Cacophoniques",
           "Encodages Instrumentaux": "Instrumentaux",
@@ -176,8 +176,8 @@ const PACKS = [
           "Encodages Vocaux": "Vocaux"
         }
       },
-      {path: "data/dtd-exploits.json", section: "Exploit", discardLocalFolder: true},
-      {path: "data/dtd-form-abilities.json", section: "Form Ability"},
+      {path: "data/dtd-exploits.json", section: "Exploits", discardLocalFolder: true},
+      {path: "data/dtd-form-abilities.json", section: "Forme démoniaque"},
       {
         path: "data/dtd-gadgets.json",
         section: "Gadgets",

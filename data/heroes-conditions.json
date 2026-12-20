@@ -1,10 +1,10 @@
 [
   {
-    "name": "Peer Pressure",
+    "name": "Pression des pairs",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>The character’s peers suspect he has been compromised and actively watch him for signs of disloyalty. His first impression level among his own kind drops by one (minimum of poor unless already hostile), and he suffers a -2 penalty to Social Maneuvers against them.</p><p>Resolution: The character resolves the Family Ties Condition or gains the Black Sheep Condition.</p><p>Beat: The character aids or accepts the aid of a Beast, which causes him to gain the Black Sheep Condition.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 37</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Les pairs du personnage soupçonnent qu’il est compromis et le surveillent activement. Son niveau de première impression parmi les siens baisse d’un cran (minimum médiocre, sauf s’il est déjà hostile) et il subit un malus de -2 aux manœuvres sociales contre eux.</p><p><strong>Résolution :</strong> Le personnage résout la Condition <em>Liens familiaux</em> ou subit la Condition <em>Mouton noir</em>.</p><p><strong>Battement :</strong> Le personnage aide une Bête ou accepte son aide, ce qui lui inflige la Condition <em>Mouton noir</em>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 37 — Peer Pressure</em></p></div>",
       "isPersistent": true,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -25,17 +25,17 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 37,
         "originalName": "Peer Pressure",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Black Sheep",
+    "name": "Mouton noir",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>The character’s peers openly distrust her and oppose her at every turn, although they usually do not resort to open violence. She suffers all the effects of the Peer Pressure Condition. In ad dition, any of her Social Merits related to her connection with her peers are treated as two dots lower (to a minimum of 0).</p><p>Resolution: Unlike Peer Pressure, merely breaking off contact with the Children is not enough to clear the character’s name. The Beast must die or flee beyond the reach of the charac ter’s reasonable pursuit to resolve this Condition. This Condition is also resolved if the character gains the Pariah Condition.</p><p>Beat: The character goes more than a month without taking action to destroy the Beast, or she aids or accepts aid from the Beast. This causes the character to gain the Pariah Condition.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 37–38</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Les pairs du personnage se méfient ouvertement de lui et s’opposent systématiquement à lui (généralement sans violence ouverte). Il subit tous les effets de <em>Pression des pairs</em> et tous ses Atouts Sociaux liés à son groupe sont réduits de 2 points (minimum 0).</p><p><strong>Résolution :</strong> Rompre le contact avec les Enfants ne suffit plus : la Bête doit mourir ou fuir définitivement hors de portée. Se résout aussi si le personnage subit la Condition <em>Paria</em>.</p><p><strong>Battement :</strong> Passer plus d’un mois sans agir contre la Bête, ou l’aider / accepter son aide, ce qui inflige la Condition <em>Paria</em>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 37–38 — Black Sheep</em></p></div>",
       "isPersistent": true,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -56,18 +56,18 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 37,
         "originalName": "Black Sheep",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "",
         "sourceEndPage": 38
       }
     }
   },
   {
-    "name": "Pariah",
+    "name": "Paria",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Le groupe traite le personnage comme un ennemi (première impression hostile) et cherche à l’incarcérer, à l’exiler ou à le tuer. Il perd l’accès aux Atouts sociaux liés à ce groupe, sous réserve de la protection des Atouts.</p><p>Résolution : participer à la mise à mort de la Bête.</p><p>Battement : subir une complication liée au fait d’être traqué par les siens.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 38</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Le groupe traite le personnage comme un ennemi (première impression hostile) et cherche à l’incarcérer, à l’exiler ou à le tuer. Il perd l’accès aux Atouts Sociaux liés à ce groupe, sous réserve de la garantie des Atouts.</p><p><strong>Résolution :</strong> Participer à la mise à mort de la Bête.</p><p><strong>Battement :</strong> Subir une complication liée au fait d’être traqué par les siens.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 38 — Pariah</em></p></div>",
       "isPersistent": true,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -88,7 +88,7 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 38,
         "originalName": "Pariah",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }

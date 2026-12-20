@@ -1,6 +1,6 @@
 [
   {
-    "name": "Family Rivalry",
+    "name": "Rivalité familiale",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -14,7 +14,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Although Beasts are kin with other supernatural creatures, many regard the Children as the black sheep and troublemakers of the family — the kind your grandmother warned you about and the ones you tell your baby brother to stay away from. By speaking warnings against his continued association with the Children, the Hero can force the listener to choose between his friendship with the Beast and his respect among his peers. This Gift allows the Hero to recognize when a non-Beast has the Family Ties Condition and only works on supernatural creatures with this Condition. The Hero initiates the effects of this Gift by using social maneuvering in an effort to convince the target to shun or steer clear of the Beast who bestowed the Condition. Once the Hero successfully opens the final Door, the target gains the Peer Pressure Condition, which has the potential to worsen first into the Black Sheep Condition and finally into the Pariah Condition. If the target is connected to a Beast with the Sated Condition, the Hero may make the target the Anathema of the Beast by engaging him socially for a few minutes and spending a point of Willpower.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 37</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Don de Héros : Rivalité familiale</strong></p><p>En mettant en garde une créature surnaturelle dotée de la Condition <em>Liens familiaux</em> contre sa fréquentation des Bêtes, le Héros la force à choisir entre son amitié avec la Bête et le respect de ses pairs.</p><p>Le Héros initie une manœuvre sociale visant à convaincre la cible de s’éloigner de la Bête. Dès qu’il ouvre la dernière Porte, la cible gagne la Condition <em>Pression des pairs</em> (susceptible d’empirer en <em>Mouton noir</em> puis en <em>Paria</em>). Si la cible est liée à une Bête ayant la Condition <em>Rassasiée</em>, le Héros peut la transformer en Anathème de la Bête en conversant quelques minutes et en dépensant 1 point de Volonté.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 37 — Family Rivalry</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -30,13 +30,13 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 37,
         "originalName": "Family Rivalry",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Dons de Héros"
       }
     }
   },
   {
-    "name": "Soul-Eater",
+    "name": "Dévoreur d’âmes",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -50,7 +50,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Some Heroes have contact with the occult world even before their first encounter with the Children. A Hero with this Gift is a descendent of the Esser Family. This ancient bloodline grants some of its scions powers of healing and exorcism, of which Soul- Eating is but one manifestation. The Gift has several facets that the Hero can call upon but also carries a curse: Soul Sight: The Hero can see souls, including the free-float ing souls of the recently deceased, those bound by supernatural powers, and those within most living people. On a successful Wits + Occult (Souls) roll, she can also discern whether the subject is a supernatural being, whether she has had her soul tampered with, whether she is Possessed, or whether she has eaten or otherwise consumed another’s soul. Soul Eating: Ordinarily, the soul of the recently deceased does not linger before passing on, but the Hero can delay its passage by catching the soul in her hands as the person dies and eating it by spending a point of Willpower. The consumed soul does not pass out of the world until she later regurgitates it or until she digests it (see the drawback below). The Hero can not store more than five souls at a time in this way. Although Children don’t have souls, the hero can consume the Horror within a Beast in the same way — as long as another Hero did not slay the Begotten. The Hero may attempt to eat the soul of a living victim that he can touch. This requires the expenditure of a point of Willpower and a successful Resolve + Composure roll resisted by the victim’s Resolve. If successful, the Hero suffers a point of lethal damage that cannot be healed by supernatural means. The victim is immune to supernatural powers that influence or attack his dreams for as long as the Hero contains his soul, although he gains the Soulless Condition. The Hero cannot devour the soul of a living supernatural creature, including the Horror of a Beast. Soul Regurgitation: The hero can spend a point of Willpower to regurgitate one of the souls she has consumed as an instant action. The soul becomes free-floating and will depart the world within minutes unless supernatural powers prevent it from doing so. The Hero may instead spend two Willpower to bind a regurgitated soul to a target who has the Soulless, Enervated, or Thrall Condition. If the target is unwilling, the Hero must succeed on a Resolve + Composure roll resisted by Resolve. If successful, the Hero suffers a point of lethal damage that cannot be healed by supernatural means, but the target immediately resolves all Conditions related to soul loss. The Hero cannot transplant Horrors into new targets. Drawback — Dynasty Curse: If the Hero becomes detached from the soul she had when she acquired this Gift, she cannot accept a permanent soul and becomes dependent on a steady supply of souls to sustain her. Any replacement soul counts as a soul she has eaten, even if it is bound to the Hero using other supernatural powers. The Hero may choose to digest one of the souls she has eaten. This removes it from her reserves, but for the next week she is considered to have a soul — unless it is a Beast’s Horror, in which case it instead lasts three months. If the Hero runs out of souls or chooses not to digest a soul she has eaten, she gains the Soulless Condition until she digests a new soul. This Condition worsens to Enervated and Thrall normally.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 37</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p><strong>Don de Héros : Dévoreur d’âmes</strong></p><p>Ce Don confère plusieurs capacités ainsi qu’une malédiction lignagère (famille Esser) :</p><p><strong>Vision des âmes :</strong> Permet de voir les âmes (flottantes, liées ou dans les vivants). Sur un jet réussi d’Astuce + Occultisme (Âmes), discerne si le sujet est surnaturel, si son âme a été altérée, s’il est Possédé ou s’il a dévoré une autre âme.</p><p><strong>Dévorer l’âme :</strong> Contre 1 point de Volonté, permet d’attraper et d’avaler l’âme d’un mourant (max. 5 âmes stockées) ou l’Horreur d’une Bête morte (si elle n’a pas été tuée par un autre Héros). Sur un vivant touché : 1 Volonté + jet de Résolution + Calme résisté par Résolution ; en cas de succès, le Héros subit 1 dégât létal non guérissable par magie, la victime devient immunisée aux pouvoirs oniriques mais subit la Condition <em>Sans âme</em>.</p><p><strong>Régurgitation :</strong> Contre 1 Volonté (action instantanée), libère une âme avalée. Contre 2 Volonté, tente de la lier à une cible <em>Sans âme</em>, <em>Énervée</em> ou <em>Asservie</em> (résisté par Résolution si non consentante ; inflige 1 dégât létal non guérissable par magie au Héros).</p><p><strong>Malédiction dynastique :</strong> Si le Héros perd son âme d’origine, il doit digérer une âme avalée pour survivre (1 semaine de répit, ou 3 mois pour une Horreur de Bête), sinon il subit la Condition <em>Sans âme</em>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 37 — Soul-Eater</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -66,13 +66,13 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 37,
         "originalName": "Soul-Eater",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Dons de Héros"
       }
     }
   },
   {
-    "name": "Impossible Anatomy",
+    "name": "Anatomie impossible",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -86,7 +86,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Due to their impossible anatomy, as all Insatiable do not conform to rational concepts of biology, all powers that affect their body do not gain the benefits of an extraordinary suc cess when used against them. This is due to the fact that an Insatiable’s organs tend to be in different parts of the body, or her body is made from living bedrock or similar, and that makes it difficult to affect them as one can other creatures.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 99</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Aucun Insatiable ne se conforme aux lois rationnelles de la biologie. Tous les pouvoirs affectant son corps perdent les bénéfices d’un succès exceptionnel lorsqu’ils sont utilisés contre lui.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 99 — Impossible Anatomy</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -102,13 +102,13 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 99,
         "originalName": "Impossible Anatomy",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Insatiables"
       }
     }
   },
   {
-    "name": "Lair Subversion",
+    "name": "Subversion d’antre",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -122,7 +122,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The Insatiable start with 0 in Lair, and can only increase it by stealing access to a Beast’s Lair. This process is Subversion, where an Insatiable takes over the Beast’s Lair and steals its power for themselves. The Subversion lasts as long as the Insatiable can maintain control over the Beast or the Lair, and when control over the Lair is broken her Lair diminishes at the cost of one point of Lair per day. The Insatiable may steal Atavisms from a Beast after subverting her Lair, and retains access to the use of those Atavisms until the Lair degrades to 0. The different types of Subversions and how an Insatiable accomplishes each one are listed below.</p><p>LAIR VS DEN An Insatiable may spend points of Satiety to temporarily boost her Lair rating, and in this way is capable of drawing nightmare realms out of nothing. These Lairs are always tem porary, and though some Insatiable find these places to be their true homes, these temporary Lairs only last one day per point of Satiety spent. Some Insatiable become obsessed with the thought of upkeeping their Lairs, and begin to devour mortals at a frightening rate, using their fears to keep the Insatiable’s dream alive. A true Lair is an embodiment of the Primordial Dream, and even the Insatiable prefer to sleep in a true Lair than the cold, savage constructs that are Dens.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 99</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Les Insatiables commencent avec 0 en <em>Antre</em> (<em>Lair</em>) et ne peuvent l’augmenter qu’en usurpant l’Antre d’une Bête (<em>Subversion</em>). L’usurpation dure tant que l’Insatiable conserve le contrôle ; si le contrôle est brisé, son score d’Antre baisse de 1 par jour. Elle peut voler les Atavismes de la Bête jusqu’à ce que son Antre retombe à 0.</p><p><strong>Antre temporaire :</strong> En dépensant des points de Satiété, un Insatiable peut manifester un faux Antre (<em>Den</em>) temporaire qui dure 1 jour par point de Satiété dépensé.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 99 — Lair Subversion</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -138,13 +138,13 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 99,
         "originalName": "Lair Subversion",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Insatiables"
       }
     }
   },
   {
-    "name": "Unseen Presence",
+    "name": "Présence invisible",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -158,7 +158,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>An Insatiable also does not show up in the Primordial Dream and leaves no lasting residue of his appearance apart from the Schism (see below). To Beasts, Insatiable appear as faint ripples in the Primordial Dream, but do not stand out among the other dreams and fears. A Beast or supernatural creature using a power to detect an Insatiable suffers a -2 penalty to any dice rolls associated with searching, though an Insatiable who uses any of its powers becomes immediately noticeable as a foreign presence that feels wrong and damaging to the world. Heroes cannot sense Insatiable the way they do Beasts due to this phenomenon, and even Schisms do not necessarily alert a Hero to an Insatiable’s presence, making them a threat only Beasts are equipped to deal with.</p><p>The Insatiable cannot build their own Lairs. Like owls, they instead steal the nests built by others and make them their own. An Insatiable is a covetous creature, stealing Lairs away from its victims and then tossing them aside when it encounters an even greater Lair. Like most things, it’s the thrill of the hunt and of devouring that appeals to the Insatiable, not the actual conquest. That does not mean they are looking only to borrow a nest. The Insatiable aim not only to take control of the Lair and the Hive it is be bonded to, but to gorge themselves upon the Beast and the things that make up his existence. An Insatiable, once it has targeted a Beast, will aim to devour everything about that Beast until there is nothing left. The Insatiable waits quietly, slowly taking in everything he can about his target. He is able to sense when a Beast is near, though the Beast cannot sense that something horrific and un natural is nearby. She may experience déjà vu, or strange tingles running down her spine, but the Insatiable does not emit an aura that is easily perceptible to her. The Insatiable learns to understand his potential prey and how she hunts so that he may know how best to attack his target. When an Insatiable chooses to begin Subversion, he has two equally sinister methods at his disposal. It is possible for an Insatiable to subvert the Beast’s lack of Hunger, and strike when she is most Satiated and unable to defend herself. Their second method is to subvert the Beast’s Lair and steal it for PLAYING WITH POWER</p><p>himself. Like an owl who moves into another bird’s nest, he feeds off the nightmarish memories there and makes the Lair his own. These Insatiable prefer to strike when a Beast is at its most ravenous, as the flavor of the Lair as the Beast’s Hunger grows attracts their own appetites.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 99–100</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Un Insatiable n’apparaît pas dans le Rêve primordial et ne laisse aucune trace durable hormis son Schisme. Toute créature surnaturelle ou Bête utilisant un pouvoir pour détecter un Insatiable subit un malus de -2 à ses jets de recherche, jusqu’à ce que l’Insatiable active l’un de ses pouvoirs. Les Héros ne peuvent pas percevoir les Insatiables comme ils perçoivent les Bêtes.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 99–100 — Unseen Presence</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -174,14 +174,14 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 99,
         "originalName": "Unseen Presence",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Insatiables",
         "sourceEndPage": 100
       }
     }
   },
   {
-    "name": "Subversion of Contentment",
+    "name": "Subversion du contentement",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -195,7 +195,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Insatiable hate Beasts but are obsessed with them, seeking them out to feed and to steal their Lairs. They feel that their cousins never accepted them, and the Dark Mother purposefully abandoned the Primogenitor. They feel no sympathy towards Beasts when they strike. Insatiable desire to inflict fear and suf fering upon a world that does not realize they exist, and feel the need to inflict the horrors that make up their Moments upon others. The Insatiable seeks out a Beast whose own hunger is abated, and push their Horrors aside, possessing the Beast for a short time. While an Insatiable who Subverts a Beast in this way has control over the Beast, in many ways she is at her most vulnerable. Bereft of her own abilities, she instead acts out in ways that make life harder for the Beast. While the Insatiable is in charge, she uses her body to give in to her hunger and unleash her wrath upon the world. The Insatiable makes the Beast search out prey to stalk, hunt, and kill in a physical way while denying the Beast the taste of the victim’s terror as she murders innocents. When attempting to Subvert a Beast, the Insatiable must make skin contact with them. This can be accomplished by simply passing by and touching the Beast with her hand or by crushing him in her tentacles. The Storyteller then makes an extended and contested roll using the Insatiable’s Strength + Satiety versus the Beast’s Composure + Willpower. For each point of Satiety above 5 the Beast has, her player receives a -1 penalty to her roll, and for each point below 5, he receives a +1 bonus. For each success the Insatiable achieves, they move the Beast’s Composure or Presence down by 1. When both Attributes reach zero, the Insatiable suc cessfully subverts the Beast’s consciousness and gains control for one hour for each point of Satiety the Beast has. Attempting to Subvert a Beast’s mind is an immediately rec ognizable act, as the Horror feels an intruder attempting to push it beyond simple Satiety and out of the Beast’s mind altogether.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 100</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Insatiable peut prendre possession d’une Bête rassasiée par simple contact cutané. Le Conteur effectue un jet étendu et contesté de <strong>Force + Satiété</strong> (Insatiable) contre <strong>Calme + Volonté</strong> (Bête). La Bête subit -1 par point de Satiété au-dessus de 5, et gagne +1 par point en dessous de 5.</p><p>Chaque succès réduit le Calme ou la Présence de la Bête de 1. Lorsque les deux Attributs atteignent 0, l’Insatiable contrôle le corps de la Bête pendant 1 heure par point de Satiété de la Bête, la poussant à chasser physiquement sans savourer la terreur.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 100 — Subversion of Contentment</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -211,13 +211,13 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 100,
         "originalName": "Subversion of Contentment",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Insatiables"
       }
     }
   },
   {
-    "name": "Subversion of Hunger",
+    "name": "Subversion de la faim",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -231,7 +231,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>While an Insatiable can temporarily manifest a Lair by expend ing her power, these Lairs pale in comparison to the real places Beasts construct for themselves. The Den an Insatiable makes is a hollow echo of a Beast’s Lair, betraying a desperate need to have a place to call her own. Her constant hunger is so visceral that it pervades everything she does; she not only hungers for flesh and terror, but power and dominance. The only true way to have everything is to take everything from her prey. An Insatiable follows a Beast, watching which Primordial pathways he takes to get into his Lair, taking note of favored entrances and exits. She then lies in wait until the Beast leaves his Lair before making her move. She must pierce through the layers of the Primordial Dream to enter the Lair. If she is entering from the material world, she spends 3 points of Satiety, but if she enters from another Lair connected through a Hive, she only has to spend 1 point. To begin the Subversion, the Insatiable must touch an ob ject within the Lair associated with its theme. To Subvert a Lair dedicated to a hydra that dwells in toxic swamps, the Insatiable must touch the swamp water. To Subvert a Lair to a harpy living on a crag jutting forth from the ocean, the Insatiable must touch the bones of her victims or the walls of the inside of the cave. The Storyteller then makes an extended and contested roll against the Lair’s owner, using the Insatiable’s Satiety + Presence versus the Beast’s Willpower + Lair, and each roll requires 30 minutes of time. If the Insatiable has made it all the way to the Heart of the Lair, the Storyteller gains a +2 bonus to the roll. A Beast always knows when an Insatiable is undertaking the Subversion, and acts to save her Lair. After each roll, if the Insatiable has more successes than the Beast, she works to reshape the Lair to better suit her needs. Each additional success causes the Beast to lose 1 point of Lair, temporar ily weakening him as the Lair transfers to the Insatiable. If the Beast has more successes, the Insatiable loses control and gained Lair dots revert back to the Beast. If the Insatiable gains no successes, her attempt fails, and she cannot try again for a full day. When the Beast has no more points of Lair, his home is transformed into the ideal representation of the Insatiable who is now in the driver’s seat. The Insatiable then becomes the primary owner of the Lair until driven out by the Beast or until she relinquishes control of it. The Insatiable must enter the Lair daily to maintain control, as the Primordial Dream itself balks at this subversion. When an Insatiable relinquishes control, or is forced from a Lair, the Lair degrades by 1 each day she remains away. Conversely, the Beast who once owned to Lair regains dots in Lair, 1 a day until the dots are fully restored. The thought of an Insatiable stealing a Lair is frightening, and many Beasts are quick to call upon her Brood to help. A smart Insatiable knows when it is outmatched and flees the Lair, content with what it has, and doing its best to avoid facing the Beasts again. Some Insatiable find that where they have succeeded once, they can succeed again, and continue Subverting Lairs belonging to the same Brood. The most effective means of keeping an Insatiable out is by showing him that a Beast is willing to kill him for her lair; barring teaching the Insatiable a lesson, most Beasts prefer to kill them so they do not have to deal with them again. In rare cases, an Insatiable does not steal the Lair after it has gained entry, and instead walks its halls and takes notes of what it sees. Why an Insatiable does this is unknowable to the Beasts, but the creepiness of having a stranger walking around their sacred places while they are not there is a violation of their homes.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 100–101</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>En dépensant 3 points de Satiété depuis le monde matériel (ou 1 depuis un autre Antre lié par une Ruche), l’Insatiable pénètre dans l’Antre d’une Bête et touche un objet lié à son thème. Le Conteur lance un jet étendu et contesté de <strong>Satiété + Présence</strong> contre <strong>Volonté + Antre</strong> (1 jet toutes les 30 minutes ; +2 dés si l’Insatiable atteint le Cœur de l’Antre).</p><p>Chaque succès excédentaire transfère 1 point d’Antre à l’Insatiable. À 0, l’Antre appartient à l’Insatiable qui doit y revenir chaque jour pour conserver son contrôle (sinon il perd 1 point/jour, restitué à la Bête). Aucun succès met fin à la tentative pour 24 heures.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 100–101 — Subversion of Hunger</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -247,14 +247,14 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 100,
         "originalName": "Subversion of Hunger",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Insatiables",
         "sourceEndPage": 101
       }
     }
   },
   {
-    "name": "Cast Aside",
+    "name": "Rejeter au loin",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -268,7 +268,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The Insatiable’s limbs grow suddenly, either becoming massively muscled or bending in ways that maximize his ability to throw others. The Insatiable spends a point of Satiety to let him choose to inflict the Staggered Tilt instead of inflicting damage on a successful melee or brawling attack. The opponent is staggered for one round per damage the Insatiable would have dealt with his attack.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 102</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>En dépensant 1 point de Satiété lors d’une attaque de mêlée ou de Bagarre réussie, l’Insatiable peut infliger le Tilt <em>Chancelant</em> (<em>Staggered</em>) à la place des dégâts. La cible est chancelante pendant 1 tour par point de dégât qu’elle aurait subi.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 102 — Cast Aside</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -284,13 +284,13 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 102,
         "originalName": "Cast Aside",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Esurients"
       }
     }
   },
   {
-    "name": "Body of Mouths",
+    "name": "Corps de bouches",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -304,7 +304,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>By warping his flesh and bones, the Insatiable manifests tiny snap ping mouths all across his body. Each one is fully functional, capable of both speech and biting. While in a grapple, the mouths count as a weapon with a damage rating of 2 lethal, but cannot be controlled by the Insatiable’s opponent. Additionally, attempts to hold, restrain, or damage the Insatiable suffer a -2 penalty.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 102</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Des bouches claquantes surgissent sur tout le corps de l’Insatiable. En prise (<em>grapple</em>), elles comptent comme une arme infligeant 2 dégâts létaux (incontrôlables par l’adversaire). De plus, toute tentative pour retenir ou blesser l’Insatiable subit un malus de -2.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 102 — Body of Mouths</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -320,13 +320,13 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 102,
         "originalName": "Body of Mouths",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Esurients"
       }
     }
   },
   {
-    "name": "The Burning",
+    "name": "La Brûlure",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -340,7 +340,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The Insatiable does not just draw upon monsters and places of legend for her powers but inhospitable and lethal environments. Drawing upon the pneumocystis of the jellyfish, she brutally burns her opponent upon physical contact. By spending a point of Satiety, the Insatiable turns her skin into an electrical conductor, which causes 2 lethal damage to anyone who comes into contact with her. Those afflicted by this touch must make a successful Stamina + Survival roll or gain the Paralyzed Tilt.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 102</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>En dépensant 1 point de Satiété, la peau de l’Insatiable devient un conducteur électrique infligeant 2 dégâts létaux à quiconque entre en contact avec lui. Les victimes doivent réussir un jet de Vigueur + Survie ou subir le Tilt <em>Paralysé</em>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 102 — The Burning</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -356,13 +356,13 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 102,
         "originalName": "The Burning",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Esurients"
       }
     }
   },
   {
-    "name": "Channel the Lifeblood",
+    "name": "Canaliser la sève vitale",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -376,7 +376,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The Insatiable challenges the raw elements of the moment of his birth, channeling them through his body and unleashing them upon his victim. After the Insatiable has taken Lethal or Aggravated damage, he can channel that pain into a raw physical attack composed of the elements of his Moment. The Storyteller makes a ranged attack using the Insatiable’s Strength + number of Health boxes filled with both Lethal and Aggravated damage; the attack has a rating of 2 lethal.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 102</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Après avoir subi des dégâts létaux ou aggravés, l’Insatiable peut canaliser sa douleur en une attaque à distance composée des éléments de son Moment : jet de <strong>Force + nombre de cases de Santé remplies de dégâts létaux et aggravés</strong> (modificateur d’arme : 2 létal).</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 102 — Channel the Lifeblood</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -392,13 +392,13 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 102,
         "originalName": "Channel the Lifeblood",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Esurients"
       }
     }
   },
   {
-    "name": "Foul Mess",
+    "name": "Carnage fétide",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -412,7 +412,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Insatiable who use this power are not concerned with hiding, but are leaving behind a calling card. A bold Insatiable will use this ability to warn Beasts and other Insatiable that she is in the area and that they should leave before she destroys them. To activate this power, the Insatiable must partially devour a liv ing creature but leave behind their corpse. She then spends a point of Satiety to imbue the corpse with a fetid aura that causes mortals who look at it to become violently ill, and supernatural beings to feel ill at ease at the violent end the person went through. Mortals who view the corpse suffer a -2 to all Social and Mental rolls for the scene. Supernatural creatures may make a Resolve + Composure roll to resist the effects or suffer the same penalties. A Beast may add her dots in Lair to her roll to resist.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 102–103</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Après avoir partiellement dévoré une créature vivante en laissant le cadavre derrière lui, l’Insatiable dépense 1 point de Satiété pour l’imprégner d’une aura fétide. Les mortels qui voient le corps subissent -2 à tous leurs jets Sociaux et Mentaux pour la scène. Les créatures surnaturelles peuvent résister avec un jet de Résolution + Calme (les Bêtes ajoutent leurs points d’Antre).</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 102–103 — Foul Mess</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -428,14 +428,14 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 102,
         "originalName": "Foul Mess",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Esurients",
         "sourceEndPage": 103
       }
     }
   },
   {
-    "name": "Impossible Vista",
+    "name": "Panorama impossible",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -449,7 +449,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The Insatiable come from moments in time that no living crea ture has ever seen, and for a brief time they can trap their opponents in these vistas. Once affected by this power, the target actually believes he is in another time and place, and he cannot help but struggle against the primordial elements he sees there. The vista is different from one Insatiable to the next, but it is as grand and awe inspiring as it is brutal and terrifying. The Insatiable must first spend a point of Lair to access this power and, once she does, she can use it for the rest of the scene. She must spend 2 points of Satiety to target a victim with this power, and the Storyteller then rolls the Insatiable’s Satiety + Strength versus the target’s Resolve + Stamina. If the Insatiable gains more successes, the target is plunged into an illusion in which he sees his environment change into a wild landscape of the Insatiable’s own design. He be comes lost in the delusion, and acts as if he is living in another time and space. He hears voices as faint echoes and may be too afraid to move from his spot, as he believes the environment will hurt him. For onlookers, he appears unaffected other than his change in man nerisms. He thrashes about as if he is drowning, though to others it looks like he is flailing his arms around wildly on the pavement while screaming that he is underwater. Those trapped in this state can attempt to break free from it by spending a point of Willpower and making a Resolve + Composure roll. If they do not succeed, the player must succeed on a Stamina + Survival roll or suffer 2 lethal damage each round, as the character believes the environment is attacking him. Victims brought out of this delusion often show signs of having been in another world, such as having frozen skin or being soaked in seawater, though they have not left this plane.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 103</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Insatiable dépense d’abord 1 point d’Antre pour déverrouiller ce pouvoir pour la scène, puis 2 points de Satiété par cible : jet contesté de <strong>Satiété + Force</strong> contre <strong>Résolution + Vigueur</strong>. En cas de succès, la cible est piégée dans l’illusion d’un paysage primordial hostile.</p><p>Pour s’en libérer, la victime doit dépenser 1 point de Volonté et réussir un jet de Résolution + Calme. Tant qu’elle échoue, elle doit réussir Vigueur + Survie chaque tour ou subir 2 dégâts létaux.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 103 — Impossible Vista</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -465,13 +465,13 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 103,
         "originalName": "Impossible Vista",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Esurients"
       }
     }
   },
   {
-    "name": "Intruder",
+    "name": "Intrus",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -485,7 +485,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Those who possess the mark of the Intruder leave no trace of themselves behind and are difficult to track, even with supernatural powers. An Insatiable may spend 2 points of Satiety to temporarily give her a +1 bonus to Stealth and allow her to project an image onto herself to fool the senses of others. She can specify a particular person or a general category. For example, she could appear as “the Beast she is hunting” or “a person milling about in the crowd.” The image cannot be subjective based on other people’s perceptions, so it cannot be “the woman this man is expecting,” but it can be “a mail carrier with a package.”</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 103</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Insatiable dépense 2 points de Satiété pour obtenir +1 en Furtivité et projeter sur lui une apparence trompeuse (une personne précise ou une catégorie générique objective, comme « un livreur portant un colis »).</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 103 — Intruder</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -501,13 +501,13 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 103,
         "originalName": "Intruder",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Esurients"
       }
     }
   },
   {
-    "name": "Laws of Man No Longer Apply",
+    "name": "Les lois humaines ne s’appliquent plus",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -521,7 +521,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Remembering a time when the universe was young and the laws that chain existence together were still easily moldable, the Insatiable focuses his Hunger to manipulate the reality around him. Though he is unable to cause massive, sweeping changes to his environment, he finds he is able to nudge the laws of probability and thermodynamics in his favor. The player spends a point of Satiety and adds a +2 bonus to rolls in which the Insatiable is dealing with his environment for the rest of the Scene. He is able to manipulate the bullets fired from a gun to better seek their targets or is able to stay warm despite being locked in a freezer. In addition, the Insatiable ignores all penalties due to Environmental Tilts.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 103</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>En dépensant 1 point de Satiété, l’Insatiable obtient +2 à tous les jets impliquant son environnement pour le reste de la scène (trajectoires de balles, résistance au froid…) et ignore intégralement tous les malus liés aux Tilts environnementaux.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 103 — Laws of Man No Longer Apply</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -537,13 +537,13 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 103,
         "originalName": "Laws of Man No Longer Apply",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Esurients"
       }
     }
   },
   {
-    "name": "Obedience",
+    "name": "Obéissance",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -557,7 +557,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Not all Insatiable like to remain hidden, and some are able to adapt and manipulate mortals into serving their needs. An Insatiable knows that if she operates openly, she is at risk — not just from Beasts, but also from other supernatural creatures. The Insatiable has devel oped a means to manipulate humans and get them to act in her stead. Whether it is by releasing pheromones that manipulate their senses or by direct psychic control, the Insatiable is able to use the effects of her Schism to make humans more loyal to her. Each week an Insatiable may spend 5 points of Satiety minus the Schism’s rating (to a minimum of 1) to force humans who hear her commands to obey her. Humans may roll Resolve + Composure to resist the effects of this power but are at a -1 penalty for each level of the Schism’s rating. The effects of this power last for one week per level of the Schism.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 103</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Chaque semaine, l’Insatiable peut dépenser <strong>5 points de Satiété − score de Schisme</strong> (minimum 1) pour contraindre les humains entendant ses ordres à lui obéir. Les humains résistent avec un jet de Résolution + Calme (-1 par niveau de Schisme). L’effet dure 1 semaine par niveau de Schisme.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 103 — Obedience</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -573,13 +573,13 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 103,
         "originalName": "Obedience",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Esurients"
       }
     }
   },
   {
-    "name": "Terrible Form",
+    "name": "Forme terrible",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -593,7 +593,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>Though Beasts are able to briefly manifest their guise as a monster from mythology for only brief moments, Insatiable are able to manifest their forms more fully. With Terrible Form, they are able to assume forms that do not conform to any shape that seems possible in our world. An Insatiable of the Void may turn its body into chunks of burning meteorites caught in a swirling tornado and an Insatiable of the Primordial Seas may assume the form of a swarm of stinging tentacles that merge into a knot of corded muscle. These forms are insidious and frightening to behold, and can shatter the minds of those who look at them. She manifests the terrible form in a show of immediate power, manifesting the effects of her Horrible Form more powerfully than normal. Humans automatically suffer the Shaken Condition when forced to look upon her form, and must attempt to flee the area through any manner, even if that requires a fight or injuring themselves. Supernatural creatures are immune to the fear effect, and roll Resolve + Supernatural Tolerance to resist gaining the Shaken Condition.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 103</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>L’Insatiable manifeste pleinement sa forme monstrueuse impossible. Les humains forcés de la contempler subissent automatiquement la Condition <em>Ébranlé</em> et doivent tenter de fuir par tous les moyens. Les créatures surnaturelles sont immunisées à la panique et lancent Résolution + Tolérance surnaturelle pour éviter la Condition <em>Ébranlé</em>.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 103 — Terrible Form</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -609,13 +609,13 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 103,
         "originalName": "Terrible Form",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Esurients"
       }
     }
   },
   {
-    "name": "We Can See Your Insides",
+    "name": "Nous voyons vos entrailles",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -629,7 +629,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>A diabolical ability used to disorient and unnerve the Insatiable’s victim, though it causes no outward harm. The Insatiable focuses on a target and spends a point of Satiety, turning the victim’s skin translucent, revealing his internal organs and terrifying him and those who see him. Anyone who can see the victim affected by this power must make a Resolve + Composure roll or gain the Sickened Tilt for the rest of the scene.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 103</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>En dépensant 1 point de Satiété, l’Insatiable rend la peau d’une cible translucide, exposant ses organes internes sans la blesser physiquement. Toute personne voyant la victime doit réussir un jet de Résolution + Calme ou subir le Tilt <em>Nauséeux</em> / <em>Malade</em> (<em>Sickened</em>) pour le reste de la scène.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 103 — We Can See Your Insides</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -645,13 +645,13 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 103,
         "originalName": "We Can See Your Insides",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Esurients"
       }
     }
   },
   {
-    "name": "Your Power Is Mine",
+    "name": "Ton pouvoir est à moi",
     "type": "dreadPower",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/dread-power.svg",
     "system": {
@@ -665,7 +665,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>An Insatiable hungers to fill the void inside her, though it isn’t always food she craves to satisfy her needs. An Insatiable can steal an Atavism or Nightmare from a Beast by touching her opponent and spending a point of Satiety. The Storyteller then makes an opposed Satiety + Manipulation roll versus the Beast’s Satiety + Lair. If the Insatiable scores more successes, she temporarily steals a single Nightmare or Atavism from the Beast for the remainder of the scene.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Conquering Heroes, p. 104</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>En touchant une Bête et en dépensant 1 point de Satiété, l’Insatiable effectue un jet opposé de <strong>Satiété + Manipulation</strong> contre <strong>Satiété + Antre</strong>. En cas de victoire, elle vole temporairement un Atavisme ou un Cauchemar de la Bête pour le reste de la scène.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Conquering Heroes, p. 104 — Your Power Is Mine</em></p></div>",
       "rating": 1,
       "isWeapon": false,
       "damage": 0,
@@ -681,7 +681,7 @@
         "sourceBook": "Night Horrors: Conquering Heroes",
         "sourcePage": 104,
         "originalName": "Your Power Is Mine",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "Esurients"
       }
     }

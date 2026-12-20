@@ -1,6 +1,6 @@
 [
   {
-    "name": "Pollute Essence",
+    "name": "Polluer l’Essence",
     "type": "numen",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/numen.svg",
     "system": {
@@ -14,7 +14,7 @@
       "effects": [],
       "effectsActive": false,
       "specialEffects": [],
-      "description": "<div class=\"cofd-fr-entry\"><p>The spirit’s own pollution ripples out and infects another’s essence. The spirit spends 2 essence or more and rolls to hit a target. If it hits, essence expended enters the targeted entity’s essence pool even if it’s full. When the entity expends these polluted essence points it takes 1 lethal damage per essence spent. Once all polluted essence is expended in this way the entity is no longer polluted.</p><hr><p class=\"cofd-fr-source\"><em>Shadow Bestiary, p. 15</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>La corruption propre à l’esprit se propage et infecte l’Essence d’autrui. L’esprit dépense 2 points d’Essence ou plus et effectue un jet pour toucher sa cible.</p><p>En cas de réussite, l’Essence dépensée pénètre dans la réserve d’Essence de la cible, même si celle-ci est déjà pleine. Lorsque la cible dépense ces points d’Essence polluée, elle subit 1 dégât létal par point dépensé. Une fois toute l’Essence polluée dépensée de cette manière, l’entité n’est plus polluée.</p><hr><p class=\"cofd-fr-source\"><em>Source : Shadow Bestiary, p. 15 — Pollute Essence</em></p></div>",
       "reaching": false,
       "isWeapon": false,
       "damage": 0,
@@ -30,7 +30,7 @@
         "sourceBook": "Shadow Bestiary",
         "sourcePage": 15,
         "originalName": "Pollute Essence",
-        "contentVersion": "0.11.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }

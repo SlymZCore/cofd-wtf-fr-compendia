@@ -1,10 +1,10 @@
 [
   {
-    "name": "Despondent",
+    "name": "Abattu",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Your character feels the hunter’s approach in his blood and in his bones. He knows his attempts to stop the hunter will be brushed aside, and it is only a matter of time before death claims him. When taking direct action against the hunter, including attacks, the character suffers a penalty equal to the hunter’s Glory.</p><p>Possible Sources: The Predator Kings’ Implacable Hunter’s Aspect.</p><p>Resolution: Suffer a wound penalty from lethal or aggra vated damage, or suffer a lethal wound in your character’s last Health box.</p><p>Beat: n/a</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 200</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage sent l’approche du chasseur jusque dans ses os. Il sait que ses tentatives pour l’arrêter seront balayées et que sa mort n’est qu’une question de temps. Lorsqu’il entreprend une action directe contre le chasseur (attaques comprises), il subit un malus égal à la Gloire du chasseur.</p><p><strong>Sources possibles :</strong> Aspect du Chasseur <em>Implacable</em> des Rois Prédateurs.</p><p><strong>Résolution :</strong> Subir un malus de blessure dû à des dégâts létaux ou aggravés, ou subir une blessure létale dans la dernière case de Santé.</p><p><strong>Battement :</strong> S/O.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 200 — Despondent</em></p></div>",
       "isPersistent": false,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -25,17 +25,17 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 200,
         "originalName": "Despondent",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Enraptured",
+    "name": "Ravi en extase",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Your character has witnessed divinity and feels the madness of faith deep within his soul. Your character can take no actions other than celebrating the glory before him and staying as close as it will allow. His memory of events is filtered through the expectations of his faith. The character is somewhat protected from the world while in this state, adding 5 to his Defense against ranged, melee, or environmental attacks. While this Condition is in effect, the character’s Defense can’t be reduced below 5.</p><p>Possible Sources: Suffering Lunacy while possessing the Apocalypsis fidei Merit.</p><p>Resolution: The source of the character’s Lunacy leaves her presence for more than a few minutes, or the end of the scene.</p><p>Beat: n/a</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 200</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage a été témoin du divin et ressent la folie de la foi au plus profond de son âme. Il ne peut entreprendre aucune action autre que célébrer la gloire devant lui et rester aussi proche qu’elle le permet. Ses souvenirs sont filtrés par sa foi. Il ajoute +5 à sa Défense contre les attaques à distance, de mêlée ou environnementales (sa Défense ne peut pas descendre en dessous de 5).</p><p><strong>Sources possibles :</strong> Subir la Folie lunaire en possédant l’Atout <em>Apocalypsis Fidei</em>.</p><p><strong>Résolution :</strong> La source de la Folie lunaire quitte la présence du personnage pendant plus de quelques minutes, ou à la fin de la scène.</p><p><strong>Battement :</strong> S/O.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 200 — Enraptured</em></p></div>",
       "isPersistent": false,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -56,17 +56,17 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 200,
         "originalName": "Enraptured",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Euphoric",
+    "name": "Euphorique",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Your character glimpsed Rabid Wolf’s radiant madness and understands his role as prey in the hunt. He will not unduly resist his part, though the universe expects the prey to offer some fight. Your character will not spend Willpower to gain extra dice on any action against the werewolf or those bound by the Siskur-Dah. He can spend to add dice or increase his resistance and to defend himself, and can fuel Gifts or use other actions, if they don’t directly target his hunters.</p><p>Possible Sources: The Fire-Touched Fanatical Hunter’s Aspect.</p><p>Resolution: Suffer a wound penalty from lethal or aggra vated damage or suffer a lethal wound in your character’s last Health box.</p><p>Beat: n/a</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 200</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage a entrevu la folie radieuse de Loup Enragé et comprend son rôle de proie dans la chasse. Il ne peut pas dépenser de Volonté pour obtenir des dés bonus sur une action dirigée contre le loup-garou ou les êtres liés au <em>Siskur-Dah</em>. Il peut toutefois en dépenser pour améliorer sa résistance, se défendre ou alimenter des Dons ne ciblant pas directement ses chasseurs.</p><p><strong>Sources possibles :</strong> Aspect du Chasseur <em>Fanatique</em> des Touchés-par-le-Feu.</p><p><strong>Résolution :</strong> Subir un malus de blessure dû à des dégâts létaux ou aggravés, ou subir une blessure létale dans la dernière case de Santé.</p><p><strong>Battement :</strong> S/O.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 200 — Euphoric</em></p></div>",
       "isPersistent": false,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -87,17 +87,17 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 200,
         "originalName": "Euphoric",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Frantic",
+    "name": "Frénétique",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Your character has glimpsed the passion Rabid Wolf em bodies with his every moment. Nothing is held back, everything moves forward with irresistible haste. He will put his full effort into every action until exhausted, as Gurim-Ur demands nothing less. The character must spend Willpower on every action until he has exhausted his reserves. If he regains any Willpower while suffering this Condition, he must spend that as well.</p><p>Possible Sources: The Fire-Touched Frenzied Hunter’s Aspect.</p><p>Resolution: Suffer a wound penalty from lethal or aggra vated damage or suffer a lethal wound in your character’s last Health box.</p><p>Beat: n/a</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 200</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage a entrevu la passion qui anime Loup Enragé et agit dans une précipitation irrésistible jusqu’à l’épuisement. Il doit dépenser de la Volonté sur chaque action jusqu’à vider sa réserve (et dépenser immédiatement tout point de Volonté regagné tant que la Condition perdure).</p><p><strong>Sources possibles :</strong> Aspect du Chasseur <em>Enragé</em> des Touchés-par-le-Feu.</p><p><strong>Résolution :</strong> Subir un malus de blessure dû à des dégâts létaux ou aggravés, ou subir une blessure létale dans la dernière case de Santé.</p><p><strong>Battement :</strong> S/O.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 200 — Frantic</em></p></div>",
       "isPersistent": false,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -118,17 +118,17 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 200,
         "originalName": "Frantic",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Instinctive",
+    "name": "Instinctif",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>The primal nature of the hunter calls to your character. He knows that the social niceties won’t deter this hunter, and intricate plans or excessive detail are doomed to fail before the hunt’s natural glory. Only cunning and instinct can be relied upon. Your character suffers -2 to all Mental and Social-based dice pools, except Intimidation.</p><p>Possible Sources: The Predator Kings’ Primal Hunter’s Aspect.</p><p>Resolution: Suffer a wound penalty from lethal or aggra vated damage or suffer a lethal wound in your character’s last Health box.</p><p>Beat: n/a</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 200–201</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>La nature primale du chasseur appelle votre personnage : seuls la ruse et l’instinct comptent désormais. Votre personnage subit un malus de -2 à tous ses groupements de dés Mentaux et Sociaux, à l’exception de l’Intimidation.</p><p><strong>Sources possibles :</strong> Aspect du Chasseur <em>Primal</em> des Rois Prédateurs.</p><p><strong>Résolution :</strong> Subir un malus de blessure dû à des dégâts létaux ou aggravés, ou subir une blessure létale dans la dernière case de Santé.</p><p><strong>Battement :</strong> S/O.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 200–201 — Instinctive</em></p></div>",
       "isPersistent": false,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -149,18 +149,18 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 200,
         "originalName": "Instinctive",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": "",
         "sourceEndPage": 201
       }
     }
   },
   {
-    "name": "Monstrous Servant",
+    "name": "Serviteur monstrueux",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Your character is master to a Geryo. Your character and the Geryo can understand each other regardless of language. The Geryo must follow your character’s instructions to the best of its ability, within the terms of the agreement and short of self-harm. Geryo are cunning and resentful servants who will stick to the letter of any agreement but will flaunt the intent, especially if they are forced into servitude against their will. Unsatisfied monsters will listen closely to the master’s words and interpret unintended phrases as orders. The Geryo can’t physically harm its master unless instructed otherwise. Your character is immune to the Geryo’s powers and World Shaking effects, but the monster’s alien drives and hunger relentlessly wear at your character’s sense of self. Your character must succeed in a Resolve + Composure roll at a penalty equal to the monster’s Rank each week, and again each time the Geryo completes an instruction. Roll Results</p><p>Dramatic failure: You lose a permanent Willpower dot as the Geryo’s monstrous nature eats at your character’s sense of self. If this reduces your character’s Willpower to zero, his mind is permanently broken, removing this Condition.</p><p>Failure: The Geryo’s nature corrupts your own personality. Your character replaces either her Virtue or Vice (or equivalent) with the Geryo’s. If she has replaced both this causes the effects of the dramatic failure. Creatures lacking an equivalent to Virtue or Vice gain the Geryo’s obsessions but can’t use these to regain Willpower.</p><p>Success: Your character retains her sanity for a little longer.</p><p>Exceptional Success: Your character reclaims some of her personality and reverts her Virtue or Vice to its original state. If she hasn’t lost either of her own she instead automatically succeeds the next time she is called to make this roll. Any permanent Willpower points remain lost.</p><p>Possible Sources: Becoming a Geryo’s master.</p><p>Resolution: Your character releases the Geryo from service, or your Willpower is reduced to zero.</p><p>Beat: Your character gains an exceptional success or a dramatic failure on tests to retain his sanity.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 201</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage est le maître d’un Geryo. Tous deux se comprennent quelle que soit la langue, et le Geryo doit obéir à la lettre du pacte sans se nuire directement (mais n’hésitera pas à en trahir l’esprit). Votre personnage est immunisé aux pouvoirs du Geryo et aux effets qui ébranlent le monde, mais la nature aliénante du monstre ronge sans relâche son esprit.</p><p>Chaque semaine, et à chaque tâche accomplie par le Geryo, effectuez un jet de <strong>Résolution + Calme</strong> avec un malus égal au Rang du monstre.</p><p><strong>Échec critique :</strong> Perte d’1 point permanent de Volonté (à 0, l’esprit est définitivement brisé et la Condition prend fin).</p><p><strong>Échec :</strong> La Vertu ou le Vice (ou équivalent) est remplacé par celui du Geryo ; si les deux sont remplacés, appliquez l’échec critique.</p><p><strong>Succès :</strong> Votre personnage préserve sa santé mentale encore un peu.</p><p><strong>Succès exceptionnel :</strong> Récupère sa Vertu ou son Vice d’origine (ou réussit automatiquement le prochain jet si aucun n’avait été perdu). Les points de Volonté permanents restent perdus.</p><p><strong>Sources possibles :</strong> Devenir le maître d’un Geryo.</p><p><strong>Résolution :</strong> Libérer le Geryo de son service ou tomber à 0 de Volonté permanente.</p><p><strong>Battement :</strong> Obtenir un succès exceptionnel ou un échec critique lors d’un jet de résistance mentale.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 201 — Monstrous Servant</em></p></div>",
       "isPersistent": false,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -181,17 +181,17 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 201,
         "originalName": "Monstrous Servant",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Siskur-Dah — Shunned by the Moon",
+    "name": "Siskur-Dah — Rejetés par la Lune",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Your character is on the Siskur-Dah, the Sacred Hunt. She gains a specific benefit depending on the ritemaster’s tribe.</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 201</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage participe au <em>Siskur-Dah</em>, la Chasse sacrée. Il obtient un avantage spécifique selon la tribu du maître du rite (voir aussi la variante détaillée dans <em>Dark Eras Companion</em>, p. 79).</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 201 — Siskur-Dah — Shunned by the Moon</em></p></div>",
       "isPersistent": true,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -212,17 +212,17 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 201,
         "originalName": "Siskur-Dah — Shunned by the Moon",
-        "contentVersion": "0.10.0",
+        "contentVersion": "0.12.0",
         "folderPath": ""
       }
     }
   },
   {
-    "name": "Surrounded",
+    "name": "Encerclé",
     "type": "condition",
     "img": "modules/cofd-wtf-fr-compendia/assets/icons/condition.svg",
     "system": {
-      "description": "<div class=\"cofd-fr-entry\"><p>Your character has no safe place to go, no ally can be trusted, all eyes are watching him. Everything is out to get him, and his every move is watched and noted. With this Condition, your character cannot hide from the hunter as the world conspires to lead the hunter to her prey. Any rolls made to notice, find,</p><hr><p class=\"cofd-fr-source\"><em>Night Horrors: Shunned by the Moon, p. 201</em></p></div>",
+      "description": "<div class=\"cofd-fr-entry\"><p>Votre personnage n’a aucun refuge sûr, aucun allié fiable, et tous les regards le surveillent. Il ne peut pas se cacher du chasseur : le monde entier conspire à guider le prédateur vers sa proie. Tous les jets destinés à repérer, trouver ou pister votre personnage obtiennent un succès exceptionnel à 3 succès au lieu de 5.</p><p><strong>Sources possibles :</strong> Aspect du Chasseur <em>Insidieux</em> des Griffes d’Ivoire.</p><p><strong>Résolution :</strong> Subir un malus de blessure dû à des dégâts létaux ou aggravés, ou subir une blessure létale dans la dernière case de Santé.</p><p><strong>Battement :</strong> S/O.</p><hr><p class=\"cofd-fr-source\"><em>Source : Night Horrors: Shunned by the Moon, p. 201–202 — Surrounded</em></p></div>",
       "isPersistent": false,
       "isClarity": false,
       "statusVisibility": "Owner",
@@ -243,8 +243,9 @@
         "sourceBook": "Night Horrors: Shunned by the Moon",
         "sourcePage": 201,
         "originalName": "Surrounded",
-        "contentVersion": "0.10.0",
-        "folderPath": ""
+        "contentVersion": "0.12.0",
+        "folderPath": "",
+        "sourceEndPage": 202
       }
     }
   }

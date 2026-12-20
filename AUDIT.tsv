@@ -198,33 +198,33 @@ cofd-numina.json	cofd-numen-speed	Vitesse	numen	Chronicles of Darkness	138	fixed
 cofd-numina.json	cofd-numen-sign	Signe	numen	Chronicles of Darkness	138	fixed	eph_physical.power + eph_social.finesse		fixed	1 Essence	unlisted
 cofd-numina.json	cofd-numen-stalwart	Inébranlable	numen	Chronicles of Darkness	138	fixed	eph_physical.power + eph_social.finesse		unlisted		unlisted
 cofd-numina.json	cofd-numen-telekinesis	Télékinésie	numen	Chronicles of Darkness	138	fixed	eph_physical.power + eph_social.finesse		fixed	1 Essence	unlisted
-dark-conditions.json	dark-condition-siskur-dah-pure	Siskur-Dah (Pure)	condition	Dark Eras Companion	79	unlisted			unlisted		contextual
-dark-disciplines.json	dark-discipline-cachexy-diagnose	Diagnose	discipline_power	Dark Eras Companion	112	contextual			variable		unlisted
-dark-disciplines.json	dark-discipline-cachexy-contaminate	Contaminate	discipline_power	Dark Eras Companion	112	contextual			variable		unlisted
-dark-disciplines.json	dark-discipline-cachexy-inflame	Inflame	discipline_power	Dark Eras Companion	112	contextual			variable		contextual
-dark-disciplines.json	dark-discipline-cachexy-plague-bearer	Plague-Bearer	discipline_power	Dark Eras Companion	112	contextual			variable		unlisted
-dark-disciplines.json	dark-discipline-cachexy-accelerate-disease	Accelerate Disease	discipline_power	Dark Eras Companion	113	contextual			variable		unlisted
-dark-merits.json	dark-merits-svikiro	Svikiro	merit	Dark Eras Companion	123	unlisted			unlisted		contextual
-dark-merits.json	dark-merits-svikiro-channel	Svikiro Channel	merit	Dark Eras Companion	124	unlisted			unlisted		unlisted
-dark-merits.json	dark-merits-svikiro-ridden	Svikiro Ridden	merit	Dark Eras Companion	124	unlisted			unlisted		unlisted
+dark-conditions.json	dark-condition-siskur-dah-pure	Siskur-Dah (Purs)	condition	Dark Eras Companion	79	unlisted			unlisted		contextual
+dark-disciplines.json	dark-discipline-cachexy-diagnose	Diagnostic	discipline_power	Dark Eras Companion	112	contextual			free		unlisted
+dark-disciplines.json	dark-discipline-cachexy-contaminate	Contamination	discipline_power	Dark Eras Companion	112	none			fixed	1 Vitae	unlisted
+dark-disciplines.json	dark-discipline-cachexy-inflame	Inflammation	discipline_power	Dark Eras Companion	112	contextual			fixed	1 Vitae	contextual
+dark-disciplines.json	dark-discipline-cachexy-plague-bearer	Porteur de peste	discipline_power	Dark Eras Companion	112	contextual			variable		unlisted
+dark-disciplines.json	dark-discipline-cachexy-accelerate-disease	Accélérer la maladie	discipline_power	Dark Eras Companion	113	contextual			fixed	1 Volonté	unlisted
+dark-merits.json	dark-merits-svikiro	Svikiro	merit	Dark Eras Companion	123	unlisted			unlisted		unlisted
+dark-merits.json	dark-merits-svikiro-channel	Canal Svikiro	merit	Dark Eras Companion	124	unlisted			unlisted		unlisted
+dark-merits.json	dark-merits-svikiro-ridden	Chevauché Svikiro	merit	Dark Eras Companion	124	unlisted			unlisted		contextual
 dark-merits.json	dark-merits-svikiro-nganga	Svikiro Nganga	merit	Dark Eras Companion	124	unlisted			unlisted		unlisted
-dark-merits.json	dark-merits-ritual-sorcerer	Ritual Sorcerer	merit	Dark Eras Companion	28	unlisted			unlisted		contextual
-dark-merits.json	dark-merits-sorcerous-knowledge	Sorcerous Knowledge	merit	Dark Eras Companion	29	unlisted			unlisted		unlisted
-dark-relics.json	dark-relic-sha-crown	The Sha Crown	equipment	Dark Eras Companion	36	unlisted			unlisted		contextual
-dark-relics.json	dark-relic-eunuchs-fertile-lunula	The Eunuch’s Fertile Lunula	equipment	Dark Eras Companion	36	unlisted			unlisted		unlisted
-dark-relics.json	dark-relic-isireion-prophecies	The Isireion Prophecies	equipment	Dark Eras Companion	37	unlisted			unlisted		contextual
-dark-relics.json	dark-relic-cerumen-of-neb-imkhu	Cerumen of Neb-Imkhu	equipment	Dark Eras Companion	38	unlisted			unlisted		contextual
-dark-relics.json	dark-relic-ikhtils-carapace	Ikhtil’s Carapace	equipment	Dark Eras Companion	38	unlisted			unlisted		contextual
-dark-relics.json	dark-relic-bleed-the-pretender	Bleed the Pretender	equipment	Dark Eras Companion	39	contextual			unlisted		unlisted
-dark-relics.json	dark-relic-sahu-without	The Sahu Without	equipment	Dark Eras Companion	39	unlisted			unlisted		unlisted
-dark-relics.json	dark-relic-the-unraveling	The Unraveling	equipment	Dark Eras Companion	39	unlisted			unlisted		unlisted
-dark-relics.json	dark-relic-celestial-assembly	Celestial Assembly	equipment	Dark Eras Companion	40	unlisted			unlisted		contextual
-dark-rites.json	dark-rite-delusion	Rite of Delusion	equipment	Dark Eras Companion	34	unlisted			unlisted		contextual
-dark-rites.json	dark-rite-piety	Rite of Piety	equipment	Dark Eras Companion	35	unlisted			unlisted		unlisted
-dark-rites.json	dark-rite-sacred-flood	Rite of the Sacred Flood	equipment	Dark Eras Companion	35	unlisted			unlisted		unlisted
-dark-rites.json	dark-rite-seeding	Rite of Seeding	equipment	Dark Eras Companion	35	unlisted			unlisted		unlisted
-dark-rites.json	dark-rite-sovereignty	Rite of Sovereignty	equipment	Dark Eras Companion	36	unlisted			unlisted		unlisted
-dark-rites.json	dark-rite-shackled-lightning	Shackled Lightning	werewolf_rite	Dark Eras Companion	80	extended	attributes_social.presence + skills_mental.occult	10	variable		contextual
+dark-merits.json	dark-merits-ritual-sorcerer	Sorcier rituel	merit	Dark Eras Companion	28	unlisted			unlisted		contextual
+dark-merits.json	dark-merits-sorcerous-knowledge	Connaissance sorcière	merit	Dark Eras Companion	29	unlisted			unlisted		contextual
+dark-relics.json	dark-relic-sha-crown	La Couronne de Sha	equipment	Dark Eras Companion	36	unlisted			unlisted		contextual
+dark-relics.json	dark-relic-eunuchs-fertile-lunula	La Lunule fertile de l’Eunuque	equipment	Dark Eras Companion	36	unlisted			unlisted		unlisted
+dark-relics.json	dark-relic-isireion-prophecies	Les Prophéties d’Isireion	equipment	Dark Eras Companion	37	contextual			unlisted		contextual
+dark-relics.json	dark-relic-cerumen-of-neb-imkhu	Cérumen de Neb-Imkhu	equipment	Dark Eras Companion	38	unlisted			unlisted		contextual
+dark-relics.json	dark-relic-ikhtils-carapace	Carapace d’Ikhtil	equipment	Dark Eras Companion	38	unlisted			unlisted		contextual
+dark-relics.json	dark-relic-bleed-the-pretender	Saigner le Prétendant	equipment	Dark Eras Companion	39	unlisted			unlisted		unlisted
+dark-relics.json	dark-relic-sahu-without	Le Sahu extérieur	equipment	Dark Eras Companion	39	unlisted			unlisted		unlisted
+dark-relics.json	dark-relic-the-unraveling	Le Démêlage	equipment	Dark Eras Companion	39	unlisted			unlisted		contextual
+dark-relics.json	dark-relic-celestial-assembly	Assemblée céleste	equipment	Dark Eras Companion	40	unlisted			unlisted		contextual
+dark-rites.json	dark-rite-delusion	Rite de l’illusion	equipment	Dark Eras Companion	34	unlisted			unlisted		contextual
+dark-rites.json	dark-rite-piety	Rite de piété	equipment	Dark Eras Companion	35	unlisted			unlisted		unlisted
+dark-rites.json	dark-rite-sacred-flood	Rite de la crue sacrée	equipment	Dark Eras Companion	35	unlisted			unlisted		unlisted
+dark-rites.json	dark-rite-seeding	Rite des semailles	equipment	Dark Eras Companion	35	unlisted			unlisted		contextual
+dark-rites.json	dark-rite-sovereignty	Rite de souveraineté	equipment	Dark Eras Companion	36	unlisted			unlisted		contextual
+dark-rites.json	dark-rite-shackled-lightning	Foudre enchaînée	werewolf_rite	Dark Eras Companion	80	extended	attributes_social.presence + skills_mental.occult	10	variable		unlisted
 dark-rules.json	dark-rules-rites-ouverts-et-fermes	Rites ouverts et fermés	equipment	Dark Eras Companion	30	unlisted			unlisted		unlisted
 dtd-conditions.json	dtd-condition-deconnexion-demoniaque	Déconnexion démoniaque	condition	Demon : La Damnation	207	unlisted			unlisted		contextual
 dtd-conditions.json	dtd-condition-hemorragie-etherique	Hémorragie éthérique	condition	Demon : La Damnation	207	unlisted			unlisted		unlisted
@@ -539,28 +539,28 @@ equipment.json	equipment-vehicle-pickup-truck	Pick-up (Véhicule)	equipment	Chro
 equipment.json	equipment-vehicle-suv	SUV (Véhicule)	equipment	Chronicles of Darkness	98	unlisted			unlisted		native
 equipment.json	equipment-vehicle-motorboat	Bateau à moteur (Véhicule)	equipment	Chronicles of Darkness	98	unlisted			unlisted		native
 equipment.json	equipment-vehicle-horse	Cheval (Véhicule)	equipment	Chronicles of Darkness	98	unlisted			unlisted		contextual
-heroes-conditions.json	heroes-conditions-peer-pressure	Peer Pressure	condition	Night Horrors: Conquering Heroes	37	unlisted			unlisted		contextual
-heroes-conditions.json	heroes-conditions-black-sheep	Black Sheep	condition	Night Horrors: Conquering Heroes	37	unlisted			unlisted		contextual
-heroes-conditions.json	heroes-conditions-pariah	Pariah	condition	Night Horrors: Conquering Heroes	38	unlisted			unlisted		unlisted
-heroes-powers.json	heroes-powers-family-rivalry	Family Rivalry	dreadPower	Night Horrors: Conquering Heroes	37	contextual			unlisted		unlisted
-heroes-powers.json	heroes-powers-soul-eater	Soul-Eater	dreadPower	Night Horrors: Conquering Heroes	37	contextual			variable		unlisted
-heroes-powers.json	heroes-powers-impossible-anatomy	Impossible Anatomy	dreadPower	Night Horrors: Conquering Heroes	99	contextual			unlisted		contextual
-heroes-powers.json	heroes-powers-lair-subversion	Lair Subversion	dreadPower	Night Horrors: Conquering Heroes	99	contextual			unlisted		unlisted
-heroes-powers.json	heroes-powers-unseen-presence	Unseen Presence	dreadPower	Night Horrors: Conquering Heroes	99	contextual			unlisted		contextual
-heroes-powers.json	heroes-powers-subversion-of-contentment	Subversion of Contentment	dreadPower	Night Horrors: Conquering Heroes	100	contextual			unlisted		contextual
-heroes-powers.json	heroes-powers-subversion-of-hunger	Subversion of Hunger	dreadPower	Night Horrors: Conquering Heroes	100	contextual			unlisted		contextual
-heroes-powers.json	heroes-powers-cast-aside	Cast Aside	dreadPower	Night Horrors: Conquering Heroes	102	contextual			unlisted		unlisted
-heroes-powers.json	heroes-powers-body-of-mouths	Body of Mouths	dreadPower	Night Horrors: Conquering Heroes	102	contextual			unlisted		contextual
-heroes-powers.json	heroes-powers-the-burning	The Burning	dreadPower	Night Horrors: Conquering Heroes	102	contextual			unlisted		contextual
-heroes-powers.json	heroes-powers-channel-the-lifeblood	Channel the Lifeblood	dreadPower	Night Horrors: Conquering Heroes	102	contextual			unlisted		unlisted
-heroes-powers.json	heroes-powers-foul-mess	Foul Mess	dreadPower	Night Horrors: Conquering Heroes	102	contextual			unlisted		contextual
-heroes-powers.json	heroes-powers-impossible-vista	Impossible Vista	dreadPower	Night Horrors: Conquering Heroes	103	contextual			unlisted		unlisted
-heroes-powers.json	heroes-powers-intruder	Intruder	dreadPower	Night Horrors: Conquering Heroes	103	contextual			unlisted		contextual
-heroes-powers.json	heroes-powers-laws-of-man-no-longer-apply	Laws of Man No Longer Apply	dreadPower	Night Horrors: Conquering Heroes	103	contextual			unlisted		contextual
-heroes-powers.json	heroes-powers-obedience	Obedience	dreadPower	Night Horrors: Conquering Heroes	103	contextual			unlisted		contextual
-heroes-powers.json	heroes-powers-terrible-form	Terrible Form	dreadPower	Night Horrors: Conquering Heroes	103	contextual			unlisted		unlisted
-heroes-powers.json	heroes-powers-we-can-see-your-insides	We Can See Your Insides	dreadPower	Night Horrors: Conquering Heroes	103	contextual			unlisted		contextual
-heroes-powers.json	heroes-powers-your-power-is-mine	Your Power Is Mine	dreadPower	Night Horrors: Conquering Heroes	104	contextual			unlisted		unlisted
+heroes-conditions.json	heroes-conditions-peer-pressure	Pression des pairs	condition	Night Horrors: Conquering Heroes	37	unlisted			unlisted		contextual
+heroes-conditions.json	heroes-conditions-black-sheep	Mouton noir	condition	Night Horrors: Conquering Heroes	37	unlisted			unlisted		unlisted
+heroes-conditions.json	heroes-conditions-pariah	Paria	condition	Night Horrors: Conquering Heroes	38	unlisted			unlisted		unlisted
+heroes-powers.json	heroes-powers-family-rivalry	Rivalité familiale	dreadPower	Night Horrors: Conquering Heroes	37	contextual			unlisted		contextual
+heroes-powers.json	heroes-powers-soul-eater	Dévoreur d’âmes	dreadPower	Night Horrors: Conquering Heroes	37	contextual			unlisted		unlisted
+heroes-powers.json	heroes-powers-impossible-anatomy	Anatomie impossible	dreadPower	Night Horrors: Conquering Heroes	99	contextual			unlisted		unlisted
+heroes-powers.json	heroes-powers-lair-subversion	Subversion d’antre	dreadPower	Night Horrors: Conquering Heroes	99	contextual			unlisted		unlisted
+heroes-powers.json	heroes-powers-unseen-presence	Présence invisible	dreadPower	Night Horrors: Conquering Heroes	99	contextual			unlisted		contextual
+heroes-powers.json	heroes-powers-subversion-of-contentment	Subversion du contentement	dreadPower	Night Horrors: Conquering Heroes	100	contextual			unlisted		contextual
+heroes-powers.json	heroes-powers-subversion-of-hunger	Subversion de la faim	dreadPower	Night Horrors: Conquering Heroes	100	contextual			unlisted		contextual
+heroes-powers.json	heroes-powers-cast-aside	Rejeter au loin	dreadPower	Night Horrors: Conquering Heroes	102	contextual			unlisted		unlisted
+heroes-powers.json	heroes-powers-body-of-mouths	Corps de bouches	dreadPower	Night Horrors: Conquering Heroes	102	contextual			unlisted		contextual
+heroes-powers.json	heroes-powers-the-burning	La Brûlure	dreadPower	Night Horrors: Conquering Heroes	102	contextual			unlisted		unlisted
+heroes-powers.json	heroes-powers-channel-the-lifeblood	Canaliser la sève vitale	dreadPower	Night Horrors: Conquering Heroes	102	contextual			unlisted		contextual
+heroes-powers.json	heroes-powers-foul-mess	Carnage fétide	dreadPower	Night Horrors: Conquering Heroes	102	contextual			unlisted		contextual
+heroes-powers.json	heroes-powers-impossible-vista	Panorama impossible	dreadPower	Night Horrors: Conquering Heroes	103	contextual			unlisted		unlisted
+heroes-powers.json	heroes-powers-intruder	Intrus	dreadPower	Night Horrors: Conquering Heroes	103	contextual			unlisted		contextual
+heroes-powers.json	heroes-powers-laws-of-man-no-longer-apply	Les lois humaines ne s’appliquent plus	dreadPower	Night Horrors: Conquering Heroes	103	contextual			unlisted		contextual
+heroes-powers.json	heroes-powers-obedience	Obéissance	dreadPower	Night Horrors: Conquering Heroes	103	contextual			unlisted		unlisted
+heroes-powers.json	heroes-powers-terrible-form	Forme terrible	dreadPower	Night Horrors: Conquering Heroes	103	contextual			unlisted		unlisted
+heroes-powers.json	heroes-powers-we-can-see-your-insides	Nous voyons vos entrailles	dreadPower	Night Horrors: Conquering Heroes	103	contextual			unlisted		unlisted
+heroes-powers.json	heroes-powers-your-power-is-mine	Ton pouvoir est à moi	dreadPower	Night Horrors: Conquering Heroes	104	contextual			unlisted		unlisted
 hurt-locker-conditions.json	hl-condition-arm-disability	Handicap du bras	condition	Hurt Locker	57	unlisted			unlisted		contextual
 hurt-locker-conditions.json	hl-condition-chronic-agony	Agonie chronique	condition	Hurt Locker	57	contextual			unlisted		unlisted
 hurt-locker-conditions.json	hl-condition-chronic-sickness	Maladie chronique	condition	Hurt Locker	57	contextual			unlisted		contextual
@@ -1242,16 +1242,16 @@ mta-spells.json	mta-spell-time-temporal-stutter	Saccade temporelle	spell	Mage: T
 mta-spells.json	mta-spell-time-blink-of-an-eye	En un clin d’œil	spell	Mage: The Awakening Second Edition	191	spell	mage_traits.gnosis + arcana_gross.time		native		contextual
 mta-spells.json	mta-spell-time-corridors-of-time	Corridors du Temps	spell	Mage: The Awakening Second Edition	191	spell	mage_traits.gnosis + arcana_gross.time		native		unlisted
 mta-spells.json	mta-spell-time-temporal-pocket	Poche temporelle	spell	Mage: The Awakening Second Edition	191	spell	mage_traits.gnosis + arcana_gross.time		native		unlisted
-pack-conditions.json	pack-conditions-hunting-nature-human	Hunting Nature: Human	condition	The Pack	104	contextual			unlisted		contextual
-pack-conditions.json	pack-conditions-hunting-nature-wolf	Hunting Nature: Wolf	condition	The Pack	104	contextual			unlisted		contextual
-pack-conditions.json	pack-conditions-hunting-nature-werewolf	Hunting Nature: Werewolf	condition	The Pack	104	contextual			unlisted		contextual
-pack-conditions.json	pack-conditions-lost-cohesion	Lost Cohesion	condition	The Pack	105	unlisted			unlisted		contextual
-pack-conditions.json	pack-conditions-lost-hunters	Lost Hunters	condition	The Pack	105	unlisted			unlisted		contextual
-pack-merits.json	pack-merits-den	Den	merit	The Pack	29	contextual			unlisted		contextual
-pack-merits.json	pack-merits-directed-rage	Directed Rage	merit	The Pack	30	unlisted			unlisted		contextual
-pack-merits.json	pack-merits-magnanimous-totem	Magnanimous Totem	merit	The Pack	30	unlisted			unlisted		unlisted
-pack-merits.json	pack-merits-moons-grace	Moon’s Grace	merit	The Pack	31	unlisted			unlisted		contextual
-pack-merits.json	pack-merits-territorial-advantage	Territorial Advantage	merit	The Pack	31	contextual			unlisted		unlisted
+pack-conditions.json	pack-conditions-hunting-nature-human	Nature de chasse : Humaine	condition	The Pack	104	unlisted			unlisted		contextual
+pack-conditions.json	pack-conditions-hunting-nature-wolf	Nature de chasse : Louve	condition	The Pack	104	unlisted			unlisted		contextual
+pack-conditions.json	pack-conditions-hunting-nature-werewolf	Nature de chasse : Loup-garou	condition	The Pack	104	unlisted			unlisted		contextual
+pack-conditions.json	pack-conditions-lost-cohesion	Cohésion perdue	condition	The Pack	105	unlisted			unlisted		contextual
+pack-conditions.json	pack-conditions-lost-hunters	Chasseurs perdus	condition	The Pack	105	unlisted			unlisted		contextual
+pack-merits.json	pack-merits-den	Tanière	merit	The Pack	29	unlisted			unlisted		contextual
+pack-merits.json	pack-merits-directed-rage	Rage dirigée	merit	The Pack	30	contextual			unlisted		unlisted
+pack-merits.json	pack-merits-magnanimous-totem	Totem magnanime	merit	The Pack	30	unlisted			unlisted		unlisted
+pack-merits.json	pack-merits-moons-grace	Grâce de la Lune	merit	The Pack	31	unlisted			unlisted		unlisted
+pack-merits.json	pack-merits-territorial-advantage	Avantage territorial	merit	The Pack	31	contextual			unlisted		unlisted
 pack-rules.json	pack-rules-utiliser-et-creer-une-tactique-de-meute	Utiliser et créer une tactique de meute	equipment	The Pack	59	unlisted			unlisted		unlisted
 pack-rules.json	pack-rules-totems-de-meute	Totems de meute	equipment	The Pack	63	unlisted			unlisted		unlisted
 pack-rules.json	pack-rules-loge-de-garm	Loge de Garm	equipment	The Pack	82	unlisted			unlisted		unlisted
@@ -1259,77 +1259,77 @@ pack-rules.json	pack-rules-les-mille-dents-dacier	Les Mille Dents d’acier	equi
 pack-rules.json	pack-rules-loge-de-la-lune-hurlante	Loge de la Lune hurlante	equipment	The Pack	86	unlisted			unlisted		unlisted
 pack-rules.json	pack-rules-temple-dapollon	Temple d’Apollon	equipment	The Pack	88	unlisted			unlisted		unlisted
 pack-rules.json	pack-rules-les-mangeurs-de-morts	Les Mangeurs de morts	equipment	The Pack	90	unlisted			unlisted		unlisted
-pack-tactics.json	pack-tactics-animal-magnetism	Animal Magnetism	equipment	The Pack	62	opposed	attributes_social.presence + skills_social.socialize		unlisted		unlisted
-pack-tactics.json	pack-tactics-all-alone	All Alone	equipment	The Pack	62	opposed	attributes_social.manipulation + skills_social.intimidation		unlisted		unlisted
-pack-tactics.json	pack-tactics-overkill	Overkill	equipment	The Pack	62	unlisted			unlisted		unlisted
-pack-tilts.json	pack-tilt-essence-bleed	Essence Bleed	tilt	The Pack	83	unlisted			unlisted		unlisted
-pack-tools-fetishes.json	pack-tools-fetishes-iron-leviathan-harpoon	Iron Leviathan Harpoon	equipment	The Pack	85	unlisted			unlisted		contextual
-pack-tools-fetishes.json	pack-tools-fetishes-nomad-chain	Nomad Chain	equipment	The Pack	85	unlisted			unlisted		contextual
-pack-tools-fetishes.json	pack-tools-fetishes-roadkiller	Roadkiller	equipment	The Pack	85	unlisted			unlisted		contextual
-pack-tools-fetishes.json	pack-tools-fetishes-glorious-lyre	Glorious Lyre	equipment	The Pack	89	contextual			unlisted		contextual
-pack-tools-fetishes.json	pack-tools-fetishes-predators-doom	Predator’s Doom	equipment	The Pack	83	unlisted			unlisted		unlisted
+pack-tactics.json	pack-tactics-animal-magnetism	Magnétisme animal	equipment	The Pack	62	opposed	attributes_social.presence + skills_social.socialize		unlisted		unlisted
+pack-tactics.json	pack-tactics-all-alone	Seul au monde	equipment	The Pack	62	opposed	attributes_social.manipulation + skills_social.intimidation		unlisted		unlisted
+pack-tactics.json	pack-tactics-overkill	Acharnement	equipment	The Pack	62	opposed	attributes_physical.strength + skills_physical.brawl		unlisted		contextual
+pack-tilts.json	pack-tilt-essence-bleed	Hémorragie d’Essence	tilt	The Pack	83	unlisted			unlisted		unlisted
+pack-tools-fetishes.json	pack-tools-fetishes-iron-leviathan-harpoon	Harpon du Léviathan de fer	equipment	The Pack	85	unlisted			unlisted		contextual
+pack-tools-fetishes.json	pack-tools-fetishes-nomad-chain	Chaîne nomade	equipment	The Pack	85	unlisted			unlisted		contextual
+pack-tools-fetishes.json	pack-tools-fetishes-roadkiller	Tueur de la route	equipment	The Pack	85	unlisted			unlisted		unlisted
+pack-tools-fetishes.json	pack-tools-fetishes-glorious-lyre	Lyre glorieuse	equipment	The Pack	89	contextual			unlisted		unlisted
+pack-tools-fetishes.json	pack-tools-fetishes-predators-doom	Perte du prédateur	equipment	The Pack	83	contextual			unlisted		unlisted
 pack-tools-merits.json	pack-tools-merits-uma-suguthkuth	Uma Suguthkuth	merit	The Pack	83	unlisted			unlisted		contextual
-pack-tools-merits.json	pack-tools-merits-lodge-armory	Lodge Armory	merit	The Pack	81	unlisted			unlisted		unlisted
-pack-tools-merits.json	pack-tools-merits-lodge-connections	Lodge Connections	merit	The Pack	81	unlisted			unlisted		unlisted
-pack-tools-merits.json	pack-tools-merits-lodge-lorehouse	Lodge Lorehouse	merit	The Pack	81	unlisted			unlisted		unlisted
-pack-tools-merits.json	pack-tools-merits-lodge-sorcery	Lodge Sorcery	merit	The Pack	81	contextual			unlisted		unlisted
-pack-tools-merits.json	pack-tools-merits-lodge-stronghold	Lodge Stronghold	merit	The Pack	81	unlisted			unlisted		unlisted
-pack-tools-rites.json	pack-tools-rites-banshee-howl	Banshee Howl	werewolf_rite	The Pack	87	extended	attributes_social.presence + skills_social.expression	5	unlisted		contextual
-pack-tools-rites.json	pack-tools-rites-carrion-feast	Carrion Feast	werewolf_rite	The Pack	91	extended	attributes_mental.intelligence + skills_mental.occult	5	unlisted		unlisted
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-surf-the-web	Surf the Web	equipment	Shadow Bestiary	7	unlisted			unlisted		unlisted
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-road-rager	Road Rager	equipment	Shadow Bestiary	8	unlisted			unlisted		unlisted
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-packs-strength	Pack’s Strength	equipment	Shadow Bestiary	9	unlisted			unlisted		unlisted
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-carvers-joy	Carver’s Joy	equipment	Shadow Bestiary	9	unlisted			unlisted		unlisted
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-fastest-byway	Fastest Byway	equipment	Shadow Bestiary	9	unlisted			unlisted		unlisted
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-bountys-infusion	Bounty’s Infusion	equipment	Shadow Bestiary	11	unlisted			unlisted		unlisted
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-compact-agony	Compact Agony	equipment	Shadow Bestiary	11	unlisted			unlisted		contextual
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-the-second-page	The Second Page	equipment	Shadow Bestiary	12	unlisted			unlisted		unlisted
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-prepare-the-way	Prepare the Way	equipment	Shadow Bestiary	12	unlisted			unlisted		contextual
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-slaughtering-wrath	Slaughtering Wrath	equipment	Shadow Bestiary	13	unlisted			unlisted		contextual
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-hot-magazine	Hot Magazine	equipment	Shadow Bestiary	14	unlisted			unlisted		contextual
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-frozen-tear	Frozen Tear	equipment	Shadow Bestiary	14	unlisted			unlisted		unlisted
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-blightfowl-touch	Blightfowl Touch	equipment	Shadow Bestiary	15	unlisted			unlisted		contextual
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-earths-binding	Earth’s Binding	equipment	Shadow Bestiary	15	unlisted			unlisted		unlisted
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-invaders-breath	Invader’s Breath	equipment	Shadow Bestiary	16	unlisted			unlisted		unlisted
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-cats-eye	Cat’s Eye	equipment	Shadow Bestiary	17	unlisted			unlisted		unlisted
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-withering-bite	Withering Bite	equipment	Shadow Bestiary	18	unlisted			unlisted		unlisted
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-thorn-keepers-cloak	Thorn Keeper’s Cloak	equipment	Shadow Bestiary	18	unlisted			unlisted		unlisted
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-fluttering-wings	Fluttering Wings	equipment	Shadow Bestiary	18	unlisted			unlisted		unlisted
-shadow-bestiary-fetishes.json	shadow-bestiary-fetish-brothers-wrath	Brother’s Wrath	equipment	Shadow Bestiary	19	unlisted			unlisted		contextual
-shadow-bestiary-numina.json	shadow-bestiary-numen-pollute-essence	Pollute Essence	numen	Shadow Bestiary	15	contextual			variable		unlisted
-shunned-conditions.json	shunned-conditions-despondent	Despondent	condition	Night Horrors: Shunned by the Moon	200	unlisted			unlisted		contextual
-shunned-conditions.json	shunned-conditions-enraptured	Enraptured	condition	Night Horrors: Shunned by the Moon	200	unlisted			unlisted		unlisted
-shunned-conditions.json	shunned-conditions-euphoric	Euphoric	condition	Night Horrors: Shunned by the Moon	200	unlisted			unlisted		contextual
-shunned-conditions.json	shunned-conditions-frantic	Frantic	condition	Night Horrors: Shunned by the Moon	200	unlisted			unlisted		contextual
-shunned-conditions.json	shunned-conditions-instinctive	Instinctive	condition	Night Horrors: Shunned by the Moon	200	unlisted			unlisted		contextual
-shunned-conditions.json	shunned-conditions-monstrous-servant	Monstrous Servant	condition	Night Horrors: Shunned by the Moon	201	unlisted			unlisted		contextual
-shunned-conditions.json	shunned-conditions-siskur-dah-shunned-by-the-moon	Siskur-Dah — Shunned by the Moon	condition	Night Horrors: Shunned by the Moon	201	unlisted			unlisted		unlisted
-shunned-conditions.json	shunned-conditions-surrounded	Surrounded	condition	Night Horrors: Shunned by the Moon	201	unlisted			unlisted		unlisted
-shunned-dread.json	shunned-dread-forge-undead	Forge Undead	dreadPower	Night Horrors: Shunned by the Moon	142	contextual			variable		unlisted
-shunned-dread.json	shunned-dread-reliquary	Reliquary	dreadPower	Night Horrors: Shunned by the Moon	142	contextual			unlisted		unlisted
-shunned-dread.json	shunned-dread-render-spirit	Render Spirit	dreadPower	Night Horrors: Shunned by the Moon	142	contextual			unlisted		unlisted
-shunned-dread.json	shunned-dread-gauntlet-grab	Gauntlet Grab	dreadPower	Night Horrors: Shunned by the Moon	142	contextual			unlisted		unlisted
-shunned-dread.json	shunned-dread-gauntlet-stasis	Gauntlet Stasis	dreadPower	Night Horrors: Shunned by the Moon	142	contextual			variable		contextual
-shunned-dread.json	shunned-dread-mass-manipulation	Mass Manipulation	dreadPower	Night Horrors: Shunned by the Moon	142	contextual			variable		unlisted
-shunned-dread.json	shunned-bale-channel-darkness	Channel Darkness	dreadPower	Night Horrors: Shunned by the Moon	38	contextual			unlisted		contextual
-shunned-dread.json	shunned-bale-pack-blindness	Pack Blindness	dreadPower	Night Horrors: Shunned by the Moon	38	contextual			unlisted		contextual
-shunned-dread.json	shunned-bale-subvert-power	Subvert Power	dreadPower	Night Horrors: Shunned by the Moon	39	contextual			unlisted		unlisted
-shunned-dread.json	shunned-bale-thy-masters-pleasure	Thy Master’s Pleasure	dreadPower	Night Horrors: Shunned by the Moon	39	contextual			unlisted		unlisted
-shunned-dread.json	shunned-bale-living-wound	Living Wound	dreadPower	Night Horrors: Shunned by the Moon	39	contextual			unlisted		unlisted
-shunned-dread.json	shunned-bale-waystone	Waystone	dreadPower	Night Horrors: Shunned by the Moon	39	contextual			unlisted		unlisted
+pack-tools-merits.json	pack-tools-merits-lodge-armory	Armurerie de Loge	merit	The Pack	81	unlisted			unlisted		unlisted
+pack-tools-merits.json	pack-tools-merits-lodge-connections	Relations de Loge	merit	The Pack	81	unlisted			unlisted		unlisted
+pack-tools-merits.json	pack-tools-merits-lodge-lorehouse	Archives de Loge	merit	The Pack	81	unlisted			unlisted		contextual
+pack-tools-merits.json	pack-tools-merits-lodge-sorcery	Sorcellerie de Loge	merit	The Pack	81	unlisted			unlisted		unlisted
+pack-tools-merits.json	pack-tools-merits-lodge-stronghold	Place forte de Loge	merit	The Pack	81	unlisted			unlisted		unlisted
+pack-tools-rites.json	pack-tools-rites-banshee-howl	Hurlement de la banshee	werewolf_rite	The Pack	87	extended	attributes_social.presence + skills_social.expression	5	unlisted		unlisted
+pack-tools-rites.json	pack-tools-rites-carrion-feast	Festin de charogne	werewolf_rite	The Pack	91	extended	attributes_mental.intelligence + skills_mental.occult	5	unlisted		contextual
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-surf-the-web	Surfer sur la Toile	equipment	Shadow Bestiary	7	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-road-rager	Fureur routière	equipment	Shadow Bestiary	8	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-packs-strength	Force de la meute	equipment	Shadow Bestiary	9	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-carvers-joy	Joie du découpeur	equipment	Shadow Bestiary	9	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-fastest-byway	Raccourci le plus rapide	equipment	Shadow Bestiary	9	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-bountys-infusion	Infusion de générosité	equipment	Shadow Bestiary	11	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-compact-agony	Poudrier d’agonie	equipment	Shadow Bestiary	11	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-the-second-page	La seconde page	equipment	Shadow Bestiary	12	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-prepare-the-way	Préparer la voie	equipment	Shadow Bestiary	12	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-slaughtering-wrath	Colère sanguinaire	equipment	Shadow Bestiary	13	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-hot-magazine	Chargeur incandescent	equipment	Shadow Bestiary	14	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-frozen-tear	Larme gelée	equipment	Shadow Bestiary	14	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-blightfowl-touch	Toucher du corbeau flétri	equipment	Shadow Bestiary	15	unlisted			unlisted		contextual
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-earths-binding	Lien de la terre	equipment	Shadow Bestiary	15	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-invaders-breath	Souffle de l’intrus	equipment	Shadow Bestiary	16	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-cats-eye	Œil de chat	equipment	Shadow Bestiary	17	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-withering-bite	Morsure flétrissante	equipment	Shadow Bestiary	18	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-thorn-keepers-cloak	Manteau du gardien d’épines	equipment	Shadow Bestiary	18	unlisted			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-fluttering-wings	Ailes frémissantes	equipment	Shadow Bestiary	18	contextual			unlisted		unlisted
+shadow-bestiary-fetishes.json	shadow-bestiary-fetish-brothers-wrath	Colère du frère	equipment	Shadow Bestiary	19	unlisted			unlisted		contextual
+shadow-bestiary-numina.json	shadow-bestiary-numen-pollute-essence	Polluer l’Essence	numen	Shadow Bestiary	15	contextual			variable		unlisted
+shunned-conditions.json	shunned-conditions-despondent	Abattu	condition	Night Horrors: Shunned by the Moon	200	unlisted			unlisted		contextual
+shunned-conditions.json	shunned-conditions-enraptured	Ravi en extase	condition	Night Horrors: Shunned by the Moon	200	unlisted			unlisted		contextual
+shunned-conditions.json	shunned-conditions-euphoric	Euphorique	condition	Night Horrors: Shunned by the Moon	200	unlisted			unlisted		contextual
+shunned-conditions.json	shunned-conditions-frantic	Frénétique	condition	Night Horrors: Shunned by the Moon	200	unlisted			unlisted		contextual
+shunned-conditions.json	shunned-conditions-instinctive	Instinctif	condition	Night Horrors: Shunned by the Moon	200	unlisted			unlisted		contextual
+shunned-conditions.json	shunned-conditions-monstrous-servant	Serviteur monstrueux	condition	Night Horrors: Shunned by the Moon	201	contextual			unlisted		contextual
+shunned-conditions.json	shunned-conditions-siskur-dah-shunned-by-the-moon	Siskur-Dah — Rejetés par la Lune	condition	Night Horrors: Shunned by the Moon	201	unlisted			unlisted		unlisted
+shunned-conditions.json	shunned-conditions-surrounded	Encerclé	condition	Night Horrors: Shunned by the Moon	201	unlisted			unlisted		contextual
+shunned-dread.json	shunned-dread-forge-undead	Forger un mort-vivant	dreadPower	Night Horrors: Shunned by the Moon	142	contextual			variable		unlisted
+shunned-dread.json	shunned-dread-reliquary	Reliquaire	dreadPower	Night Horrors: Shunned by the Moon	142	contextual			unlisted		unlisted
+shunned-dread.json	shunned-dread-render-spirit	Désagréger un esprit	dreadPower	Night Horrors: Shunned by the Moon	142	contextual			unlisted		unlisted
+shunned-dread.json	shunned-dread-gauntlet-grab	Empoignade à travers le Voile	dreadPower	Night Horrors: Shunned by the Moon	142	contextual			unlisted		unlisted
+shunned-dread.json	shunned-dread-gauntlet-stasis	Stase du Voile	dreadPower	Night Horrors: Shunned by the Moon	142	contextual			variable		contextual
+shunned-dread.json	shunned-dread-mass-manipulation	Manipulation de masse	dreadPower	Night Horrors: Shunned by the Moon	142	contextual			unlisted		unlisted
+shunned-dread.json	shunned-bale-channel-darkness	Canaliser les ténèbres	dreadPower	Night Horrors: Shunned by the Moon	38	contextual			variable		contextual
+shunned-dread.json	shunned-bale-pack-blindness	Aveuglement de meute	dreadPower	Night Horrors: Shunned by the Moon	38	contextual			unlisted		contextual
+shunned-dread.json	shunned-bale-subvert-power	Subvertir le pouvoir	dreadPower	Night Horrors: Shunned by the Moon	39	contextual			unlisted		unlisted
+shunned-dread.json	shunned-bale-thy-masters-pleasure	Le bon plaisir du maître	dreadPower	Night Horrors: Shunned by the Moon	39	contextual			unlisted		unlisted
+shunned-dread.json	shunned-bale-living-wound	Plaie vivante	dreadPower	Night Horrors: Shunned by the Moon	39	contextual			unlisted		unlisted
+shunned-dread.json	shunned-bale-waystone	Borne de passage	dreadPower	Night Horrors: Shunned by the Moon	39	contextual			unlisted		unlisted
 shunned-facets.json	shunned-facets-wrack	Supplice	facet	Night Horrors: Shunned by the Moon	15	contextual			fixed	1 Essence	contextual
 shunned-facets.json	shunned-facets-stoicism	Stoïcisme	facet	Night Horrors: Shunned by the Moon	15	contextual			fixed	1 Essence	contextual
 shunned-facets.json	shunned-facets-pain-mirror	Miroir de douleur	facet	Night Horrors: Shunned by the Moon	15	fixed	skills_social.empathy + attributes_social.composure + werewolf_renown.honor		fixed	2 Essence	unlisted
 shunned-facets.json	shunned-facets-catharsis	Catharsis	facet	Night Horrors: Shunned by the Moon	15	contextual			free		contextual
 shunned-facets.json	shunned-facets-scourge	Fléau	facet	Night Horrors: Shunned by the Moon	15	contextual			fixed	2 Essence	unlisted
 shunned-facets.json	shunned-facets-seep	Suintement	facet	Night Horrors: Shunned by the Moon	16	contextual			fixed	2 Essence	contextual
-shunned-facets.json	shunned-facets-purge	Purge	facet	Night Horrors: Shunned by the Moon	16	contextual			fixed	1 Essence	unlisted
-shunned-facets.json	shunned-facets-bind	Entrave	facet	Night Horrors: Shunned by the Moon	16	contextual			fixed	5 Essence	unlisted
+shunned-facets.json	shunned-facets-purge	Purge	facet	Night Horrors: Shunned by the Moon	16	contextual			fixed	1 Essence	contextual
+shunned-facets.json	shunned-facets-bind	Entrave	facet	Night Horrors: Shunned by the Moon	16	contextual			fixed	5 Essence	contextual
 shunned-facets.json	shunned-facets-bleed	Saignée	facet	Night Horrors: Shunned by the Moon	16	opposed	attributes_physical.strength + skills_physical.brawl + werewolf_renown.purity		fixed	1 Essence	contextual
 shunned-facets.json	shunned-facets-clot	Coagulation	facet	Night Horrors: Shunned by the Moon	16	contextual			fixed	1 Essence	contextual
 shunned-facets.json	shunned-facets-festering-bite	Morsure purulente	facet	Night Horrors: Shunned by the Moon	16	opposed	attributes_physical.strength + skills_physical.survival + werewolf_renown.cunning		fixed	1 Essence	unlisted
 shunned-facets.json	shunned-facets-rancid-maw	Gueule rance	facet	Night Horrors: Shunned by the Moon	17	contextual			fixed	2 Essence	contextual
-shunned-facets.json	shunned-facets-lepers-bell	Cloche du lépreux	facet	Night Horrors: Shunned by the Moon	17	opposed	attributes_social.manipulation + skills_mental.medicine + werewolf_renown.honor		fixed	1 Essence	unlisted
+shunned-facets.json	shunned-facets-lepers-bell	Cloche du lépreux	facet	Night Horrors: Shunned by the Moon	17	opposed	attributes_social.manipulation + skills_mental.medicine + werewolf_renown.honor		fixed	1 Essence	contextual
 shunned-facets.json	shunned-facets-rabid-fever	Fièvre rabique	facet	Night Horrors: Shunned by the Moon	18	contextual			unlisted		contextual
 shunned-facets.json	shunned-facets-pox-cauldron	Chaudron de vérole	facet	Night Horrors: Shunned by the Moon	18	contextual			fixed	1 Essence	contextual
 shunned-facets.json	shunned-facets-crisis-of-faith	Crise de foi	facet	Night Horrors: Shunned by the Moon	18	opposed	attributes_social.manipulation + skills_social.subterfuge + werewolf_renown.cunning		fixed	1 Essence	contextual
@@ -1338,37 +1338,37 @@ shunned-facets.json	shunned-facets-affirmation	Affirmation	facet	Night Horrors: 
 shunned-facets.json	shunned-facets-zeal	Zèle	facet	Night Horrors: Shunned by the Moon	19	contextual			unlisted		contextual
 shunned-facets.json	shunned-facets-fervid-mission	Mission fervente	facet	Night Horrors: Shunned by the Moon	19	resisted	skills_social.persuasion + attributes_social.manipulation + werewolf_renown.wisdom		fixed	5 Essence	unlisted
 shunned-facets.json	shunned-facets-eater-of-names	Dévoreur de noms	facet	Night Horrors: Shunned by the Moon	19	contextual			fixed	1 Essence	contextual
-shunned-facets.json	shunned-facets-famine-howl	Hurlement de famine	facet	Night Horrors: Shunned by the Moon	19	fixed	attributes_social.presence + skills_physical.survival + werewolf_renown.glory		fixed	5 Essence	contextual
-shunned-facets.json	shunned-facets-gluttony	Gloutonnerie	facet	Night Horrors: Shunned by the Moon	19	resisted	attributes_physical.strength + skills_social.persuasion + werewolf_renown.honor		fixed	1 Essence	contextual
-shunned-facets.json	shunned-facets-wolf-hunger	Faim du loup	facet	Night Horrors: Shunned by the Moon	20	contextual			unlisted		unlisted
+shunned-facets.json	shunned-facets-famine-howl	Hurlement de famine	facet	Night Horrors: Shunned by the Moon	19	fixed	attributes_social.presence + skills_physical.survival + werewolf_renown.glory		fixed	5 Essence	unlisted
+shunned-facets.json	shunned-facets-gluttony	Gloutonnerie	facet	Night Horrors: Shunned by the Moon	19	resisted	attributes_physical.strength + skills_social.persuasion + werewolf_renown.honor		fixed	1 Essence	unlisted
+shunned-facets.json	shunned-facets-wolf-hunger	Faim du loup	facet	Night Horrors: Shunned by the Moon	20	contextual			unlisted		contextual
 shunned-facets.json	shunned-facets-ravenous-maw	Gueule vorace	facet	Night Horrors: Shunned by the Moon	20	contextual			fixed	1 Essence	unlisted
-shunned-merits.json	shunned-merits-distillation-of-form	Distillation Of Form	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		contextual
-shunned-merits.json	shunned-merits-legacy-of-the-hunt	Legacy Of The Hunt	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		unlisted
-shunned-merits.json	shunned-merits-refinement-of-flesh	Refinement Of Flesh	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		unlisted
-shunned-merits.json	shunned-merits-refinement-of-spirit	Refinement Of Spirit	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		unlisted
-shunned-merits.json	shunned-merits-silver-scoured	Silver-Scoured	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		unlisted
-shunned-merits.json	shunned-merits-echoes-of-pangaea	Echoes Of Pangaea	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		contextual
-shunned-merits.json	shunned-merits-hunters-sacrifice	Hunter’s Sacrifice	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		unlisted
-shunned-merits.json	shunned-merits-blood-of-pangaea	Blood Of Pangaea	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		unlisted
-shunned-merits.json	shunned-merits-witch-stride	Witch Stride	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		unlisted
+shunned-merits.json	shunned-merits-distillation-of-form	Distillation de forme	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		contextual
+shunned-merits.json	shunned-merits-legacy-of-the-hunt	Héritage de la chasse	merit	Night Horrors: Shunned by the Moon	21	contextual			unlisted		unlisted
+shunned-merits.json	shunned-merits-refinement-of-flesh	Raffinement de la chair	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		unlisted
+shunned-merits.json	shunned-merits-refinement-of-spirit	Raffinement de l’esprit	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		contextual
+shunned-merits.json	shunned-merits-silver-scoured	Éprouvé par l’argent	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		contextual
+shunned-merits.json	shunned-merits-echoes-of-pangaea	Échos de la Pangée	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		contextual
+shunned-merits.json	shunned-merits-hunters-sacrifice	Sacrifice du chasseur	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		unlisted
+shunned-merits.json	shunned-merits-blood-of-pangaea	Sang de la Pangée	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		unlisted
+shunned-merits.json	shunned-merits-witch-stride	Pas de sorcière	merit	Night Horrors: Shunned by the Moon	21	unlisted			unlisted		unlisted
 shunned-merits.json	shunned-merits-apocalypsis-fidei	Apocalypsis Fidei	merit	Night Horrors: Shunned by the Moon	134	unlisted			unlisted		contextual
-shunned-merits.json	shunned-merits-invenire-venandi	Invenire Venandi	merit	Night Horrors: Shunned by the Moon	134	unlisted			unlisted		contextual
+shunned-merits.json	shunned-merits-invenire-venandi	Invenire Venandi	merit	Night Horrors: Shunned by the Moon	134	contextual			unlisted		contextual
 shunned-merits.json	shunned-merits-manticae	Manticae	merit	Night Horrors: Shunned by the Moon	134	unlisted			unlisted		unlisted
 shunned-merits.json	shunned-merits-ligulae	Ligulae	merit	Night Horrors: Shunned by the Moon	134	unlisted			unlisted		unlisted
-shunned-merits.json	shunned-merits-shadow-occultism	Shadow Occultism	merit	Night Horrors: Shunned by the Moon	138	unlisted			unlisted		unlisted
-shunned-merits.json	shunned-merits-shadow-perception	Shadow Perception	merit	Night Horrors: Shunned by the Moon	138	unlisted			unlisted		unlisted
+shunned-merits.json	shunned-merits-shadow-occultism	Occultisme de l’Ombre	merit	Night Horrors: Shunned by the Moon	138	unlisted			unlisted		unlisted
+shunned-merits.json	shunned-merits-shadow-perception	Perception de l’Ombre	merit	Night Horrors: Shunned by the Moon	138	unlisted			unlisted		unlisted
 shunned-numina.json	shunned-numina-babel	Babel	numen	Night Horrors: Shunned by the Moon	85	resisted	eph_physical.power + eph_social.finesse		fixed	1 Essence	unlisted
-shunned-numina.json	shunned-numina-corrupted-vessel	Corrupted Vessel	numen	Night Horrors: Shunned by the Moon	85	contextual			unlisted		unlisted
-shunned-numina.json	shunned-numina-dark-power	Dark Power	numen	Night Horrors: Shunned by the Moon	85	contextual			unlisted		unlisted
-shunned-numina.json	shunned-numina-glimpse-of-hell	Glimpse Of Hell	numen	Night Horrors: Shunned by the Moon	85	contextual			unlisted		contextual
-shunned-numina.json	shunned-numina-perfect-lie	Perfect Lie	numen	Night Horrors: Shunned by the Moon	85	contextual			variable		unlisted
-shunned-rites.json	shunned-rites-flay-auspice	Flay Auspice	werewolf_rite	Night Horrors: Shunned by the Moon	20	contextual		10	unlisted		unlisted
-shunned-rites.json	shunned-rites-infest-locus	Infest Locus	werewolf_rite	Night Horrors: Shunned by the Moon	20	contextual			unlisted		unlisted
-shunned-rites.json	shunned-rites-shadow-bridge	Shadow Bridge	werewolf_rite	Night Horrors: Shunned by the Moon	20	contextual			unlisted		unlisted
-shunned-rites.json	shunned-rites-shadow-distortion	Shadow Distortion	werewolf_rite	Night Horrors: Shunned by the Moon	20	contextual		15	fixed	10 Essence	contextual
-shunned-rites.json	shunned-rites-unleash-shadow	Unleash Shadow	werewolf_rite	Night Horrors: Shunned by the Moon	20	contextual		15	unlisted		contextual
-shunned-rites.json	shunned-rites-rite-of-the-shroud	Rite Of The Shroud	werewolf_rite	Night Horrors: Shunned by the Moon	39	contextual		10	unlisted		contextual
-shunned-rites.json	shunned-rites-rite-of-absolution	Rite Of Absolution	werewolf_rite	Night Horrors: Shunned by the Moon	39	contextual		10	unlisted		unlisted
+shunned-numina.json	shunned-numina-corrupted-vessel	Réceptacle corrompu	numen	Night Horrors: Shunned by the Moon	85	contextual			unlisted		unlisted
+shunned-numina.json	shunned-numina-dark-power	Pouvoir sombre	numen	Night Horrors: Shunned by the Moon	85	contextual			unlisted		unlisted
+shunned-numina.json	shunned-numina-glimpse-of-hell	Aperçu de l’Enfer	numen	Night Horrors: Shunned by the Moon	85	contextual			unlisted		contextual
+shunned-numina.json	shunned-numina-perfect-lie	Mensonge parfait	numen	Night Horrors: Shunned by the Moon	85	contextual			variable		unlisted
+shunned-rites.json	shunned-rites-flay-auspice	Écorcher l’Auspice	werewolf_rite	Night Horrors: Shunned by the Moon	20	contextual		10	unlisted		unlisted
+shunned-rites.json	shunned-rites-infest-locus	Infester un Locus	werewolf_rite	Night Horrors: Shunned by the Moon	20	contextual			unlisted		unlisted
+shunned-rites.json	shunned-rites-shadow-bridge	Pont d’Ombre	werewolf_rite	Night Horrors: Shunned by the Moon	20	contextual			unlisted		unlisted
+shunned-rites.json	shunned-rites-shadow-distortion	Distorsion de l’Ombre	werewolf_rite	Night Horrors: Shunned by the Moon	20	contextual		15	fixed	10 Essence	contextual
+shunned-rites.json	shunned-rites-unleash-shadow	Déchaîner l’Ombre	werewolf_rite	Night Horrors: Shunned by the Moon	20	contextual		15	unlisted		contextual
+shunned-rites.json	shunned-rites-rite-of-the-shroud	Rite du Linceul	werewolf_rite	Night Horrors: Shunned by the Moon	39	contextual		10	unlisted		contextual
+shunned-rites.json	shunned-rites-rite-of-absolution	Rite d’absolution	werewolf_rite	Night Horrors: Shunned by the Moon	39	contextual		10	unlisted		unlisted
 shunned-rites.json	shunned-rites-lupus-venandi	Lupus Venandi	werewolf_rite	Night Horrors: Shunned by the Moon	134	extended	attributes_social.presence + skills_mental.occult	5	unlisted		contextual
 tilts.json	cofd-tilt-arm-wrack	Bras hors d’usage	tilt	Chronicles of Darkness	280	unlisted			unlisted		contextual
 tilts.json	cofd-tilt-beaten-down	Vaincu	tilt	Chronicles of Darkness	280	unlisted			unlisted		contextual
@@ -1852,22 +1852,22 @@ wtf-fetishes.json	wtf-fetish-shadow-thunderhead-mask	Masque de nuage d’orage d
 wtf-fetishes.json	wtf-fetish-sky-caller-trinket	Breloque d’appel du ciel	equipment	Werewolf: The Forsaken 2e	149	unlisted			unlisted		unlisted
 wtf-fetishes.json	wtf-fetish-cuneiform-cylinder	Cylindre cunéiforme	equipment	Werewolf: The Forsaken 2e	149	unlisted			unlisted		unlisted
 wtf-fetishes.json	wtf-fetish-drum-of-the-heavens	Tambour des cieux	equipment	Werewolf: The Forsaken 2e	149	unlisted			unlisted		unlisted
-wtf-idigam.json	wtf-idigam-bane-salve	Bane-Salve	dreadPower	Werewolf: The Forsaken 2e	220	contextual			unlisted		contextual
-wtf-idigam.json	wtf-idigam-call-void-spirit	Call Void Spirit	dreadPower	Werewolf: The Forsaken 2e	220	contextual			fixed	5 Essence	contextual
-wtf-idigam.json	wtf-idigam-colossus	Colossus	dreadPower	Werewolf: The Forsaken 2e	220	contextual			unlisted		contextual
-wtf-idigam.json	wtf-idigam-devourer	Devourer	dreadPower	Werewolf: The Forsaken 2e	220	contextual			unlisted		unlisted
-wtf-idigam.json	wtf-idigam-divine-clay	Divine Clay	dreadPower	Werewolf: The Forsaken 2e	221	contextual			unlisted		unlisted
-wtf-idigam.json	wtf-idigam-elemental-fury	Elemental Fury	dreadPower	Werewolf: The Forsaken 2e	221	contextual			unlisted		unlisted
-wtf-idigam.json	wtf-idigam-crazed-evolution	Crazed Evolution	dreadPower	Werewolf: The Forsaken 2e	221	contextual			unlisted		contextual
-wtf-idigam.json	wtf-idigam-furious-madness	Furious Madness	dreadPower	Werewolf: The Forsaken 2e	221	contextual			unlisted		unlisted
-wtf-idigam.json	wtf-idigam-mad-fecundity	Mad Fecundity	dreadPower	Werewolf: The Forsaken 2e	222	contextual			unlisted		contextual
-wtf-idigam.json	wtf-idigam-nightmare-plague	Nightmare Plague	dreadPower	Werewolf: The Forsaken 2e	222	contextual			unlisted		unlisted
+wtf-idigam.json	wtf-idigam-bane-salve	Baume de Fléau	dreadPower	Werewolf: The Forsaken 2e	220	contextual			unlisted		contextual
+wtf-idigam.json	wtf-idigam-call-void-spirit	Invoquer un esprit du vide	dreadPower	Werewolf: The Forsaken 2e	220	contextual			unlisted		contextual
+wtf-idigam.json	wtf-idigam-colossus	Colosse	dreadPower	Werewolf: The Forsaken 2e	220	contextual			unlisted		contextual
+wtf-idigam.json	wtf-idigam-devourer	Dévoreur	dreadPower	Werewolf: The Forsaken 2e	220	contextual			unlisted		unlisted
+wtf-idigam.json	wtf-idigam-divine-clay	Argile divine	dreadPower	Werewolf: The Forsaken 2e	221	contextual			unlisted		contextual
+wtf-idigam.json	wtf-idigam-elemental-fury	Fureur élémentaire	dreadPower	Werewolf: The Forsaken 2e	221	contextual			unlisted		unlisted
+wtf-idigam.json	wtf-idigam-crazed-evolution	Évolution démente	dreadPower	Werewolf: The Forsaken 2e	221	contextual			unlisted		contextual
+wtf-idigam.json	wtf-idigam-furious-madness	Folie furieuse	dreadPower	Werewolf: The Forsaken 2e	221	contextual			unlisted		contextual
+wtf-idigam.json	wtf-idigam-mad-fecundity	Fécondité folle	dreadPower	Werewolf: The Forsaken 2e	222	contextual			unlisted		contextual
+wtf-idigam.json	wtf-idigam-nightmare-plague	Fléau de cauchemars	dreadPower	Werewolf: The Forsaken 2e	222	contextual			unlisted		unlisted
 wtf-idigam.json	wtf-idigam-purification	Purification	dreadPower	Werewolf: The Forsaken 2e	222	contextual			variable		contextual
-wtf-idigam.json	wtf-idigam-soul-furnace	Soul Furnace	dreadPower	Werewolf: The Forsaken 2e	222	contextual			unlisted		unlisted
-wtf-idigam.json	wtf-idigam-soul-slave	Soul Slave	dreadPower	Werewolf: The Forsaken 2e	222	contextual			unlisted		contextual
-wtf-idigam.json	wtf-idigam-shifting	Shifting	dreadPower	Werewolf: The Forsaken 2e	222	contextual			unlisted		contextual
-wtf-idigam.json	wtf-idigam-spirit-dominion	Spirit Dominion	dreadPower	Werewolf: The Forsaken 2e	222	contextual			variable		unlisted
-wtf-idigam.json	wtf-idigam-spirit-interrogation	Spirit Interrogation	dreadPower	Werewolf: The Forsaken 2e	222	contextual			unlisted		unlisted
+wtf-idigam.json	wtf-idigam-soul-furnace	Fournaise d’âmes	dreadPower	Werewolf: The Forsaken 2e	222	contextual			unlisted		contextual
+wtf-idigam.json	wtf-idigam-soul-slave	Âme asservie	dreadPower	Werewolf: The Forsaken 2e	222	contextual			unlisted		contextual
+wtf-idigam.json	wtf-idigam-shifting	Métamorphose	dreadPower	Werewolf: The Forsaken 2e	222	contextual			unlisted		contextual
+wtf-idigam.json	wtf-idigam-spirit-dominion	Dominion spirituel	dreadPower	Werewolf: The Forsaken 2e	222	contextual			unlisted		contextual
+wtf-idigam.json	wtf-idigam-spirit-interrogation	Interrogatoire spirituel	dreadPower	Werewolf: The Forsaken 2e	222	contextual			unlisted		unlisted
 wtf-influences.json	wtf-influence-1	Influence (modèle) • — Renforcer	influence	Werewolf: The Forsaken 2e	186	resisted	eph_physical.power + eph_social.finesse		variable		contextual
 wtf-influences.json	wtf-influence-2	Influence (modèle) •• — Manipuler	influence	Werewolf: The Forsaken 2e	187	resisted	eph_physical.power + eph_social.finesse		variable		contextual
 wtf-influences.json	wtf-influence-3	Influence (modèle) ••• — Contrôler	influence	Werewolf: The Forsaken 2e	187	resisted	eph_physical.power + eph_social.finesse		variable		contextual
@@ -1970,9 +1970,9 @@ wtf-numina.json	wtf-numen-speed	Vitesse	numen	Werewolf: The Forsaken 2e	193	fixe
 wtf-numina.json	wtf-numen-sign	Signe	numen	Werewolf: The Forsaken 2e	193	fixed	eph_physical.power + eph_social.finesse		fixed	1 Essence	unlisted
 wtf-numina.json	wtf-numen-stalwart	Inébranlable	numen	Werewolf: The Forsaken 2e	193	fixed	eph_physical.power + eph_social.finesse		unlisted		unlisted
 wtf-numina.json	wtf-numen-telekinesis	Télékinésie	numen	Werewolf: The Forsaken 2e	193	fixed	eph_physical.power + eph_social.finesse		fixed	1 Essence	unlisted
-wtf-pregnancy.json	wtf-pregnancy-first-trimester	Premier trimestre	condition	Werewolf: The Forsaken 2e	294	unlisted			unlisted		unlisted
-wtf-pregnancy.json	wtf-pregnancy-second-trimester	Deuxième trimestre	condition	Werewolf: The Forsaken 2e	295	unlisted			unlisted		unlisted
-wtf-pregnancy.json	wtf-pregnancy-third-trimester	Troisième trimestre	condition	Werewolf: The Forsaken 2e	295	unlisted			unlisted		unlisted
+wtf-pregnancy.json	wtf-pregnancy-first-trimester	Premier trimestre	condition	Werewolf: The Forsaken 2e	294	unlisted			unlisted		contextual
+wtf-pregnancy.json	wtf-pregnancy-second-trimester	Deuxième trimestre	condition	Werewolf: The Forsaken 2e	295	unlisted			unlisted		contextual
+wtf-pregnancy.json	wtf-pregnancy-third-trimester	Troisième trimestre	condition	Werewolf: The Forsaken 2e	295	unlisted			unlisted		contextual
 wtf-rites.json	wtf-rite-chain-rage	Enchaîner la rage	werewolf_rite	Werewolf: The Forsaken 2e	139	extended	attributes_physical.stamina + skills_physical.survival	10	unlisted		unlisted
 wtf-rites.json	wtf-rite-messenger	Messager	werewolf_rite	Werewolf: The Forsaken 2e	140	extended	attributes_physical.strength + skills_physical.brawl	10	unlisted		unlisted
 wtf-rites.json	wtf-rite-bottle-spirit	Esprit en bouteille	werewolf_rite	Werewolf: The Forsaken 2e	140	extended	attributes_mental.intelligence + skills_mental.occult		unlisted		unlisted
