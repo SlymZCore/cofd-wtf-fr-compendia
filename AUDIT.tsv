@@ -199,11 +199,11 @@ cofd-numina.json	cofd-numen-sign	Signe	numen	Chronicles of Darkness	138	fixed	ep
 cofd-numina.json	cofd-numen-stalwart	Inébranlable	numen	Chronicles of Darkness	138	fixed	eph_physical.power + eph_social.finesse		unlisted		unlisted
 cofd-numina.json	cofd-numen-telekinesis	Télékinésie	numen	Chronicles of Darkness	138	fixed	eph_physical.power + eph_social.finesse		fixed	1 Essence	unlisted
 dark-conditions.json	dark-condition-siskur-dah-pure	Siskur-Dah (Purs)	condition	Dark Eras Companion	79	unlisted			unlisted		contextual
-dark-disciplines.json	dark-discipline-cachexy-diagnose	Diagnostic	discipline_power	Dark Eras Companion	112	contextual			free		unlisted
+dark-disciplines.json	dark-discipline-cachexy-diagnose	Diagnostic	discipline_power	Dark Eras Companion	112	contextual	attributes_mental.intelligence + skills_mental.medicine		free		unlisted
 dark-disciplines.json	dark-discipline-cachexy-contaminate	Contamination	discipline_power	Dark Eras Companion	112	none			fixed	1 Vitae	unlisted
-dark-disciplines.json	dark-discipline-cachexy-inflame	Inflammation	discipline_power	Dark Eras Companion	112	contextual			fixed	1 Vitae	contextual
-dark-disciplines.json	dark-discipline-cachexy-plague-bearer	Porteur de peste	discipline_power	Dark Eras Companion	112	contextual			variable		unlisted
-dark-disciplines.json	dark-discipline-cachexy-accelerate-disease	Accélérer la maladie	discipline_power	Dark Eras Companion	113	contextual			fixed	1 Volonté	unlisted
+dark-disciplines.json	dark-discipline-cachexy-inflame	Inflammation	discipline_power	Dark Eras Companion	112	contextual	attributes_mental.wits + skills_physical.survival		fixed	1 Vitae	contextual
+dark-disciplines.json	dark-discipline-cachexy-plague-bearer	Porteur de peste	discipline_power	Dark Eras Companion	112	contextual	attributes_mental.intelligence + skills_mental.medicine		variable		unlisted
+dark-disciplines.json	dark-discipline-cachexy-accelerate-disease	Accélérer la maladie	discipline_power	Dark Eras Companion	113	contextual	attributes_mental.wits + skills_physical.survival		fixed	1 Volonté	unlisted
 dark-merits.json	dark-merits-svikiro	Svikiro	merit	Dark Eras Companion	123	unlisted			unlisted		unlisted
 dark-merits.json	dark-merits-svikiro-channel	Canal Svikiro	merit	Dark Eras Companion	124	unlisted			unlisted		unlisted
 dark-merits.json	dark-merits-svikiro-ridden	Chevauché Svikiro	merit	Dark Eras Companion	124	unlisted			unlisted		contextual
@@ -879,7 +879,7 @@ mta-attainments.json	mta-attainment-greater-forces	Immunité environnementale	me
 mta-attainments.json	mta-attainment-greater-life	Autonomie corporelle	merit	Mage: The Awakening Second Edition	195	contextual			unlisted		unlisted
 mta-attainments.json	mta-attainment-greater-matter	Contrôle de la Solidité	merit	Mage: The Awakening Second Edition	195	unlisted			unlisted		unlisted
 mta-attainments.json	mta-attainment-greater-mind	Saut intuitif	merit	Mage: The Awakening Second Edition	195	unlisted			unlisted		unlisted
-mta-attainments.json	mta-attainment-greater-prime	Imprégner un objet	merit	Mage: The Awakening Second Edition	195	contextual			variable		contextual
+mta-attainments.json	mta-attainment-greater-prime	Imprégner un objet	merit	Mage: The Awakening Second Edition	195	contextual	mage_traits.gnosis		variable		contextual
 mta-attainments.json	mta-attainment-greater-space	Partout	merit	Mage: The Awakening Second Edition	196	unlisted			unlisted		unlisted
 mta-attainments.json	mta-attainment-greater-spirit	Rang honorifique	merit	Mage: The Awakening Second Edition	196	unlisted			unlisted		unlisted
 mta-attainments.json	mta-attainment-greater-time	Le temps en bouteille	merit	Mage: The Awakening Second Edition	196	unlisted			unlisted		unlisted
@@ -1458,7 +1458,7 @@ vtr-devotions.json	vtr-devotions-fidele-serviteur	Fidèle serviteur	discipline_p
 vtr-devotions.json	vtr-devotions-force-dans-la-douleur	Force dans la douleur	discipline_power	Vampire : le Requiem 2e	146	fixed	attributes_physical.stamina + skills_physical.survival + disciplines_common.resilience		fixed	1 Vitae	contextual
 vtr-devotions.json	vtr-devotions-force-de-la-nature	Force de la nature	discipline_power	Vampire : le Requiem 2e	146	none			fixed	8 Vitae	unlisted
 vtr-devotions.json	vtr-devotions-grand-manteau	Grand manteau	discipline_power	Vampire : le Requiem 2e	146	none			fixed	2 Vitae	unlisted
-vtr-devotions.json	vtr-devotions-intercontamination	Intercontamination	discipline_power	Vampire : le Requiem 2e	146	contextual			free		contextual
+vtr-devotions.json	vtr-devotions-intercontamination	Intercontamination	discipline_power	Vampire : le Requiem 2e	146	contextual	attributes_social.presence + skills_social.empathy		free		contextual
 vtr-devotions.json	vtr-devotions-le-souhait	Le Souhait	discipline_power	Vampire : le Requiem 2e	147	fixed	attributes_social.manipulation + skills_social.persuasion + disciplines_unique.majesty		fixed	5 Vitae	contextual
 vtr-devotions.json	vtr-devotions-maree-de-vermine	Marée de vermine	discipline_power	Vampire : le Requiem 2e	147	fixed	attributes_social.presence + skills_social.animalKen + disciplines_common.animalism		fixed	10 Vitae	unlisted
 vtr-devotions.json	vtr-devotions-il-vif	Œil vif	discipline_power	Vampire : le Requiem 2e	148	none			fixed	1 Vitae	contextual
@@ -1732,8 +1732,8 @@ vtr-strix.json	vtr-strix-endroits-sombres	Endroits sombres	dreadPower	Vampire : 
 vtr-strix.json	vtr-strix-voir-les-failles	Voir les failles	dreadPower	Vampire : le Requiem 2e	208	resisted	eph_social.finesse + eph_mental.resistance		variable		unlisted
 vtr-strix.json	vtr-strix-source-de-lambition	Source de l’ambition	dreadPower	Vampire : le Requiem 2e	208	resisted	eph_social.finesse + eph_mental.resistance		fixed	1 Vitae	unlisted
 vtr-strix.json	vtr-strix-bout-de-la-langue	Bout de la langue	dreadPower	Vampire : le Requiem 2e	208	resisted	eph_social.finesse + eph_mental.resistance		fixed	1 Vitae	contextual
-vtr-strix.json	vtr-strix-toile-du-destin	Toile du destin	dreadPower	Vampire : le Requiem 2e	209	contextual			fixed	1 Vitae	contextual
-vtr-strix.json	vtr-strix-appel-bestial	Appel bestial	dreadPower	Vampire : le Requiem 2e	209	contextual			fixed	2 Vitae	contextual
+vtr-strix.json	vtr-strix-toile-du-destin	Toile du destin	dreadPower	Vampire : le Requiem 2e	209	contextual	eph_physical.power + eph_social.finesse		fixed	1 Vitae	contextual
+vtr-strix.json	vtr-strix-appel-bestial	Appel bestial	dreadPower	Vampire : le Requiem 2e	209	contextual	eph_physical.power + eph_social.finesse		fixed	2 Vitae	contextual
 vtr-strix.json	vtr-strix-faux-ennemi	Faux ennemi	dreadPower	Vampire : le Requiem 2e	209	opposed	eph_physical.power + eph_social.finesse		fixed	2 Vitae	unlisted
 vtr-strix.json	vtr-strix-manipulation-de-vice	Manipulation de vice	dreadPower	Vampire : le Requiem 2e	209	contextual			fixed	3 Vitae	unlisted
 vtr-strix.json	vtr-strix-mangeur-de-souffle	Mangeur de souffle	dreadPower	Vampire : le Requiem 2e	210	contextual			unlisted		unlisted
@@ -1744,8 +1744,8 @@ vtr-strix.json	vtr-strix-genese-contagieuse	Genèse contagieuse	dreadPower	Vampi
 vtr-strix.json	vtr-strix-serres-furieuses	Serres furieuses	dreadPower	Vampire : le Requiem 2e	210	contextual			unlisted		unlisted
 vtr-strix.json	vtr-strix-surprise-soudaine	Surprise soudaine	dreadPower	Vampire : le Requiem 2e	210	contextual			unlisted		contextual
 vtr-strix.json	vtr-strix-hurlement	Hurlement	dreadPower	Vampire : le Requiem 2e	211	contextual			fixed	1 Vitae	unlisted
-vtr-strix.json	vtr-strix-miroirs-et-fumee	Miroirs et fumée	dreadPower	Vampire : le Requiem 2e	211	contextual			fixed	2 Vitae	contextual
-vtr-strix.json	vtr-strix-labyrinthe	Labyrinthe	dreadPower	Vampire : le Requiem 2e	211	contextual			fixed	4 Vitae	contextual
+vtr-strix.json	vtr-strix-miroirs-et-fumee	Miroirs et fumée	dreadPower	Vampire : le Requiem 2e	211	contextual	eph_physical.power		fixed	2 Vitae	contextual
+vtr-strix.json	vtr-strix-labyrinthe	Labyrinthe	dreadPower	Vampire : le Requiem 2e	211	contextual	eph_physical.power		fixed	4 Vitae	contextual
 vtr-strix.json	vtr-strix-indomptable	Indomptable	dreadPower	Vampire : le Requiem 2e	211	contextual			unlisted		contextual
 vtr-strix.json	vtr-strix-disciplines-vampiriques	Disciplines vampiriques	dreadPower	Vampire : le Requiem 2e	211	contextual			unlisted		unlisted
 vtr-strix.json	vtr-strix-marionnettisme	Marionnettisme	dreadPower	Vampire : le Requiem 2e	212	contextual			fixed	1 Vitae	unlisted
@@ -1979,7 +1979,7 @@ wtf-rites.json	wtf-rite-bottle-spirit	Esprit en bouteille	werewolf_rite	Werewolf
 wtf-rites.json	wtf-rite-sacred-hunt	Chasse sacrée	werewolf_rite	Werewolf: The Forsaken 2e	140	extended	attributes_physical.dexterity + skills_physical.athletics	10	unlisted		unlisted
 wtf-rites.json	wtf-rite-kindle-fury	Attiser la fureur	werewolf_rite	Werewolf: The Forsaken 2e	140	extended	attributes_social.presence + skills_social.expression	10	unlisted		contextual
 wtf-rites.json	wtf-rite-shadowbind	Entrave de l’Ombre	werewolf_rite	Werewolf: The Forsaken 2e	141	extended	attributes_mental.intelligence + skills_mental.science	10	unlisted		unlisted
-wtf-rites.json	wtf-rite-fetish	Fétiche	werewolf_rite	Werewolf: The Forsaken 2e	141	contextual		20	variable		unlisted
+wtf-rites.json	wtf-rite-fetish	Fétiche	werewolf_rite	Werewolf: The Forsaken 2e	141	extended	attributes_physical.strength	20	variable		unlisted
 wtf-rites.json	wtf-rite-twilight-purge	Purge du Crépuscule	werewolf_rite	Werewolf: The Forsaken 2e	141	extended	attributes_mental.wits + skills_mental.science	5	fixed	3 Essence	unlisted
 wtf-rites.json	wtf-rite-forge-alliance	Forger une alliance	werewolf_rite	Werewolf: The Forsaken 2e	142	extended	attributes_social.presence + skills_social.persuasion	10	variable		unlisted
 wtf-rites.json	wtf-rite-urfarahs-bane	Fléau d’Urfarah	werewolf_rite	Werewolf: The Forsaken 2e	142	extended	attributes_mental.wits + skills_social.empathy	15	fixed	5 Essence	contextual
@@ -1992,7 +1992,7 @@ wtf-rites.json	wtf-rite-moons-mad-love	Amour fou de la Lune	werewolf_rite	Werewo
 wtf-rites.json	wtf-rite-wellspring	Source jaillissante	werewolf_rite	Werewolf: The Forsaken 2e	144	extended	attributes_physical.dexterity + skills_mental.occult	20	unlisted		contextual
 wtf-rites.json	wtf-rite-raiment-of-the-storm	Parure de la tempête	werewolf_rite	Werewolf: The Forsaken 2e	145	extended	attributes_mental.wits + skills_mental.occult	15	unlisted		contextual
 wtf-rites.json	wtf-rite-shadowcall	Appel de l’Ombre	werewolf_rite	Werewolf: The Forsaken 2e	145	extended	attributes_mental.intelligence + skills_mental.computer	20	unlisted		contextual
-wtf-rites.json	wtf-rite-supplication	Supplication	werewolf_rite	Werewolf: The Forsaken 2e	145	contextual		10	unlisted		contextual
+wtf-rites.json	wtf-rite-supplication	Supplication	werewolf_rite	Werewolf: The Forsaken 2e	145	extended	attributes_social.presence	10	unlisted		contextual
 wtf-rites.json	wtf-rite-hidden-path	Chemin caché	werewolf_rite	Werewolf: The Forsaken 2e	145	extended	attributes_mental.wits + skills_physical.survival	15	unlisted		unlisted
 wtf-rites.json	wtf-rite-expel	Expulsion	werewolf_rite	Werewolf: The Forsaken 2e	146	extended	attributes_social.presence + skills_social.intimidation	10	unlisted		unlisted
 wtf-rites.json	wtf-rite-great-hunt	Grande chasse	werewolf_rite	Werewolf: The Forsaken 2e	146	extended	attributes_social.presence + skills_mental.occult	20	unlisted		contextual

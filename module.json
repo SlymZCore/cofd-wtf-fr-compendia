@@ -2,7 +2,7 @@
   "id": "cofd-wtf-fr-compendia",
   "title": "CofD / Werewolf / Vampire / Mage / Demon — Compendiums FR",
   "description": "Compendiums CofD pour Foundry VTT 13 et mta 0.18.0. Ajouts Vampire, suppléments Werewolf, matériel Beast et Dark Eras Companion.",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "authors": [
     {
       "name": "Compendium de campagne"
@@ -34,5 +34,5 @@
   "languages": [],
   "url": "https://github.com/SlymZCore/cofd-wtf-fr-compendia",
   "manifest": "https://github.com/SlymZCore/cofd-wtf-fr-compendia/releases/latest/download/module.json",
-  "download": "https://github.com/SlymZCore/cofd-wtf-fr-compendia/releases/download/v0.12.0/cofd-wtf-fr-compendia.zip"
+  "download": "https://github.com/SlymZCore/cofd-wtf-fr-compendia/releases/download/v0.13.0/cofd-wtf-fr-compendia.zip"
 }

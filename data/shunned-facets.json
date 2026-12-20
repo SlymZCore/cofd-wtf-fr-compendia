@@ -19,8 +19,8 @@
         "value": 1,
         "misc": "1 Essence"
       },
-      "action": "Reflexive",
-      "duration": "1 day The Uratha may activate this Facet upon successfully striking prey with a Brawl attack, or upon merely touching prey that is unaware or unresisting. The victim suffers the werewolf’s Cunning Renown as a penalty to all dice pools for tracking and foot-chases, whether as pursuers or prey, and to any dice rolls to resist torture or pain.",
+      "action": "Réflexe",
+      "duration": "1 jour",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de l’Agonie"
@@ -58,8 +58,8 @@
         "value": 1,
         "misc": "1 Essence"
       },
-      "action": "Reflexive",
-      "duration": "1 + Glory Renown turns The Uratha ignores all dice penalties from damage, pain, distraction, and other such physical sources for the Facet’s duration.",
+      "action": "Réflexe",
+      "duration": "1 + Gloire tours",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de l’Agonie"
@@ -97,8 +97,8 @@
         "value": 2,
         "misc": "2 Essence"
       },
-      "action": "Instant",
-      "duration": "1 scene When using this Facet, the werewolf targets up to her Honor Renown in prey she can perceive. Roll Results",
+      "action": "Instantanée",
+      "duration": "1 scène",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de l’Agonie"
@@ -137,7 +137,7 @@
         "misc": "None"
       },
       "action": "",
-      "duration": "Permanent When the Uratha spends Willpower in the same turn as she has suffered lethal or aggravated damage, she increases the bonus to the dice pool or Resistance trait that the Willpower point is enhancing by her Purity Renown.",
+      "duration": "Permanente",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de l’Agonie"
@@ -175,7 +175,7 @@
         "value": 2,
         "misc": "2 Essence"
       },
-      "action": "Instant The Uratha suppresses a single Condition or Tilt that affects her mind or soul for a number of days equal to her Wisdom Renown",
+      "action": "Instantanée",
       "duration": "",
       "giftType": "shadow",
       "level": 1,
@@ -214,8 +214,8 @@
         "value": 2,
         "misc": "2 Essence"
       },
-      "action": "Instant",
-      "duration": "1 scene This Facet affects a building or area that the Uratha is touching or within, reaching no further than her Cunning Renown x 25 yards in radius. Within the area, everything seeps blood: walls and ceilings bleed, gore bubbles up from the ground, and viscera pulses behind facades or under bark. Panicked prey fumble with crimson-wet hands at door handles or weaponry. The blood-slick surfaces inflict a penalty to Athletics-based dice pools equal to the Uratha’s Cunning Renown; reflexive interactions with items and objects require an instant action instead, and those that would normally require an instant action require two instant actions. The stench of the blood overwhelms all other smells in the area. At the Facet’s end, the gore sinks back into the surroundings, apart from any blood clinging to the prey.",
+      "action": "Instantanée",
+      "duration": "1 scène",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de du Sang"
@@ -253,7 +253,7 @@
         "value": 1,
         "misc": "1 Essence"
       },
-      "action": "Reflexive The Uratha can use this Facet on herself or on another character she touches",
+      "action": "Réflexe",
       "duration": "",
       "giftType": "shadow",
       "level": 1,
@@ -292,7 +292,7 @@
         "value": 5,
         "misc": "5 Essence"
       },
-      "action": "Reflexive This Facet can be used to augment another Facet that would normally require the Uratha to perceive, touch, or strike the prey",
+      "action": "Réflexe",
       "duration": "",
       "giftType": "shadow",
       "level": 1,
@@ -331,8 +331,8 @@
         "value": 1,
         "misc": "1 Essence"
       },
-      "action": "Reflexive",
-      "duration": "1 day The Uratha can use this Facet when inflicting damage while in the Gauru, Urshul or Urhan forms. Roll Results",
+      "action": "Réflexe",
+      "duration": "1 jour",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de du Sang"
@@ -370,8 +370,8 @@
         "value": 1,
         "misc": "1 Essence"
       },
-      "action": "Instant",
-      "duration": "1 day For the Facet’s duration, the Uratha speeds the rate of her long-term healing of lethal and aggravated damage. The werewolf adds her Wisdom Renown to the amount of lethal damage healed every fifteen minutes, and to the amount of aggravated damage healed every four days. This does not affect the rate of bashing or lethal damage regenerated on a turn-by-turn basis.",
+      "action": "Instantanée",
+      "duration": "1 jour",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de du Sang"
@@ -409,8 +409,8 @@
         "value": 1,
         "misc": "1 Essence"
       },
-      "action": "Reflexive",
-      "duration": "1 week The Uratha can use this Facet when she successfully inflicts damage to prey with her bite. Roll Results",
+      "action": "Réflexe",
+      "duration": "1 semaine",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de la Maladie"
@@ -449,7 +449,7 @@
         "value": 2,
         "misc": "2 Essence"
       },
-      "action": "Instant The werewolf can use this Facet as a ranged attack, vomiting a spray of ichor and vapor onto her enemies",
+      "action": "Instantanée",
       "duration": "",
       "giftType": "shadow",
       "level": 1,
@@ -488,8 +488,8 @@
         "value": 1,
         "misc": "1 Essence"
       },
-      "action": "Instant",
-      "duration": "1 week This Facet can be used against a single prey whom the Uratha can perceive. Roll Results",
+      "action": "Instantanée",
+      "duration": "1 semaine",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de la Maladie"
@@ -528,7 +528,7 @@
         "misc": ""
       },
       "action": "",
-      "duration": "Permanent The Uratha adds her Purity Renown to dice rolls to resist or stave off disease. Additionally, she adds her Purity Renown to her Initiative modifier.",
+      "duration": "Permanente",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de la Maladie"
@@ -566,7 +566,7 @@
         "value": 1,
         "misc": "1 Essence"
       },
-      "action": "Instant The Uratha can use this Facet to generate a disease within her own body, tailored to her desires",
+      "action": "Instantanée",
       "duration": "",
       "giftType": "shadow",
       "level": 1,
@@ -605,8 +605,8 @@
         "value": 1,
         "misc": "1 Essence"
       },
-      "action": "Instant",
-      "duration": "1 day per success The Uratha may use this Facet against an individual who she can perceive and who can hear her utter a challenge to their faith or cause. Roll Results",
+      "action": "Instantanée",
+      "duration": "1 jour par succès",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de la Ferveur"
@@ -644,8 +644,8 @@
         "value": 1,
         "misc": "1 Essence"
       },
-      "action": "Instant",
-      "duration": "1 day per success The Uratha can use this Facet against a community, ingroup, or local faith of which she can perceive a meeting or gathering. It influences a maximum of 100 x Glory Renown individuals at a time. Roll Results",
+      "action": "Instantanée",
+      "duration": "1 jour par succès",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de la Ferveur"
@@ -683,8 +683,8 @@
         "value": 0,
         "misc": ""
       },
-      "action": "Reflexive",
-      "duration": "Permanent By touching another character, the Uratha may transfer one of her unspent Willpower points to them; however, she cannot transfer more than her Honor Renown in points this way each scene. If a character to whom she has transferred Willpower then indulges their Blood or Bone (or Vice or Virtue, or other equivalent traits) in the same scene, the werewolf also regains 1 point of Willpower. Furthermore, after granting a point of Willpower to another character, the werewolf adds her Honor Renown to dice pools to reassure, comfort, or calm that character.",
+      "action": "Réflexe",
+      "duration": "Permanente",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de la Ferveur"
@@ -723,7 +723,7 @@
         "misc": ""
       },
       "action": "",
-      "duration": "Permanent The Uratha adds her Purity Renown to her Willpower, which also raises the number of Willpower points she can possess. Zeal allows a werewolf’s Willpower to go above 10.",
+      "duration": "Permanente",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de la Ferveur"
@@ -761,8 +761,8 @@
         "value": 5,
         "misc": "5 Essence"
       },
-      "action": "Instant",
-      "duration": "1 month or until the Obsession Condition resolves, whichever comes first The Uratha can use this Facet on a human or Wolf-Blooded she touches or speaks to. Roll Results",
+      "action": "Instantanée",
+      "duration": "1 mois (ou résolution d’Obsession)",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de la Ferveur"
@@ -800,8 +800,8 @@
         "value": 1,
         "misc": "1 Essence"
       },
-      "action": "Reflexive",
-      "duration": "1 day, or 1 year for dead prey This Facet is used when consuming the flesh of the prey. The werewolf chooses up to her Cunning Renown in dots of social merits or of rites (or equivalent eldritch capabilities for other supernatural beings), preventing the prey from drawing upon these dots for the Facet’s duration. Eater of Names can also be used when consuming a dead body; this imposes the Uratha’s Cunning Renown as a penalty on all human attempts to remember or investigate the dead individual at all—although werewolves and other supernatural beings are unaffected—and to the dice pools for supernatural attempts to locate or acquire knowledge relating to the victim. A character can only be un der the effect of a single instance of Eater of Names at a time.",
+      "action": "Réflexe",
+      "duration": "1 jour (1 an sur un cadavre)",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de la Faim"
@@ -839,8 +839,8 @@
         "value": 5,
         "misc": "5 Essence"
       },
-      "action": "Instant",
-      "duration": "1 week Roll Results",
+      "action": "Instantanée",
+      "duration": "1 semaine",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de la Faim"
@@ -878,8 +878,8 @@
         "value": 1,
         "misc": "1 Essence"
       },
-      "action": "Instant",
-      "duration": "1 day This Facet targets a single character or object that the Uratha can perceive. Roll Results",
+      "action": "Instantanée",
+      "duration": "1 jour",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de la Faim"
@@ -919,7 +919,7 @@
         "misc": ""
       },
       "action": "",
-      "duration": "Permanent The Uratha gains additional points of Essence equal to her Purity Renown at the end of any scene in which she has acquired Essence from consuming flesh or from a spirit caught in the Sacred Hunt.",
+      "duration": "Permanente",
       "giftType": "shadow",
       "level": 1,
       "gift": "Don de la Faim"
@@ -957,7 +957,7 @@
         "value": 1,
         "misc": "1 Essence"
       },
-      "action": "Reflexive This Facet can only be used in Dalu, Gauru, or Urshul forms",
+      "action": "Réflexe",
       "duration": "",
       "giftType": "shadow",
       "level": 1,

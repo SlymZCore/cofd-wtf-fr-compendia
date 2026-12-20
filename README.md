@@ -145,3 +145,11 @@ Ajout de **80 entrées** manquantes identifiées lors de l’audit complet des P
 - Harmonisation de la terminologie officielle française (*Chronicles of Darkness 2e* / Agate RPG) sur l’ensemble des **74 fichiers JSON** (**2 128 entrées**) : `Calme` (au lieu de `Sang-froid`), `Sports` (au lieu de `Athlétisme`), `Animaux` (au lieu de `Dressage`), `Furtivité` (au lieu de `Discrétion` en Compétence) et `Atout`/`Atouts` (au lieu de `Mérite`/`Mérites`).
 - Traduction des libellés de dossiers racines dans `scripts/main.js` (`Encodages`, `Exploits`, `Forme démoniaque`).
 
+## v0.13.0 — suppression de l’encart « Jet, coût et bonus » et remplissage natif des Traits
+
+- Retrait complet de l’encart injecté **« Jet, coût et bonus »** sur les fiches d’Item (`scripts/sheet-rules.mjs`). Les hooks de synchronisation automatique des effets natifs sur les acteurs et l’API `spendItemCost` sont conservés.
+- Amélioration de `scripts/mechanics.mjs` (`MECHANICS_VERSION = 2`) pour remplir directement les champs natifs de l’onglet **Traits** de `mta` :
+  - `system.dicePool` (`attributes`, `value`, `extended` et `comment` incluant les traits personnalisés comme `+ Cachexie`, les oppositions/résistances et les succès requis) ;
+  - `system.cost` (coûts fixes, gratuits et variables pour les Disciplines, Facettes et Exploits) ;
+  - `system.action`, `system.duration` et `system.withstand` lorsqu’ils sont pris en charge par le type d’Item.
+

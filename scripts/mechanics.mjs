@@ -1,5 +1,5 @@
 export const COMPENDIUM_ID = "cofd-wtf-fr-compendia";
-export const MECHANICS_VERSION = 1;
+export const MECHANICS_VERSION = 2;
 
 const groups = {
   attributes_physical: { strength: "Force", dexterity: "Dextérité", stamina: "Vigueur|Endurance" },
@@ -122,14 +122,31 @@ function parsePool(text, aliases) {
   const normalized = normalize(text).replace(/[–−—]/g, "-").replace(/^[\s(]+|[\s.)]+$/g, "");
   if (/^(?:aucun(?:e)?(?: jet)?|none|no roll(?: required)?|sans jet)$/i.test(normalized)) return { kind: "none", text };
   if (/\b(?:ou|or)\b|\/|\[|\]|\bau choix\b/i.test(normalized)) return { kind: "contextual", text };
+  const [rawMain, ...rawOpposition] = text.split(/\s+(?:contre|versus|vs\.?|moins|withstand|[–−—-])\s+/i);
   const [main, ...opposition] = normalized.split(/\s+(?:contre|versus|vs\.?|moins|withstand|-)\s*/i);
   const fixed = /^(\d+)\s+(?:des|dice)$/.exec(main.trim());
+  const rawPieces = rawMain.split(/\s*\+\s*/).map(part => part.trim()).filter(Boolean);
   const pieces = main.split(/\s*\+\s*/);
-  const paths = fixed ? [] : pieces.map(part => aliases.get(part.trim()));
-  if ((!fixed && (paths.some(path => !path) || !paths.length)) || new Set(paths).size !== paths.length) return { kind: "contextual", text };
-  const against = opposition.join(" ").trim();
+  const mapped = [];
+  const extra = [];
+  if (!fixed) {
+    for (let i = 0; i < pieces.length; i++) {
+      const part = pieces[i].trim();
+      const path = aliases.get(part);
+      if (path) {
+        if (!mapped.includes(path)) mapped.push(path);
+      } else if (rawPieces[i]) {
+        extra.push(rawPieces[i]);
+      }
+    }
+  }
+  const against = (rawOpposition.length ? rawOpposition.join(" - ") : opposition.join(" ")).trim();
+  if (!fixed && !mapped.length) return { kind: "contextual", text, ...(against ? { against } : {}) };
+  if (!fixed && extra.length) {
+    return { kind: "contextual", paths: mapped, extra, modifier: 0, text, ...(against ? { against } : {}) };
+  }
   const kind = !against ? "fixed" : /\b(?:moins|withstand)\b|\s-\s/.test(normalized) ? "resisted" : "opposed";
-  return { kind, paths, modifier: fixed ? Number(fixed[1]) : 0, text, ...(against ? { against } : {}) };
+  return { kind, paths: mapped, modifier: fixed ? Number(fixed[1]) : 0, text, ...(against ? { against } : {}) };
 }
 
 const activationLabels = "Réserve(?: de dés)?|Groupement(?: de dés)?|Jet d.activation|Dice Pool|Activation Roll";
@@ -353,14 +370,35 @@ export function auditItem(entry) {
   const duration = header(lines, "Durée|Duration").join(" / ");
   flags.mechanics = { version: MECHANICS_VERSION, roll, cost, bonus,
     ...(action ? { action } : {}), ...(duration ? { duration } : {}) };
-  if (roll.kind !== "spell" && roll.paths && (roll.paths.length || roll.modifier) &&
-      (system.dicePool || intrinsicTypes.includes(entry.type))) {
-    system.dicePool = { ...system.dicePool, attributes: roll.paths, value: roll.modifier ?? 0 };
-    if (roll.kind === "extended") system.dicePool.extended = true;
-    if (roll.against && !system.dicePool.comment) system.dicePool.comment = `Opposition ou résistance : ${roll.against}`;
+  if (roll.kind !== "spell" && (system.dicePool || intrinsicTypes.includes(entry.type))) {
+    const dp = { value: 0, attributes: [], macro: "", comment: "", ignoreUnskilled: false, ...system.dicePool };
+    if (roll.paths?.length || roll.modifier) {
+      dp.attributes = roll.paths ?? [];
+      dp.value = roll.modifier ?? 0;
+    }
+    if (roll.kind === "extended") dp.extended = true;
+    const isGenericFallback = /^(?:Jet décrit sans formule|La description peut indiquer|Attribut et compétence selon la méthode|Réserve standard de Numen|Jet de Finesse|Pouvoir \+ Finesse\. L’opposition|Pouvoir \+ Finesse\. Vérifier les Conditions|Forme de départ dans le Crépuscule|Aucun jet|Protection appliquée|Le système choisit la réserve)/i.test(roll.text ?? "");
+    const commentParts = [];
+    if (roll.extra?.length) commentParts.push(roll.extra.map(t => `+ ${t}`).join(" "));
+    if (roll.against) commentParts.push(`Opposition / résistance : ${roll.against}`);
+    if (roll.threshold) commentParts.push(`Succès requis : ${roll.threshold}`);
+    if (!roll.paths?.length && !roll.modifier && roll.kind === "contextual" && roll.text && !isGenericFallback) {
+      commentParts.push(roll.text);
+    }
+    if (!dp.comment && commentParts.length) dp.comment = commentParts.join(" | ");
+    system.dicePool = dp;
   }
   if (roll.kind === "none" && system.dicePool?.attributes?.length) {
     system.dicePool = { ...system.dicePool, attributes: [], value: 0 };
+  }
+  if (action && !system.action && ["discipline_power", "facet", "werewolf_rite", "embed", "exploit"].includes(entry.type)) {
+    system.action = action;
+  }
+  if (duration && !system.duration && ["discipline_power", "facet"].includes(entry.type)) {
+    system.duration = duration;
+  }
+  if (roll.against && !system.withstand && entry.type === "embed") {
+    system.withstand = roll.against;
   }
   if (bonus.weapon) Object.assign(system, bonus.weapon, { isWeapon: true });
   if (bonus.effects) system.effects = configuredEffects(entry);
@@ -371,6 +409,16 @@ export function auditItem(entry) {
       system.cost = { value: cost.resources.essence ?? 0, misc: "" };
     }
     if (entry.type === "exploit" && Object.keys(cost.resources).every(key => key === "aether")) system.cost = cost.resources.aether;
+    if (entry.type === "discipline_power" && !system.cost) system.cost = resourceCostLabel(cost) || cost.text;
+  } else if (cost.kind === "free") {
+    if (entry.type === "facet" && (!system.cost || (!system.cost.value && !system.cost.misc))) {
+      system.cost = { value: 0, misc: "Aucun" };
+    }
+    if (entry.type === "discipline_power" && !system.cost) system.cost = "Aucun";
+  } else if (cost.kind === "variable") {
+    if (entry.type === "facet" && (!system.cost || (!system.cost.value && !system.cost.misc))) {
+      system.cost = { value: 0, misc: cost.text };
+    }
     if (entry.type === "discipline_power" && !system.cost) system.cost = cost.text;
   }
   return entry;

@@ -2,7 +2,7 @@ import { auditItem, configuredEffects } from "./mechanics.mjs";
 import { registerRuleHooks, spendItemCost } from "./sheet-rules.mjs";
 
 const MODULE_ID = "cofd-wtf-fr-compendia";
-const CONTENT_VERSION = "0.12.0";
+const CONTENT_VERSION = "0.13.0";
 let synchronization = Promise.resolve();
 
 // Cette version ne supprime aucun Item des six compendiums par livre :
