@@ -2,6 +2,14 @@
 
 Module WIP pour Foundry VTT 13 et le système `mta` 0.18.0.
 
+## Installation (Foundry VTT)
+
+Dans Foundry VTT, allez dans **Modules complémentaires → Installer un module**, puis collez cette URL de manifest :
+
+```
+https://github.com/SlymZCore/cofd-wtf-fr-compendia/releases/latest/download/module.json
+```
+
 ## v0.5.0 — intégration Hurt Locker
 
 Cette version ajoute quatre compendiums dédiés à *Chronicles of Darkness: Hurt Locker* :
